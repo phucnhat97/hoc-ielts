@@ -351,11 +351,12 @@ def main():
     print("bài", len(known), "· bài đọc", len(more), "· track", len(tracks), flush=True)
     if "--thu" in sys.argv:
         return
-    sentences = [s for r in reads.values() for k in "eia" for p in r.get(k, []) for s in p] + [s for rows in tracks.values() for _, s in rows]
+    # bài đọc được trang web dịch trực tuyến khi mở, nên chỉ dịch sẵn câu của bài nghe và nói
+    sentences = [s for rows in tracks.values() for _, s in rows]
     vi = translate(sentences)
     for code, r in reads.items():
         data = {"id": code, "title": r["title"], "vi": r.get("vi", ""), "keys": r.get("keys", []), "ose": bool(r.get("ose")),
-                "lv": {k: [[n, s, vi.get(s, "")] for n, p in enumerate(r[k], 1) for s in p] for k in "eia" if k in r}}
+                "lv": {k: [[n, s] for n, p in enumerate(r[k], 1) for s in p] for k in "eia" if k in r}}
         (HERE / "read" / f"{code}.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
     (HERE / "content.json").write_text(json.dumps({"courses": courses, "plan": plan, "library": topics}, ensure_ascii=False), encoding="utf-8")
     record(tracks, vi)
