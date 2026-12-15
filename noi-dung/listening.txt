@@ -1,0 +1,253 @@
+# l01 | Joining a Swimming Club · Đăng ký câu lạc bộ bơi
+TIP Section 1 hay hỏi tên, số, giờ, giá tiền. Đọc trước chỗ trống để đoán cần số hay chữ.
+V membership || tư cách hội viên
+V lane || làn bơi
+V locker || tủ khoá để đồ
+V deposit || tiền đặt cọc
+G Hoàn thành phiếu. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Good morning, Greenfield Swimming Club. How can I help you?
+B Hello. I'd like some information about joining, please.
+A Of course. Have you been here before?
+B Yes, once. I came with my sister in March.
+A Lovely. Let me take a few details. What's your surname?
+B It's Barlow. That's B, A, R, L, O, W.
+A Thank you. And a phone number?
+B It's oh seven seven, four one nine, double three five.
+A Great. Now, we have two kinds of membership. The full one is forty-two pounds a month, and the morning one is twenty-eight pounds.
+B When can I swim with the morning one?
+A Any day from half past six until eleven o'clock.
+B That suits me. I start work at noon, so I'll take the morning one.
+A Good choice. Do you want to join a class as well? We have one for beginners on Tuesdays and one for diving on Thursdays.
+B I can swim already, but I've never tried diving. Put me down for that one, please.
+A Certainly. You'll need to bring a towel. We used to lend them, but we don't any more.
+B No problem. Is there somewhere safe for my bag?
+A Yes, there are lockers. You pay a deposit of five pounds for the key, and you get it back when you leave the club.
+B And where do I park?
+A The car park in front is closed this month. Please use the one behind the library.
+B Thank you very much. Can I start on Monday?
+A Yes, you can. Just ask for Helen at the desk.
+1 Surname: ____ = Barlow = B, A, R, L, O, W
+2 Morning membership: £____ a month = 28/twenty-eight = the morning one is twenty-eight pounds
+3 Morning members must finish by ____ o'clock = 11/eleven = from half past six until eleven o'clock
+4 Extra class: ____ = diving = I've never tried diving. Put me down for that one
+5 Must bring a ____ = towel = You'll need to bring a towel
+6 Key deposit: £____ = 5/five = a deposit of five pounds for the key
+7 Parking: behind the ____ = library = use the one behind the library
+8 On Monday, ask for ____ = Helen = Just ask for Helen at the desk
+
+# l02 | Renting a Flat · Thuê căn hộ
+TIP Người nói hay đổi ý hoặc sửa thông tin. Đáp án thường là thông tin nói sau cùng.
+V rent || tiền thuê nhà
+V furnished || có sẵn nội thất
+V available || còn trống, sẵn sàng
+V bills || hoá đơn điện nước
+G Hoàn thành ghi chú. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Hello, I'm calling about the flat on Mill Road. Is it still available?
+B Yes, it is. Would you like to hear a little about it?
+A Please. Which floor is it on?
+B It's on the third floor. I'm afraid there isn't a lift.
+A That's fine, I need the exercise. How many bedrooms are there?
+B There were three, but the owner has turned one into an office. So there are two bedrooms now.
+A And is it furnished?
+B Partly. There are beds and a sofa, but you'd have to buy a desk.
+A I see. What about the rent?
+B It was advertised at seven hundred and fifty pounds a month, but the owner has reduced it to seven hundred.
+A Oh, that's good news. Are the bills included?
+B Water is included. You pay for electricity and the internet yourself.
+A What's the area like?
+B Very quiet. There's a park opposite, and the station is a ten-minute walk away.
+A Is it all right to have a pet? I've got a cat.
+B Cats are fine. The owner doesn't accept dogs.
+A Great. Could I see it this week?
+B Let me check. Thursday is full. How about Friday at a quarter past four?
+A Friday is perfect. Do I need to bring anything?
+B Yes, please bring your passport, so that we can check your identity.
+1 Floor: ____ = third/3rd/3 = It's on the third floor
+2 Number of bedrooms now: ____ = 2/two = So there are two bedrooms now
+3 The tenant needs to buy a ____ = desk = you'd have to buy a desk
+4 Rent: £____ a month = 700/seven hundred = the owner has reduced it to seven hundred
+5 The rent includes ____ = water = Water is included
+6 Opposite the flat there is a ____ = park = There's a park opposite
+7 Day of the visit: ____ = Friday = Friday is perfect
+8 Bring a ____ = passport = please bring your passport
+
+# l03 | Welcome to the Museum · Giới thiệu bảo tàng
+TIP Section 2 là một người nói. Nghe từ nối như now, as for, finally để biết đã sang ý mới.
+V exhibition || cuộc triển lãm
+V guided tour || chuyến tham quan có hướng dẫn
+V on your left || ở bên trái bạn
+V souvenir || quà lưu niệm
+G Câu 1–4: chọn A, B hoặc C. Câu 5–8: điền MỘT TỪ và/hoặc MỘT SỐ.
+A Good morning, everyone, and welcome to the Harbour Museum. My name is Daniel, and I'll tell you a few things before you go in.
+A The building itself is nearly two hundred years old. Many visitors think it was a prison, and others guess a church. In fact, it was built to store tea.
+A It became a museum much later, when local fishermen collected money to save it.
+A Today we have three floors. The ground floor is about ships, and it's the most popular part with families.
+A The first floor tells the story of the people who worked in the harbour. It's my own favourite, because you can listen to their voices.
+A The second floor is closed this week, because we're painting the walls. I'm sorry about that.
+A Now, guided tours leave every hour from the main stairs. They last forty minutes, and they're free with your ticket.
+A If you have children with you, ask for a map with puzzles. It's designed for children between six and ten.
+A You're welcome to take photographs, but please don't use a flash. The light damages the old paintings.
+A As for food, the café is in the garden, on your left as you leave. I recommend the soup, which is made fresh every day.
+A Finally, the shop closes at five o'clock, half an hour before the museum. So if you want a souvenir, please don't leave it too late.
+1 What was the building used for at first? = B = it was built to store tea | A A prison | B A place to keep tea | C A church
+2 Who helped to save the building? = A = local fishermen collected money to save it | A Fishermen | B Painters | C The government
+3 What is on the first floor? = C = the story of the people who worked in the harbour | A Ships | B Paintings | C The lives of workers
+4 Why is the second floor closed? = B = because we're painting the walls | A It is being cleaned | B It is being painted | C It is unsafe
+5 A guided tour lasts ____ minutes = 40/forty = They last forty minutes
+6 Children can ask for a ____ with puzzles = map = ask for a map with puzzles
+7 Visitors must not use a ____ = flash = please don't use a flash
+8 The café is in the ____ = garden = the café is in the garden
+
+# l04 | A Day at the Farm · Một ngày ở nông trại
+TIP Từ trong câu hỏi thường được nói lại bằng từ khác. Nghe ý, đừng chờ đúng từ in trên đề.
+V volunteer || tình nguyện viên
+V barn || nhà kho ở nông trại
+V feed || cho ăn
+V harvest || thu hoạch
+G Câu 1–5: điền MỘT TỪ và/hoặc MỘT SỐ. Câu 6–8: chọn A, B hoặc C.
+A Hello, and thank you for volunteering at Hilltop Farm. I'm Rosie, and I'll explain what you'll be doing today.
+A We start early here. The animals are fed at seven, so you've just missed that. Tomorrow you can help if you like.
+A First, we'll go to the barn and collect the eggs. We have about ninety hens, so it takes a while.
+A Please walk slowly, because the hens are easily frightened by noise.
+A After that, we'll pick some vegetables. Last week it was carrots, but today we need onions for the market.
+A Wear gloves for that job. You'll find them in the blue box beside the gate.
+A We stop for lunch at half past twelve. My husband makes the bread himself, and there's always plenty of cheese.
+A In the afternoon, you can choose. Some of you can repair the fence near the river.
+A Others can help me plant apple trees on the hill. It's hard work, but the view is wonderful.
+A One important rule. Please don't give any food to the horses. One of them was ill last month because a visitor gave him cake.
+A At the end of the day, everyone can take home a jar of honey. It's our way of saying thank you.
+A The bus back to town leaves at ten to five from the bottom of the lane. The next one is two hours later, so don't miss it.
+1 The animals are fed at ____ o'clock = 7/seven = The animals are fed at seven
+2 The hens are frightened by ____ = noise = easily frightened by noise
+3 Today the volunteers will pick ____ = onions = today we need onions for the market
+4 Gloves are in the ____ box = blue = in the blue box beside the gate
+5 Everyone can take home some ____ = honey = take home a jar of honey
+6 Where is the fence that needs repairing? = C = repair the fence near the river | A By the gate | B On the hill | C Near the river
+7 Why must visitors not feed the horses? = A = One of them was ill last month because a visitor gave him cake | A One horse became ill | B They bite | C They are too fat
+8 What time does the bus leave? = B = leaves at ten to five | A 4:40 | B 4:50 | C 5:10
+
+# l05 | Planning a Presentation · Bàn bài thuyết trình
+TIP Section 3 có nhiều giọng. Ghi nhanh ai đồng ý, ai phản đối, vì câu hỏi hay hỏi ý kiến từng người.
+V assignment || bài tập lớn
+V source || nguồn tài liệu
+V survey || cuộc khảo sát
+V narrow down || thu hẹp (chủ đề)
+G Câu 1–5: chọn A, B hoặc C. Câu 6–8: điền MỘT TỪ và/hoặc MỘT SỐ.
+A Hi, Tom. Have you thought about our presentation on sleep?
+B A bit. I think the topic is far too big. We only have ten minutes.
+A I agree. Could we narrow it down to students? Everyone in the class would be interested.
+B Good idea. Sleep and students. How should we begin, with some numbers?
+A Numbers are a bit dry. I'd rather start with a question, like, how long did you sleep last night?
+B Yes, that'll wake them up. Now, what about sources? I found a couple of websites.
+A The tutor said websites weren't enough. She wants at least three articles from journals.
+B Right, I forgot. I'll go to the library this afternoon and look for them.
+A And I was thinking of doing a small survey. We could ask people about their phones.
+B You mean, whether they use them in bed?
+A Exactly. I could ask about fifty students in the canteen.
+B That's a lot. Thirty would be plenty, I think.
+A All right, thirty then. Who's going to make the slides?
+B I'm hopeless at design. You made beautiful ones last term.
+A Fine, I'll do the slides, and you can write the conclusion.
+B Deal. My only worry is the time. Last term we talked for too long and the tutor stopped us.
+A Then let's practise with a clock. Are you free on Wednesday evening?
+B I've got football on Wednesday. Could we make it Sunday?
+A Sunday is fine. Let's meet at my house at three.
+1 What does Tom think about the topic? = A = the topic is far too big | A It is too wide | B It is boring | C It is too difficult
+2 How will they begin the presentation? = C = I'd rather start with a question | A With numbers | B With a picture | C With a question
+3 What kind of sources does the tutor want? = B = at least three articles from journals | A Websites | B Journal articles | C Books
+4 Who will make the slides? = B = Fine, I'll do the slides | A Tom | B The woman | C Both of them
+5 What is Tom worried about? = C = My only worry is the time | A His pronunciation | B The survey | C Speaking for too long
+6 The survey is about using ____ in bed = phones = We could ask people about their phones
+7 Number of students in the survey: ____ = 30/thirty = All right, thirty then
+8 They will practise on ____ = Sunday = Sunday is fine
+
+# l06 | Talking to a Tutor · Gặp giảng viên
+TIP Khi một người nói "I was going to …, but …", phần sau chữ but mới là quyết định cuối.
+V draft || bản nháp
+V evidence || bằng chứng
+V extension || gia hạn nộp bài
+V feedback || nhận xét
+G Câu 1–4: điền MỘT TỪ và/hoặc MỘT SỐ. Câu 5–8: chọn A, B hoặc C.
+A Come in, Maya. I've read the first draft of your essay on city parks.
+B Thank you. Was it all right?
+A There's a lot to like. Your introduction is clear, and I enjoyed the example from Singapore.
+B Oh, good. I was worried about that part.
+A The weakest section is the middle. You say that parks improve health, but you don't give enough evidence.
+B I see. Should I add some statistics?
+A Yes, one or two. But more importantly, explain where they come from.
+B All right. I also wanted to ask about the length. I've written two thousand four hundred words.
+A The limit is two thousand. I'd cut the paragraph on history. It's interesting, but it doesn't answer the question.
+B That's a pity, but you're right. And what about pictures? I was going to include six photographs.
+A I'd use one map instead. It would show how far people live from a park.
+B A map, good. I'll ask my friend Leo, who studies geography, to help me.
+A Excellent. Now, can you finish by the fifteenth?
+B Actually, I've been ill, and I'm behind with everything. Could I have an extension?
+A Of course. Would one more week be enough?
+B Yes, that would be perfect. So, the twenty-second.
+A Fine. Send it to me by email, please. I don't need a paper copy.
+B Thank you so much. This has been really useful.
+1 The essay is about city ____ = parks = your essay on city parks
+2 The tutor enjoyed the example from ____ = Singapore = I enjoyed the example from Singapore
+3 The word limit is ____ = 2000/2,000/two thousand = The limit is two thousand
+4 The tutor suggests using one ____ = map = I'd use one map instead
+5 What is wrong with the middle section? = B = you don't give enough evidence | A It is too long | B It needs more evidence | C It is hard to read
+6 Which paragraph should Maya remove? = A = I'd cut the paragraph on history | A The one on history | B The one on health | C The introduction
+7 Why does Maya need more time? = C = I've been ill, and I'm behind with everything | A She has a job | B She lost her work | C She was ill
+8 How should she send the essay? = A = Send it to me by email | A By email | B On paper | C Both ways
+
+# l07 | Lecture: Why We Forget · Bài giảng: Vì sao ta quên
+TIP Section 4 không có quãng nghỉ giữa chừng. Lỡ một câu thì bỏ, chuyển ngay sang câu sau.
+V memory || trí nhớ
+V recall || nhớ lại
+V retain || giữ lại được
+V interfere || gây cản trở
+G Hoàn thành ghi chú. Mỗi chỗ trống điền MỘT TỪ.
+A Good afternoon. Today I'd like to talk about something we all do every day, and that is forgetting.
+A The first scientist to study forgetting carefully was a German called Hermann Ebbinghaus, in the eighteen eighties.
+A He used only one person in his experiments, and that person was himself. He learned lists of meaningless syllables, and then tested how many he could remember.
+A He found that we forget most quickly at the beginning. A great deal is lost within the first day, and after that the loss becomes slower.
+A If you draw this as a line, it falls steeply and then becomes almost flat. It's known as the forgetting curve.
+A So why does it happen? One explanation is that new information interferes with old information. If you learn a new password, for example, it becomes harder to remember the previous one.
+A Another explanation is that the memory is still there, but we can't reach it. A smell or a song can suddenly bring back a day from your childhood. Psychologists call these things cues.
+A Now, forgetting isn't always bad. If you remembered every detail of every day, it would be difficult to make decisions. Forgetting helps us to keep what is important.
+A But what if you're a student with an exam next month? There are two things that really work.
+A The first is spacing. Instead of studying for five hours on one day, study for one hour on five different days.
+A The second is testing yourself. Many students read their notes again and again, and it feels comfortable. But closing the book and trying to recall the answer is far more effective.
+A Finally, don't forget to sleep. While we sleep, the brain seems to strengthen new memories. So staying awake all night before an exam is usually a mistake.
+A Next week, we'll look at how memory changes with age. Thank you.
+1 Ebbinghaus tested only ____ = himself = that person was himself
+2 We forget most during the first ____ = day = A great deal is lost within the first day
+3 The line on the graph is called the forgetting ____ = curve = It's known as the forgetting curve
+4 A new ____ can make the old one harder to remember = password = If you learn a new password
+5 Smells and songs can act as ____ = cues = Psychologists call these things cues
+6 Forgetting makes it easier to make ____ = decisions = it would be difficult to make decisions
+7 Studying a little on different days is called ____ = spacing = The first is spacing
+8 New memories are strengthened during ____ = sleep = While we sleep, the brain seems to strengthen new memories
+
+# l08 | Lecture: The Story of Salt · Bài giảng: Câu chuyện về muối
+TIP Trước khi nghe, đoán loại từ cho từng chỗ trống: danh từ, tính từ, số ít hay số nhiều.
+V preserve || bảo quản
+V tax || thuế
+V trade route || tuyến đường buôn bán
+V evaporate || bay hơi
+G Hoàn thành ghi chú. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Welcome back. This morning, we're looking at a substance that you probably ate at breakfast, and that's salt.
+A Today it's one of the cheapest things in the supermarket. But for much of history, it was extremely valuable.
+A The main reason is simple. Before people had refrigerators, salt was one of the best ways to preserve food, especially fish and meat.
+A That meant sailors could stay at sea for months, and families could survive the winter.
+A So how was it produced? There were two main methods. In warm countries, people let sea water into shallow pools, and the sun did the rest. The water evaporated, and the salt was left behind.
+A In colder places, people dug it out of the ground, from mines. One famous mine, at Wieliczka in Poland, was used for about seven hundred years. Today it's visited by tourists, and it even contains a church made of salt.
+A Because everybody needed salt, it was also a perfect thing to tax. In France, the salt tax was so unpopular that it became one of the causes of anger before the revolution.
+A And in India, in nineteen thirty, Gandhi walked to the coast to protest against the British salt tax. The march took twenty-four days, and thousands of people joined him.
+A Salt has also left its mark on our language. The English word salary comes from a Latin word connected with salt, although historians still argue about exactly why.
+A What about today? Only a small part of the salt we produce is eaten. Much more is used by the chemical industry, and in cold countries it's spread on roads to melt the ice.
+A As for our health, we do need some salt, but most of us eat too much of it. And most of that doesn't come from the salt on our table. It's hidden in bread, sauces and other prepared food.
+A In the next lecture, we'll turn to another valuable product, which is pepper.
+1 Salt was valuable because it could preserve fish and ____ = meat = especially fish and meat
+2 In warm countries, sea water was dried by the ____ = sun = the sun did the rest
+3 The mine in Poland was used for about ____ years = 700/seven hundred = used for about seven hundred years
+4 The mine contains a ____ made of salt = church = it even contains a church made of salt
+5 In 1930, Gandhi's march took ____ days = 24/twenty-four = The march took twenty-four days
+6 The word "____" comes from Latin = salary = The English word salary comes from a Latin word
+7 In cold countries, salt is used on ____ = roads = it's spread on roads to melt the ice
+8 The next lecture is about ____ = pepper = which is pepper

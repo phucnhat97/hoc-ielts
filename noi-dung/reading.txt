@@ -1,0 +1,167 @@
+# r01 | Catching Water from the Air · Hứng nước từ sương mù
+TIP Đọc lướt câu đầu mỗi đoạn để biết đoạn nói gì, rồi mới đọc câu hỏi.
+V fog || sương mù
+V mesh || lưới
+V drip || nhỏ giọt
+V maintain || bảo dưỡng
+P Some of the driest places on Earth are also surprisingly foggy. Along parts of the coast of Chile and Peru, it may hardly rain for years, yet thick fog rolls in from the Pacific Ocean on many mornings. The fog contains a great deal of water, but in drops so small that they float in the air and never fall as rain. For people who live there, the question is how to catch it.
+P One answer is remarkably simple. A large net of plastic mesh is hung between two posts, facing the wind. As the fog passes through, tiny drops stick to the threads and join together. When they are heavy enough, they run down into a pipe and then into a tank. The system has no engine and uses no electricity. Wind and gravity do all the work.
+P The amount of water depends on the place and the season. On a good day, one square metre of net may collect several litres, while on a clear day it collects nothing at all. For this reason, nets work best on hills close to the sea, where fog is frequent and the wind is steady.
+P The idea is not entirely new. In dry regions, people have long noticed water dripping from trees after a foggy night, and some placed jars beneath the branches. Nature offers an even older example. A beetle in the Namib Desert climbs to the top of a sand dune, lowers its head and waits. Fog collects on its back and runs down to its mouth.
+P Fog nets are cheap, but they are not free of problems. Strong winds tear them, and dust can block the pipes. Several early projects failed, not because the technology was wrong, but because nobody in the village had been trained to repair it. Where local people own the nets and look after them, the results have been far better.
+G Câu 1–5: TRUE, FALSE hay NOT GIVEN. Câu 6–8: điền MỘT TỪ lấy từ bài.
+1 Places with very little rain can have a lot of fog. = TRUE = Some of the driest places on Earth are also surprisingly foggy
+2 The nets need a small amount of electricity. = FALSE = The system has no engine and uses no electricity
+3 Fog nets collect the same amount of water every day. = FALSE = On a good day several litres, on a clear day nothing at all
+4 Water from fog tastes better than water from rivers. = NOT GIVEN = Bài không so sánh vị của nước
+5 Some early projects failed because people did not know how to repair the nets. = TRUE = nobody in the village had been trained to repair it
+6 Drops of water run down the net into a ____. = pipe = they run down into a pipe and then into a tank
+7 In the Namib Desert, a ____ drinks water that collects on its back. = beetle = Fog collects on its back and runs down to its mouth
+8 The nets can be torn by strong ____. = winds/wind = Strong winds tear them
+
+# r02 | The Clever Octopus · Bạch tuộc thông minh
+TIP NOT GIVEN nghĩa là bài không nói tới. FALSE nghĩa là bài nói ngược lại. Đừng dùng kiến thức riêng của bạn.
+V nerve cell || tế bào thần kinh
+V disguise || nguỵ trang
+V solitary || sống đơn độc
+V shelter || chỗ trú
+P If you wanted to design an intelligent animal, you would probably not begin with an octopus. It has no bones, it lives alone, and most species die after only a year or two. Nevertheless, octopuses can open jars, find their way through mazes and recognise the people who feed them.
+P Part of the explanation lies in their unusual nervous system. An octopus has around five hundred million nerve cells, a number similar to that of a dog. However, only about a third of them are in its brain. The rest are in its eight arms. Each arm can taste what it touches and can carry out simple movements without waiting for instructions from the brain.
+P Octopuses are also masters of disguise. Their skin contains thousands of tiny bags of colour, which can be opened or closed in a fraction of a second. They can even change the texture of their skin, so that it looks like rock or seaweed. Strangely, the evidence suggests that most octopuses cannot see colour in the way that we do, and scientists are still discussing how they match their surroundings so well.
+P Some octopuses use objects in clever ways. In Indonesia, divers filmed octopuses collecting the halves of coconut shells, carrying them across the sea floor and later using them as a shelter. Carrying the shells is slow and awkward, and it brings no immediate benefit. This suggests that the animal is preparing for the future, an ability once thought to be rare outside mammals and birds.
+P Why did such intelligence develop in a creature with so short a life? One theory is that the ancestors of the octopus lost their protective shell. A soft body is an easy meal, so the animals that survived were those that could hide, escape and solve problems. In other words, danger may have been their teacher.
+G Câu 1–5: TRUE, FALSE hay NOT GIVEN. Câu 6–8: điền MỘT TỪ lấy từ bài.
+1 Most octopuses live for more than five years. = FALSE = most species die after only a year or two
+2 Most of an octopus's nerve cells are in its brain. = FALSE = only about a third of them are in its brain
+3 An arm can move without an order from the brain. = TRUE = without waiting for instructions from the brain
+4 Octopuses are more intelligent than dogs. = NOT GIVEN = Bài chỉ so số tế bào thần kinh, không so trí thông minh
+5 Scientists fully understand how octopuses copy the colours around them. = FALSE = scientists are still discussing how they match their surroundings
+6 Octopuses can make their skin look like seaweed or ____. = rock = it looks like rock or seaweed
+7 In Indonesia, octopuses used coconut shells as a ____. = shelter = later using them as a shelter
+8 The ancestors of the octopus lost their ____. = shell = the ancestors of the octopus lost their protective shell
+
+# r03 | Trees in the City · Cây xanh trong thành phố
+TIP Dạng chọn A, B, C: tìm đoạn chứa ý, đọc kỹ 2 câu quanh đó, rồi loại từng đáp án.
+V shade || bóng râm
+V concrete || bê tông
+V absorb || hấp thụ
+V root || rễ cây
+P On a hot afternoon, the centre of a large city can be several degrees warmer than the countryside around it. Concrete, brick and dark road surfaces absorb heat during the day and release it slowly at night. Scientists call this the urban heat island effect, and it is one reason why many city councils have begun to plant trees.
+P Trees cool the air in two ways. The more obvious one is shade, which keeps the sun off walls and pavements. The less obvious one is that trees release water through their leaves. As this water evaporates, it takes heat from the air, rather as sweat cools our skin.
+P There are other advantages. Leaves catch some of the dust in the air, and roots help rainwater to enter the ground, which reduces flooding. Streets with trees also tend to be more pleasant to walk along, and shopkeepers often find that people stay longer.
+P Yet planting a tree in a city is not as easy as digging a hole. The soil under a street is usually hard and contains little air, so roots cannot spread. Young trees need regular water for their first few years, and many die because no one is responsible for them. A council that announces ten thousand new trees may have far fewer alive five years later.
+P Choosing the right species matters as well. In the past, some cities planted the same tree on every street because it looked attractive and grew quickly. When a disease arrived, whole avenues were lost. Today, experts advise planting a mixture. They also remind us that a single old tree, with its wide crown, can do far more than dozens of young ones. Protecting the trees we already have may therefore be the wisest investment of all.
+G Câu 1–5: chọn A, B hoặc C. Câu 6–8: điền MỘT TỪ lấy từ bài.
+1 Why are cities warmer than the countryside? = B = Concrete, brick and dark road surfaces absorb heat during the day | A They have more people | B Their materials store heat | C They have less wind
+2 What does the writer compare with sweat? = C = As this water evaporates, it takes heat from the air, rather as sweat cools our skin | A Shade from trees | B Rain on the pavement | C Water leaving the leaves
+3 Why do many young city trees die? = A = many die because no one is responsible for them | A Nobody takes care of them | B They are too close together | C The air is too dirty
+4 What was the result of planting only one species? = B = When a disease arrived, whole avenues were lost | A The streets looked boring | B Disease destroyed many trees at once | C The trees grew too slowly
+5 What is the writer's main advice at the end? = C = Protecting the trees we already have may therefore be the wisest investment | A Plant more young trees | B Plant attractive trees | C Look after old trees
+6 Leaves catch some of the ____ in the air. = dust = Leaves catch some of the dust in the air
+7 Roots help to reduce ____. = flooding = roots help rainwater to enter the ground, which reduces flooding
+8 Experts advise cities to plant a ____ of species. = mixture = experts advise planting a mixture
+
+# r04 | The Box That Changed Trade · Chiếc thùng làm thay đổi thương mại
+TIP Gạch chân số, năm và tên riêng khi đọc lần đầu. Chúng giúp bạn tìm lại thông tin rất nhanh.
+V cargo || hàng hoá chuyên chở
+V dock || bến cảng
+V load || chất hàng lên
+V standard || tiêu chuẩn chung
+P Until the middle of the twentieth century, loading a ship was slow, expensive and dangerous. Goods arrived at the dock in sacks, barrels and wooden boxes of every size. Teams of men carried them on board one by one and packed them by hand. A ship could easily spend as much time in port as at sea, and theft was common.
+P The man who is usually given credit for changing this is Malcom McLean, the owner of an American trucking company. He had noticed how much time his drivers wasted while they waited at the docks. Why not, he thought, lift the whole body of the truck onto the ship? In April 1956, a converted oil tanker called the Ideal X left New Jersey for Texas with fifty-eight metal containers on its deck.
+P The savings were enormous. Loading loose cargo at that time cost almost six dollars a ton, but with containers the figure was about sixteen cents. Even so, the new system did not spread overnight. Each company used boxes of its own size, so they could not be shared. Only when international standards were agreed in the 1960s could the same box travel by ship, train and truck all over the world.
+P Not everyone benefited. Thousands of dock workers lost their jobs, and old ports in the centre of cities, which had no space for huge cranes and rows of boxes, fell quiet. New ports grew up elsewhere, on deep water and empty land.
+P For consumers, the effect has been so great that we hardly notice it. Moving goods across an ocean became so cheap that it often made sense to produce a shirt or a toy on the other side of the world. The container itself is nothing more than a metal box. Its power comes from the fact that everyone agreed to use the same one.
+G Câu 1–4: TRUE, FALSE hay NOT GIVEN. Câu 5–8: điền MỘT TỪ và/hoặc MỘT SỐ lấy từ bài.
+1 Before containers, ships often spent a long time in port. = TRUE = A ship could easily spend as much time in port as at sea
+2 McLean was the captain of a ship. = FALSE = the owner of an American trucking company
+3 The Ideal X was built specially to carry containers. = FALSE = a converted oil tanker
+4 McLean became the richest man in New Jersey. = NOT GIVEN = Bài không nói về tài sản của ông
+5 The Ideal X carried ____ containers on its first trip. = 58/fifty-eight = with fifty-eight metal containers on its deck
+6 With containers, loading cost about sixteen ____ a ton. = cents = the figure was about sixteen cents
+7 International ____ allowed the same box to be used everywhere. = standards = Only when international standards were agreed
+8 Old city ports did not have enough ____ for cranes. = space = which had no space for huge cranes
+
+# r05 | Why We Need Sleep · Vì sao ta cần ngủ
+TIP Dạng nối tiêu đề: đọc câu đầu và câu cuối của đoạn, tự tóm một câu, rồi mới nhìn danh sách tiêu đề.
+V deprive || lấy đi, tước mất
+V harmful || có hại
+V alert || tỉnh táo
+V internal clock || đồng hồ sinh học
+P We spend about a third of our lives asleep, and for centuries this was seen as little more than a rest for the body. In fact, the sleeping brain is far from inactive. During the night it passes through several stages, and in one of them, called REM sleep, its activity looks similar to that of a person who is awake. This is when most of our vivid dreams take place.
+P What is all this activity for? One important job is to deal with the day's experiences. In many experiments, people who slept after learning something remembered it better than those who stayed awake for the same number of hours. It seems that the brain replays new information during the night and decides what to keep.
+P Another job is cleaning. Studies of mice have found that the spaces between brain cells become wider during sleep, so that fluid can wash away waste that has built up during the day. Researchers are now trying to find out how far the same is true of humans.
+P When we do not sleep enough, the effects appear quickly. Reactions become slower, moods become worse, and we are more likely to choose sweet and fatty food. After about seventeen hours without sleep, a person's performance in some tests is similar to that of someone who has drunk alcohol. Worryingly, tired people are often poor judges of how tired they are.
+P The good news is that small changes can help. Our internal clock is set mainly by light, so a walk outside in the morning and dimmer lamps in the evening make it easier to fall asleep. Going to bed at a regular time is also useful, even at weekends. Coffee should be avoided late in the day, because half of the caffeine may still be in the body five or six hours later.
+G Câu 1–4: chọn tiêu đề A–F cho từng đoạn. Câu 5–8: điền MỘT TỪ lấy từ bài.
+1 Paragraph 2 = C = people who slept after learning something remembered it better | A How to sleep better | B Dreams and their meaning | C Sleep and learning | D Removing waste from the brain | E The dangers of too little sleep | F Why animals sleep less
+2 Paragraph 3 = D = fluid can wash away waste | A How to sleep better | B Dreams and their meaning | C Sleep and learning | D Removing waste from the brain | E The dangers of too little sleep | F Why animals sleep less
+3 Paragraph 4 = E = When we do not sleep enough, the effects appear quickly | A How to sleep better | B Dreams and their meaning | C Sleep and learning | D Removing waste from the brain | E The dangers of too little sleep | F Why animals sleep less
+4 Paragraph 5 = A = small changes can help | A How to sleep better | B Dreams and their meaning | C Sleep and learning | D Removing waste from the brain | E The dangers of too little sleep | F Why animals sleep less
+5 Most vivid ____ happen during REM sleep. = dreams = This is when most of our vivid dreams take place
+6 Research on ____ showed that the brain is cleaned during sleep. = mice = Studies of mice have found
+7 Our internal clock is mainly controlled by ____. = light = Our internal clock is set mainly by light
+8 It is better not to drink ____ late in the day. = coffee = Coffee should be avoided late in the day
+
+# r06 | A Short History of Paper · Lược sử giấy
+TIP Bài kể theo thời gian thì câu hỏi thường đi theo đúng thứ tự bài. Làm lần lượt từ trên xuống.
+V fibre || sợi
+V rag || giẻ, vải vụn
+V mill || xưởng, nhà máy
+V shortage || sự thiếu hụt
+P Before paper, people wrote on whatever was at hand. The Egyptians used sheets made from the papyrus plant, the Chinese wrote on silk and strips of bamboo, and in Europe books were copied onto animal skin. Each material had a weakness. Silk was expensive, bamboo was heavy, and a single large book could require the skins of more than a hundred animals.
+P Paper was developed in China around two thousand years ago. According to tradition, a court official named Cai Lun presented the method to the emperor in the year 105, although older pieces of paper have since been found. Plant fibres and old cloth were mixed with water, beaten until soft, and then spread on a screen to dry.
+P The skill travelled slowly. It reached Korea and Japan first, and by the eighth century paper was being made in Central Asia. From there it spread across the Islamic world, where it encouraged the growth of libraries and science. Europeans learned the technique several hundred years later, and mills were soon working in Spain and Italy.
+P For a long time, European paper was made from rags. After the invention of the printing press in the fifteenth century, demand rose so sharply that there were not enough old clothes to supply the mills. The shortage continued for centuries. Inventors experimented with straw, leaves and even wasps' nests, which are made of chewed wood.
+P The wasps, as it turned out, had the right idea. In the nineteenth century, methods were found for turning wood into paper, and prices fell dramatically. Newspapers, cheap novels and school books became available to ordinary people. The change had a cost, however. Early wood paper contained acid, so many books from that period are now yellow and break when they are touched, while much older books made from rags are still in excellent condition.
+G Câu 1–4: TRUE, FALSE hay NOT GIVEN. Câu 5–8: điền MỘT TỪ lấy từ bài.
+1 Bamboo was not a convenient material because of its weight. = TRUE = bamboo was heavy
+2 Cai Lun's paper is the oldest that has ever been found. = FALSE = older pieces of paper have since been found
+3 Paper was made in Spain before it was made in Japan. = FALSE = It reached Korea and Japan first
+4 Italian paper was of better quality than Spanish paper. = NOT GIVEN = Bài không so sánh chất lượng giấy hai nước
+5 For centuries, paper in Europe was made from ____. = rags = European paper was made from rags
+6 The invention of the printing ____ increased the demand for paper. = press = After the invention of the printing press
+7 In the nineteenth century, people learned to make paper from ____. = wood = methods were found for turning wood into paper
+8 Some old books break easily because the paper contained ____. = acid = Early wood paper contained acid
+
+# r07 | Learning a Language as an Adult · Người lớn học ngoại ngữ
+TIP YES, NO, NOT GIVEN hỏi ý kiến tác giả. Chú ý các từ thể hiện thái độ như unfortunately, surprisingly, should.
+V myth || điều nhiều người tin nhưng không đúng
+V accent || giọng (vùng miền)
+V fluent || trôi chảy
+V reluctant || ngần ngại
+P Many adults believe that they have missed their chance to learn a foreign language. Children, they say, pick up languages without any effort, while an older brain is simply too slow. This belief is so common that it stops people before they begin. It is also, for the most part, a myth.
+P It is true that children have one clear advantage, which is pronunciation. People who start young are more likely to sound like native speakers. In other areas, however, adults do surprisingly well. When adults and children receive the same number of lessons, adults usually make faster progress at first, because they understand grammar rules and already know how to study.
+P What children really have is time. A child who moves to a new country hears the language all day at school and in the playground. An adult with a job and a family may study for two hours a week and then feel disappointed. To compare the two is hardly fair.
+P Children also worry less. A six-year-old will happily speak with twenty words and a lot of pointing. Adults are reluctant to look foolish, so they wait until their sentences are perfect, and as a result they hardly speak at all. In my view, this fear is a far greater obstacle than age. Teachers should spend less time correcting small mistakes and more time helping adults to feel comfortable.
+P What works, then? Short daily practice is better than one long lesson a week. Reading easy books and listening to clear recordings build vocabulary in a natural way. Above all, learners need a reason to continue. Someone who wants to talk to a grandchild abroad, or to follow a favourite football team, will keep going long after the person who merely wants to "improve" has given up. A foreign accent may remain, but it has never prevented anyone from making a friend.
+G Câu 1–5: ý của tác giả là YES, NO hay NOT GIVEN. Câu 6–8: điền MỘT TỪ lấy từ bài.
+1 Most adults are too old to learn a new language. = NO = It is also, for the most part, a myth
+2 Children have an advantage in pronunciation. = YES = children have one clear advantage, which is pronunciation
+3 Adults learn more slowly than children in the first lessons. = NO = adults usually make faster progress at first
+4 Language lessons for adults are too expensive. = NOT GIVEN = Bài không nói tới học phí
+5 Teachers should correct fewer small mistakes. = YES = Teachers should spend less time correcting small mistakes
+6 What children have, and adults often lack, is ____. = time = What children really have is time
+7 The writer thinks that ____ is a bigger problem than age. = fear = this fear is a far greater obstacle than age
+8 Learners continue for longer if they have a strong ____. = reason = learners need a reason to continue
+
+# r08 | Bees in Trouble · Loài ong gặp nguy
+TIP Dạng tìm thông tin ở đoạn nào: gạch chân danh từ chính trong câu hỏi, rồi tìm từ đồng nghĩa trong từng đoạn.
+V pollen || phấn hoa
+V pollinate || thụ phấn
+V pesticide || thuốc trừ sâu
+V decline || suy giảm
+P Most people think of one kind of bee, the honeybee, but there are more than twenty thousand species in the world. The majority do not make honey and do not live in large groups. A typical wild bee lives alone, in a small hole in the ground or in a piece of old wood, and is so quiet that we walk past without noticing.
+P Yet our meals depend on them. As a bee flies from flower to flower to collect food, pollen sticks to its body and is carried to the next plant, which can then produce fruit. Apples, almonds, coffee and pumpkins are among the many crops that benefit. Wheat and rice, on the other hand, are pollinated by the wind or pollinate themselves, so we would not starve without bees. Our diet, however, would be far less healthy and much less interesting.
+P In many parts of the world, wild bees are in decline. There is no single cause. Fields of one crop offer food for only a few weeks and nothing for the rest of the year. Some pesticides harm the insects directly or make it harder for them to find their way home. Diseases and a warmer climate add to the pressure.
+P It might seem that the solution is to keep more honeybees, and some companies have even put hives on the roofs of their offices. Scientists warn that this can do more harm than good. Honeybees are farm animals, in a sense, and a single hive contains tens of thousands of hungry insects. Where flowers are few, they may take food from the wild species that really need help.
+P Better solutions are often cheaper. A strip of wild flowers along the edge of a field can feed bees from spring to autumn. Gardeners can leave a corner untidy, with bare soil and dead wood for nests, and avoid spraying when plants are in flower. For once, helping nature may require us to do a little less, not more.
+G Câu 1–4: thông tin nằm ở đoạn nào (A = đoạn 1, B = đoạn 2 …). Câu 5–8: điền MỘT TỪ lấy từ bài.
+1 a list of reasons why there are fewer wild bees = C = There is no single cause. Fields of one crop … pesticides … Diseases and a warmer climate | A Đoạn 1 | B Đoạn 2 | C Đoạn 3 | D Đoạn 4 | E Đoạn 5
+2 examples of crops that do not need bees = B = Wheat and rice, on the other hand, are pollinated by the wind or pollinate themselves | A Đoạn 1 | B Đoạn 2 | C Đoạn 3 | D Đoạn 4 | E Đoạn 5
+3 advice for people who have a garden = E = Gardeners can leave a corner untidy | A Đoạn 1 | B Đoạn 2 | C Đoạn 3 | D Đoạn 4 | E Đoạn 5
+4 a description of where most bees live = A = in a small hole in the ground or in a piece of old wood | A Đoạn 1 | B Đoạn 2 | C Đoạn 3 | D Đoạn 4 | E Đoạn 5
+5 Most species of bee do not produce ____. = honey = The majority do not make honey
+6 Some ____ make it difficult for bees to return to their nests. = pesticides = make it harder for them to find their way home
+7 Some companies keep bees on the ____ of their offices. = roofs/roof = put hives on the roofs of their offices
+8 A strip of wild ____ can feed bees for most of the year. = flowers = A strip of wild flowers along the edge of a field

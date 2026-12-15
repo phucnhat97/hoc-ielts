@@ -1,0 +1,366 @@
+"""Dựng phần IELTS mở (công khai): bài tự soạn trong noi-dung/ và kho bài đọc OneStopEnglish (CC BY-SA 4.0).
+
+Chạy: F:\\English\\app\\.venv\\Scripts\\python.exe build.py <thư mục OneStopEnglishCorpus đã tải>
+Ghi ra content.json, lines/, read/, audio/. Bản dịch lưu ở dich.json, giọng đọc có rồi thì không tạo lại.
+"""
+
+import csv
+import io
+import json
+import re
+import subprocess
+import sys
+from collections import Counter
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+APP = HERE.parent / "app"
+SRC = HERE / "noi-dung"
+sys.path.insert(0, str(APP))
+
+OSE_URL = "https://github.com/nishkalavallabhi/OneStopEnglishCorpus"
+VOICES = {"A": "bf_emma", "B": "bm_george"}
+DAYS = ("s01 l01 r01 s02 l02|r02 s03 w01 l03 r03|s04 l04 s05 r04 w02|"
+        "l05 r05 s06 s07 l06|r06 w03 s08 l07 r07|s09 l08 r08 s10 w04")
+
+# ---------- tách câu ----------
+
+ABBR = re.compile(r"(?:\b(?:Mr|Mrs|Ms|Dr|St|Prof|Sir|No|vs|Jr|approx|e\.g|i\.e)|\b[A-Z])\.$")
+
+
+def split(text):
+    out, start = [], 0
+    for m in re.finditer(r"[.!?…]+[\"”’')\]]*\s+(?=[\"“‘'(\[]?[A-Z0-9£$€])", text):
+        piece = text[start:m.end()].strip()
+        if ABBR.search(piece) or re.fullmatch(r"\d+\.", piece):
+            continue
+        out.append(piece)
+        start = m.end()
+    if text[start:].strip():
+        out.append(text[start:].strip())
+    return out
+
+
+# ---------- bài tự soạn ----------
+
+def lessons(name):
+    current = None
+    for raw in (SRC / f"{name}.txt").read_text(encoding="utf-8").splitlines():
+        line = raw.strip()
+        if not line:
+            continue
+        if line.startswith("# "):
+            if current:
+                yield current
+            code, title = line[2:].split(" | ", 1)
+            current = {"id": "p-" + code, "title": title, "rows": []}
+        else:
+            tag, rest = line.split(" ", 1)
+            current["rows"].append((tag, rest.strip()))
+    yield current
+
+
+def pairs(rows):
+    return [[x.strip() for x in v.split("||")] for t, v in rows if t == "V"]
+
+
+def question(tag, rest):
+    head, *options = rest.split(" | ")
+    text, answer, why = head.split(" = ", 2)
+    return {"q": tag, "text": text, "answer": answer, "why": why, "count": 1,
+            **({"opts": [[o.strip().split(" ", 1)[0], o.strip().split(" ", 1)[1]] for o in options]} if options else {}),
+            **({"opts": [[x, x] for x in ("TRUE", "FALSE", "NOT GIVEN")]} if answer in ("TRUE", "FALSE") else {}),
+            **({"opts": [[x, x] for x in ("YES", "NO", "NOT GIVEN")]} if answer in ("YES", "NO") else {})}
+
+
+def fix_not_given(questions):
+    """NOT GIVEN dùng chung bộ lựa chọn với câu bên cạnh."""
+    family = next((q["opts"] for q in questions if q["answer"] in ("TRUE", "FALSE", "YES", "NO")), None)
+    for q in questions:
+        if q["answer"] == "NOT GIVEN":
+            q["opts"] = family
+
+
+def own():
+    """Trả về (khoá học, bài đọc, track cần thu)."""
+    courses, reads, tracks = [], {}, {}
+
+    def base(item, kind):
+        tip = next((v for t, v in item["rows"] if t == "TIP"), None)
+        return {"id": item["id"], "title": item["title"], "kind": kind, "tip": tip, "vocab": pairs(item["rows"]),
+                "tracks": [], "questions": [], "pages": None, "answer_pages": None}
+
+    def course(key, title, desc, section, items):
+        courses.append({"id": "p-" + key, "title": title, "desc": desc, "sections": [{"title": section, "lessons": items}]})
+
+    items = []
+    for item in lessons("speaking"):
+        lesson, parts = base(item, "speaking"), []
+        for tag, value in item["rows"]:
+            if tag == "@":
+                parts.append({"h": value, "qa": []})
+            elif tag == "Q":
+                parts[-1]["qa"].append([value, ""])
+            elif tag == "A":
+                parts[-1]["qa"][-1][1] = value
+        for n, part in enumerate(parts, 1):
+            tid = f"{item['id']}-{n}"
+            tracks[tid] = [(who, s) for q, a in part["qa"] for who, text in (("B", q), ("A", a)) for s in split(text)]
+            lesson["tracks"].append({"id": tid, "label": part["h"], "note": f"{len(part['qa'])} câu hỏi và bài mẫu", "page": None})
+        lesson["doc"] = {"type": "speaking", "parts": parts}
+        lesson["reader"] = item["id"]
+        reads[item["id"]] = {"title": item["title"].split(" · ")[0], "keys": lesson["vocab"],
+                             "i": [split(x) for p in parts for qa in p["qa"] for x in qa]}
+        items.append(lesson)
+    course("speaking", "Speaking", "10 chủ đề hay gặp, đủ 3 phần thi, có bài mẫu để nghe và nhại", "10 chủ đề", items)
+
+    items = []
+    for item in lessons("listening"):
+        lesson = base(item, "listening")
+        script = [(t, v) for t, v in item["rows"] if t in "AB"]
+        lesson["doc"] = {"type": "listening", "guide": next(v for t, v in item["rows"] if t == "G"),
+                         "script": [[t, v] for t, v in script], "two": len({t for t, _ in script}) > 1}
+        lesson["questions"] = [question(t, v) for t, v in item["rows"] if t.isdigit()]
+        tracks[item["id"]] = [(t, s) for t, v in script for s in split(v)]
+        lesson["tracks"] = [{"id": item["id"], "label": item["title"].split(" · ")[0], "note": None, "page": None}]
+        for q in lesson["questions"]:
+            if not q.get("opts") and not any(v.lower().strip(".") for _, v in script):
+                raise ValueError(q)
+        items.append(lesson)
+    course("listening", "Listening", "8 bài nghe theo đủ 4 section, có lời thoại và giải thích đáp án", "8 bài nghe", items)
+
+    items = []
+    for item in lessons("reading"):
+        lesson = base(item, "reading")
+        paras = [v for t, v in item["rows"] if t == "P"]
+        lesson["doc"] = {"type": "reading", "guide": next(v for t, v in item["rows"] if t == "G"), "paras": paras}
+        lesson["questions"] = [question(t, v) for t, v in item["rows"] if t.isdigit()]
+        fix_not_given(lesson["questions"])
+        lesson["reader"] = item["id"]
+        reads[item["id"]] = {"title": item["title"].split(" · ")[0], "keys": lesson["vocab"], "i": [split(p) for p in paras]}
+        items.append(lesson)
+    course("reading", "Reading có câu hỏi", "8 bài đọc kèm câu hỏi dạng thi, đáp án và chỗ chứng minh trong bài", "8 bài đọc", items)
+
+    items = []
+    for item in lessons("writing"):
+        lesson = base(item, "writing")
+        task, *table = next(v for t, v in item["rows"] if t == "T").split(" || ")
+        paras = [v for t, v in item["rows"] if t == "P"]
+        lesson["doc"] = {"type": "writing", "task": task, "outline": [v for t, v in item["rows"] if t == "O"], "paras": paras,
+                         "table": [[r.split(": ")[0], *r.split(": ")[1].split(" – ")] for r in table],
+                         "min": 150 if "Task 1" in item["title"] else 250, "time": 20 if "Task 1" in item["title"] else 40}
+        lesson["reader"] = item["id"]
+        reads[item["id"]] = {"title": item["title"].replace("Task", "Writing Task"), "keys": lesson["vocab"], "i": [split(p) for p in paras]}
+        items.append(lesson)
+    course("writing", "Writing", "4 đề có dàn ý, bài mẫu và chỗ tự viết có đếm từ, bấm giờ", "4 đề", items)
+    return courses, reads, tracks
+
+
+# ---------- kho bài đọc OneStopEnglish ----------
+
+def decode(raw):
+    try:
+        text = raw.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        text = raw.decode("cp1252", "replace")
+    text = re.sub(r"[\x80-\x9f]", lambda m: bytes([ord(m[0])]).decode("cp1252", "replace"), text)
+    text = text.translate(str.maketrans("\x18\x19\x1c\x1d\x13\x14", "‘’“”–—"))
+    if re.search(r"\wÕ\w|[ÒÓ]", text):  # file gốc từ máy Mac
+        text = text.translate(str.maketrans("ÕÔÒÓÐ", "’‘“”–"))
+    return text.replace("\ufb01", "fi").replace("\ufb02", "fl").replace("¬", "€").replace("\u00a0", " ")
+
+
+def words_in(text):
+    return re.findall(r"[a-z]+", text.lower())
+
+
+# chỗ vỡ chữ mà thuật toán không đoán được
+BY_HAND = {"intensi ed": "intensified", "re ective": "reflective", "re ectivity": "reflectivity", "re ection": "reflection",
+           "Black sh": "Blackfish", "in ltrated": "infiltrated", "’ s ": "’s ", "Mys_ajek": "Myslajek",
+           "identi es": "identifies", "“ t”": "“fit”", "unjusti ed": "unjustified", "more un t": "more unfit", " o f ": " of ", "newly quali ed": "newly qualified",
+           "rede ne": "redefine", "re llable": "refillable", "to re ll.": "to refill.", "be re lled": "be refilled", "diving re ex": "diving reflex",
+           "millimetre ex in": "millimetre flex in", "terri c public": "terrific public"}
+
+
+class Repair:
+    """Chữ fi, fl, ffi bị rớt khi tách từ PDF, và vài chỗ dính chữ: sửa lại dựa trên từ xuất hiện trong cả kho."""
+
+    def __init__(self, texts):
+        seen = Counter(w for t in texts for w in set(words_in(t)))
+        import dictionary
+        book = {w for w in dictionary.entries() if w.isalpha()}
+        self.freq = Counter(w for t in texts for w in words_in(t))
+        self.ok = {w for w in seen if len(w) > 2 and (w in book or seen[w] >= 4)} - {"lms", "lm", "rst", "nd", "ned", "ght", "eld"}
+        self.ok |= set("a i an as at be by do go he if in is it me my no of on or so to up us we am vs tv uk eu un".split())
+
+    def known(self, w):
+        w = w.lower()
+        return w in self.ok or any(w.endswith(s) and w[:-len(s)] in self.ok for s in ("s", "es", "ed", "ing", "ly", "er", "d"))
+
+    def __call__(self, text):
+        # rớt ở đầu từ: để lại hai dấu cách
+        def start(m):
+            for lig in ("fi", "fl", "Fi", "Fl"):
+                if self.known(lig + m[2]):
+                    return f"{m[1]} {lig}{m[2]}"
+            return m[0]
+        text = re.sub(r"(^|[^\s]) {2}([a-z]+)", start, text)
+        text = re.sub(r"\s+", " ", text)
+
+        # rớt ở giữa từ: "ef ciency", "signifi cant", "scienti c"
+        tokens, out = text.split(" "), []
+        for token in tokens:
+            joined = None
+            if out and re.fullmatch(r"[a-z]+[^\w\s]*(?:s\b)?.*", token):
+                a = re.search(r"[A-Za-z]+$", out[-1])
+                b = re.match(r"[a-z]+", token)[0]
+                if a and not (self.known(a[0]) and self.known(b)):
+                    for lig in ("", "fi", "fl", "ff", "ffi"):
+                        if (lig or re.search(r"f[fil]+$", a[0])) and self.known(a[0] + lig + b):
+                            joined = out[-1] + lig + token
+                            break
+            if joined:
+                out[-1] = joined
+            else:
+                out.append(token)
+        text = " ".join(out)
+
+        def glued(m):
+            w = m[0]
+            if self.known(w):
+                return w
+            cuts = [(min(self.freq[w[:i]], self.freq[w[i:]]), i) for i in range(2, len(w) - 1) if w[:i] in self.ok and w[i:] in self.ok]
+            best = max(cuts, default=(0, 0))
+            return f"{w[:best[1]]} {w[best[1]:]}" if best[0] >= 25 else w
+        text = re.sub(r"\b[a-z]{5,}\b", glued, text)
+        text = re.sub(r"(\w)- (?!and |or |to )(\w)", r"\1-\2", text)
+        text = re.sub(r"\b(fi|fl) (?=[a-z])", r"\1", text)
+        for old, new in BY_HAND.items():
+            text = text.replace(old, new)
+        return text.strip()
+
+
+LOST = re.compile(r"\b(dont|isnt|doesnt|didnt|wasnt|arent|thats|youve|havent|wont|cant|Im|Ive|hes|shes|theyre|couldnt|Britains|worlds (?:best|most|largest|first))\b")
+
+
+def library(corpus):
+    folder = corpus / "Texts-Together-OneCSVperFile"
+    tables = {p.stem: list(csv.reader(io.StringIO(decode(p.read_bytes())))) for p in folder.glob("*.csv")}
+    fix = Repair([c for t in tables.values() for r in t for c in r])
+    topics, reads = [], {}
+    for line in (SRC / "bai-doc.txt").read_text(encoding="utf-8").splitlines():
+        if line.startswith("# "):
+            topics.append({"title": line[2:], "items": []})
+            continue
+        if not line.strip():
+            continue
+        name, title, vi = line.split(" | ")
+        header, *rows = tables[name if name in tables else name.rstrip()]
+        order = [next(i for i, h in enumerate(header) if h.strip().lower().startswith(k)) for k in ("ele", "int", "adv")]
+        levels = {k: [split(fix(r[i].replace("\n", " "))) for r in rows if i < len(r) and r[i].strip()] for k, i in zip("eia", order)}
+        levels = {k: [p for p in v if p and p[0].lower().strip() not in ("elementary", "intermediate", "advanced")] for k, v in levels.items()}
+        everything = " ".join(s for v in levels.values() for p in v for s in p)
+        lost = len(LOST.findall(everything))
+        if lost > 2:
+            print("bỏ (mất dấu nháy):", name, lost)
+            continue
+        code = "rd-" + re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:40]
+        reads[code] = {"title": title, "vi": vi, "ose": True, **levels}
+        topics[-1]["items"].append([code, title, vi, *(len(re.findall(r"\w+", " ".join(s for p in levels[k] for s in p))) for k in "eia")])
+        odd = [w for w in set(re.findall(r"(?<![\w’'-])[a-z]{1,}(?![\w’'-])", everything)) if not fix.known(w)]
+        if odd:
+            print(name, "·", " ".join(sorted(odd)[:14]))
+    return topics, reads
+
+
+# ---------- dịch, thu giọng ----------
+
+def translate(texts):
+    path = HERE / "dich.json"
+    done = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    todo = sorted({t for t in texts if t not in done}, key=len)
+    print("cần dịch", len(todo), "/", len(set(texts)), flush=True)
+    if todo:
+        import speech
+        import translator
+        speech._add_cuda_dlls()
+        import ctranslate2
+        from transformers import AutoTokenizer
+        tok = AutoTokenizer.from_pretrained(translator.MODEL, src_lang="eng_Latn")
+        try:
+            model = ctranslate2.Translator(str(translator.converted()), device="cuda", compute_type="int8")
+            model.translate_batch([["▁Hello", "</s>", "eng_Latn"]], target_prefix=[["vie_Latn"]])
+            print("dịch bằng GPU", flush=True)
+        except Exception as error:
+            print("dịch bằng CPU:", error, flush=True)
+            model = ctranslate2.Translator(str(translator.converted()), device="cpu", compute_type="int8", intra_threads=8)
+        for at in range(0, len(todo), 64):
+            batch = todo[at:at + 64]
+            result = model.translate_batch([tok.convert_ids_to_tokens(tok.encode(t)) for t in batch],
+                                           target_prefix=[["vie_Latn"]] * len(batch), beam_size=4, max_batch_size=16,
+                                           no_repeat_ngram_size=4, max_decoding_length=250)
+            for t, r in zip(batch, result):
+                done[t] = tok.decode(tok.convert_tokens_to_ids(r.hypotheses[0][1:]), skip_special_tokens=True)
+            path.write_text(json.dumps(done, ensure_ascii=False, indent=0), encoding="utf-8")
+            if at % 640 == 0:
+                print(at + len(batch), "/", len(todo), flush=True)
+    return done
+
+
+def record(tracks, vi):
+    """Thu từng câu rồi ghép, nên biết chính xác câu nào nằm ở giây nào."""
+    import numpy as np
+    pipe = None
+    for tid, rows in tracks.items():
+        target, lines = HERE / "audio" / f"{tid}.mp3", HERE / "lines" / f"{tid}.json"
+        if target.exists() and lines.exists() and [x[2] for x in json.loads(lines.read_text(encoding="utf-8"))] == [s for _, s in rows]:
+            lines.write_text(json.dumps([[*x[:3], vi.get(x[2], "")] for x in json.loads(lines.read_text(encoding="utf-8"))],
+                                        ensure_ascii=False), encoding="utf-8")
+            continue
+        if pipe is None:
+            from kokoro import KPipeline
+            pipe = KPipeline(lang_code="b", repo_id="hexgrad/Kokoro-82M")
+        parts, out, at, last = [], [], 0.4, None
+        parts.append(np.zeros(int(24000 * 0.4), np.float32))
+        for who, text in rows:
+            gap = 0.0 if last is None else (0.75 if who != last else 0.35)
+            parts.append(np.zeros(int(24000 * gap), np.float32))
+            at += gap
+            wav = np.concatenate([np.asarray(a, np.float32) for _, _, a in pipe(text, voice=VOICES[who], speed=0.95)])
+            out.append([round(at, 2), round(at + len(wav) / 24000, 2), text, vi.get(text, "")])
+            parts.append(wav)
+            at += len(wav) / 24000
+            last = who
+        pcm = np.concatenate([*parts, np.zeros(12000, np.float32)]).tobytes()
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", "24000", "-ac", "1", "-i", "-", "-b:a", "64k", str(target)],
+                       input=pcm, check=True)
+        lines.write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
+        print("thu", tid, round(at), "giây", flush=True)
+
+
+def main():
+    for folder in ("audio", "lines", "read"):
+        (HERE / folder).mkdir(exist_ok=True)
+    courses, reads, tracks = own()
+    topics, more = library(Path(sys.argv[1]))
+    reads.update(more)
+    plan = [{"days": [{"lessons": ["p-" + x for x in week.split()][n:n + 1], "note": ""} for n in range(5)]} for week in DAYS.split("|")]
+    known = {l["id"] for c in courses for s in c["sections"] for l in s["lessons"]}
+    used = [x for w in plan for d in w["days"] for x in d["lessons"]]
+    assert sorted(used) == sorted(known), set(known) ^ set(used)
+    print("bài", len(known), "· bài đọc", len(more), "· track", len(tracks), flush=True)
+    if "--thu" in sys.argv:
+        return
+    sentences = [s for r in reads.values() for k in "eia" for p in r.get(k, []) for s in p] + [s for rows in tracks.values() for _, s in rows]
+    vi = translate(sentences)
+    for code, r in reads.items():
+        data = {"id": code, "title": r["title"], "vi": r.get("vi", ""), "keys": r.get("keys", []), "ose": bool(r.get("ose")),
+                "lv": {k: [[n, s, vi.get(s, "")] for n, p in enumerate(r[k], 1) for s in p] for k in "eia" if k in r}}
+        (HERE / "read" / f"{code}.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    (HERE / "content.json").write_text(json.dumps({"courses": courses, "plan": plan, "library": topics}, ensure_ascii=False), encoding="utf-8")
+    record(tracks, vi)
+    print("xong", flush=True)
+
+
+if __name__ == "__main__":
+    main()
