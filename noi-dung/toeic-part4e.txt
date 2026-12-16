@@ -1,0 +1,119 @@
+# t425 | A Sale at an Electronics Store · Giảm giá cửa hàng điện tử
+TIP Thông báo giảm giá nêu mặt hàng, mức giảm và hạn. Nghe kỹ điều kiện đi kèm.
+V electronics || đồ điện tử
+V clearance || xả hàng
+V while supplies last || đến khi hết hàng
+V warranty || bảo hành
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Attention, shoppers. Tech World is holding its end-of-season clearance sale. All laptops are fifteen percent off, and headphones are half price. Televisions over fifty inches come with a free three-year warranty. These offers are valid until Sunday or while supplies last. Our service desk can help you set up your new device free of charge. Thank you for shopping at Tech World.
+1 What is on sale at half price? = B = Tai nghe | A A Laptops | B B Headphones | C C Televisions | D D Phones
+2 What comes with large televisions? = D = Bảo hành ba năm miễn phí | A A A free stand | B B A discount | C C A delivery | D D A warranty
+3 What can the service desk do? = A = Cài đặt thiết bị miễn phí | A A Set up devices | B B Repair phones | C C Sell gift cards | D D Take returns
+
+# t426 | A Hotel Welcome Message · Lời chào của khách sạn
+TIP Lời chào của khách sạn thường liệt kê giờ ăn sáng, hồ bơi, wifi. Nghe thời gian cụ thể.
+V complimentary || miễn phí
+V front desk || quầy lễ tân
+V amenities || tiện nghi
+V checkout time || giờ trả phòng
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+B Welcome to the Seaside Hotel. We hope you enjoy your stay. Complimentary breakfast is served from six thirty to ten in the restaurant on the first floor. The swimming pool and gym are open twenty-four hours, and free wireless Internet is available throughout the building. Checkout time is eleven a.m., but you can keep your bags at the front desk until evening. If you need anything, simply dial zero. We wish you a pleasant stay.
+1 Where can guests eat breakfast? = C = Nhà hàng tầng một | A A In their rooms | B B In the lobby | C C In the restaurant | D D By the pool
+2 What is available all day? = A = Hồ bơi và phòng gym | A A The pool and gym | B B Breakfast | C C Room service | D D A shuttle bus
+3 What should guests do if they need help? = D = Bấm số 0 | A A Send a text | B B Go to the lobby | C C Ask a manager | D D Dial zero
+
+# t427 | An Employee Meeting on Safety · Họp về an toàn
+TIP Họp an toàn: nghe quy định mới và thời điểm bắt đầu. Chú ý động từ "must", "should".
+V regulation || quy định
+V protective || bảo hộ
+V inspection || kiểm tra
+V comply || tuân thủ
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+C Good morning, team. I want to remind everyone about the new safety regulations that begin on Monday. All employees must wear protective shoes in the warehouse. Forklift drivers must complete a refresher course by the end of the month. We will also have a surprise inspection next week, so please keep all walkways clear. Anyone who sees a safety problem should report it immediately. Thank you for helping keep our workplace safe.
+1 What will begin on Monday? = A = Quy định an toàn mới | A A New safety rules | B B A training day | C C An inspection | D D A holiday
+2 What must forklift drivers do? = B = Học khoá bồi dưỡng | A A Buy new shoes | B B Take a course | C C Pass a test now | D D Fill out a form
+3 What are listeners asked to do? = D = Báo ngay nếu thấy vấn đề an toàn | A A Work late | B B Join a union | C C Meet the manager | D D Report problems
+
+# t428 | A Radio Ad for a Car Dealer · Quảng cáo xe hơi trên radio
+TIP Quảng cáo xe: nghe ưu đãi, thời hạn và cách liên hệ. Chú ý "financing", "test drive".
+V dealership || đại lý xe
+V financing || vay mua xe
+V test drive || lái thử
+V trade-in || đổi xe cũ
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+D Looking for a new car? Come to Metro Motors this weekend for our Spring Sales Event. We have more than two hundred cars to choose from, with zero percent financing for qualified buyers. Bring in your old car and receive up to three thousand dollars toward a new one. Every customer who takes a test drive gets a free gift card for a local restaurant. Visit us on Highway Five, next to the shopping center, from nine to seven, Saturday and Sunday.
+1 What is being promoted? = B = Đợt bán xe mùa xuân | A A A used car auction | B B A spring sale | C C A repair service | D D A driving school
+2 What can customers receive for an old car? = A = Đến 3.000 đô khi mua xe mới | A A Up to three thousand dollars | B B A free repair | C C A gas card | D D A new tire
+3 What do people get for taking a test drive? = C = Thẻ quà tặng nhà hàng | A A A key ring | B B A free oil change | C C A gift card | D D A discount
+
+# t429 | A Training Course Announcement · Thông báo khoá đào tạo
+TIP Thông báo khoá học: nghe nội dung, thời gian và cách đăng ký. Chú ý "limited seats".
+V leadership || lãnh đạo
+V session || buổi học
+V enroll || ghi danh
+V certificate || chứng chỉ
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A This is a reminder to all managers: our leadership training course begins on the third of March. The course has six weekly sessions, each lasting two hours, and takes place on Tuesday afternoons. Participants will receive a certificate at the end. Space is limited to twenty people, so please enroll through the human resources website by the twentieth of February. The company will pay the full cost of the course.
+1 Who is the announcement for? = D = Các quản lý | A A New staff | B B Clients | C C Trainers | D D Managers
+2 How long is each session? = A = Hai giờ | A A Two hours | B B One hour | C C Half a day | D D A week
+3 What must interested people do by February twentieth? = B = Đăng ký trên website nhân sự | A A Pay a fee | B B Enroll online | C C Meet the trainer | D D Send a résumé
+
+# t430 | A Shopping Mall Announcement · Thông báo trong trung tâm thương mại
+TIP Thông báo trung tâm thương mại: nghe sự kiện, vị trí, quà tặng. Câu hỏi hay hỏi "where" và "when".
+V mall || trung tâm thương mại
+V lost child || trẻ lạc
+V parking level || tầng đỗ xe
+V entrance || lối vào
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+B Attention, shoppers. Please be advised that the east entrance of Central Mall is closed for repairs today. Please use the main entrance on Park Street. If you parked on level two, the elevator on that side is also closed, but you can use the escalator near the food court. A reminder: a children's art show starts at three o'clock on the first floor. Lost children will be taken to the information desk near the main entrance. Thank you for visiting Central Mall.
+1 What is closed today? = C = Lối vào phía đông | A A The food court | B B The parking lot | C C The east entrance | D D The information desk
+2 Where should shoppers go instead? = A = Lối vào chính trên phố Park | A A The main entrance | B B The second floor | C C The food court | D D The garage
+3 What will happen at three o'clock? = D = Triển lãm tranh thiếu nhi | A A A sale | B B A concert | C C A parade | D D An art show
+
+# t431 | A Technology Conference Opening · Khai mạc hội nghị công nghệ
+TIP Lời khai mạc nêu chương trình ngày và thay đổi phút chót. Nghe các giờ.
+V keynote || bài phát biểu chính
+V panel || tọa đàm
+V break || giờ nghỉ
+V session || phiên
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+C Good morning, everyone, and welcome to the Future Tech Conference. Our first speaker, Dr. Lin, will begin at nine fifteen with a talk on artificial intelligence. After the keynote, there will be a panel on cyber security at ten thirty, followed by a coffee break at eleven fifteen. Please note that the afternoon workshops have moved from the Blue Room to the Green Room. Wireless Internet is available, and the password is on the back of your badge. Have a great conference.
+1 What will Dr. Lin talk about? = B = Trí tuệ nhân tạo | A A Cyber security | B B Artificial intelligence | C C Cloud storage | D D Mobile phones
+2 What has changed? = A = Phòng của các buổi thực hành buổi chiều | A A The location of the workshops | B B The start time | C C The speakers | D D The price
+3 Where can listeners find the Internet password? = D = Mặt sau thẻ tên | A A On a poster | B B At the desk | C C In a program | D D On their badge
+
+# t432 | A Real Estate Advertisement · Quảng cáo bất động sản
+TIP Quảng cáo nhà: nghe diện tích, vị trí, giá, giờ xem nhà. Chú ý "open house".
+V open house || ngày mở cửa xem nhà
+V spacious || rộng rãi
+V neighborhood || khu dân cư
+V asking price || giá chào bán
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+D Are you looking for a family home in a quiet neighborhood? Come to our open house this Sunday from one to four at 25 Oak Lane. This spacious house has four bedrooms, a large garden, and a newly renovated kitchen. It's only five minutes from the elementary school and ten minutes from the train station. The asking price is three hundred fifty thousand dollars. Refreshments will be served. For more information, call Harper Realty at five five five, zero one six two.
+1 What is being advertised? = A = Một căn nhà bán | A A A house for sale | B B An apartment for rent | C C A hotel | D D A school
+2 What is recently renovated? = C = Nhà bếp | A A The garden | B B The bedrooms | C C The kitchen | D D The roof
+3 When is the open house? = B = Chiều Chủ nhật | A A Saturday morning | B B Sunday afternoon | C C Friday evening | D D Monday noon
+
+# t433 | A Company Picnic Announcement · Thông báo dã ngoại công ty
+TIP Thông báo dã ngoại: nghe ngày, địa điểm, đăng ký và việc mang theo. Chú ý nếu có thay đổi do thời tiết.
+V picnic || dã ngoại
+V in case of rain || nếu trời mưa
+V sign-up sheet || tờ đăng ký
+V bring along || mang theo
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hello, everyone. I'm pleased to announce that the annual company picnic will be held on Saturday, June fourteenth, at Lakeview Park. The company will provide lunch, drinks, and games for the whole family. In case of rain, the event will move to the community center next door. Please add your name and the number of guests to the sign-up sheet in the break room by Friday. Feel free to bring along a dish to share, but it isn't required. We look forward to seeing you.
+1 What is the announcement about? = C = Buổi dã ngoại của công ty | A A A new policy | B B A meeting | C C A company picnic | D D A holiday
+2 What will happen if it rains? = A = Chuyển vào trung tâm cộng đồng | A A It will be moved indoors | B B It will be canceled | C C It will be shorter | D D It will be postponed
+3 What should listeners do by Friday? = D = Ghi tên và số khách vào tờ đăng ký | A A Pay a fee | B B Bring food | C C Call the manager | D D Sign up
+
+# t434 | A Dentist Reminder Call · Gọi nhắc lịch nha sĩ
+TIP Tin nhắn nhắc lịch: nghe ngày, giờ, việc cần chuẩn bị, và cách xác nhận hoặc đổi.
+V reminder || lời nhắc
+V cleaning || lấy cao răng
+V arrive early || đến sớm
+V reschedule || đổi lịch
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+C Hello, this is Bright Smile Dental calling for Mr. Alvarez. This is a reminder that you have a cleaning appointment tomorrow, Tuesday, at nine forty-five. Please arrive ten minutes early to fill out a short form. If you have new insurance, remember to bring your card. If you can't make it, please call us at five five five, zero one eight eight at least twenty-four hours in advance to reschedule. We look forward to seeing you.
+1 Why is the speaker calling? = B = Nhắc lịch hẹn | A A To cancel a visit | B B To remind about an appointment | C C To ask for a payment | D D To offer a discount
+2 Why are listeners asked to arrive ten minutes early? = D = Để điền một mẫu đơn ngắn | A A To pay a fee | B B To meet the dentist | C C To park the car | D D To fill out a form
+3 What should Mr. Alvarez do if he has new insurance? = A = Mang theo thẻ bảo hiểm | A A Bring his card | B B Call his insurer | C C Cancel the visit | D D Pay in advance

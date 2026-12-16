@@ -27,6 +27,8 @@ TOEIC_PLAN = ("t201 t301 t401 t302 t402 t701|t202 t303 t403 t304 t404 t702|t203 
               "t207 t313 t314|t208 t315 t316|t209 t317 t318|t210 t319 t320|t211 t321 t322|t212 t323 t324|"
               "t213 t325 t413 t326 t414|t214 t327 t415 t328 t416|t215 t329 t417 t330 t418|"
               "t216 t331 t419 t332 t420|t217 t333 t421 t334 t422|t218 t335 t423 t336 t424")
+# tuần 19 trở đi: mỗi ngày một bài Part 2, Part 3 và Part 4 (50 ngày)
+TOEIC_PLAN += "".join("|" + " ".join(f"t{219 + 5 * w + d} t{337 + 5 * w + d} t{425 + 5 * w + d}" for d in range(5)) for w in range(10))
 LABEL = re.compile(r"^\([A-D]\)\s*")
 DAYS = ("s01 l01 r01 s02 l02|r02 s03 w01 l03 r03|s04 l04 s05 r04 w02|"
         "l05 r05 s06 s07 l06|r06 w03 s08 l07 r07|s09 l08 r08 s10 w04")
@@ -143,6 +145,13 @@ def shuffle_options(seed, questions):
         q["answer"] = "ABCD"[target]
 
 
+def chunks(items, kind):
+    """Chia danh sách dài thành từng nhóm 10 bài để dễ tìm."""
+    if len(items) <= 12:
+        return [{"title": f"{len(items)} bài {kind}", "lessons": items}]
+    return [{"title": f"Bài {i + 1}–{min(i + 10, len(items))}", "lessons": items[i:i + 10]} for i in range(0, len(items), 10)]
+
+
 def toeic():
     """TOEIC: nghe Part 2, 3, 4 (nhiều bài) và đọc Part 7."""
     courses, reads, tracks = [], {}, {}
@@ -168,8 +177,7 @@ def toeic():
             lesson["tracks"] = [{"id": item["id"], "label": item["title"].split(" · ")[0], "note": None, "page": None}]
             items.append(lesson)
         title, desc = names[key]
-        courses.append({"id": "p-" + key, "title": "TOEIC Listening " + title, "desc": desc,
-                        "sections": [{"title": f"{len(items)} bài nghe", "lessons": items}]})
+        courses.append({"id": "p-" + key, "title": "TOEIC Listening " + title, "desc": desc, "sections": chunks(items, "nghe")})
     items = []
     for item in lessons("toeic-reading"):
         paras = [v for t, v in item["rows"] if t == "P"]
@@ -183,8 +191,15 @@ def toeic():
     plan = []
     for week in TOEIC_PLAN.split("|"):
         ids = ["p-" + x for x in week.split()]
-        groups = [[ids[0]], [ids[1], ids[2]], [ids[3]], [ids[4]], [ids[5]]] if len(ids) == 6 else [[x] for x in ids]
-        plan.append({"days": [{"lessons": g, "note": ""} for g in groups]})
+        if len(ids) == 15:
+            groups = [ids[i:i + 3] for i in range(0, 15, 3)]
+        else:
+            groups = [[ids[0]], [ids[1], ids[2]], [ids[3]], [ids[4]], [ids[5]]] if len(ids) == 6 else [[x] for x in ids]
+        known_now = {l["id"] for c in courses for sec in c["sections"] for l in sec["lessons"]}
+        groups = [[x for x in g if x in known_now] for g in groups]
+        days = [{"lessons": g, "note": ""} for g in groups if g]
+        if days:
+            plan.append({"days": days})
     known = {l["id"] for c in courses for sec in c["sections"] for l in sec["lessons"]}
     used = [x for w in plan for d in w["days"] for x in d["lessons"]]
     assert sorted(used) == sorted(known), sorted(set(known) ^ set(used))

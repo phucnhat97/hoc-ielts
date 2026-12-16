@@ -1,0 +1,170 @@
+# t337 | A Supplier Meeting · Gặp nhà cung cấp
+TIP Chú ý con số về giá, số lượng và ngày giao. Câu cuối thường nêu việc sẽ làm tiếp theo.
+V supplier || nhà cung cấp
+V sample || hàng mẫu
+V unit price || đơn giá
+V place an order || đặt hàng
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Thanks for sending the samples, Mr. Ortega. Our team tested them last week, and the quality is excellent.
+B I'm glad to hear that, Ms. Davis. Are you ready to place an order?
+A Almost. The unit price is a little higher than our current supplier's. Is there room for a discount?
+B If you order more than a thousand units, I can take five percent off.
+A That would work. We'd need delivery before the end of May.
+B That shouldn't be a problem. I'll check with our factory and confirm by tomorrow.
+1 What did the woman do last week? = C = Đội cô kiểm tra hàng mẫu | A A Visited a factory | B B Hired a supplier | C C Tested some samples | D D Signed a contract
+2 What does the woman ask about? = A = Khả năng giảm giá | A A A discount | B B A warranty | C C A new design | D D A payment date
+3 What will the man do tomorrow? = D = Xác nhận với nhà máy | A A Send a bill | B B Visit the woman | C C Lower the price | D D Confirm with the factory
+
+# t338 | A Missed Delivery · Lỡ nhận hàng
+TIP Người nói hay kể sự cố rồi nhờ giúp. Nghe lý do và giải pháp được đề nghị.
+V delivery notice || phiếu báo giao hàng
+V reschedule || hẹn lại
+V in person || trực tiếp
+V pick up || đến lấy
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hi, I found a delivery notice on my door. I was out when the driver came, and I need that package for work.
+B I'm sorry about that. Could I have your tracking number?
+A Sure. It's four four nine, seven one two.
+B Thank you. I see that the driver will try again tomorrow, but you can also pick it up at our depot on Dock Street after four p.m. today.
+A Dock Street is far from me. Can you deliver it to my office instead?
+B Yes. I'll update the address, and it should arrive tomorrow before noon.
+1 Why is the woman calling? = B = Cô lỡ nhận bưu kiện | A A She wants a refund | B B She missed a delivery | C C She lost a package | D D She wants to ship an item
+2 What does the man say about the depot? = A = Có thể đến lấy sau 4 giờ chiều | A A The package can be picked up | B B It is closed | C C It is far from the office | D D It is moving
+3 What will the man do? = C = Đổi địa chỉ giao đến văn phòng | A A Send a refund | B B Call the driver | C C Change the delivery address | D D Reschedule the pickup
+
+# t339 | Choosing a Caterer · Chọn nhà cung cấp tiệc
+TIP Khi so sánh hai lựa chọn, ghi lại ưu và nhược điểm của từng bên. Lựa chọn cuối thường ở dòng cuối.
+V caterer || nhà cung cấp tiệc
+V menu || thực đơn
+V per person || mỗi người
+V quote || báo giá
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A We have two quotes for the staff party. Green Plate charges twenty-five dollars per person, and Royal Feast charges thirty.
+B What's the difference?
+A Royal Feast has a bigger menu and provides waiters. Green Plate is cheaper, but you serve yourself.
+B We have a hundred guests. That's a five-hundred-dollar difference.
+A True, but the waiters would make the evening more comfortable, and the budget has room.
+B Then let's go with Royal Feast. Could you call them and ask about a date in June?
+1 What are the speakers discussing? = D = Chọn nhà cung cấp tiệc | A A A hotel booking | B B A vacation | C C A new menu | D D A choice of caterer
+2 What is an advantage of Royal Feast? = A = Có phục vụ bàn và thực đơn lớn hơn | A A It provides waiters | B B It is cheaper | C C It is closer | D D It is faster
+3 What does the man ask the woman to do? = B = Gọi hỏi về ngày trong tháng 6 | A A Cancel an order | B B Ask about a date | C C Write a menu | D D Change a budget
+
+# t340 | A Software Subscription · Gói phần mềm
+TIP Thuê bao thường có các gói theo giá. Hãy chú ý số người dùng và thời hạn.
+V subscription || thuê bao
+V plan || gói
+V annual || hằng năm
+V cancel || huỷ
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Customer support, how may I help you?
+B Hello, I'd like to know about your subscription plans for the design software.
+A We have two: a monthly plan for twenty dollars, and an annual plan for two hundred, which saves forty dollars.
+B I'd prefer the annual plan, but can I cancel if I don't like it?
+A You can cancel in the first thirty days and receive a full refund. After that, the payment isn't refundable.
+B That's fair. Can three of my coworkers use the same account?
+A Each person needs a separate license, but we offer a team discount for three or more people.
+1 What is the man interested in? = C = Gói thuê bao phần mềm thiết kế | A A A computer | B B A training course | C C A software subscription | D D A new job
+2 How much does the annual plan save? = B = 40 đô | A A $20 | B B $40 | C C $200 | D D $240
+3 What does the woman say about three coworkers? = A = Có giảm giá cho nhóm | A A A team discount is available | B B They can share an account | C C They need training | D D They cannot join
+
+# t341 | Reorganizing the Schedule · Sắp xếp lại lịch
+TIP Tình huống đổi lịch: nghe giờ cũ và giờ mới. Câu hỏi thường dùng giờ mới.
+V reorganize || sắp xếp lại
+V shift || ca làm
+V cover || làm thay
+V swap || đổi
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hi, Mia. I have a favor to ask. Could you cover my shift on Saturday morning? My cousin is getting married.
+B Congratulations! Saturday works for me, but I'm already scheduled for the afternoon.
+A Could we swap? I'll take your Sunday afternoon shift, and you take my Saturday morning one.
+B That sounds fair. I'd actually like Sunday off to visit my parents.
+A Great. I'll tell the supervisor so he can update the schedule.
+B Please do it today. He finishes the schedule on Thursdays.
+1 What does the woman ask the man? = A = Làm thay ca sáng thứ Bảy | A A To work in her place | B B To attend a wedding | C C To visit a relative | D D To talk to a supervisor
+2 Why does the man agree? = D = Anh muốn nghỉ Chủ nhật | A A He needs money | B B He likes mornings | C C He's moving | D D He wants Sunday off
+3 What does the man say about Thursday? = B = Quản lý hoàn tất lịch vào thứ Năm | A A A holiday | B B The schedule is finished | C C A meeting | D D A deadline
+
+# t342 | Opening a Branch · Mở chi nhánh
+TIP Bàn kế hoạch mở rộng: nghe địa điểm, thời gian và lý do. Câu hỏi hay hỏi lý do chọn.
+V branch || chi nhánh
+V location || vị trí
+V rent || tiền thuê
+V foot traffic || lượng người qua lại
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A We should decide where to open our second branch. I've narrowed it down to two places: Union Square and the Riverfront.
+B Riverfront is much cheaper, but not many people walk by.
+A Right. Union Square has lots of foot traffic, but the rent is double.
+B Our shop depends on walk-in customers, so I think the busier location is worth the cost.
+A I agree. And it's close to the subway, which helps our employees too.
+B Let's visit Union Square on Friday and meet the landlord.
+1 What are the speakers deciding? = C = Chọn nơi mở chi nhánh thứ hai | A A Who to hire | B B What to sell | C C Where to open a store | D D When to close
+2 Why does the man prefer Union Square? = A = Nhiều người qua lại | A A More customers pass by | B B The rent is lower | C C It has parking | D D It is new
+3 What will they do on Friday? = D = Gặp chủ nhà ở Union Square | A A Sign a lease | B B Visit Riverfront | C C Hire workers | D D Meet the landlord
+
+# t343 | Returning from Vacation · Đi nghỉ về
+TIP Hội thoại thân mật ở chỗ làm: nghe việc tồn đọng và người hỗ trợ. Chú ý "while you were away".
+V while you were away || trong lúc bạn vắng mặt
+V catch up || bắt kịp
+V pile up || chất đống
+V urgent || khẩn cấp
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Welcome back, Diego! How was your trip to Italy?
+B Wonderful, thanks, Jane. But I'm worried about how much work piled up while I was away.
+A Don't worry. I answered your urgent e-mails, and Sam handled the client calls.
+B That's a relief. Is there anything I should do first?
+A Yes. The Parker proposal is due on Friday, and they asked for a few changes. I left the notes on your desk.
+B Thanks. I'll start on it right away, and then I'll catch up on the rest.
+1 Where did the man go? = B = Anh đi du lịch Ý | A A To a conference | B B On vacation | C C To a client's office | D D To a training course
+2 What did the woman do while the man was away? = A = Trả lời email khẩn | A A Answered e-mails | B B Wrote a proposal | C C Visited a client | D D Booked a trip
+3 What should the man do first? = D = Làm đề xuất Parker | A A Call Sam | B B Update the notes | C C Take a day off | D D Work on a proposal
+
+# t344 | Ticket Exchange · Đổi vé
+TIP Đổi vé: nghe lý do đổi, phí và ngày mới. Số tiền chênh lệch thường là chi tiết được hỏi.
+V ticket || vé
+V exchange || đổi
+V fee || phí
+V seat || chỗ ngồi
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hello, I'm calling about my train ticket for Monday. I need to change it to Wednesday.
+B Let me look up your booking. There's a change fee of ten dollars, and the Wednesday ticket costs fifteen dollars more.
+A So twenty-five dollars in total?
+B That's right. But if you travel on Tuesday instead, there's no price difference.
+A I have a meeting on Tuesday, so Wednesday is better. Is there a seat by the window?
+B Yes, in car three. I'll send the new ticket to your e-mail now.
+1 What does the woman want to do? = C = Đổi ngày đi tàu | A A Cancel a trip | B B Buy a second ticket | C C Change a ticket | D D Get a refund
+2 How much will she pay in total? = A = 25 đô | A A $25 | B B $10 | C C $15 | D D $40
+3 Why does the woman choose Wednesday? = D = Cô có cuộc họp vào thứ Ba | A A It is cheaper | B B It is faster | C C Her friend is traveling | D D She has a meeting on Tuesday
+
+# t345 | Workshop Registration · Đăng ký hội thảo
+TIP Đăng ký: nghe hạn chót, phí và điều kiện. Thường có giảm giá cho đăng ký sớm.
+V workshop || hội thảo thực hành
+V registration || đăng ký
+V early bird || ưu đãi đăng ký sớm
+V seat || chỗ
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hi, I'd like to register for the photography workshop in April.
+B Certainly. It's one hundred twenty dollars, but if you register before March first, there's a twenty percent early bird discount.
+A That's great. Today is February twentieth, so I qualify. Does the price include equipment?
+B No, you'll need to bring your own camera. We can lend tripods, though.
+A Can I pay by credit card?
+B Yes. And only twenty seats are available, so I'd register quickly.
+1 What is the man registering for? = A = Hội thảo nhiếp ảnh | A A A photography workshop | B B A cooking class | C C A language course | D D A music lesson
+2 Why does the woman qualify for a discount? = B = Cô đăng ký trước ngày 1 tháng 3 | A A She is a student | B B She is registering early | C C She is a member | D D She paid in cash
+3 What will the participants need to bring? = C = Máy ảnh của riêng mình | A A A tripod | B B A laptop | C C A camera | D D A notebook
+
+# t346 | An Office Party Plan · Kế hoạch tiệc văn phòng
+TIP Lên kế hoạch: nghe việc chia cho từng người. Câu hỏi hay hỏi ai làm gì và khi nào.
+V organize || tổ chức
+V decorations || đồ trang trí
+V budget || ngân sách
+V invitation || thiệp mời
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Let's plan the holiday party. We have a budget of eight hundred dollars. Who will take care of the food?
+B I can order sandwiches and drinks from the deli. That should cost about four hundred.
+A Great. I'll buy the decorations and music. Should we invite other departments?
+B I'd say yes, but the break room only holds fifty people.
+A Then let's use the lobby. It's bigger. I'll ask the building manager if it's available.
+B Perfect. I'll write the invitations and send them out on Monday.
+1 What are the speakers planning? = D = Tiệc cuối năm cho văn phòng | A A A conference | B B A trip | C C A lunch meeting | D D A party
+2 Why do they want to use the lobby? = A = Rộng hơn phòng nghỉ | A A It is bigger | B B It is cheaper | C C It is warmer | D D It is closer
+3 What will the man do on Monday? = B = Viết và gửi thiệp mời | A A Order food | B B Send invitations | C C Buy decorations | D D Call the manager

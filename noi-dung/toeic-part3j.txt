@@ -1,0 +1,170 @@
+# t367 | Extending a Deadline · Xin gia hạn
+TIP Xin gia hạn: nghe lý do và thời hạn mới. Chú ý điều kiện kèm theo.
+V extension || sự gia hạn
+V deadline || hạn chót
+V draft || bản nháp
+V client || khách hàng
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hi, Paul. I'm worried about the annual report that's due Friday. I won't finish on time.
+B What's holding you up, Amy?
+A The sales team sent their figures late, and I need two more days to check them.
+B I understand. The client expects it on Friday, though. Could you send a draft on Friday and the final version on Monday?
+A That could work. I'll prepare a draft with the main findings.
+B Good. I'll call the client this afternoon and let them know about the plan.
+1 What is the woman's problem? = B = Cô khó hoàn thành báo cáo đúng hạn | A A A lost file | B B A tight deadline | C C A sick coworker | D D A broken computer
+2 What does the man suggest? = A = Gửi bản nháp thứ Sáu và bản cuối thứ Hai | A A Sending a draft first | B B Skipping the report | C C Asking for more staff | D D Canceling the project
+3 What will the man do this afternoon? = D = Gọi khách hàng | A A Write a report | B B Visit the sales team | C C Check figures | D D Contact the client
+
+# t368 | A Furniture Return · Trả hàng nội thất
+TIP Trả hàng: nghe lý do, chính sách, cách trả. Chú ý thời hạn trả.
+V return || trả hàng
+V damaged || bị hư
+V pickup || đến lấy hàng
+V refund || hoàn tiền
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Good afternoon. I bought a bookshelf from your store last week, and one of the panels is cracked.
+B I'm sorry to hear that. Do you have your receipt?
+A Yes. I paid with my credit card. Can I get a replacement?
+B We're out of that model at the moment, but I can offer a full refund, and we can pick up the damaged shelf from your home.
+A I'd prefer a refund. When can you pick it up?
+B We have a slot on Thursday between ten and twelve. The refund will appear on your card in a few days.
+1 What is wrong with the bookshelf? = C = Một tấm bị nứt | A A It is too small | B B It is the wrong color | C C A panel is cracked | D D It is missing screws
+2 Why can't the store offer a replacement? = A = Mẫu này đã hết | A A The model is out of stock | B B The price changed | C C The store is closing | D D The shelf is old
+3 What will happen on Thursday? = D = Cửa hàng đến lấy kệ hỏng | A A A new shelf will arrive | B B A refund will be paid | C C The woman will visit the store | D D A pickup will take place
+
+# t369 | Preparing for an Audit · Chuẩn bị kiểm toán
+TIP Chuẩn bị kiểm toán: nghe tài liệu cần chuẩn bị, hạn, người phụ trách. Chú ý phân công.
+V audit || kiểm toán
+V records || hồ sơ
+V receipt || biên lai
+V auditor || kiểm toán viên
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A The auditors arrive on Monday, so we need all the financial records ready by Friday.
+B I've already collected the invoices for this year. The receipts from last year are still in storage.
+A I'll ask the facilities team to bring them up. How about the bank statements?
+B They're on the shared drive. I'll print them and put them in folders.
+A Good. And please make sure the folders are labeled by month.
+B Of course. I'll also prepare a short summary of our main expenses.
+1 What are the speakers preparing for? = B = Cuộc kiểm toán | A A A trip | B B An audit | C C A sale | D D A merger
+2 What will the woman do? = A = Nhờ bộ phận cơ sở vật chất mang biên lai lên | A A Request some receipts | B B Print the statements | C C Meet the auditors | D D Write a report
+3 What does the man say he will do? = D = Chuẩn bị bản tóm tắt chi phí chính | A A Label the boxes | B B Order folders | C C Call the bank | D D Prepare a summary
+
+# t370 | Changing Seats on a Flight · Đổi chỗ ngồi trên máy bay
+TIP Đổi chỗ: nghe lý do, lựa chọn, chi phí. Chú ý ghế cửa sổ hay lối đi.
+V seat assignment || chỗ ngồi được xếp
+V aisle || lối đi
+V upgrade || nâng hạng
+V boarding pass || thẻ lên máy bay
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hello, I'd like to change my seat. I'm in the middle seat, and it's a long flight.
+B Let me check. I have an aisle seat in row twenty-two and a window seat in row thirty. Which would you prefer?
+A Aisle, please. I'd like to be able to stretch my legs.
+B Done. If you'd like extra legroom, there's an upgrade available for forty dollars.
+A That's tempting, but I'll stay with the aisle. Is there a charge for the change?
+B No charge. Here is your new boarding pass.
+1 Why does the woman want to change her seat? = C = Ghế giữa không thoải mái trên chuyến bay dài | A A She is sick | B B She is traveling with friends | C C The middle seat is uncomfortable | D D She wants to sleep
+2 What does the woman choose? = A = Ghế lối đi | A A An aisle seat | B B A window seat | C C An upgrade | D D A first-class seat
+3 What does the man give the woman? = D = Thẻ lên máy bay mới | A A A refund | B B A voucher | C C A receipt | D D A new boarding pass
+
+# t371 | Setting Up a Video Call · Thiết lập cuộc họp trực tuyến
+TIP Họp trực tuyến: nghe vấn đề âm thanh, hình ảnh và giải pháp. Chú ý bước thao tác.
+V video call || cuộc gọi video
+V microphone || micro
+V camera || máy quay
+V link || đường dẫn
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Tom, I can't hear you. Is your microphone on?
+B It says it's on, but nobody can hear me. Maybe I'm using the wrong one.
+A Click on the settings icon and choose the headset as the microphone.
+B Okay. Is that better?
+A Yes, perfectly. Now the meeting link has to be sent to the client in Singapore.
+B I'll e-mail it right away and add a calendar invitation. What time should I put?
+A Ten p.m. our time, which is nine in the morning there.
+1 What is the man's problem? = B = Người khác không nghe được anh | A A His camera is off | B B Others can't hear him | C C He is late | D D His Internet is slow
+2 How does the woman help? = A = Chỉ cách chọn lại micro | A A She explains the settings | B B She changes his computer | C C She calls IT | D D She offers a headset
+3 What will the man do next? = D = Gửi đường dẫn và lời mời cho khách | A A Join a meeting | B B Call Singapore | C C Fix his camera | D D Send the link
+
+# t372 | A Company Car · Xe công ty
+TIP Xe công ty: nghe quy định sử dụng, đặt xe, chi phí. Chú ý ai được dùng và khi nào.
+V company car || xe công ty
+V reserve || đặt trước
+V mileage || số km
+V fuel || xăng
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A I'm visiting a client in Boston on Thursday. Can I use one of the company cars?
+B Yes, but you need to reserve it in advance on the intranet. There are two available.
+A Is there a limit on how far I can drive?
+B There's no limit, but you must record the mileage and bring the car back with a full tank.
+A That's fine. Could I pick it up on Wednesday evening?
+B Yes. The keys are at the security desk, and you'll need your employee card.
+1 What does the woman want to do? = C = Dùng xe công ty | A A Buy a car | B B Fix a car | C C Use a company car | D D Rent a car
+2 What must she do before using the car? = A = Đặt trước trên mạng nội bộ | A A Make a reservation | B B Get a license | C C Pay a deposit | D D Call a client
+3 Where can she get the keys? = D = Ở quầy bảo vệ | A A At the garage | B B At the front desk | C C From her manager | D D At the security desk
+
+# t373 | Planning a Remote Work Day · Lên kế hoạch làm việc từ xa
+TIP Làm việc từ xa: nghe ngày, công cụ, cách liên lạc. Chú ý quy định của công ty.
+V remote || từ xa
+V access || truy cập
+V check in || báo cáo
+V approval || chấp thuận
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A I'd like to work from home on Thursday. Is that okay?
+B It's fine with me, as long as you finish the report before the weekend. Do you have access to the company network from home?
+A Yes, I set up the secure connection last month.
+B Good. Please check in with the team by video at nine and again at three.
+A Will do. Should I let HR know?
+B There's a form on the intranet. Fill it out, and I'll approve it today.
+1 What does the woman ask about? = B = Làm việc ở nhà vào thứ Năm | A A Taking a vacation | B B Working from home | C C Changing jobs | D D Leaving early
+2 What must the woman do on Thursday? = D = Họp video hai lần với nhóm | A A Visit a client | B B Write a letter | C C Go to the office | D D Check in with the team
+3 What will the man do today? = A = Duyệt mẫu đơn | A A Approve a form | B B Call HR | C C Send a report | D D Book a room
+
+# t374 | Applying for a Library Card · Làm thẻ thư viện
+TIP Làm thẻ: nghe giấy tờ, thời hạn, số sách được mượn. Chú ý số liệu.
+V library card || thẻ thư viện
+V proof of address || giấy tờ chứng minh địa chỉ
+V borrow || mượn
+V renew || gia hạn
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hello, I'd like to get a library card. I just moved to the city.
+B Welcome. May I see a photo ID and something that shows your new address, like a utility bill?
+A I have my driver's license and a gas bill. Will those work?
+B Perfect. With this card you can borrow up to ten books for three weeks, and you can renew them online.
+A Wonderful. Can I borrow movies too?
+B Yes, up to three at a time, for one week.
+1 What does the woman want to do? = C = Làm thẻ thư viện | A A Return a book | B B Pay a fine | C C Get a library card | D D Use a computer
+2 What does the man ask to see? = A = Giấy tờ tuỳ thân và chứng minh địa chỉ | A A ID and proof of address | B B A passport | C C A credit card | D D A letter
+3 How many movies can she borrow? = D = Ba phim | A A One | B B Five | C C Ten | D D Three
+
+# t375 | Moving to a New City · Chuyển đến thành phố mới
+TIP Chuyển chỗ ở: nghe lý do chuyển, việc cần làm, dịch vụ. Chú ý thời gian và người hỗ trợ.
+V relocate || chuyển chỗ
+V transfer || thuyên chuyển
+V housing || nhà ở
+V movers || người chuyển nhà
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Congratulations on your transfer to the Seattle office, Elena. When do you move?
+B At the end of next month. I'm still looking for housing.
+A The company offers a relocation package that includes two weeks in a hotel and help with moving costs.
+B That's great news. Do I need to hire the movers myself?
+A No, the company has an agreement with a moving firm. I'll send you their contact information.
+B Thank you. I'll call them as soon as I get it.
+1 Why is Elena moving? = B = Được thuyên chuyển sang văn phòng Seattle | A A A new house | B B A job transfer | C C A marriage | D D A school
+2 What does the company offer? = A = Gói hỗ trợ chuyển chỗ | A A A relocation package | B B A new car | C C A free apartment | D D A bonus
+3 What will the woman send? = D = Thông tin liên hệ công ty chuyển nhà | A A A contract | B B A map | C C A bill | D D Contact information
+
+# t376 | A Company Newsletter · Bản tin nội bộ
+TIP Bản tin nội bộ: nghe nội dung, hạn nộp bài, người phụ trách. Chú ý lời mời đóng góp.
+V newsletter || bản tin
+V article || bài viết
+V submit || nộp
+V editor || biên tập viên
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hi, Dave. I'm the editor of this month's company newsletter. Would you write a short article about your team's new project?
+B Sure, Rita. How long should it be?
+A About three hundred words, with a photo if possible. The deadline is the twentieth.
+B That should be fine. Can I include a quote from the director?
+A Absolutely. That would make it more interesting. Send the article to me by e-mail, and I'll edit it.
+B I'll start writing tomorrow.
+1 What does the woman ask the man to do? = C = Viết một bài ngắn cho bản tin | A A Take a photo | B B Edit a report | C C Write an article | D D Join a team
+2 When is the deadline? = A = Ngày 20 | A A The twentieth | B B Tomorrow | C C Next month | D D Friday
+3 What does the man ask about? = D = Có thể trích lời giám đốc không | A A The length | B B The picture | C C The title | D D A quote

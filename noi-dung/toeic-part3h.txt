@@ -1,0 +1,169 @@
+# t347 | A Late Arrival at a Meeting · Đến họp muộn
+TIP Người đến muộn thường giải thích lý do và hỏi đã bỏ lỡ gì. Chú ý lý do và việc được giao.
+V late || muộn
+V miss || bỏ lỡ
+V minutes || biên bản
+V catch up || bắt kịp
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Sorry I'm late, Ken. My train was delayed because of a signal problem. Did I miss much?
+B Not really. We've only gone through the first two items on the agenda. Right now Lucy is discussing next month's sales targets.
+A Thanks. Who is taking the minutes today?
+B I am, but I can send you a copy afterward. By the way, you're assigned to prepare the budget report for next Tuesday.
+A That's fine. I'll need last quarter's figures. Could you forward them to me?
+B Sure. I'll e-mail them right after the meeting.
+1 Why was the woman late? = B = Tàu bị trễ do sự cố tín hiệu | A A Her car broke down | B B Her train was delayed | C C She missed a bus | D D She forgot the time
+2 What is the woman assigned to do? = A = Chuẩn bị báo cáo ngân sách | A A Prepare a report | B B Take minutes | C C Lead a meeting | D D Book a room
+3 What will the man do after the meeting? = D = Gửi số liệu cho cô ấy | A A Call a client | B B Update a schedule | C C Print the agenda | D D Send some figures
+
+# t348 | Renting Office Space · Thuê văn phòng
+TIP Hỏi thuê văn phòng: nghe diện tích, giá, thời hạn và điều kiện. Lượt cuối thường đề nghị bước tiếp theo.
+V square feet || feet vuông
+V monthly rent || tiền thuê tháng
+V utilities || điện nước
+V tour || tham quan
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hello, I'm calling about the office space advertised on Pine Street.
+B Yes, it's about nine hundred square feet, on the third floor. The monthly rent is three thousand dollars, and utilities are included.
+A That's within our budget. How long is the lease?
+B The minimum is one year. We offer a discount if you sign for two.
+A We're a small design firm, so a year is enough. Can we see the space?
+B Of course. I have time on Thursday at two o'clock. Would that work?
+1 What is the woman looking for? = C = Văn phòng cho công ty thiết kế nhỏ | A A A house | B B A shop | C C An office | D D A storage room
+2 What is included in the rent? = A = Điện nước | A A Utilities | B B Parking | C C Furniture | D D Cleaning
+3 What does the man suggest? = D = Xem văn phòng vào thứ Năm | A A Signing a lease | B B Lowering the rent | C C Calling later | D D Visiting on Thursday
+
+# t349 | Lost Luggage · Mất hành lý
+TIP Tình huống mất hành lý: nghe mô tả, nơi gửi và hướng xử lý. Chú ý "claim form" (đơn khiếu nại).
+V luggage || hành lý
+V baggage claim || khu nhận hành lý
+V claim form || đơn khiếu nại
+V deliver || giao
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Excuse me, my suitcase didn't arrive on the flight from Denver.
+B I'm sorry about that. Can you describe it?
+A It's a large black suitcase with a red ribbon on the handle.
+B Please fill out this claim form. We'll search for it, and we should know by tomorrow morning.
+A I'm staying at the Lake Hotel. Can you deliver it there when you find it?
+B Yes, there's no charge. We'll also give you an emergency kit with basic items for tonight.
+1 What is the woman's problem? = B = Va li của cô không đến | A A Her flight was canceled | B B Her suitcase is missing | C C Her ticket is wrong | D D Her hotel is full
+2 What does the man ask the woman to do? = A = Điền đơn khiếu nại | A A Complete a form | B B Call the hotel | C C Wait at the gate | D D Pay a fee
+3 What will the airline give the woman? = D = Bộ đồ dùng khẩn cấp | A A A refund | B B A free flight | C C A hotel room | D D An emergency kit
+
+# t350 | Preparing a Presentation · Chuẩn bị bài thuyết trình
+TIP Hội thoại chia việc: nghe ai làm phần nào. Câu hỏi hay hỏi việc của từng người.
+V slides || trang trình chiếu
+V rehearse || tập dượt
+V deadline || hạn chót
+V handout || tài liệu phát
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A The presentation to the board is on Thursday. How's the preparation going?
+B I've finished the slides about sales, but I still need the marketing figures.
+A I can give you those by tomorrow. Could you print the handouts?
+B Sure, I'll make thirty copies. Should we rehearse on Wednesday?
+A Good idea. Let's do it at two in the small conference room.
+B Great. I'll book it now so no one else takes it.
+1 What are the speakers preparing for? = C = Buổi báo cáo trước hội đồng | A A A sales trip | B B A training day | C C A board presentation | D D A client lunch
+2 What will the woman give the man? = A = Số liệu tiếp thị | A A Marketing figures | B B Handouts | C C Slides | D D A schedule
+3 What will the man do now? = D = Đặt phòng họp | A A Print handouts | B B Write a report | C C Call the board | D D Reserve a room
+
+# t351 | A Gym Membership · Đăng ký phòng tập
+TIP Đăng ký: nghe loại hội viên, giá và ưu đãi. Chú ý đổi lựa chọn giữa chừng.
+V membership || hội viên
+V monthly fee || phí hằng tháng
+V sign up || đăng ký
+V trial || dùng thử
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hi, I'm interested in joining the gym. What kinds of membership do you offer?
+B We have a basic membership for thirty dollars a month, and a premium one for fifty that includes classes and the pool.
+A I'd like to try the classes. Can I have a trial first?
+B Yes, we offer a free seven-day trial. After that, you can choose a plan.
+A Perfect. Do I need to bring anything?
+B Just sports shoes and a towel. I'll sign you up for the trial right now.
+1 What is the woman interested in? = B = Tham gia phòng tập | A A A swimming class | B B A gym membership | C C A new job | D D A diet plan
+2 What does the premium plan include? = A = Lớp học và hồ bơi | A A Classes and the pool | B B A personal trainer | C C Free towels | D D Lockers
+3 What will the man do? = C = Đăng ký cho cô dùng thử | A A Sell equipment | B B Offer a refund | C C Register her for a trial | D D Give a tour
+
+# t352 | Visiting a Client Office · Đến văn phòng khách hàng
+TIP Đến văn phòng người khác: nghe hướng dẫn tới đâu, gặp ai, làm gì ở lễ tân.
+V visitor badge || thẻ khách
+V sign in || ghi tên vào
+V appointment || cuộc hẹn
+V floor || tầng
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Good morning. I have an appointment with Ms. Hall at ten o'clock.
+B Welcome. May I have your name, please?
+A It's Peter Ng from Delta Systems.
+B Thank you, Mr. Ng. Please sign in here, and I'll give you a visitor badge. Ms. Hall's office is on the ninth floor.
+A Is there a place to leave my coat?
+B Yes, there's a closet right next to the elevator. She'll meet you at the elevator on nine.
+1 Where is the conversation taking place? = D = Ở quầy lễ tân văn phòng | A A At a restaurant | B B At an airport | C C At a hotel | D D At a reception desk
+2 What does the man get? = A = Thẻ khách | A A A visitor badge | B B A key | C C A map | D D A coat
+3 Where will Ms. Hall meet the man? = C = Ở thang máy tầng 9 | A A At the lobby | B B At her office door | C C At the elevator | D D At the closet
+
+# t353 | Interview Feedback · Phản hồi sau phỏng vấn
+TIP Sau phỏng vấn, người nói nhận xét ứng viên. Nghe ý kiến và bước tiếp theo.
+V candidate || ứng viên
+V impressive || ấn tượng
+V second interview || phỏng vấn vòng hai
+V reference || thư giới thiệu
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A What did you think of the candidate we met this morning?
+B I was impressed. She has strong skills in project management, and she answered every question clearly.
+A I agree, but her last job was only for one year. I'd like to talk to her references.
+B Good idea. I'll call them this afternoon. If they're positive, we can invite her for a second interview.
+A Let's do that. And please ask her if she can start next month.
+B Will do. I'll send her an e-mail tomorrow.
+1 What are the speakers discussing? = B = Một ứng viên xin việc | A A A client | B B A job candidate | C C A new product | D D A training plan
+2 What concerns the woman? = A = Công việc trước chỉ kéo dài một năm | A A A short work history | B B Her skills | C C Her salary | D D Her schedule
+3 What will the man do this afternoon? = D = Gọi người giới thiệu | A A Send an e-mail | B B Hire the candidate | C C Schedule a meeting | D D Call references
+
+# t354 | A Power Outage · Mất điện
+TIP Mất điện: nghe thời gian khôi phục và hướng dẫn tạm thời. Chú ý "until", "in the meantime".
+V power outage || mất điện
+V restore || khôi phục
+V generator || máy phát điện
+V in the meantime || trong lúc đó
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A The power went out on the whole floor. Do you know what happened?
+B The building manager said a cable was damaged outside. They expect to restore power by one o'clock.
+A That's two hours away. I have a client call at noon.
+B You can use the conference room on the first floor. It's connected to the backup generator.
+A Great idea. Should I tell the rest of the team?
+B Yes, please. And remind everyone to save their work, since the computers could shut down.
+1 What happened? = C = Cả tầng bị mất điện | A A A fire alarm | B B A water leak | C C A power outage | D D A broken elevator
+2 Why does the woman need a room? = A = Có cuộc gọi khách lúc trưa | A A She has a call | B B She has a meeting | C C It is cooler | D D It is quieter
+3 What does the man remind the woman to tell everyone? = D = Lưu công việc | A A Go home | B B Leave early | C C Call the manager | D D Save their work
+
+# t355 | Booking a Training Room · Đặt phòng đào tạo
+TIP Đặt phòng: nghe số người, thiết bị, giờ. Số người dự kiến thường quyết định loại phòng.
+V training room || phòng đào tạo
+V capacity || sức chứa
+V equipment || thiết bị
+V projector || máy chiếu
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hi, I'd like to book a training room for next Wednesday afternoon.
+B How many people will attend?
+A About thirty-five. We also need a projector and microphones.
+B Room B holds forty and has both. It's free from one to five.
+A Perfect. Could we also get coffee and water during the break?
+B Yes, I'll arrange it with the catering office. Would you like to pay by company account?
+1 What does the woman want to book? = D = Một phòng đào tạo | A A A flight | B B A hotel | C C A restaurant | D D A training room
+2 Why is Room B suitable? = A = Chứa 40 người và có thiết bị | A A It holds enough people | B B It is quiet | C C It is close | D D It is cheap
+3 What will the man arrange? = C = Cà phê và nước uống | A A A parking pass | B B A schedule | C C Drinks | D D A cleaner
+
+# t356 | Changing a Hotel Reservation · Đổi đặt phòng khách sạn
+TIP Đổi đặt phòng: nghe ngày cũ, ngày mới, phí. Thường có thông tin về phụ phí.
+V reservation || đặt phòng
+V extend || kéo dài
+V double room || phòng đôi
+V rate || giá phòng
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hello, I have a reservation for two nights starting Friday, but I'd like to extend it by one night.
+B Let me check availability. We do have a room on Sunday night, but the rate is higher because of a local festival.
+A How much higher?
+B It's one hundred sixty dollars instead of one hundred twenty.
+A That's fine. Can I keep the same room?
+B Yes, it's a double room on the fifth floor. I'll update the booking and send you a confirmation.
+1 What does the woman want to do? = B = Ở thêm một đêm | A A Cancel a trip | B B Stay an extra night | C C Change rooms | D D Check out early
+2 Why is the rate higher? = A = Có lễ hội địa phương | A A There is a festival | B B It is a holiday | C C It is a new room | D D It is a suite
+3 What will the man send? = D = Email xác nhận | A A A bill | B B A map | C C A key | D D A confirmation

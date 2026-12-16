@@ -1,0 +1,579 @@
+# t259 | Bộ 59: Ra mắt sản phẩm · Product Launches
+TIP Ra mắt sản phẩm: nghe ngày, giá, tính năng. Hãy xác định loại câu hỏi rồi chọn câu đáp cùng loại.
+V launch || ra mắt
+V prototype || mẫu thử
+V feature || tính năng
+V release date || ngày phát hành
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When is the release date for the new model?
+B (A) March fifteenth.
+B (B) In the main hall.
+B (C) A new model of shoes.
+C What's special about this product?
+D (A) It works without a battery.
+D (B) At twenty dollars.
+D (C) Special delivery.
+A Who tested the prototype?
+B (A) Our engineers did.
+B (B) By next month.
+B (C) It's a type of fruit.
+C How much will it cost at launch?
+D (A) One hundred and ninety-nine dollars.
+D (B) On the first of May.
+D (C) At the launch party.
+A Where will the launch event be held?
+B (A) At the Grand Hotel.
+B (B) On Thursday evening.
+B (C) A launch of a ship.
+C Has the packaging been finished?
+D (A) The design is still in review.
+D (B) It's a big package.
+D (C) At the printing plant.
+A Why was the launch postponed?
+B (A) A key part is delayed.
+B (B) In about two weeks.
+B (C) It's a late launch.
+C How many units will be produced?
+D (A) Ten thousand in the first batch.
+D (B) In a factory in Ohio.
+D (C) Units of measurement.
+A Can we preview the product?
+B (A) Sure, I'll set up a demo.
+B (B) At ten o'clock.
+B (C) It's a preview of the film.
+C Which colors will be available?
+D (A) Black, white, and red.
+D (B) At the end of the line.
+D (C) The color of money.
+1 = A = Ngày 15 tháng 3 | A A | B B | C C
+2 = A = Chạy không cần pin | A A | B B | C C
+3 = A = Các kỹ sư thử | A A | B B | C C
+4 = A = 199 đô | A A | B B | C C
+5 = A = Tại khách sạn Grand | A A | B B | C C
+6 = A = Thiết kế còn đang duyệt | A A | B B | C C
+7 = A = Thiếu một linh kiện quan trọng | A A | B B | C C
+8 = A = 10.000 chiếc đợt đầu | A A | B B | C C
+9 = A = Được, tôi chuẩn bị bản demo | A A | B B | C C
+10 = A = Đen, trắng và đỏ | A A | B B | C C
+
+# t260 | Bộ 60: Thăng chức và đánh giá · Promotions and Reviews
+TIP Đánh giá nhân sự: nghe ngày, người, kết quả. Chú ý câu đáp gián tiếp.
+V promotion || thăng chức
+V performance review || đánh giá hiệu quả
+V raise || tăng lương
+V candidate || ứng viên
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When is my performance review?
+B (A) Next Thursday at two.
+B (B) In my office.
+B (C) It was very good.
+C Who got the promotion?
+D (A) Ms. Kang from sales.
+D (B) At the end of the year.
+D (C) A promotion at the store.
+A Will I receive a raise this year?
+B (A) That depends on the review.
+B (B) At the raise of the flag.
+B (C) A rise in prices.
+C How long have you worked here?
+D (A) Almost eight years.
+D (B) On the third floor.
+D (C) I work in sales.
+A Why didn't he get the position?
+B (A) He lacked the necessary experience.
+B (B) In the personnel office.
+B (C) Next Monday.
+C Where will the review take place?
+D (A) In the small conference room.
+D (B) By the end of the week.
+D (C) It's a thorough review.
+A Is there a candidate for the manager job?
+B (A) Two people are being considered.
+B (B) A candle on the table.
+B (C) In the managers' meeting.
+C Should I prepare anything for the meeting?
+D (A) Just a list of your achievements.
+D (B) At three o'clock.
+D (C) It's a meeting of the board.
+A How was the interview for the new role?
+B (A) Better than I expected.
+B (B) With the manager.
+B (C) In room 204.
+C When will they announce the results?
+D (A) By the end of the month.
+D (B) At the announcement desk.
+D (C) The results are good.
+1 = A = Thứ Năm tuần sau lúc 2 giờ | A A | B B | C C
+2 = A = Bà Kang phòng bán hàng | A A | B B | C C
+3 = A = Tuỳ kết quả đánh giá | A A | B B | C C
+4 = A = Gần tám năm | A A | B B | C C
+5 = A = Anh thiếu kinh nghiệm cần thiết | A A | B B | C C
+6 = A = Ở phòng họp nhỏ | A A | B B | C C
+7 = A = Hai người đang được cân nhắc | A A | B B | C C
+8 = A = Chỉ cần danh sách thành tích | A A | B B | C C
+9 = A = Tốt hơn tôi mong đợi | A A | B B | C C
+10 = A = Cuối tháng | A A | B B | C C
+
+# t261 | Bộ 61: Trường học và thư viện · Schools and Libraries
+TIP Trường học: nghe lịch học, lệ phí, tài liệu. Câu đáp cho thông tin cụ thể.
+V semester || học kỳ
+V borrow || mượn
+V library card || thẻ thư viện
+V due date || ngày hết hạn
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When does the new semester start?
+B (A) On the second of September.
+B (B) In the main building.
+B (C) It's a new library.
+C How many books can I borrow?
+D (A) Up to six at a time.
+D (B) For three weeks.
+D (C) At the front desk.
+A Who teaches the biology class?
+B (A) Dr. Weiss does.
+B (B) In Room 12.
+B (C) On Tuesday mornings.
+C When is the book due?
+D (A) Next Friday.
+D (B) At the circulation desk.
+D (C) It's a good book.
+A Where is the reference section?
+B (A) On the second floor.
+B (B) Until six.
+B (C) A reference letter.
+C Can I renew this book online?
+D (A) Yes, once for two more weeks.
+D (B) At the library.
+D (C) A new book.
+A How much is the late fee?
+B (A) Fifty cents a day.
+B (B) On the due date.
+B (C) A late bus.
+C Is the library open on weekends?
+D (A) Only on Saturdays.
+D (B) At the reading room.
+D (C) Yes, I read.
+A Why was my class canceled?
+B (A) Too few students signed up.
+B (B) In another building.
+B (C) For two hours.
+C Who do I ask about a scholarship?
+D (A) The financial aid office.
+D (B) By the end of the year.
+D (C) A scholarly paper.
+1 = A = Ngày 2 tháng 9 | A A | B B | C C
+2 = A = Tối đa 6 cuốn | A A | B B | C C
+3 = A = Tiến sĩ Weiss | A A | B B | C C
+4 = A = Thứ Sáu tuần sau | A A | B B | C C
+5 = A = Ở tầng hai | A A | B B | C C
+6 = A = Có, một lần thêm hai tuần | A A | B B | C C
+7 = A = 50 xu mỗi ngày | A A | B B | C C
+8 = A = Chỉ thứ Bảy | A A | B B | C C
+9 = A = Có quá ít sinh viên đăng ký | A A | B B | C C
+10 = A = Phòng hỗ trợ tài chính | A A | B B | C C
+
+# t262 | Bộ 62: Công viên và sự kiện cộng đồng · Parks and Community Events
+TIP Sự kiện cộng đồng: nghe ngày, nơi, giá. Chú ý câu đáp thông tin chính xác.
+V festival || lễ hội
+V volunteer || tình nguyện
+V admission || vé vào cửa
+V parade || diễu hành
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When does the festival begin?
+B (A) Saturday at noon.
+B (B) In Central Park.
+B (C) It's a big festival.
+C How much is admission?
+D (A) It's free for everyone.
+D (B) At the main gate.
+D (C) I admitted my mistake.
+A Where will the parade start?
+B (A) At the town hall.
+B (B) At about two o'clock.
+B (C) A parade of cars.
+C Who is organizing the event?
+D (A) The city council.
+D (B) In the park.
+D (C) It's a great event.
+A How many volunteers do we need?
+B (A) About twenty.
+B (B) By the fountain.
+B (C) Yes, we volunteered.
+C Can I bring my dog to the park?
+D (A) Only on a leash.
+D (B) A park in the city.
+D (C) It's a big dog.
+A What happens if it rains?
+B (A) It will be moved to the school gym.
+B (B) On Sunday.
+B (C) It rained yesterday.
+C Is there food at the festival?
+D (A) Yes, many local vendors.
+D (B) At six in the evening.
+D (C) For the whole family.
+A Where can I sign up to help?
+B (A) At the information tent.
+B (B) For three hours.
+B (C) The sign is red.
+C Why was the concert moved?
+D (A) The stage wasn't ready.
+D (B) To the north side.
+D (C) It was a good concert.
+1 = A = Thứ Bảy lúc trưa | A A | B B | C C
+2 = A = Miễn phí cho mọi người | A A | B B | C C
+3 = A = Ở toà thị chính | A A | B B | C C
+4 = A = Hội đồng thành phố | A A | B B | C C
+5 = A = Khoảng 20 | A A | B B | C C
+6 = A = Chỉ khi có dây dắt | A A | B B | C C
+7 = A = Sẽ chuyển vào nhà thi đấu | A A | B B | C C
+8 = A = Có, nhiều quầy bán địa phương | A A | B B | C C
+9 = A = Ở lều thông tin | A A | B B | C C
+10 = A = Sân khấu chưa sẵn sàng | A A | B B | C C
+
+# t263 | Bộ 63: Thanh toán và hoá đơn (2) · Payments and Invoices
+TIP Thanh toán: nghe số tiền, hạn, cách trả. Câu đáp đúng loại thông tin.
+V invoice || hoá đơn
+V outstanding || còn nợ
+V due date || ngày đến hạn
+V statement || sao kê
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A What's the total on the invoice?
+B (A) Nine hundred and forty dollars.
+B (B) On the fifth of May.
+B (C) An invoice for services.
+C Has the payment been received?
+D (A) Yes, it arrived this morning.
+D (B) By bank transfer.
+D (C) Pay at the counter.
+A When is the due date?
+B (A) The thirtieth of June.
+B (B) Nine hundred dollars.
+B (C) It's overdue.
+C How would you like to pay?
+D (A) By credit card, please.
+D (B) At the end of the month.
+D (C) The pay is good.
+A Who should I send the invoice to?
+B (A) The accounts department.
+B (B) By e-mail.
+B (C) A voice message.
+C Is there an outstanding balance?
+D (A) Just one small amount from March.
+D (B) On the statement.
+D (C) It's well balanced.
+A Can I get a copy of the receipt?
+B (A) I'll e-mail one right away.
+B (B) At the cash register.
+B (C) A receipt for the cake.
+C Why is there an extra charge?
+D (A) It includes the delivery fee.
+D (B) By the end of the month.
+D (C) A charge of the army.
+A How long do I have to pay?
+B (A) Thirty days from today.
+B (B) With a check.
+B (C) It's a long time.
+C Did you receive my last payment?
+D (A) Yes, it was credited on Monday.
+D (B) By credit card.
+D (C) It's the last one.
+1 = A = 940 đô | A A | B B | C C
+2 = A = Có, sáng nay đã đến | A A | B B | C C
+3 = A = Ngày 30 tháng 6 | A A | B B | C C
+4 = A = Bằng thẻ tín dụng | A A | B B | C C
+5 = A = Phòng kế toán | A A | B B | C C
+6 = A = Chỉ một khoản nhỏ từ tháng 3 | A A | B B | C C
+7 = A = Tôi gửi email ngay | A A | B B | C C
+8 = A = Đã gồm phí giao hàng | A A | B B | C C
+9 = A = 30 ngày từ hôm nay | A A | B B | C C
+10 = A = Có, đã ghi có hôm thứ Hai | A A | B B | C C
+
+# t264 | Bộ 64: Xe cộ và sửa xe · Cars and Auto Repair
+TIP Sửa xe: nghe vấn đề, thời gian, chi phí. Câu đáp đưa giải pháp hoặc ước tính.
+V mechanic || thợ máy
+V brake || phanh
+V oil change || thay dầu
+V estimate || báo giá
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A What's wrong with my car?
+B (A) The brakes need to be replaced.
+B (B) On the highway.
+B (C) It's a nice car.
+C How long will the repair take?
+D (A) Until tomorrow afternoon.
+D (B) At the garage on Main Street.
+D (C) A repair kit.
+A How much does an oil change cost?
+B (A) About forty dollars.
+B (B) Every five thousand kilometers.
+B (C) It's a change in plans.
+C Who is the mechanic on duty?
+D (A) Mr. Ortiz is here until six.
+D (B) In the repair shop.
+D (C) It's very mechanical.
+A When should I bring the car in?
+B (A) Anytime before noon.
+B (B) To the service center.
+B (C) It's a long car.
+C Can I get an estimate first?
+D (A) Of course. It's free.
+D (B) At the front desk.
+D (C) An estimate of the weather.
+A Why is the engine making that noise?
+B (A) A belt may be loose.
+B (B) For about an hour.
+B (C) In the engine room.
+C Is the car under warranty?
+D (A) It expired last month.
+D (B) At the dealership.
+D (C) A warranty of love.
+A Where can I park while I wait?
+B (A) In the lot next to the office.
+B (B) For about two hours.
+B (C) Yes, I'll wait.
+C Did you check the tires?
+D (A) Yes, they're in good condition.
+D (B) In the trunk.
+D (C) A tired person.
+1 = A = Cần thay phanh | A A | B B | C C
+2 = A = Đến chiều mai | A A | B B | C C
+3 = A = Khoảng 40 đô | A A | B B | C C
+4 = A = Ông Ortiz đến 6 giờ | A A | B B | C C
+5 = A = Lúc nào trước trưa cũng được | A A | B B | C C
+6 = A = Tất nhiên, miễn phí | A A | B B | C C
+7 = A = Dây curoa có thể lỏng | A A | B B | C C
+8 = A = Đã hết hạn tháng trước | A A | B B | C C
+9 = A = Ở bãi cạnh văn phòng | A A | B B | C C
+10 = A = Có, lốp còn tốt | A A | B B | C C
+
+# t265 | Bộ 65: Kế hoạch dự án · Project Planning
+TIP Kế hoạch dự án: nghe tiến độ, người phụ trách, mốc thời gian. Chú ý loại câu hỏi.
+V milestone || mốc quan trọng
+V timeline || tiến độ
+V deliverable || sản phẩm bàn giao
+V on track || đúng tiến độ
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Is the project on schedule?
+B (A) We're two days behind.
+B (B) At the project office.
+B (C) It's a big project.
+C When is the next milestone?
+D (A) At the end of March.
+D (B) In the planning stage.
+D (C) A mile from here.
+A Who is leading the team?
+B (A) Ms. Brandt is the project manager.
+B (B) By next Friday.
+B (C) Leading is hard.
+C How many people are on the team?
+D (A) Eight, including the designer.
+D (B) On the second floor.
+D (C) Many projects.
+A What's the budget for this phase?
+B (A) Forty thousand dollars.
+B (B) By the end of May.
+B (C) Phases of the moon.
+C Can we add another task to the timeline?
+D (A) Only if we remove one.
+D (B) At the timeline meeting.
+D (C) A task force.
+A Why was the plan changed?
+B (A) The client asked for new features.
+B (B) In the revised version.
+B (C) For two weeks.
+C When will the first deliverable be ready?
+D (A) Within three weeks.
+D (B) In the folder.
+D (C) A delivery driver.
+A Where do we store the project files?
+B (A) On the shared drive.
+B (B) For the whole team.
+B (C) A file of papers.
+C Have all the tasks been assigned?
+D (A) All except the last one.
+D (B) At the weekly meeting.
+D (C) The task was long.
+1 = A = Chậm hai ngày | A A | B B | C C
+2 = A = Cuối tháng 3 | A A | B B | C C
+3 = A = Bà Brandt là quản lý dự án | A A | B B | C C
+4 = A = Tám người gồm cả nhà thiết kế | A A | B B | C C
+5 = A = 40.000 đô | A A | B B | C C
+6 = A = Chỉ khi bỏ bớt một việc | A A | B B | C C
+7 = A = Khách yêu cầu tính năng mới | A A | B B | C C
+8 = A = Trong ba tuần | A A | B B | C C
+9 = A = Trên ổ đĩa chung | A A | B B | C C
+10 = A = Tất cả trừ việc cuối | A A | B B | C C
+
+# t266 | Bộ 66: Khách quốc tế · International Visitors
+TIP Khách nước ngoài: nghe lịch trình, phiên dịch, đón tiếp. Câu đáp cụ thể.
+V delegation || đoàn đại biểu
+V interpreter || phiên dịch
+V airport pickup || đón tại sân bay
+V welcome dinner || tiệc chào mừng
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When does the delegation arrive?
+B (A) Tuesday morning at eight.
+B (B) From Japan.
+B (C) A delegate from the city.
+C Who is picking them up at the airport?
+D (A) Ben will take the company van.
+D (B) At terminal two.
+D (C) Pickup is at noon.
+A Do we need an interpreter?
+B (A) Yes, I've already hired one.
+B (B) It's a difficult language.
+B (C) At the international desk.
+C Where will the welcome dinner be?
+D (A) At the restaurant on the river.
+D (B) For about twelve people.
+D (C) A dinner party.
+A How many guests are in the group?
+B (A) Seven, including their director.
+B (B) For three days.
+B (C) At the hotel.
+C Which hotel are they staying at?
+D (A) The one near the convention center.
+D (B) For five nights.
+D (C) A hotel guest.
+A Has the schedule been translated?
+B (A) It's being finished today.
+B (B) In the conference room.
+B (C) A schedule of fees.
+C What should we give them as a gift?
+D (A) A book of local photographs.
+D (B) At the end of the visit.
+D (C) The gift was nice.
+A Can they attend the factory tour?
+B (A) Yes, on Wednesday afternoon.
+B (B) It's a long tour.
+B (C) A tour of the city.
+C Do they have any food allergies?
+D (A) Two of them are allergic to nuts.
+D (B) At lunchtime.
+D (C) No, I don't have one.
+1 = A = Sáng thứ Ba lúc 8 giờ | A A | B B | C C
+2 = A = Ben chạy xe van công ty | A A | B B | C C
+3 = A = Có, tôi đã thuê rồi | A A | B B | C C
+4 = A = Ở nhà hàng bên sông | A A | B B | C C
+5 = A = Bảy người gồm cả giám đốc | A A | B B | C C
+6 = A = Khách sạn gần trung tâm hội nghị | A A | B B | C C
+7 = A = Hôm nay đang hoàn thành | A A | B B | C C
+8 = A = Một cuốn ảnh địa phương | A A | B B | C C
+9 = A = Có, chiều thứ Tư | A A | B B | C C
+10 = A = Hai người dị ứng hạt | A A | B B | C C
+
+# t267 | Bộ 67: Báo cáo và thống kê · Reports and Statistics
+TIP Báo cáo: nghe số liệu, hạn, người soạn. Nhiễu hay lặp từ nhưng sai loại.
+V statistics || thống kê
+V chart || biểu đồ
+V survey || khảo sát
+V average || trung bình
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Who wrote the annual report?
+B (A) The research team did.
+B (B) Early next month.
+B (C) An annual event.
+C What's the average sales figure?
+D (A) About twelve thousand a month.
+D (B) On page five.
+D (C) The average person.
+A When will the survey results be ready?
+B (A) By Friday afternoon.
+B (B) Two hundred people answered.
+B (C) A survey of the land.
+C How many people responded to the survey?
+D (A) Over five hundred.
+D (B) On the Internet.
+D (C) We responded quickly.
+A Where can I see the chart?
+B (A) On the last page of the report.
+B (B) In red and blue.
+B (C) The chart is large.
+C Did sales go up or down last quarter?
+D (A) They went up by six percent.
+D (B) In the third quarter.
+D (C) The quarter is cold.
+A Why do these numbers look different?
+B (A) We used a new method.
+B (B) In the table.
+B (C) For two years.
+C Can you send me the raw data?
+D (A) I'll attach the spreadsheet.
+D (B) On the data page.
+D (C) A rough day.
+A How is the growth rate calculated?
+B (A) By comparing it with the previous year.
+B (B) It's very high.
+B (C) At the calculator.
+C Which department had the highest results?
+D (A) The customer service team.
+D (B) At the highest level.
+D (C) The results were good.
+1 = A = Nhóm nghiên cứu viết | A A | B B | C C
+2 = A = Khoảng 12.000 mỗi tháng | A A | B B | C C
+3 = A = Trước chiều thứ Sáu | A A | B B | C C
+4 = A = Hơn 500 người | A A | B B | C C
+5 = A = Ở trang cuối của báo cáo | A A | B B | C C
+6 = A = Tăng 6% | A A | B B | C C
+7 = A = Chúng tôi dùng phương pháp mới | A A | B B | C C
+8 = A = Tôi đính kèm bảng tính | A A | B B | C C
+9 = A = So với năm trước | A A | B B | C C
+10 = A = Nhóm chăm sóc khách hàng | A A | B B | C C
+
+# t268 | Bộ 68: Tổng kết nâng cao · Final Review, Mixed Types
+TIP Bộ cuối: trộn mọi dạng, khó nhất. Luôn xác định từ để hỏi hoặc ý chính của câu nói trước rồi mới chọn.
+V whether || liệu
+V approve || phê duyệt
+V clarify || làm rõ
+V in charge of || phụ trách
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Weren't you in charge of the budget meeting?
+B (A) No, Ms. Arden took over last month.
+B (B) At the conference center.
+B (C) Yes, the budget is big.
+C Could you clarify the new policy for me?
+D (A) Let me send you the summary.
+D (B) At the policy office.
+D (C) It's a clear day.
+A I'm not sure whether to take the job offer.
+B (A) What does the salary look like?
+B (B) The offer was long.
+B (C) On the job site.
+C We're short of staff on the weekend.
+D (A) I can work Saturday if you need me.
+D (B) The staff is on the shelf.
+D (C) A short week.
+A Would you rather meet in person or online?
+B (A) Online is easier for me.
+B (B) In the lobby at nine.
+B (C) A person on the line.
+C Who approved the extra spending?
+D (A) The finance director, I think.
+D (B) A spender of money.
+D (C) Last week.
+A How come the shipment hasn't arrived?
+B (A) It's stuck at customs.
+B (B) By truck.
+B (C) A come-back story.
+C Do you mind if I open the window?
+D (A) Go ahead. It's stuffy in here.
+D (B) The window is closed.
+D (C) I don't mind the opening.
+A Isn't this the third time the report has been delayed?
+B (A) Unfortunately, yes.
+B (B) In the third folder.
+B (C) The time is short.
+C Why don't we ask the client directly?
+D (A) That's probably the best way.
+D (B) To the directory.
+D (C) A direct flight.
+1 = A = Không, bà Arden đã tiếp quản tháng trước | A A | B B | C C
+2 = A = Để tôi gửi bản tóm tắt | A A | B B | C C
+3 = A = Lương thế nào | A A | B B | C C
+4 = A = Tôi có thể làm thứ Bảy | A A | B B | C C
+5 = A = Trực tuyến tiện hơn | A A | B B | C C
+6 = A = Chắc là giám đốc tài chính | A A | B B | C C
+7 = A = Hàng bị kẹt ở hải quan | A A | B B | C C
+8 = A = Cứ mở, trong này ngột ngạt | A A | B B | C C
+9 = A = Tiếc là đúng vậy | A A | B B | C C
+10 = A = Có lẽ là cách tốt nhất | A A | B B | C C

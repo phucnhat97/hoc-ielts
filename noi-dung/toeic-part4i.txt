@@ -1,0 +1,119 @@
+# t465 | A Welcome on a City Bus Tour · Chào mừng tour xe buýt thành phố
+TIP Tour: nghe các điểm dừng, thời gian, quy định. Chú ý thứ tự và nghỉ chân.
+V sightseeing || ngắm cảnh
+V stop || điểm dừng
+V audio guide || hướng dẫn bằng tai nghe
+V headphones || tai nghe
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+B Welcome aboard the Capital City Sightseeing Tour. Over the next ninety minutes, you'll see the cathedral, the old market, and the river bridge. Headphones are in the seat pockets, and you can choose your language on the audio guide, which is available in six languages. We'll make a ten-minute stop at the market so you can take photos or buy souvenirs. Please remain seated while the bus is moving. Enjoy the tour.
+1 How long is the tour? = C = 90 phút | A A Thirty minutes | B B One hour | C C Ninety minutes | D D Three hours
+2 What will happen at the market? = A = Dừng mười phút | A A A short stop | B B A lunch | C C A concert | D D A tour
+3 What are passengers asked to do? = D = Ngồi yên khi xe chạy | A A Pay in cash | B B Buy tickets | C C Take photos | D D Remain seated
+
+# t466 | A Message about Order Pickup · Tin nhắn về lấy hàng
+TIP Lấy hàng: nghe giờ mở cửa, giấy tờ cần mang, thời hạn giữ hàng. Chú ý "no later than".
+V pickup || lấy hàng
+V order number || mã đơn
+V photo ID || giấy tờ có ảnh
+V hold || giữ
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+C Hello, this is Peak Outdoor Store with a message for Mr. Hughes. Your order of one tent and two sleeping bags is ready for pickup. You can collect it at the customer service desk during store hours, which are nine to eight on weekdays and ten to six on weekends. Please bring your order number and a photo ID. We can hold your order for seven days, so please pick it up no later than next Wednesday. Thank you for shopping with us.
+1 What is the message about? = B = Đơn hàng đã sẵn sàng để lấy | A A A refund | B B An order ready for pickup | C C A delivery delay | D D A new store
+2 What should Mr. Hughes bring? = A = Mã đơn và giấy tờ có ảnh | A A An order number and ID | B B A receipt | C C A credit card | D D A key
+3 How long will the order be held? = D = Bảy ngày | A A Two days | B B Three days | C C A month | D D Seven days
+
+# t467 | A Company Anniversary Speech · Phát biểu kỷ niệm thành lập
+TIP Phát biểu kỷ niệm: nghe thành tích, lời cảm ơn, kế hoạch. Chú ý số năm.
+V anniversary || lễ kỷ niệm
+V founder || người sáng lập
+V milestone || cột mốc
+V grateful || biết ơn
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+D Good evening, everyone. Twenty years ago, our founder, Mr. Lopez, started this company with just three employees in a small office. Today we have more than five hundred people in six countries. We're proud of this milestone, and I'm grateful to every one of you. To celebrate, the company will give each employee an extra day of vacation this year. And next month, we'll open a new research center in Singapore. Now, please enjoy dinner and the music.
+1 What is being celebrated? = A = Kỷ niệm 20 năm thành lập | A A A company anniversary | B B A retirement | C C A new product | D D A merger
+2 What will employees receive? = C = Thêm một ngày nghỉ | A A A bonus | B B A gift card | C C An extra vacation day | D D A raise
+3 What will happen next month? = B = Mở trung tâm nghiên cứu ở Singapore | A A A concert | B B A research center will open | C C Staff will move | D D Offices will close
+
+# t468 | Instructions for a Phone Interview · Hướng dẫn phỏng vấn qua điện thoại
+TIP Phỏng vấn điện thoại: nghe thời gian, người gọi, chuẩn bị. Chú ý "please have".
+V phone interview || phỏng vấn điện thoại
+V résumé || sơ yếu lý lịch
+V position || vị trí
+V quiet place || nơi yên tĩnh
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hello, this is Laura from Orion Tech's human resources. This is a message for Daniel Kim about your phone interview for the marketing position. The interview is scheduled for Thursday at two o'clock. It will take about thirty minutes, and you'll speak with the marketing director. Please be in a quiet place and have your résumé in front of you. If you need to change the time, please call me at five five five, zero one three nine before Wednesday noon. We look forward to talking with you.
+1 What position is Daniel interviewing for? = D = Vị trí tiếp thị | A A Accounting | B B Sales | C C Design | D D Marketing
+2 How long will the interview be? = A = Khoảng 30 phút | A A Thirty minutes | B B An hour | C C Ten minutes | D D Two hours
+3 What should Daniel do before Wednesday noon if he needs a change? = C = Gọi để đổi giờ | A A Send an e-mail | B B Visit the office | C C Call Laura | D D Cancel
+
+# t469 | A Trade Show Reminder · Nhắc về triển lãm
+TIP Nhắc nhở: nghe ngày, địa điểm, việc cần chuẩn bị. Chú ý "don't forget".
+V trade show || triển lãm
+V booth || gian hàng
+V brochures || tờ rơi
+V shuttle bus || xe đưa đón
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+B Attention, sales team. A reminder that the International Trade Show begins this Friday at the Convention Center. Our booth number is twenty-two. Please arrive at eight to set up before the doors open at ten. Don't forget to bring the brochures and the product samples from the storage room. A free shuttle bus will run between the hotel and the Convention Center every fifteen minutes. I'll hand out your name badges in the lobby tomorrow afternoon. Thank you, and good luck.
+1 What is the reminder about? = A = Triển lãm thương mại | A A A trade show | B B A staff party | C C A seminar | D D A training
+2 What should the team bring? = C = Tờ rơi và hàng mẫu | A A Food | B B Chairs | C C Brochures and samples | D D Banners
+3 What will the speaker do tomorrow afternoon? = D = Phát thẻ tên ở sảnh | A A Book a bus | B B Visit the booth | C C Pack the samples | D D Give out name badges
+
+# t470 | An Advertisement for a Cleaning Service · Quảng cáo dịch vụ dọn dẹp
+TIP Quảng cáo dịch vụ: nghe dịch vụ, ưu đãi, cách đặt. Chú ý "first-time customers".
+V cleaning service || dịch vụ dọn dẹp
+V first-time customer || khách lần đầu
+V satisfaction guarantee || bảo đảm hài lòng
+V book || đặt
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+C Tired of spending your weekends cleaning? Let Sparkle Clean do it for you. Our friendly team can clean your home or office, and we bring all our own supplies. First-time customers receive twenty percent off their first cleaning. If you're not satisfied, we'll come back and clean again at no extra cost. Book online at the Sparkle Clean website, or call five five five, zero one seven seven. Appointments are available seven days a week.
+1 What service is being advertised? = B = Dịch vụ dọn dẹp | A A A moving service | B B A cleaning service | C C A repair service | D D A delivery service
+2 What do first-time customers get? = A = Giảm 20% | A A A discount | B B A free gift | C C A free week | D D A gift card
+3 What does the company do if customers are not satisfied? = D = Quay lại dọn miễn phí | A A Refund | B B Close | C C Give coupons | D D Clean again for free
+
+# t471 | A Message from an Airline · Tin nhắn của hãng bay
+TIP Tin nhắn hãng bay: nghe thay đổi chuyến, lý do, cách đổi vé. Chú ý "rebook".
+V rebook || đặt lại
+V cancellation || việc huỷ
+V compensation || bồi thường
+V reference number || mã tham chiếu
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+D Hello, this is Western Air with an important message about your upcoming trip. Because of a technical issue with the aircraft, your Friday morning flight to Phoenix has been canceled. We've automatically rebooked you on a flight at three o'clock the same afternoon. If this time doesn't suit you, you can choose another flight on our website using your reference number. You'll also receive a fifty-dollar travel voucher by e-mail. We apologize for the inconvenience.
+1 Why was the flight canceled? = A = Sự cố kỹ thuật máy bay | A A A technical problem | B B Bad weather | C C A strike | D D Low demand
+2 What has the airline done? = C = Đã tự động đặt lại chuyến lúc 3 giờ chiều | A A Refunded the ticket | B B Upgraded the seat | C C Rebooked the passenger | D D Canceled the trip
+3 What will the passenger receive? = B = Phiếu du lịch 50 đô | A A A free ticket | B B A travel voucher | C C A hotel room | D D A meal
+
+# t472 | An Update on Road Construction · Cập nhật thi công đường
+TIP Thi công: nghe tuyến đường, thời gian, phương án đi vòng. Chú ý ngày bắt đầu và kết thúc.
+V construction || thi công
+V detour || đường vòng
+V lane || làn
+V completion || hoàn thành
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+B Here is an update from the city transportation department. Construction on Bridge Road will begin this Monday and continue until the end of August. During this time, two of the four lanes will be closed, so please expect delays during rush hour. Drivers are advised to use the Hill Street detour, which adds about five minutes to the trip. Buses will run as usual but may be late. The project will include a new bike lane. For daily traffic information, visit the city website.
+1 How long will the construction last? = C = Đến cuối tháng 8 | A A One week | B B One day | C C Until the end of August | D D For a year
+2 What is advised for drivers? = A = Đi đường vòng Hill Street | A A Use a detour | B B Stay home | C C Use the bridge | D D Take a train
+3 What will the project include? = D = Làn đường cho xe đạp | A A A new road | B B A park | C C A parking lot | D D A bike lane
+
+# t473 | Advice on Public Speaking · Lời khuyên nói trước công chúng
+TIP Lời khuyên: nghe các mẹo theo thứ tự. Thường hỏi mẹo đầu và mẹo cuối.
+V public speaking || nói trước công chúng
+V audience || khán giả
+V eye contact || giao tiếp bằng mắt
+V rehearse || tập dượt
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Many people feel nervous when they speak in front of others. Here are three tips that can help. First, rehearse your talk several times, ideally in front of a friend. Second, make eye contact with the audience; it helps you feel connected to them. Finally, don't read from your notes; instead, use short key words to remind you of your points. With practice, speaking becomes much easier. In our next session, we'll practice together in small groups.
+1 What is the talk about? = B = Mẹo nói trước đám đông | A A Job interviews | B B Speaking in public | C C Writing skills | D D Team work
+2 What is the first tip? = A = Tập dượt nhiều lần | A A Rehearse | B B Make eye contact | C C Use notes | D D Sit down
+3 What will happen in the next session? = D = Luyện tập theo nhóm nhỏ | A A A test | B B A lecture | C C A video | D D Group practice
+
+# t474 | A Notice about Office Closing for Holiday · Thông báo nghỉ lễ
+TIP Nghỉ lễ: nghe ngày đóng cửa, ngày mở lại, trường hợp khẩn. Chú ý ngày.
+V holiday || ngày lễ
+V closed || đóng cửa
+V emergency || khẩn cấp
+V resume || tiếp tục
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+C Good afternoon, everyone. This is a reminder that our offices will be closed from Wednesday, December twenty-fourth, through Friday, December twenty-sixth, for the holiday. Normal business hours will resume on Monday, the twenty-ninth. If you have an emergency during the holiday, you can reach the security team at extension nine nine nine. Please make sure to turn off your computers and lights before you leave on Tuesday. I wish you and your families a wonderful holiday season.
+1 When will the offices reopen? = D = Thứ Hai ngày 29 | A A December twenty-fourth | B B December twenty-sixth | C C Tuesday | D D December twenty-ninth
+2 Who can be contacted in an emergency? = A = Đội bảo vệ | A A The security team | B B The manager | C C The IT team | D D The police
+3 What should employees do on Tuesday? = C = Tắt máy tính và đèn trước khi về | A A Come early | B B Pay bills | C C Turn off the equipment | D D Submit reports

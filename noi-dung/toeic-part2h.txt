@@ -1,0 +1,579 @@
+# t239 | Bộ 39: Gọi điện bán hàng · Sales Calls
+TIP Bán hàng: nghe sản phẩm, giá, ưu đãi. Câu đáp tự nhiên thường hỏi thêm hoặc hẹn lại.
+V sales representative || nhân viên bán hàng
+V catalog || ca-ta-lô
+V discount || giảm giá
+V follow up || theo dõi, liên hệ lại
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Would you like to see our new catalog?
+B (A) Yes, please send me a copy.
+B (B) A cat on the log.
+B (C) I'd like to sell it.
+C How much is this printer?
+D (A) A hundred and twenty dollars.
+D (B) A prince is here.
+D (C) A good print.
+A Is there a discount for large orders?
+B (A) Ten percent over fifty units.
+B (B) An order of food.
+B (C) A large size.
+C When can I follow up with you?
+D (A) Call me on Thursday morning.
+D (B) Follow me, please.
+D (C) A follow-up show.
+A Who is your sales representative?
+B (A) Ms. Duran handles our account.
+B (B) A sales tax.
+B (C) Present the report.
+C Does the product come with a warranty?
+D (A) Yes, for two years.
+D (B) A product of Spain.
+D (C) A warrant for arrest.
+A Which model do you recommend?
+B (A) The X-200 is our best seller.
+B (B) A model of the city.
+B (C) A commend letter.
+C Can I try it before buying?
+D (A) We have a free thirty-day trial.
+D (B) A tray of food.
+D (C) Buy it online.
+A Why is the price higher than last year?
+B (A) Material costs have gone up.
+B (B) The year is high.
+B (C) A pricey gift.
+C How soon can you deliver?
+D (A) Within three business days.
+D (B) A deliver of mail.
+D (C) A soon-to-be bride.
+1 = A = Vâng, gửi cho tôi một bản | A A | B B | C C
+2 = A = 120 đô | A A | B B | C C
+3 = A = Giảm 10% từ 50 chiếc | A A | B B | C C
+4 = A = Gọi tôi sáng thứ Năm | A A | B B | C C
+5 = A = Bà Duran phụ trách | A A | B B | C C
+6 = A = Có, hai năm | A A | B B | C C
+7 = A = X-200 bán chạy nhất | A A | B B | C C
+8 = A = Dùng thử miễn phí 30 ngày | A A | B B | C C
+9 = A = Chi phí nguyên liệu tăng | A A | B B | C C
+10 = A = Trong ba ngày làm việc | A A | B B | C C
+
+# t240 | Bộ 40: Nội thất và văn phòng · Furniture and Office Design
+TIP Nội thất: nghe màu, kích thước, nơi đặt. Đáp án mô tả vị trí hoặc chi tiết hợp lý.
+V furniture || nội thất
+V desk || bàn làm việc
+V cubicle || ngăn làm việc
+V rearrange || sắp xếp lại
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Where should we put the new desk?
+B (A) By the window.
+B (B) A new disk.
+B (C) I'd like to ask.
+C How many chairs did we order?
+D (A) Twenty, with armrests.
+D (B) A chair of the board.
+D (C) We ordered pizza.
+A Who is rearranging the office?
+B (A) The facilities team is.
+B (B) An arranged marriage.
+B (C) A range of colors.
+C What color is the new carpet?
+D (A) Dark gray.
+D (B) A car park.
+D (C) Carp in the pond.
+A Could you move the bookcase?
+B (A) Sure, where to?
+B (B) A book on the case.
+B (C) I took a look.
+C Is there enough space for another cubicle?
+D (A) Yes, next to the printer.
+D (B) A cube of ice.
+D (C) Space is big.
+A When will the furniture arrive?
+B (A) Early next week.
+B (B) A furniture shop.
+B (C) The fur is warm.
+C Do you like the new layout?
+D (A) It's much more open.
+D (B) A lay of the land.
+D (C) Out of the question.
+A Why is the lamp on my desk broken?
+B (A) The cleaner must have knocked it over.
+B (B) A lump of coal.
+B (C) A desk job.
+C How tall is the shelf?
+D (A) About two meters.
+D (B) A self-made man.
+D (C) It's tall.
+1 = A = Cạnh cửa sổ | A A | B B | C C
+2 = A = 20 cái có tay vịn | A A | B B | C C
+3 = A = Nhóm cơ sở vật chất | A A | B B | C C
+4 = A = Xám đậm | A A | B B | C C
+5 = A = Được, dời đến đâu | A A | B B | C C
+6 = A = Có, cạnh máy in | A A | B B | C C
+7 = A = Đầu tuần sau | A A | B B | C C
+8 = A = Thoáng hơn nhiều | A A | B B | C C
+9 = A = Chắc nhân viên dọn vệ sinh làm đổ | A A | B B | C C
+10 = A = Khoảng hai mét | A A | B B | C C
+
+# t241 | Bộ 41: Phàn nàn của khách · Customer Complaints
+TIP Khi khách phàn nàn: câu đáp tốt thường xin lỗi, đề nghị giải pháp, hỏi thêm chi tiết.
+V complaint || phàn nàn
+V apologize || xin lỗi
+V compensation || bồi thường
+V manager || quản lý
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A I'd like to make a complaint about my order.
+B (A) I'm sorry. What seems to be the problem?
+B (B) A complaint is a pain.
+B (C) Make a wish.
+C My food has been cold for twenty minutes.
+D (A) I apologize. I'll get you a fresh one.
+D (B) A cold day.
+D (C) Twenty is my age.
+A Can I speak to a manager?
+B (A) Of course. One moment, please.
+B (B) A man and an ager.
+B (C) I'll manage.
+C The product I received was damaged.
+D (A) We'll send you a replacement today.
+D (B) A damage to the road.
+D (C) I received a letter.
+A Why wasn't I informed about the change?
+B (A) That was our mistake.
+B (B) A form of change.
+B (C) The informal talk.
+C Will I get compensation for the delay?
+D (A) Yes, a ten-dollar credit.
+D (B) A compensation of dollars.
+D (C) A delay in the mail.
+A I've been waiting for a refund for two weeks.
+B (A) Let me check the status for you.
+B (B) A fun day.
+B (C) A week of waiting.
+C The service here has been poor.
+D (A) We'll do better next time.
+D (B) A poor man.
+D (C) Serve me.
+A Who is responsible for this error?
+B (A) I'll find out right away.
+B (B) A terror at night.
+B (C) The responsible one is here.
+C How can we make this right?
+D (A) A full refund would be fair.
+D (B) A right turn.
+D (C) Make it light.
+1 = A = Xin lỗi, vấn đề gì vậy | A A | B B | C C
+2 = A = Xin lỗi, sẽ mang món mới | A A | B B | C C
+3 = A = Được, xin chờ chút | A A | B B | C C
+4 = A = Sẽ gửi hàng thay thế | A A | B B | C C
+5 = A = Đó là lỗi của chúng tôi | A A | B B | C C
+6 = A = Có, tín dụng 10 đô | A A | B B | C C
+7 = A = Để tôi kiểm tra tình trạng | A A | B B | C C
+8 = A = Lần sau sẽ tốt hơn | A A | B B | C C
+9 = A = Tôi sẽ tìm hiểu ngay | A A | B B | C C
+10 = A = Hoàn tiền đầy đủ sẽ công bằng | A A | B B | C C
+
+# t242 | Bộ 42: Dịch vụ khách sạn · Hotel Services
+TIP Khách sạn: nghe giờ ăn, dịch vụ phòng, tiện nghi. Câu đáp hợp lý nêu giờ hoặc cách xin dịch vụ.
+V room service || dịch vụ phòng
+V housekeeping || dọn phòng
+V wake-up call || gọi báo thức
+V front desk || quầy lễ tân
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A What time is breakfast served?
+B (A) From six to ten.
+B (B) A fast broken.
+B (C) I've served already.
+C Could I get extra towels?
+D (A) I'll send housekeeping right away.
+D (B) A tower of tools.
+D (C) Two hours later.
+A Is there a gym in the hotel?
+B (A) Yes, on the second floor.
+B (B) A gem shop.
+B (C) The hotel is old.
+C Can I have a wake-up call at six?
+D (A) Certainly. Six o'clock sharp.
+D (B) A wake of a ship.
+D (C) A call from home.
+A Where is the business center?
+B (A) Next to the lobby.
+B (B) A busy day.
+B (C) Center of the city.
+C How do I order room service?
+D (A) Dial nine from your room phone.
+D (B) A service of tea.
+D (C) The room is nine.
+A Does the room have a view of the ocean?
+B (A) Yes, it faces the sea.
+B (B) A notion of motion.
+B (C) A room with a view of the movie.
+C Can you store my luggage until three?
+D (A) Of course, at the front desk.
+D (B) A lug of wine.
+D (C) Three days ago.
+A What's the checkout time?
+B (A) Noon.
+B (B) A shocking time.
+B (C) The check is on the table.
+C Is the pool open at night?
+D (A) Until ten.
+D (B) A poor night.
+D (C) A night at the opera.
+1 = A = 6 đến 10 giờ | A A | B B | C C
+2 = A = Sẽ cử nhân viên dọn phòng ngay | A A | B B | C C
+3 = A = Có, tầng hai | A A | B B | C C
+4 = A = Chắc chắn, đúng 6 giờ | A A | B B | C C
+5 = A = Cạnh sảnh | A A | B B | C C
+6 = A = Bấm số 9 | A A | B B | C C
+7 = A = Có, hướng ra biển | A A | B B | C C
+8 = A = Được, ở quầy lễ tân | A A | B B | C C
+9 = A = Buổi trưa | A A | B B | C C
+10 = A = Đến 10 giờ | A A | B B | C C
+
+# t243 | Bộ 43: Bảo hiểm · Insurance
+TIP Bảo hiểm: nghe loại bảo hiểm, phí, yêu cầu bồi thường. Đáp án nêu con số, thủ tục hoặc thời gian.
+V policy || hợp đồng bảo hiểm
+V premium || phí bảo hiểm
+V claim || yêu cầu bồi thường
+V coverage || phạm vi bảo hiểm
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A How much is the monthly premium?
+B (A) Seventy-five dollars.
+B (B) A prime minister.
+B (C) A month of rain.
+C How do I file a claim?
+D (A) Fill out the form on our website.
+D (B) A file of paper.
+D (C) A clam chowder.
+A Does this policy cover theft?
+B (A) Yes, up to five thousand dollars.
+B (B) A police report.
+B (C) The thief ran away.
+C When does my coverage begin?
+D (A) On the first of next month.
+D (B) A cover of a book.
+D (C) A begin again.
+A Who is my insurance agent?
+B (A) Mr. Ford will be in touch.
+B (B) An agent in the film.
+B (C) The shirt is on.
+C How long does it take to process a claim?
+D (A) About two weeks.
+D (B) A process of making.
+D (C) A long claim.
+A Can I add my spouse to the policy?
+B (A) Yes, for an additional fee.
+B (B) A house of spouses.
+B (C) A pole in the ground.
+C Is the deductible high?
+D (A) Five hundred dollars per claim.
+D (B) A deduction in tax.
+D (C) A high building.
+A What's not covered by this plan?
+B (A) Pre-existing conditions.
+B (B) A plan to travel.
+B (C) A cover for the pot.
+C Why did my premium go up?
+D (A) You had an accident last year.
+D (B) A gum in the mouth.
+D (C) A premium seat.
+1 = A = 75 đô | A A | B B | C C
+2 = A = Điền mẫu trên website | A A | B B | C C
+3 = A = Có, đến 5.000 đô | A A | B B | C C
+4 = A = Ngày 1 tháng sau | A A | B B | C C
+5 = A = Ông Ford sẽ liên hệ | A A | B B | C C
+6 = A = Khoảng hai tuần | A A | B B | C C
+7 = A = Có, trả thêm phí | A A | B B | C C
+8 = A = 500 đô mỗi lần | A A | B B | C C
+9 = A = Bệnh có sẵn từ trước | A A | B B | C C
+10 = A = Năm ngoái bạn gặp tai nạn | A A | B B | C C
+
+# t244 | Bộ 44: Hợp đồng và pháp lý · Contracts and Legal
+TIP Hợp đồng: nghe ký, xem xét, hạn chót, luật sư. Đáp án nêu người, hạn, hoặc việc cần làm tiếp.
+V contract || hợp đồng
+V lawyer || luật sư
+V terms || điều khoản
+V signature || chữ ký
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Has the lawyer reviewed the contract?
+B (A) She'll finish it tomorrow.
+B (B) A contract of silk.
+B (C) The review was good.
+C Where do I sign?
+D (A) At the bottom of page three.
+D (B) A sign on the road.
+D (C) A sign of rain.
+A When does the agreement expire?
+B (A) At the end of December.
+B (B) A pirate agreement.
+B (C) A greement is fun.
+C Who has a copy of the terms?
+D (A) The legal department keeps them.
+D (B) A term of school.
+D (C) A copy machine.
+A Can we change this clause?
+B (A) Only if both sides agree.
+B (B) A clause for Santa.
+B (C) A change of clothes.
+C Do I need a witness for the signature?
+D (A) Yes, one person is enough.
+D (B) A witty person.
+D (C) A signature dish.
+A Why was the contract rejected?
+B (A) It didn't include the price.
+B (B) A reject of the army.
+B (C) A tract of land.
+C How long is the contract valid?
+D (A) For two years.
+D (B) A valid reason.
+D (C) A long tract.
+A Is a lawyer needed for this agreement?
+B (A) It's wise to have one.
+B (B) A lower for the sale.
+B (C) The need is great.
+C Who will notify the client?
+D (A) I'll send an e-mail today.
+D (B) A not a clinic.
+D (C) The client is nice.
+1 = A = Ngày mai cô ấy xong | A A | B B | C C
+2 = A = Cuối trang ba | A A | B B | C C
+3 = A = Cuối tháng 12 | A A | B B | C C
+4 = A = Phòng pháp chế giữ | A A | B B | C C
+5 = A = Chỉ khi hai bên đồng ý | A A | B B | C C
+6 = A = Có, một người là đủ | A A | B B | C C
+7 = A = Không ghi giá | A A | B B | C C
+8 = A = Hai năm | A A | B B | C C
+9 = A = Nên có một luật sư | A A | B B | C C
+10 = A = Tôi sẽ gửi email hôm nay | A A | B B | C C
+
+# t245 | Bộ 45: Thời tiết và hoãn chuyến · Weather and Travel Delays
+TIP Thời tiết: nghe dự báo, lý do hoãn, phương án khác. Câu đáp thường nêu điều kiện hoặc kế hoạch thay thế.
+V forecast || dự báo
+V cancel || huỷ
+V blizzard || bão tuyết
+V alternate || thay thế
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A What's the weather forecast for tomorrow?
+B (A) Rain in the morning, clear later.
+B (B) A weather vane.
+B (C) For tomorrow's tea.
+C Why was the flight canceled?
+D (A) There was a snowstorm.
+D (B) A cancel button.
+D (C) The flight is long.
+A Will the outdoor event still take place?
+B (A) Only if it stops raining.
+B (B) A place for take-out.
+B (C) Outdoor games.
+C How cold is it going to get tonight?
+D (A) Around minus five.
+D (B) A cold war.
+D (C) A tonight show.
+A Is there an alternate route to the airport?
+B (A) Yes, take the coastal road.
+B (B) An alternate universe.
+B (C) The airport is far.
+C Should I bring an umbrella?
+D (A) Definitely. It's pouring outside.
+D (B) A bell for the cow.
+D (C) An umbrella manufacturer.
+A When will the storm pass?
+B (A) By midnight, they say.
+B (B) A pass to the show.
+B (C) A storm in a teacup.
+C Are the roads open?
+D (A) Most of them, but drive carefully.
+D (B) A rowboat on the lake.
+D (C) The open door.
+A How long will our train be delayed?
+B (A) About an hour, because of the snow.
+B (B) A delay in payment.
+B (C) A train of thought.
+C Did the power go out during the storm?
+D (A) Yes, for several hours.
+D (B) A powerful storm.
+D (C) A storm window.
+1 = A = Sáng mưa, sau đó quang đãng | A A | B B | C C
+2 = A = Có bão tuyết | A A | B B | C C
+3 = A = Chỉ khi tạnh mưa | A A | B B | C C
+4 = A = Khoảng âm 5 độ | A A | B B | C C
+5 = A = Có, đi đường ven biển | A A | B B | C C
+6 = A = Chắc chắn, ngoài trời đang mưa to | A A | B B | C C
+7 = A = Trước nửa đêm | A A | B B | C C
+8 = A = Hầu hết, nhưng lái cẩn thận | A A | B B | C C
+9 = A = Khoảng một giờ vì tuyết | A A | B B | C C
+10 = A = Có, vài tiếng | A A | B B | C C
+
+# t246 | Bộ 46: Mua sắm trực tuyến · Online Shopping
+TIP Mua online: nghe đơn hàng, giao hàng, đổi trả. Đáp án cho thông tin cụ thể.
+V order number || mã đơn hàng
+V shipping || vận chuyển
+V coupon code || mã giảm giá
+V return policy || chính sách đổi trả
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Where can I enter the coupon code?
+B (A) On the payment page.
+B (B) A cold code.
+B (C) I'm in a coupon.
+C How long does standard shipping take?
+D (A) Five to seven days.
+D (B) A standard flag.
+D (C) A shipping port.
+A Can I change my order after paying?
+B (A) Within one hour, yes.
+B (B) A change in the weather.
+B (C) A pay slip.
+C What's your return policy?
+D (A) You have thirty days to return items.
+D (B) A policy of silence.
+D (C) A return of a gift.
+A Is free shipping available?
+B (A) For orders over fifty dollars.
+B (B) A free ship.
+B (C) An available seat.
+C Why hasn't my order been shipped?
+D (A) One item is out of stock.
+D (B) A ship at sea.
+D (C) An order for peace.
+A Can I pay with a gift card?
+B (A) Yes, enter the number at checkout.
+B (B) A pay with grace.
+B (C) A card game.
+C How do I track my order?
+D (A) Use the number in your confirmation e-mail.
+D (B) A truck of oranges.
+D (C) A track star.
+A Do you ship overseas?
+B (A) To most countries, yes.
+B (B) A sea of ships.
+B (C) A shop over the sea.
+C Is this item available in blue?
+D (A) Only in black and white.
+D (B) A blue sky.
+D (C) A blue-ribbon event.
+1 = A = Ở trang thanh toán | A A | B B | C C
+2 = A = Năm đến bảy ngày | A A | B B | C C
+3 = A = Trong một giờ thì được | A A | B B | C C
+4 = A = 30 ngày để trả | A A | B B | C C
+5 = A = Đơn trên 50 đô | A A | B B | C C
+6 = A = Một món hết hàng | A A | B B | C C
+7 = A = Có, nhập số khi thanh toán | A A | B B | C C
+8 = A = Dùng mã trong email xác nhận | A A | B B | C C
+9 = A = Hầu hết các nước | A A | B B | C C
+10 = A = Chỉ có đen và trắng | A A | B B | C C
+
+# t247 | Bộ 47: Vận chuyển và hải quan · Shipping and Customs
+TIP Vận chuyển quốc tế: nghe giấy tờ, thời gian, phí. Đáp án đưa chi tiết cụ thể.
+V customs || hải quan
+V cargo || hàng hoá
+V freight || cước vận chuyển
+V declare || khai báo
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A How long will customs clearance take?
+B (A) Usually two or three days.
+B (B) A custom suit.
+B (C) A clear day.
+C What documents are required?
+D (A) An invoice and a packing list.
+D (B) A document of life.
+D (C) A required reading.
+A Who pays the import tax?
+B (A) The buyer does.
+B (B) An import from Italy.
+B (C) A tax on the road.
+C Where is the cargo now?
+D (A) At the port in Hamburg.
+D (B) A cargo ship.
+D (C) Now is the time.
+A How much is the freight charge?
+B (A) Four hundred dollars per container.
+B (B) A fright at night.
+B (C) A charge of battery.
+C Did you declare the goods?
+D (A) Yes, I filled out the form.
+D (B) A good fellow.
+D (C) A declaration of war.
+A When will the shipment reach us?
+B (A) By the end of the month.
+B (B) A ship in the harbor.
+B (C) The reach of the arm.
+C Why is the container being inspected?
+D (A) It's a random check.
+D (B) An inspector's hat.
+D (C) The contain of sauce.
+A Can we ship by air instead?
+B (A) It's faster, but more expensive.
+B (B) An air conditioner.
+B (C) A shipment of hair.
+C Which port does the ship leave from?
+D (A) Rotterdam.
+D (B) A port wine.
+D (C) The ship is large.
+1 = A = Thường hai ba ngày | A A | B B | C C
+2 = A = Hoá đơn và danh sách đóng gói | A A | B B | C C
+3 = A = Người mua trả | A A | B B | C C
+4 = A = Ở cảng Hamburg | A A | B B | C C
+5 = A = 400 đô mỗi container | A A | B B | C C
+6 = A = Có, tôi đã điền mẫu | A A | B B | C C
+7 = A = Cuối tháng | A A | B B | C C
+8 = A = Kiểm tra ngẫu nhiên | A A | B B | C C
+9 = A = Nhanh hơn nhưng đắt hơn | A A | B B | C C
+10 = A = Rotterdam | A A | B B | C C
+
+# t248 | Bộ 48: Sức khoẻ ở nơi làm việc · Workplace Health and Safety
+TIP An toàn lao động: nghe quy định, sự cố, thiết bị. Đáp án nêu hành động hoặc người liên hệ.
+V first aid || sơ cứu
+V fire drill || diễn tập cháy
+V emergency exit || lối thoát hiểm
+V injury || chấn thương
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Where is the first aid kit?
+B (A) On the wall near the kitchen.
+B (B) A first date.
+B (C) An aid for the poor.
+C When is the next fire drill?
+D (A) Sometime this month.
+D (B) A drill in the wall.
+D (C) A fire in the hill.
+A Who should I report an injury to?
+B (A) The safety officer.
+B (B) An injury lawyer.
+B (C) A report card.
+C Are safety glasses required here?
+D (A) Yes, in all lab areas.
+D (B) A safe place.
+D (C) A glass of water.
+A Where are the emergency exits?
+B (A) At both ends of the hallway.
+B (B) An exit sign.
+B (C) A merge to the left.
+C Why was the floor closed off?
+D (A) It was just mopped.
+D (B) A floor plan.
+D (C) The closed door.
+A How often is the equipment inspected?
+B (A) Every six months.
+B (B) An equal payment.
+B (C) A quip about it.
+C Did anyone get hurt in the accident?
+D (A) Luckily, no one.
+D (B) A hurt feeling.
+D (C) The accident was long.
+A What should I do if I smell smoke?
+B (A) Pull the alarm and leave the building.
+B (B) A smell of roses.
+B (C) A smoke show.
+C Is there training on lifting heavy objects?
+D (A) Yes, next Wednesday morning.
+D (B) A heavy metal band.
+D (C) A lifting of the spirit.
+1 = A = Trên tường cạnh bếp | A A | B B | C C
+2 = A = Một lúc trong tháng này | A A | B B | C C
+3 = A = Nhân viên an toàn | A A | B B | C C
+4 = A = Có, ở mọi khu phòng thí nghiệm | A A | B B | C C
+5 = A = Hai đầu hành lang | A A | B B | C C
+6 = A = Vừa mới lau sàn | A A | B B | C C
+7 = A = Sáu tháng một lần | A A | B B | C C
+8 = A = May là không ai bị thương | A A | B B | C C
+9 = A = Kéo chuông báo và ra khỏi toà nhà | A A | B B | C C
+10 = A = Có, sáng thứ Tư tuần sau | A A | B B | C C

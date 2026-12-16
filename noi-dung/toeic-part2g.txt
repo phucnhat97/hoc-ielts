@@ -1,0 +1,579 @@
+# t229 | Bộ 29: Hội nghị và triển lãm · Conferences and Trade Shows
+TIP Hội nghị: nghe địa điểm, giờ, đăng ký, diễn giả. Đáp án đúng cho thông tin cụ thể, hợp ngữ cảnh.
+V booth || gian hàng
+V registration || đăng ký
+V speaker || diễn giả
+V badge || thẻ tên
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Where is the registration desk?
+B (A) Right inside the main entrance.
+B (B) I registered a complaint.
+B (C) A desk is wooden.
+C Who is the keynote speaker this year?
+D (A) A famous economist from London.
+D (B) The key is under the mat.
+D (C) Speak up, please.
+A When does the trade show open?
+B (A) At nine tomorrow morning.
+B (B) It's a show about trade.
+B (C) Open the window.
+C How many booths are there?
+D (A) More than a hundred.
+D (B) The booth is blue.
+D (C) At the book fair.
+A Do I need a badge to enter?
+B (A) Yes, you can pick one up at the desk.
+B (B) A bad day.
+B (C) I need a hand.
+C Is lunch included in the registration fee?
+D (A) Yes, and coffee breaks too.
+D (B) The fee is high.
+D (C) A registration form.
+A Which session are you attending next?
+B (A) The one on digital marketing.
+B (B) I'm next in line.
+B (C) A session of tea.
+C Can I get a copy of the schedule?
+D (A) There's a stack by the door.
+D (B) A cop in the street.
+D (C) The schedule is late.
+A Why was the closing talk canceled?
+B (A) The speaker missed her flight.
+B (B) It's a nice talk.
+B (C) At closing time.
+C How do I get to the exhibition hall?
+D (A) Follow the signs to Hall B.
+D (B) The hall is cold.
+D (C) An exhibit of art.
+1 = A = Ngay trong cửa chính | A A | B B | C C
+2 = A = Một nhà kinh tế học từ London | A A | B B | C C
+3 = A = 9 giờ sáng mai | A A | B B | C C
+4 = A = Hơn 100 | A A | B B | C C
+5 = A = Có, lấy ở quầy | A A | B B | C C
+6 = A = Có, cả giờ nghỉ cà phê | A A | B B | C C
+7 = A = Phiên về tiếp thị số | A A | B B | C C
+8 = A = Một chồng ở cạnh cửa | A A | B B | C C
+9 = A = Diễn giả lỡ chuyến bay | A A | B B | C C
+10 = A = Theo biển đến Hall B | A A | B B | C C
+
+# t230 | Bộ 30: Thể thao và giải trí · Sports and Entertainment
+TIP Giải trí: vé, giờ chiếu, địa điểm. Đáp án thường có số cụ thể (giờ, giá) hoặc lựa chọn.
+V performance || buổi biểu diễn
+V tickets || vé
+V seat || chỗ ngồi
+V intermission || giờ nghỉ giữa giờ
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A What time does the concert begin?
+B (A) At eight, but doors open at seven.
+B (B) It's a concert hall.
+B (C) I can't con anyone.
+C How much are the tickets?
+D (A) Thirty dollars each.
+D (B) The tickets are red.
+D (C) A ticket to ride.
+A Where are our seats?
+B (A) In row F, near the center.
+B (B) We eat at six.
+B (C) A seat belt.
+C Is there an intermission?
+D (A) Yes, a fifteen-minute break.
+D (B) The mission is secret.
+D (C) The play is good.
+A Who's playing in the finals?
+B (A) The Tigers against the Eagles.
+B (B) The final exam.
+B (C) A finely played game.
+C Can I buy tickets at the door?
+D (A) Yes, but they might be sold out.
+D (B) The door is open.
+D (C) Sell the tickets.
+A How long is the movie?
+B (A) About two hours.
+B (B) A movie star.
+B (C) Long ago.
+C Did you watch the game last night?
+D (A) No, I was working late.
+D (B) The game is on the table.
+D (C) A night at the opera.
+A Where can I park for the stadium?
+B (A) In the lot behind the east gate.
+B (B) I'm not parked.
+B (C) A stadium is large.
+C Why was the show postponed?
+D (A) The lead actor is ill.
+D (B) A post by the door.
+D (C) Yes, it's a good show.
+1 = A = 8 giờ, mở cửa lúc 7 | A A | B B | C C
+2 = A = 30 đô mỗi vé | A A | B B | C C
+3 = A = Hàng F gần giữa | A A | B B | C C
+4 = A = Có, nghỉ 15 phút | A A | B B | C C
+5 = A = Tigers đấu Eagles | A A | B B | C C
+6 = A = Được, nhưng có thể hết vé | A A | B B | C C
+7 = A = Khoảng hai tiếng | A A | B B | C C
+8 = A = Không, tôi làm việc muộn | A A | B B | C C
+9 = A = Bãi sau cổng đông | A A | B B | C C
+10 = A = Diễn viên chính bị ốm | A A | B B | C C
+
+# t231 | Bộ 31: Giáo dục và đào tạo · Education and Training
+TIP Giáo dục: khoá học, học phí, chứng chỉ. Câu đáp thường nêu thời gian, tên khoá hoặc điều kiện.
+V course || khoá học
+V tuition || học phí
+V enroll || ghi danh
+V certificate || chứng chỉ
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When does the evening course begin?
+B (A) On the fifth of September.
+B (B) The evening is nice.
+B (C) A course of food.
+C How much is the tuition?
+D (A) Eight hundred dollars per semester.
+D (B) Tuition is a word.
+D (C) At the school.
+A Who teaches the accounting class?
+B (A) Professor Lim does.
+B (B) A counting game.
+B (C) Class is dismissed.
+C Do I get a certificate at the end?
+D (A) Yes, if you pass the final exam.
+D (B) A certain person.
+D (C) The end of the road.
+A How long is the program?
+B (A) Six months, part-time.
+B (B) A program on TV.
+B (C) It's long ago.
+C Where do I enroll?
+D (A) At the registrar's office.
+D (B) An enrolled student.
+D (C) In a roll.
+A Is the course offered online?
+B (A) Yes, and in person as well.
+B (B) A line of cars.
+B (C) The course is long.
+C What do I need to bring on the first day?
+D (A) Just a notebook and a pen.
+D (B) The first day of May.
+D (C) A day to remember.
+A Why was the class moved?
+B (A) The old room was too small.
+B (B) A moved audience.
+B (C) Yes, it was classy.
+C Can I get a discount for paying early?
+D (A) Ten percent before the first of the month.
+D (B) An early bird.
+D (C) The pay is low.
+1 = A = Ngày 5 tháng 9 | A A | B B | C C
+2 = A = 800 đô mỗi học kỳ | A A | B B | C C
+3 = A = Giáo sư Lim | A A | B B | C C
+4 = A = Có, nếu đỗ thi cuối khoá | A A | B B | C C
+5 = A = Sáu tháng, bán thời gian | A A | B B | C C
+6 = A = Phòng giáo vụ | A A | B B | C C
+7 = A = Có, cả trực tiếp | A A | B B | C C
+8 = A = Chỉ cần sổ và bút | A A | B B | C C
+9 = A = Phòng cũ quá nhỏ | A A | B B | C C
+10 = A = Giảm 10% nếu trả trước ngày 1 | A A | B B | C C
+
+# t232 | Bộ 32: Máy tính và mạng (2) · Computers and Networks
+TIP Câu hỏi IT: nghe nguyên nhân, biện pháp, người hỗ trợ. Từ khoá: crash, log in, backup, install.
+V crash || treo, sập
+V log in || đăng nhập
+V backup || sao lưu
+V install || cài đặt
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Why did my computer crash?
+B (A) It ran out of memory.
+B (B) A crash of cymbals.
+B (C) I like my computer.
+C Who can help me log in?
+D (A) Try the help desk on the first floor.
+D (B) A log on the fire.
+D (C) In the morning.
+A Have you backed up your files?
+B (A) Yes, last night.
+B (B) A back door.
+B (C) The files are thick.
+C When will the new program be installed?
+D (A) On Friday after work.
+D (B) The program is long.
+D (C) It's an old store.
+A How do I attach a file to this e-mail?
+B (A) Click on the paper clip icon.
+B (B) A file of paper.
+B (C) Mail it, please.
+C Is the printer connected to the network?
+D (A) No, it's off.
+D (B) A connected story.
+D (C) The network is TV.
+A Where do I save this document?
+B (A) In the shared folder.
+B (B) A safe place.
+B (C) Document it.
+C Can I use my own laptop at work?
+D (A) Only if IT approves it.
+D (B) A laptop for children.
+D (C) Work is hard.
+A What's the Wi-Fi password?
+B (A) It's written on the whiteboard.
+B (B) A word of advice.
+B (C) I forgot my password for it.
+C Did you reset the router?
+D (A) Twice, but it didn't help.
+D (B) A set of routes.
+D (C) The router is white.
+1 = A = Hết bộ nhớ | A A | B B | C C
+2 = A = Thử quầy hỗ trợ tầng 1 | A A | B B | C C
+3 = A = Có, tối qua | A A | B B | C C
+4 = A = Thứ Sáu sau giờ làm | A A | B B | C C
+5 = A = Bấm biểu tượng cái kẹp giấy | A A | B B | C C
+6 = A = Không, đang tắt | A A | B B | C C
+7 = A = Trong thư mục chung | A A | B B | C C
+8 = A = Chỉ khi IT duyệt | A A | B B | C C
+9 = A = Viết trên bảng trắng | A A | B B | C C
+10 = A = Hai lần nhưng không được | A A | B B | C C
+
+# t233 | Bộ 33: Thuê xe và giao thông · Rental Cars and Transportation
+TIP Giao thông: nghe tuyến đường, thời gian, giá. Đáp án thường là cách đi hoặc con số cụ thể.
+V rental || thuê
+V gas station || trạm xăng
+V traffic jam || kẹt xe
+V shortcut || đường tắt
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A How much is a daily car rental?
+B (A) Forty-five dollars plus insurance.
+B (B) A rental house.
+B (C) Daily news.
+C Where's the nearest gas station?
+D (A) Two blocks down on the right.
+D (B) A gas leak.
+D (C) The station is crowded.
+A Why are we stuck in traffic?
+B (A) There's an accident ahead.
+B (B) A stuck door.
+B (C) It's a busy day.
+C Is there a shortcut to the airport?
+D (A) Take Route Nine instead.
+D (B) A short cut of hair.
+D (C) The airport is big.
+A Can I return the car at a different location?
+B (A) Yes, for an additional fee.
+B (B) The car is clean.
+B (C) A different color.
+C How long does the bus take?
+D (A) About forty minutes.
+D (B) A bus pass.
+D (C) By bus, I think.
+A Do you need a driver's license to rent it?
+B (A) Yes, and a credit card.
+B (B) The driver is late.
+B (C) A rent license.
+C When is the next shuttle?
+D (A) In ten minutes at Gate A.
+D (B) A shuttle cock.
+D (C) The gate is open.
+A Which road is closed?
+B (A) Main Street, for repairs.
+B (B) A clothed man.
+B (C) The road to success.
+C Did you find a parking spot?
+D (A) Yes, in the garage across the street.
+D (B) A spot on my shirt.
+D (C) The park is far.
+1 = A = 45 đô cộng bảo hiểm | A A | B B | C C
+2 = A = Hai dãy nhà phía bên phải | A A | B B | C C
+3 = A = Phía trước có tai nạn | A A | B B | C C
+4 = A = Đi đường số 9 | A A | B B | C C
+5 = A = Được, mất thêm phí | A A | B B | C C
+6 = A = Khoảng 40 phút | A A | B B | C C
+7 = A = Có, và thẻ tín dụng | A A | B B | C C
+8 = A = Sau 10 phút ở cổng A | A A | B B | C C
+9 = A = Phố Main, đang sửa | A A | B B | C C
+10 = A = Có, ở nhà để xe bên kia đường | A A | B B | C C
+
+# t234 | Bộ 34: Hoá đơn và tiện ích · Utilities and Bills
+TIP Hoá đơn tiện ích: nghe số tiền, hạn thanh toán, nguyên nhân tăng. Đáp án nêu chi tiết hợp lý.
+V utility || dịch vụ tiện ích
+V bill || hoá đơn
+V meter || đồng hồ đo
+V outage || mất điện
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Why is my electricity bill so high?
+B (A) It's the cold weather. Heating uses a lot.
+B (B) A high light.
+B (C) I'll pay the bill.
+C When is the water bill due?
+D (A) By the twentieth.
+D (B) A due date for a baby.
+D (C) Water the plants.
+A How can I pay my gas bill?
+B (A) Online or at any bank.
+B (B) A gas station.
+B (C) The bill is long.
+C Was there a power outage?
+D (A) Yes, for about two hours last night.
+D (B) A power tool.
+D (C) The outing was fun.
+A Who reads the meter?
+B (A) A technician comes once a month.
+B (B) A meter of cloth.
+B (C) I read it too.
+C Can I set up automatic payments?
+D (A) Yes, through your online account.
+D (B) An automatic car.
+D (C) A pay slip.
+A When will the service be restored?
+B (A) By this evening, they said.
+B (B) A store near here.
+B (C) Service is excellent.
+C How much is the late fee?
+D (A) Ten dollars after the due date.
+D (B) A late night.
+D (C) The fee is online.
+A Is the Internet bill included in the rent?
+B (A) No, you pay it yourself.
+B (B) An Internet cafe.
+B (C) The rent is high.
+C What's the number for customer service?
+D (A) It's printed at the top of the bill.
+D (B) The service is good.
+D (C) A serving of rice.
+1 = A = Trời lạnh, sưởi tốn điện | A A | B B | C C
+2 = A = Trước ngày 20 | A A | B B | C C
+3 = A = Trực tuyến hoặc ở ngân hàng | A A | B B | C C
+4 = A = Có, khoảng hai tiếng tối qua | A A | B B | C C
+5 = A = Kỹ thuật viên đến mỗi tháng | A A | B B | C C
+6 = A = Có, qua tài khoản trực tuyến | A A | B B | C C
+7 = A = Trước tối nay | A A | B B | C C
+8 = A = 10 đô sau hạn | A A | B B | C C
+9 = A = Không, bạn tự trả | A A | B B | C C
+10 = A = In ở đầu hoá đơn | A A | B B | C C
+
+# t235 | Bộ 35: Sự kiện công ty · Company Events
+TIP Sự kiện: nghe ngày, địa điểm, ai tổ chức. Đáp án hợp ngữ cảnh, không lặp từ câu hỏi.
+V banquet || tiệc
+V invitation || thiệp mời
+V RSVP || xác nhận tham dự
+V host || chủ trì
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When is the company banquet?
+B (A) On the last Friday of the month.
+B (B) A banker.
+B (C) At the grand hotel.
+C Who's hosting the dinner?
+D (A) The president will welcome everyone.
+D (B) A ghost story.
+D (C) At the dinner table.
+A Have you sent out the invitations?
+B (A) They went out on Monday.
+B (B) A nation of invitations.
+B (C) The party is fun.
+C Do I need to RSVP?
+D (A) Yes, by the end of this week.
+D (B) A very nice day.
+D (C) It's R.S.V.P. paper.
+A Where will the party be held?
+B (A) At the community center downtown.
+B (B) The party was loud.
+B (C) Hold the line.
+C Can I bring a guest?
+D (A) Of course. One guest per employee.
+D (B) A guest room.
+D (C) Bring it here.
+A What's the dress code?
+B (A) Business casual.
+B (B) A secret code.
+B (C) She wore a dress.
+C Is there parking at the venue?
+D (A) Yes, in the garage underneath.
+D (B) A venue for love.
+D (C) Park the car.
+A Who organized the entertainment?
+B (A) Our human resources team.
+B (B) An organ concert.
+B (C) A great entertainer.
+C How many people are coming?
+D (A) About eighty so far.
+D (B) A coming day.
+D (C) The people are kind.
+1 = A = Thứ Sáu cuối tháng | A A | B B | C C
+2 = A = Chủ tịch sẽ chào mừng | A A | B B | C C
+3 = A = Đã gửi hôm thứ Hai | A A | B B | C C
+4 = A = Có, trước cuối tuần | A A | B B | C C
+5 = A = Ở trung tâm cộng đồng | A A | B B | C C
+6 = A = Được, mỗi nhân viên một khách | A A | B B | C C
+7 = A = Trang phục công sở thoải mái | A A | B B | C C
+8 = A = Có, ở nhà xe bên dưới | A A | B B | C C
+9 = A = Nhóm nhân sự | A A | B B | C C
+10 = A = Khoảng 80 người | A A | B B | C C
+
+# t236 | Bộ 36: Điện thoại và chăm sóc khách hàng · Telephone and Customer Care
+TIP Cuộc gọi: nghe người nhận, chuyển máy, để lại lời nhắn. Câu đáp phù hợp với bối cảnh điện thoại.
+V extension || số máy lẻ
+V transfer || chuyển máy
+V leave a message || để lại lời nhắn
+V hold || giữ máy
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A May I speak to Mr. Choi?
+B (A) He's in a meeting right now.
+B (B) I speak English.
+B (C) Yes, it's a nice day.
+C Could you hold for a moment?
+D (A) Sure, I'll wait.
+D (B) A hold on the wall.
+D (C) At the moment, yes.
+A What's the extension for sales?
+B (A) It's two one four.
+B (B) An extended trip.
+B (C) Sales are high.
+C Would you like to leave a message?
+D (A) Yes, please ask him to call me back.
+D (B) The message is long.
+D (C) A leaf on the tree.
+A Can you transfer me to billing?
+B (A) One moment, please.
+B (B) A transfer student.
+B (C) A big building.
+C Who is calling, please?
+D (A) This is Karen Wu from Wilson Bank.
+D (B) The call was long.
+D (C) A phone by the door.
+A Why did my call get disconnected?
+B (A) Probably a network error.
+B (B) A connected road.
+B (C) Call me later.
+C When will someone return my call?
+D (A) Within the next hour.
+D (B) A return ticket.
+D (C) Call it a day.
+A Is Ms. Patel available this afternoon?
+B (A) She's free after two.
+B (B) The patel is on the road.
+B (C) Afternoon tea.
+C How do I reach technical support?
+D (A) Dial five and wait for an agent.
+D (B) A tech expert.
+D (C) The reach of the arm.
+1 = A = Ông ấy đang họp | A A | B B | C C
+2 = A = Vâng, tôi sẽ đợi | A A | B B | C C
+3 = A = Số 214 | A A | B B | C C
+4 = A = Vâng, nhờ ông gọi lại cho tôi | A A | B B | C C
+5 = A = Xin đợi một chút | A A | B B | C C
+6 = A = Karen Wu từ ngân hàng Wilson | A A | B B | C C
+7 = A = Có lẽ lỗi mạng | A A | B B | C C
+8 = A = Trong vòng một giờ tới | A A | B B | C C
+9 = A = Cô ấy rảnh sau 2 giờ | A A | B B | C C
+10 = A = Bấm 5 và đợi nhân viên | A A | B B | C C
+
+# t237 | Bộ 37: Phỏng vấn tuyển dụng (2) · Job Interviews
+TIP Phỏng vấn: nghe kinh nghiệm, lịch, lý do. Câu đáp tự nhiên thường chia sẻ thêm thông tin.
+V experience || kinh nghiệm
+V qualification || trình độ
+V strength || điểm mạnh
+V relocate || chuyển chỗ ở
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A How many years of experience do you have?
+B (A) Seven, mostly in sales.
+B (B) An experimental year.
+B (C) I have a car.
+C Why did you leave your previous job?
+D (A) I wanted more responsibility.
+D (B) A previous visit.
+D (C) The job was far.
+A When could you start working here?
+B (A) I can begin in two weeks.
+B (B) A start of a race.
+B (C) I'm working now.
+C What are your greatest strengths?
+D (A) I'm organized and work well in teams.
+D (B) The street's length.
+D (C) A great deal.
+A Would you be willing to relocate?
+B (A) Yes, I'm open to that.
+B (B) A location map.
+B (C) The room is large.
+C Where did you study?
+D (A) At the University of Chicago.
+D (B) A study of music.
+D (C) I'll study tomorrow.
+A Do you have any questions for us?
+B (A) What does a typical day look like?
+B (B) A questionable idea.
+B (C) For you, yes.
+C Are you comfortable working weekends?
+D (A) Occasionally, with notice.
+D (B) A weak end.
+D (C) Comfortable chairs.
+A How did you hear about this position?
+B (A) A friend who works here told me.
+B (B) A hearing test.
+B (C) A positive thought.
+C What salary are you expecting?
+D (A) Something in line with the market rate.
+D (B) A sale in the store.
+D (C) I expect rain.
+1 = A = Bảy năm, chủ yếu bán hàng | A A | B B | C C
+2 = A = Muốn nhiều trách nhiệm hơn | A A | B B | C C
+3 = A = Hai tuần nữa | A A | B B | C C
+4 = A = Ngăn nắp, làm việc nhóm tốt | A A | B B | C C
+5 = A = Có, tôi sẵn sàng | A A | B B | C C
+6 = A = Đại học Chicago | A A | B B | C C
+7 = A = Một ngày điển hình thế nào | A A | B B | C C
+8 = A = Thỉnh thoảng nếu báo trước | A A | B B | C C
+9 = A = Bạn làm ở đây giới thiệu | A A | B B | C C
+10 = A = Theo mức thị trường | A A | B B | C C
+
+# t238 | Bộ 38: Xây dựng và văn phòng mới · Construction and New Offices
+TIP Xây dựng: nghe tiến độ, thời hạn, nguyên vật liệu. Đáp án nêu thời gian cụ thể.
+V construction || xây dựng
+V blueprint || bản vẽ
+V permit || giấy phép
+V contractor || nhà thầu
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When will the new office be finished?
+B (A) By the end of the year.
+B (B) An officer is outside.
+B (C) The new year is here.
+C Who is the contractor?
+D (A) Hill Brothers Construction.
+D (B) A contract is a paper.
+D (C) The brothers are tall.
+A Did we get the building permit?
+B (A) Yes, it came this morning.
+B (B) A permit is a license.
+B (C) The build is strong.
+C How many floors will it have?
+D (A) Twelve, plus a basement.
+D (B) The floor is wet.
+D (C) A has a flower.
+A Where are the blueprints?
+B (A) On the table in the conference room.
+B (B) A print of the blue sky.
+B (C) The prints are fine.
+C Why is the project over budget?
+D (A) Steel prices went up.
+D (B) A budget airline.
+D (C) A project at school.
+A Is the site safe to visit?
+B (A) You'll need a helmet.
+B (B) A website.
+B (C) A safe in the bank.
+C When can we move in?
+D (A) After the inspection next month.
+D (B) A moving truck.
+D (C) In a new house.
+A How long has the work been delayed?
+B (A) About three weeks.
+B (B) A delay in the mail.
+B (C) A long walk.
+C Who approved the design?
+D (A) The board did, last Tuesday.
+D (B) A sign on the road.
+D (C) A designer dress.
+1 = A = Cuối năm | A A | B B | C C
+2 = A = Hill Brothers Construction | A A | B B | C C
+3 = A = Rồi, sáng nay mới tới | A A | B B | C C
+4 = A = 12 tầng cộng tầng hầm | A A | B B | C C
+5 = A = Trên bàn phòng họp | A A | B B | C C
+6 = A = Giá thép tăng | A A | B B | C C
+7 = A = Cần đội mũ bảo hộ | A A | B B | C C
+8 = A = Sau kiểm định tháng sau | A A | B B | C C
+9 = A = Khoảng ba tuần | A A | B B | C C
+10 = A = Hội đồng duyệt thứ Ba tuần trước | A A | B B | C C

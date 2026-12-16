@@ -1,0 +1,119 @@
+# t445 | A Radio Show Promotion · Quảng bá chương trình radio
+TIP Quảng bá chương trình: nghe tên, giờ phát, khách mời, cách tham gia. Chú ý giờ và ngày.
+V host || người dẫn chương trình
+V tune in || bật nghe
+V guest || khách mời
+V call in || gọi vào
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Coming up next on Radio One: The Morning Business Hour with your host, Linda Cho. Today, she'll talk to an expert on small businesses about how to find your first customers. The show starts at nine and lasts one hour. If you have a question, call in at five five five, zero one two nine, and you could win a free business book. Don't miss it. Tune in to Radio One at nine.
+1 What time does the show start? = B = 9 giờ | A A At eight | B B At nine | C C At ten | D D At noon
+2 What is the topic? = D = Tìm khách hàng đầu tiên cho doanh nghiệp nhỏ | A A Taxes | B B Hiring | C C Advertising | D D Small business customers
+3 What can callers win? = A = Một cuốn sách kinh doanh | A A A book | B B A trip | C C A phone | D D A gift card
+
+# t446 | A Parking Garage Message · Thông báo bãi xe
+TIP Thông báo bãi xe: nghe giờ, tầng, giá và quy định. Chú ý số tầng.
+V garage || nhà để xe
+V level || tầng
+V rate || mức giá
+V ticket || vé
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+D Welcome to the Union Street Garage. Parking rates are three dollars per hour, with a daily maximum of fifteen dollars. Please take your ticket and keep it with you. You'll need it to pay at the machine near the exit. Level three is full, so please use levels four and five. Remember to lock your car and take your valuables. After ten p.m., use the intercom at the gate if you need help.
+1 What is the maximum daily charge? = C = 15 đô | A A $3 | B B $10 | C C $15 | D D $30
+2 Where should drivers park? = A = Tầng 4 và 5 | A A On levels four and five | B B On level three | C C Outside | D D On the roof
+3 What can drivers do after ten p.m.? = D = Dùng bộ đàm ở cổng để nhờ giúp | A A Park for free | B B Pay by phone | C C Use level three | D D Call for help at the gate
+
+# t447 | A Tour of a Winery · Tham quan nhà máy rượu
+TIP Tham quan: nghe lịch, quy định, mua hàng. Chú ý "tasting" và "gift shop".
+V winery || nhà máy rượu
+V vineyard || vườn nho
+V tasting || nếm thử
+V gift shop || cửa hàng quà
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+C Welcome to Hillside Winery. I'm Carla, and I'll guide you through today's tour. First, we'll walk through the vineyard, where you can see how the grapes are grown. Then we'll go inside to see how the wine is made. The tour ends with a tasting of three wines in our cellar. If you like one, you can buy bottles at a discount in the gift shop. Please stay with the group and don't touch the equipment. Let's begin.
+1 What will visitors see first? = B = Vườn nho | A A The cellar | B B The vineyard | C C The shop | D D The factory
+2 How many wines will visitors taste? = D = Ba loại | A A One | B B Two | C C Five | D D Three
+3 What are visitors asked not to do? = A = Chạm vào thiết bị | A A Touch the equipment | B B Take photos | C C Buy wine | D D Leave early
+
+# t448 | Instructions for a Fire Drill · Hướng dẫn diễn tập cháy
+TIP Diễn tập cháy: nghe cách ra khỏi toà nhà, nơi tập trung. Chú ý "do not use the elevator".
+V fire drill || diễn tập cháy
+V evacuate || sơ tán
+V assembly point || điểm tập trung
+V stairway || cầu thang bộ
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+B Attention, please. We will have a fire drill at eleven o'clock this morning. When you hear the alarm, stop working and leave the building calmly. Do not use the elevators; use the stairways at the ends of each floor. Everyone should gather at the assembly point in the parking lot behind the building. Floor wardens will check that everyone is out. This is only a practice, and it will take about fifteen minutes. Thank you for your cooperation.
+1 What will happen at eleven o'clock? = A = Diễn tập cháy | A A A fire drill | B B A meeting | C C A break | D D A test
+2 What should people not use? = C = Thang máy | A A The stairs | B B The doors | C C The elevators | D D The garage
+3 Where should people gather? = D = Bãi đỗ xe sau toà nhà | A A In the lobby | B B On the roof | C C In the cafeteria | D D In the parking lot
+
+# t449 | An Announcement about New Hires · Thông báo nhân viên mới
+TIP Giới thiệu nhân viên mới: nghe tên, vị trí, ngày bắt đầu. Chú ý lời mời chào đón.
+V join || gia nhập
+V department || phòng ban
+V welcome || chào đón
+V experience || kinh nghiệm
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+C Good morning, everyone. I'm pleased to introduce two new members of our team. Kevin Brooks will join the finance department as an analyst, and Maya Singh will become our new graphic designer. Kevin has ten years of experience at a bank, and Maya previously worked for an advertising agency. Both will start next Monday. Please say hello and help them settle in. We'll have a short welcome lunch on Tuesday in the cafeteria.
+1 Who is Maya Singh? = B = Nhà thiết kế đồ họa mới | A A A banker | B B A new graphic designer | C C A manager | D D An accountant
+2 When will the new hires start? = A = Thứ Hai tuần sau | A A Next Monday | B B Tomorrow | C C Next month | D D On Tuesday
+3 What will happen on Tuesday? = D = Bữa trưa chào đón | A A A training | B B A meeting | C C A party | D D A lunch
+
+# t450 | A Notice about a Building Closure · Thông báo đóng cửa toà nhà
+TIP Thông báo đóng cửa: nghe ngày, lý do và phương án làm việc. Chú ý "work remotely".
+V closure || việc đóng cửa
+V inspection || kiểm tra
+V remotely || từ xa
+V reopen || mở lại
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+D Attention, all employees. Our building will be closed this Friday for a full safety inspection. Everyone is asked to work from home on that day. The IT team will make sure you can access the company network remotely. The building will reopen on Monday at eight a.m. If you need to enter the building for an urgent reason, please contact the security office by Thursday afternoon. We apologize for any inconvenience.
+1 Why will the building be closed? = C = Để kiểm tra an toàn | A A For repairs | B B For a holiday | C C For a safety inspection | D D For a party
+2 What are employees asked to do on Friday? = A = Làm việc ở nhà | A A Work from home | B B Come early | C C Stay late | D D Take a day off
+3 Who should be contacted for urgent entry? = D = Phòng bảo vệ | A A The IT team | B B The manager | C C The police | D D The security office
+
+# t451 | A Language School Advertisement · Quảng cáo trường ngoại ngữ
+TIP Quảng cáo trường: nghe ngôn ngữ, lịch, ưu đãi. Chú ý "free trial class".
+V language || ngôn ngữ
+V beginner || người mới học
+V trial class || lớp học thử
+V register || đăng ký
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Do you want to learn a new language? At Global Tongue Language School, we offer courses in Spanish, French, German, and Japanese for all levels. Our teachers are native speakers, and classes are small, with no more than eight students. You can study in the evening or on weekends. Come to a free trial class this Saturday at ten a.m. and see for yourself. Register before the end of the month and get twenty percent off your first course. Call five five five, zero one five five.
+1 What is being advertised? = B = Trường dạy ngoại ngữ | A A A travel agency | B B A language school | C C A bookstore | D D A university
+2 What is true about the classes? = D = Lớp nhỏ, tối đa tám học viên | A A They are large | B B They are online only | C C They are free | D D They are small
+3 What can people get before the end of the month? = A = Giảm 20% khoá đầu | A A A discount | B B A free book | C C A free trip | D D A gift
+
+# t452 | A Bus Route Change · Thay đổi tuyến xe buýt
+TIP Thay đổi tuyến xe: nghe tuyến nào, ngày áp dụng, trạm mới. Chú ý "starting".
+V route || tuyến đường
+V stop || trạm dừng
+V effective || có hiệu lực
+V commuter || người đi làm hằng ngày
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+B Attention, passengers. Beginning next Monday, Bus Route twelve will no longer stop at Fifth Avenue because of road construction. Instead, the bus will stop at the corner of Sixth Avenue and Pine Street, one block away. The first bus will leave at six fifteen as usual. For the two weeks of construction, buses will run every fifteen minutes instead of every ten. Updated timetables are available at the station and on our website. We appreciate your patience.
+1 What is changing? = C = Một tuyến xe buýt | A A A ticket price | B B A bus color | C C A bus route | D D A driver
+2 Why is there a change? = A = Do thi công đường | A A Road construction | B B A strike | C C Bad weather | D D A new station
+3 How often will buses run during construction? = D = 15 phút một chuyến | A A Every ten minutes | B B Every five minutes | C C Every hour | D D Every fifteen minutes
+
+# t453 | A Reminder about Time Sheets · Nhắc nộp bảng chấm công
+TIP Nhắc việc: nghe việc cần làm, hạn và cách nộp. Chú ý hậu quả nếu trễ.
+V time sheet || bảng chấm công
+V submit || nộp
+V payroll || bảng lương
+V late || muộn
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+C Hello, this is a quick reminder from the payroll office. All employees must submit their time sheets online by five p.m. this Friday. Sheets received after the deadline will be paid in the next pay period. If you worked overtime, please attach your manager's approval. If you have trouble with the new system, call the payroll helpline at extension four two zero. Thanks for your cooperation.
+1 What must employees do by Friday at five? = B = Nộp bảng chấm công | A A Attend a meeting | B B Submit time sheets | C C Pay a fee | D D Update their address
+2 What happens to late time sheets? = A = Trả lương ở kỳ sau | A A They are paid later | B B They are rejected | C C They are returned | D D They are ignored
+3 What should employees attach for overtime? = D = Chấp thuận của quản lý | A A A receipt | B B A report | C C A photo | D D Manager's approval
+
+# t454 | A Customer Survey Request · Đề nghị khảo sát khách hàng
+TIP Khảo sát: nghe mục đích, cách làm, quà tặng. Chú ý "takes only".
+V survey || khảo sát
+V feedback || phản hồi
+V prize || giải thưởng
+V improve || cải thiện
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+D Thank you for shopping at Greenfield Market. We'd love to hear your opinion. Please take a few minutes to complete our online survey. It takes only five minutes, and your feedback helps us improve our products and service. Visit the website printed at the bottom of your receipt and enter the code. Everyone who completes the survey will enter a drawing to win a fifty-dollar gift card. The winner will be announced at the end of the month.
+1 What does the speaker ask customers to do? = A = Làm khảo sát trực tuyến | A A Complete a survey | B B Buy more | C C Return a product | D D Visit a store
+2 How long does the task take? = D = Khoảng 5 phút | A A An hour | B B Ten minutes | C C One minute | D D Five minutes
+3 What can customers win? = C = Thẻ quà tặng 50 đô | A A A coupon book | B B A free trip | C C A gift card | D D A cash prize

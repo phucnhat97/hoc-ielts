@@ -1,0 +1,119 @@
+# t435 | A Welcome to a Seminar · Chào mừng hội thảo
+TIP Lời chào đầu hội thảo giới thiệu diễn giả và lịch. Nghe giờ nghỉ và tài liệu.
+V seminar || hội thảo
+V presenter || người trình bày
+V agenda || chương trình
+V materials || tài liệu
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Welcome to today's seminar on time management. I'm Janet Moore, and I'll be your presenter. Today's agenda is on the screen. We'll have two sessions in the morning, then a lunch break at noon. In the afternoon, you'll work in small groups on practical exercises. You'll find all the materials in the folders on your seats. Please turn off your phones, and feel free to ask questions at any time.
+1 What is the seminar about? = B = Quản lý thời gian | A A Public speaking | B B Time management | C C Sales skills | D D Computer security
+2 What will participants do in the afternoon? = C = Làm bài tập theo nhóm nhỏ | A A Listen to speeches | B B Take a test | C C Work in groups | D D Go on a tour
+3 Where are the materials? = A = Trong tập hồ sơ trên ghế | A A In folders on the seats | B B On a website | C C At the front desk | D D In an e-mail
+
+# t436 | A Flight Delay Update · Cập nhật chuyến bay hoãn
+TIP Thông báo hoãn: nghe nguyên nhân, giờ mới, hướng dẫn. Chú ý "voucher", "gate".
+V delay || sự chậm trễ
+V departure || khởi hành
+V gate || cổng
+V voucher || phiếu
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+B Ladies and gentlemen, this is an update on Flight six one two to Seattle. Due to a technical check, the departure has been delayed by approximately one hour. The new departure time is nine forty p.m. The gate has not changed. We'll provide a snack voucher at the customer service desk for passengers on this flight. We apologize for the delay and will update you again in thirty minutes.
+1 Why has the flight been delayed? = A = Kiểm tra kỹ thuật | A A A technical check | B B Bad weather | C C A crew shortage | D D A late arrival
+2 What has not changed? = D = Cổng ra máy bay | A A The destination | B B The time | C C The airline | D D The gate
+3 What will passengers receive? = B = Phiếu đồ ăn nhẹ | A A A free flight | B B A snack voucher | C C A hotel room | D D A taxi
+
+# t437 | A Charity Event Announcement · Thông báo sự kiện từ thiện
+TIP Sự kiện từ thiện: nghe mục đích, ngày giờ, cách tham gia. Chú ý số tiền hoặc mục tiêu.
+V charity || từ thiện
+V fundraiser || buổi gây quỹ
+V donate || quyên góp
+V volunteer || tình nguyện viên
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+C Good afternoon. We're pleased to announce our annual charity run, which will take place on Sunday, October fifth, in Riverside Park. All money raised will go toward building a new playground at the children's hospital. Our goal this year is twenty thousand dollars. You can register online or donate at the table in the lobby. We also need volunteers to hand out water along the route, so please sign up if you can help. Thank you for your support.
+1 What is the event for? = D = Gây quỹ xây sân chơi bệnh viện nhi | A A A new park | B B A school | C C A library | D D A hospital playground
+2 What can listeners do in the lobby? = A = Quyên góp tiền | A A Make a donation | B B Buy shoes | C C Get a map | D D Watch a video
+3 What do volunteers need to do? = B = Phát nước dọc đường chạy | A A Run the race | B B Hand out water | C C Cook lunch | D D Clean the park
+
+# t438 | A Voicemail about a Delivery Date · Tin nhắn về ngày giao hàng
+TIP Tin nhắn thoại: nghe nguyên nhân thay đổi và việc cần làm. Chú ý "unfortunately".
+V delivery date || ngày giao hàng
+V reschedule || hẹn lại
+V apologize || xin lỗi
+V confirm || xác nhận
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+D Hello, Ms. Rivera. This is Tom from Comfort Furniture. Unfortunately, the dining table you ordered will not arrive on Thursday as planned because of a delay at our factory. We now expect to deliver it next Monday between ten and one. I apologize for the inconvenience, and as a gesture of goodwill, we'd like to offer you a ten percent discount. Please call me back at five five five, zero one four seven to confirm the new date.
+1 Why is the speaker calling? = C = Thông báo hoãn giao hàng | A A To place an order | B B To ask for payment | C C To announce a delay | D D To sell a table
+2 What does the speaker offer? = A = Giảm giá 10% | A A A discount | B B A free chair | C C A refund | D D A repair
+3 What is Ms. Rivera asked to do? = D = Gọi lại để xác nhận ngày mới | A A Visit the store | B B Send a payment | C C Choose a color | D D Confirm a date
+
+# t439 | A Museum Closing Announcement · Thông báo đóng cửa bảo tàng
+TIP Thông báo đóng cửa: nghe giờ, lối thoát, nhắc nhở. Chú ý các hành động cuối.
+V closing time || giờ đóng cửa
+V exit || lối ra
+V souvenir || quà lưu niệm
+V belongings || đồ đạc cá nhân
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Attention, visitors. The museum will close in fifteen minutes. Please begin to make your way to the exits. The gift shop will remain open for ten more minutes if you'd like to buy a souvenir. Don't forget to collect your coats and bags from the coat check on the ground floor. We're open tomorrow from nine to six, with free entry for children under twelve. Thank you for visiting, and we hope to see you again.
+1 When will the museum close? = B = Sau 15 phút nữa | A A In five minutes | B B In fifteen minutes | C C In one hour | D D At noon
+2 Where can visitors get their coats? = A = Ở quầy giữ áo tầng trệt | A A At the coat check | B B At the gift shop | C C At the entrance | D D At the café
+3 What is mentioned about tomorrow? = D = Trẻ dưới 12 tuổi vào cửa miễn phí | A A The museum is closed | B B There is a sale | C C It opens at noon | D D Children enter for free
+
+# t440 | A Health and Wellness Talk · Bài nói về sức khoẻ nơi làm việc
+TIP Bài nói sức khoẻ: nghe lời khuyên và chương trình công ty. Chú ý các số liệu và lợi ích.
+V wellness || sức khoẻ tinh thần và thể chất
+V stretch || duỗi người
+V screen time || thời gian nhìn màn hình
+V break || giờ nghỉ
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+B Hello, everyone, and thank you for joining today's wellness talk. Many of us spend eight hours a day at a computer, which can cause back and eye problems. I recommend taking a five-minute break every hour to stand up and stretch. Look away from the screen and focus on something far away for twenty seconds. The company has also set up a quiet room on the fourth floor where you can relax. And starting next month, we'll offer free yoga classes at lunchtime.
+1 What is the speaker mainly discussing? = D = Giữ gìn sức khoẻ khi làm việc | A A A software upgrade | B B A new office | C C A holiday | D D Employee health
+2 What does the speaker recommend? = A = Nghỉ 5 phút mỗi giờ | A A Taking short breaks | B B Working longer | C C Buying new chairs | D D Drinking coffee
+3 What will be offered next month? = C = Lớp yoga miễn phí | A A A massage | B B A gym | C C Yoga classes | D D Health checks
+
+# t441 | A Restaurant Special · Món đặc biệt nhà hàng
+TIP Lời giới thiệu món: nghe món, giá, thời gian. Chú ý "limited time".
+V special || món đặc biệt
+V appetizer || món khai vị
+V limited time || thời gian có hạn
+V reservation || đặt chỗ
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+C Good evening, and welcome to Blue Harbor. I'd like to tell you about tonight's specials. For an appetizer, we have a creamy mushroom soup. The main special is grilled sea bass with lemon butter and seasonal vegetables. For dessert, we recommend our chocolate cake, made fresh this afternoon. These dishes are available for a limited time, until the end of this week. A glass of wine is half price with any special after eight o'clock. I'll be back in a moment to take your order.
+1 Who is the speaker? = A = Nhân viên phục vụ | A A A server | B B A chef | C C A manager | D D A customer
+2 What is the main special? = D = Cá vược nướng | A A Mushroom soup | B B Chocolate cake | C C Wine | D D Sea bass
+3 What is available after eight o'clock? = B = Rượu giảm nửa giá | A A A free dessert | B B Half-price wine | C C Live music | D D A free appetizer
+
+# t442 | An Update about Office Parking · Cập nhật về chỗ đỗ xe
+TIP Thông báo bãi đỗ: nghe thay đổi, thời gian, giải pháp tạm thời. Chú ý "alternative".
+V parking lot || bãi đỗ xe
+V resurface || trải mặt đường lại
+V alternative || phương án thay thế
+V shuttle || xe đưa đón
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+D Good morning, everyone. I have an update about the parking lot. Starting Monday, the north lot will be closed for two weeks while it's being resurfaced. During this time, employees can park in the public garage on Elm Street, and the company will pay for your parking. A free shuttle will run from the garage to our building every ten minutes between seven and nine in the morning and four and six in the evening. Thank you for your patience.
+1 What is the announcement about? = C = Bãi đỗ xe phía bắc đóng cửa | A A A new building | B B A bus route | C C A closed parking lot | D D A traffic law
+2 How long will the north lot be closed? = B = Hai tuần | A A One day | B B Two weeks | C C A month | D D A year
+3 What will the company provide? = A = Xe đưa đón miễn phí và trả phí gửi xe | A A A free shuttle | B B New cars | C C Bicycles | D D Taxi vouchers
+
+# t443 | An Introduction to a Guest Speaker · Giới thiệu diễn giả
+TIP Giới thiệu diễn giả: nghe nghề nghiệp, thành tích, chủ đề bài nói. Thường kết thúc bằng lời mời lên sân khấu.
+V accomplishment || thành tích
+V author || tác giả
+V bestselling || bán chạy nhất
+V welcome || chào đón
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A It's my pleasure to introduce our guest speaker, Dr. Helen Park. Dr. Park is a business professor at the University of Toronto and the author of two bestselling books on leadership. Before becoming a teacher, she spent fifteen years as a manager at a large technology company. Today she'll talk about how to build strong teams in times of change. After her talk, copies of her latest book will be available for purchase. Please give a warm welcome to Dr. Park.
+1 What is Dr. Park's current job? = B = Giáo sư kinh doanh | A A A manager | B B A professor | C C A writer only | D D A doctor
+2 What will Dr. Park talk about? = D = Xây dựng đội nhóm mạnh trong thời kỳ thay đổi | A A New technology | B B Marketing | C C Her career in Toronto | D D Building teams
+3 What will be available after the talk? = A = Sách mới của bà để mua | A A Her latest book | B B Free coffee | C C A video | D D A survey
+
+# t444 | Instructions for a Test · Hướng dẫn làm bài kiểm tra
+TIP Hướng dẫn thi: nghe thời gian, quy định, thứ tự. Chú ý "do not" và "you may".
+V exam || kỳ thi
+V instructions || hướng dẫn
+V calculator || máy tính bỏ túi
+V answer sheet || phiếu trả lời
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+B Good morning, everyone. Before we begin the exam, please listen to the instructions. You have two hours to complete all sections. You may use a calculator, but mobile phones must be turned off and placed in your bags. Write your name on the answer sheet and use a pencil to mark your answers. If you need extra paper, raise your hand, and a supervisor will bring it to you. The exam will begin in five minutes, so please take your seats.
+1 What are the listeners about to do? = C = Làm bài thi | A A Attend a lecture | B B Watch a video | C C Take an exam | D D Have an interview
+2 What is allowed during the exam? = A = Dùng máy tính bỏ túi | A A A calculator | B B A phone | C C A dictionary | D D A laptop
+3 How can students get extra paper? = D = Giơ tay | A A Ask a friend | B B Go to the front | C C Use the answer sheet | D D Raise a hand

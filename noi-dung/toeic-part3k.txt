@@ -1,0 +1,169 @@
+# t377 | Reserving a Meeting Room · Đặt phòng họp
+TIP Đặt phòng họp: nghe ngày, giờ, số người, thiết bị. Chú ý lựa chọn cuối.
+V reserve || đặt trước
+V capacity || sức chứa
+V whiteboard || bảng trắng
+V booking || việc đặt chỗ
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hi, I'd like to reserve a meeting room for Tuesday morning. We'll have about ten people.
+B Room 4 holds twelve and has a screen and a whiteboard. It's available from nine to eleven.
+A That's perfect. Could we also have coffee delivered at ten?
+B Yes, I'll add it to the booking. Please give me your department code for billing.
+A It's one two zero four.
+B Thank you. You'll get a confirmation by e-mail in a few minutes.
+1 What does the woman want to do? = C = Đặt phòng họp | A A Order lunch | B B Change a meeting | C C Reserve a room | D D Print documents
+2 Why is Room 4 suitable? = A = Chứa đủ 10 người và có màn hình | A A It is big enough | B B It is cheap | C C It is near | D D It is quiet
+3 What does the man ask for? = D = Mã phòng ban để tính phí | A A A phone number | B B An ID card | C C A signature | D D A department code
+
+# t378 | Asking about a Mobile Plan · Hỏi gói điện thoại
+TIP Gói cước: nghe dung lượng, giá và hợp đồng. Chú ý "unlimited" và "contract".
+V mobile plan || gói cước di động
+V data || dữ liệu
+V contract || hợp đồng
+V unlimited || không giới hạn
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hello, I'm interested in changing my mobile plan. My current one runs out of data every month.
+B I can help. We have a plan with twenty gigabytes for thirty dollars, and an unlimited plan for forty-five.
+A The unlimited one sounds good. Is there a contract?
+B No contract. You can cancel at any time. If you sign up this week, the first month is half price.
+A That's a good deal. Can I keep my number?
+B Yes, we'll transfer it for you. It takes about one day.
+1 What is the woman's problem? = B = Cô hết dung lượng mỗi tháng | A A Her phone is broken | B B She runs out of data | C C Her bill is high | D D Her signal is weak
+2 What is an advantage of the unlimited plan? = A = Không cần hợp đồng và giảm nửa giá tháng đầu | A A There is no contract | B B It is cheapest | C C It is faster | D D It has free phones
+3 What will the man do? = D = Chuyển số điện thoại cho cô | A A Cancel her plan | B B Sell her a phone | C C Call her later | D D Transfer her number
+
+# t379 | A Delayed Meeting Notice · Báo họp bị hoãn
+TIP Hoãn họp: nghe lý do, ngày mới, ai cần biết. Chú ý việc thông báo.
+V delay || hoãn
+V notify || thông báo
+V director || giám đốc
+V agenda || chương trình họp
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Tony, the director just told me that Thursday's meeting has been moved to next Monday.
+B Why is that? I already prepared my presentation.
+A She's flying back from the Tokyo conference on Friday, so she can't attend.
+B Okay. That gives me extra time to update the numbers. Do all the participants know?
+A Not yet. Could you send an e-mail to everyone with the new date?
+B Sure. I'll also attach the updated agenda.
+1 What has changed? = B = Cuộc họp bị dời sang thứ Hai | A A The director | B B The date of a meeting | C C The place | D D The topic
+2 Why was the meeting moved? = A = Giám đốc đang trên đường về từ Tokyo | A A The director is traveling | B B A room is unavailable | C C The speaker is sick | D D A client canceled
+3 What will the man do? = D = Gửi email báo ngày mới kèm chương trình | A A Update the numbers | B B Call the director | C C Reserve a room | D D Send an e-mail
+
+# t380 | Choosing a Supplier for Paper · Chọn nhà cung cấp giấy
+TIP So sánh nhà cung cấp: nghe giá, giao hàng, chất lượng. Lựa chọn cuối ở cuối.
+V supplier || nhà cung cấp
+V quote || báo giá
+V bulk || số lượng lớn
+V recycled || tái chế
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A I've got quotes from two paper suppliers. Alpha Paper charges four dollars a box, and Eco Supply charges four fifty, but its paper is recycled.
+B Our company is trying to be more environmentally friendly, so recycled paper would fit our goals.
+A True. And Eco Supply delivers free for orders over a hundred boxes.
+B We use about a hundred and twenty a quarter, so that works.
+A Then I'll choose Eco Supply and place the first order today.
+B Good. Please ask if they can include a sample of their thicker paper.
+1 What are the speakers discussing? = C = Chọn nhà cung cấp giấy | A A A budget | B B A new office | C C A supplier choice | D D A delivery date
+2 Why do they prefer Eco Supply? = A = Giấy tái chế và giao hàng miễn phí | A A It sells recycled paper | B B It is cheaper | C C It is closer | D D It is bigger
+3 What will the man ask for? = D = Giấy mẫu loại dày hơn | A A A discount | B B A faster delivery | C C A contract | D D A sample
+
+# t381 | A Customer Survey Results · Kết quả khảo sát khách hàng
+TIP Kết quả khảo sát: nghe số liệu, điểm mạnh, điều cần cải thiện. Chú ý phần trăm.
+V survey || khảo sát
+V satisfaction || sự hài lòng
+V improve || cải thiện
+V response || phản hồi
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A The customer survey results came in this morning. Overall satisfaction is eighty-five percent, which is up from last year.
+B That's great. What did people like most?
+A The friendly staff and the fast delivery. But many people complained about the website. It's hard to find information.
+B We should work on that. Could the design team suggest some changes?
+A I'll ask them for ideas by Friday. We could also add a live chat feature.
+B Good idea. Let's discuss it at the next meeting.
+1 What are the speakers discussing? = B = Kết quả khảo sát khách hàng | A A A budget | B B Survey results | C C A new product | D D A staff schedule
+2 What did customers complain about? = A = Trang web khó tìm thông tin | A A The website | B B The staff | C C The prices | D D The delivery
+3 What will the woman do by Friday? = D = Hỏi bộ phận thiết kế xin ý tưởng | A A Add a chat feature | B B Write a report | C C Call customers | D D Ask for ideas
+
+# t382 | Reporting a Lost Item · Báo mất đồ
+TIP Báo mất đồ: nghe mô tả, nơi mất, thông tin liên hệ. Chú ý chi tiết nhận dạng.
+V lost and found || nơi lưu đồ thất lạc
+V describe || mô tả
+V contact || liên lạc
+V claim || nhận lại
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Excuse me, I think I left my laptop bag on the train this morning. Is there a lost and found?
+B Yes. Can you describe the bag?
+A It's a black leather bag with a silver zipper, and there's a name tag with my initials, S.K.
+B Which train were you on?
+A The eight fifteen from Central Station to Eastfield.
+B Let me check. I'll call you if it turns up. Could you leave your phone number?
+1 What did the woman lose? = C = Túi đựng máy tính | A A A phone | B B A coat | C C A laptop bag | D D A wallet
+2 What is on the bag? = A = Thẻ tên có chữ cái đầu | A A A name tag | B B A sticker | C C A flag | D D A ribbon
+3 What does the man ask for? = D = Số điện thoại | A A An address | B B An ID | C C A receipt | D D A phone number
+
+# t383 | Arranging Overtime · Sắp xếp làm thêm giờ
+TIP Làm thêm giờ: nghe lý do, số giờ, trả lương. Chú ý quy định.
+V overtime || làm thêm giờ
+V deadline || hạn chót
+V volunteer || tình nguyện
+V extra pay || trả thêm
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A We have a big order that must be shipped by Friday, so we need some people to work overtime this week.
+B How many hours are we talking about?
+A About ten hours each, spread over three evenings. Overtime is paid at one and a half times the normal rate.
+B I can do it on Tuesday and Wednesday, but not Thursday. My daughter has a school concert.
+A That's fine. I'll ask Mark to cover Thursday.
+B Great. Should I sign up on the list at the entrance?
+1 Why is overtime needed? = B = Có đơn hàng lớn phải giao trước thứ Sáu | A A A machine broke | B B A large order | C C A holiday | D D A new rule
+2 What does the man say about Thursday? = A = Anh không làm được vì con có buổi hoà nhạc | A A He is not available | B B He will work extra | C C He is on vacation | D D He is sick
+3 What will the woman do? = D = Nhờ Mark làm thay thứ Năm | A A Pay a bonus | B B Cancel the order | C C Work Thursday | D D Ask Mark for help
+
+# t384 | Opening a Bank Account · Mở tài khoản ngân hàng
+TIP Mở tài khoản: nghe giấy tờ, loại tài khoản, phí. Chú ý số tiền gửi ban đầu.
+V account || tài khoản
+V deposit || tiền gửi
+V debit card || thẻ ghi nợ
+V monthly fee || phí hằng tháng
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A I'd like to open a checking account, please.
+B Certainly. We have a basic account with no monthly fee, as long as you keep at least five hundred dollars in the account.
+A That's fine. What do I need to bring?
+B Your passport or driver's license, and proof of address. The initial deposit is one hundred dollars.
+A I have my driver's license and a recent electric bill.
+B Perfect. Your debit card will arrive by mail in about a week.
+1 What does the woman want to do? = C = Mở tài khoản vãng lai | A A Get a loan | B B Close an account | C C Open an account | D D Exchange money
+2 What is required to avoid a monthly fee? = A = Giữ tối thiểu 500 đô trong tài khoản | A A A minimum balance | B B A second account | C C A credit card | D D A job letter
+3 How will the woman receive her debit card? = D = Gửi qua đường bưu điện | A A At the branch | B B By e-mail | C C By phone | D D By mail
+
+# t385 | A Photographer's Schedule · Lịch của nhiếp ảnh gia
+TIP Lịch hẹn nhiếp ảnh: nghe ngày, địa điểm, giá. Chú ý thay đổi vì thời tiết.
+V photographer || nhiếp ảnh gia
+V session || buổi chụp
+V outdoor || ngoài trời
+V reschedule || hẹn lại
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hello, I'd like to book a photo session for our company website. We need pictures of ten employees.
+B Of course. I can do it on Wednesday at ten at your office. A session for ten people takes about two hours.
+A Wednesday is fine. Could we also take some outdoor pictures in the garden?
+B Yes, if the weather is good. If it rains, we can reschedule the outdoor part for Friday.
+A That sounds fair. What's the price?
+B Three hundred dollars for the indoor session and a hundred more for outdoor shots.
+1 What does the woman want to book? = B = Buổi chụp ảnh nhân viên | A A A video | B B A photo session | C C A tour | D D A meeting
+2 What will happen if it rains? = A = Phần chụp ngoài trời dời sang thứ Sáu | A A The outdoor part will be moved | B B The session is canceled | C C The price drops | D D The office closes
+3 How much is the outdoor session? = D = 100 đô thêm | A A $300 | B B $200 | C C $400 | D D $100
+
+# t386 | Preparing for a Trade Show · Chuẩn bị triển lãm
+TIP Chuẩn bị triển lãm: nghe gian hàng, mẫu, phân công. Chú ý hạn chót vận chuyển.
+V trade show || triển lãm thương mại
+V booth || gian hàng
+V banner || băng rôn
+V ship || vận chuyển
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A The trade show is in two weeks. Have we confirmed our booth?
+B Yes, booth twenty-four, near the entrance. It's a great location.
+A Good. We need to ship the samples by next Wednesday so they arrive on time. Who's handling the banner?
+B I'll order it today. It should be ready in five days.
+A Perfect. I'll prepare brochures and business cards.
+B And let's decide who will staff the booth. I think three people for each day is enough.
+1 What are the speakers preparing for? = C = Triển lãm thương mại | A A A conference | B B A party | C C A trade show | D D A sales meeting
+2 Why does the woman say the booth is great? = A = Gần lối vào | A A It is near the entrance | B B It is big | C C It is cheap | D D It is new
+3 What will the man do today? = D = Đặt băng rôn | A A Ship samples | B B Print cards | C C Call the organizers | D D Order a banner

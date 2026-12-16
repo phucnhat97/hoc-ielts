@@ -1,0 +1,170 @@
+# t357 | Planning a Product Launch · Lên kế hoạch ra mắt sản phẩm
+TIP Kế hoạch ra mắt: nghe ngày, địa điểm, ngân sách và phân công. Số liệu thường là câu hỏi.
+V launch || ra mắt
+V venue || địa điểm
+V press release || thông cáo báo chí
+V invite || mời
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A The launch of our new headphones is in three weeks. Have we picked a venue?
+B Yes, the Grand Hall downtown. It holds two hundred people, and the fee is two thousand dollars.
+A That's within budget. Who's handling the invitations?
+B Marketing is sending them this week. We're inviting bloggers and journalists.
+A Good. I'll write the press release and send it a day before the event.
+B Perfect. And can you check that the sample products will be ready by then?
+1 What are the speakers planning? = C = Buổi ra mắt sản phẩm | A A A staff party | B B A training | C C A product launch | D D A trip
+2 What does the woman say about the venue? = A = Nằm trong ngân sách | A A It fits the budget | B B It is too small | C C It is too far | D D It is already booked
+3 What will the woman do? = D = Viết thông cáo báo chí | A A Send invitations | B B Hire journalists | C C Book a hall | D D Write a press release
+
+# t358 | An Expense Question · Thắc mắc về chi phí
+TIP Chuyện chi phí: nghe khoản bị hỏi, lý do và cách giải quyết. Chú ý các con số.
+V expense || chi phí
+V approval || sự phê duyệt
+V receipt || biên lai
+V reimburse || hoàn tiền
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Nina, I'm looking at the department's expenses this month. There's a charge of four hundred dollars for a client dinner. Was that approved?
+B Yes, Mr. Weber approved it by e-mail last week. I forgot to attach the message.
+A Please send it to me. Without it, I can't reimburse the amount.
+B I'll forward it right now. By the way, the receipt is also in the folder on your desk.
+A Thanks. And next time, please include approval with the report.
+B I will. Sorry for the trouble.
+1 What is the woman checking? = B = Chi phí của phòng ban | A A A schedule | B B Department expenses | C C A contract | D D A budget plan
+2 What does the woman need? = A = Bằng chứng phê duyệt | A A Proof of approval | B B A new receipt | C C A bank statement | D D A signature
+3 What will the man do? = D = Chuyển tiếp email phê duyệt | A A Call Mr. Weber | B B Pay the amount | C C Cancel a dinner | D D Forward an e-mail
+
+# t359 | Ordering Uniforms · Đặt đồng phục
+TIP Đặt đồng phục: nghe số lượng, kích cỡ, hạn giao. Thường có thay đổi số lượng giữa chừng.
+V uniform || đồng phục
+V size chart || bảng kích cỡ
+V embroider || thêu
+V rush order || đơn gấp
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hi, I'm calling to order uniforms for our restaurant staff. We need thirty shirts and thirty aprons.
+B Sure. Would you like the restaurant's logo embroidered on them?
+A Yes, on the shirts only. How long will that take?
+B Normally two weeks. If you need them faster, we offer a rush service for an extra fifteen percent.
+A We're opening on the twelfth, which is ten days away. Let's use the rush service.
+B Understood. I'll send you a size chart by e-mail so everyone can choose their size.
+1 What does the woman want to order? = C = Đồng phục cho nhân viên nhà hàng | A A Menus | B B Furniture | C C Uniforms | D D Signs
+2 Why does she choose the rush service? = A = Nhà hàng sắp khai trương | A A The opening is soon | B B It is cheaper | C C It is free | D D It is better quality
+3 What will the man send? = D = Bảng kích cỡ qua email | A A An invoice | B B A logo | C C Samples | D D A size chart
+
+# t360 | Fixing a Billing Error · Sửa lỗi hoá đơn
+TIP Lỗi hoá đơn: nghe khoản sai, nguyên nhân, và khi nào được hoàn. Đáp án thường có thời gian xử lý.
+V billing error || lỗi hoá đơn
+V charge || khoản phí
+V credit || ghi có
+V statement || sao kê
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Billing department, how can I help?
+B Hello, I received my monthly statement, and I was charged for a service I canceled in March.
+A I'm sorry. Can you tell me the amount?
+B It's thirty-five dollars. I called last month to cancel, and the agent said it was done.
+A I see the record. It looks like the cancellation wasn't processed. I'll remove the charge and credit your account.
+B How long will that take?
+A The credit will appear within five business days, and I'll e-mail you a confirmation today.
+1 Why is the man calling? = B = Anh bị tính phí cho dịch vụ đã huỷ | A A To pay a bill | B B To report an incorrect charge | C C To start a service | D D To change his address
+2 What caused the problem? = A = Việc huỷ chưa được xử lý | A A A cancellation was not processed | B B A late payment | C C A wrong address | D D A computer virus
+3 What will the woman send today? = D = Email xác nhận | A A A check | B B A refund | C C A new statement | D D A confirmation
+
+# t361 | Choosing a Laptop · Chọn máy tính xách tay
+TIP Chọn sản phẩm: nghe nhu cầu và so sánh. Lựa chọn cuối thường dựa trên lý do chính.
+V laptop || máy tính xách tay
+V battery life || thời lượng pin
+V lightweight || nhẹ
+V warranty || bảo hành
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Welcome to Tech Plus. Are you looking for something in particular?
+B I need a laptop for travel. It should be light and have good battery life.
+A This one weighs only one kilogram and lasts fifteen hours. It costs nine hundred dollars.
+B That's a bit more than I planned. Do you have anything cheaper?
+A This model is seven hundred, but the battery only lasts eight hours.
+B I travel a lot, so I'll take the first one. Does it include a warranty?
+1 What does the man need a laptop for? = C = Đi du lịch | A A School | B B Games | C C Travel | D D A gift
+2 What is the advantage of the first laptop? = A = Nhẹ và pin lâu | A A It is light with long battery life | B B It is cheap | C C It is large | D D It is new
+3 What does the man ask about? = D = Bảo hành | A A A discount | B B A color | C C Delivery | D D A warranty
+
+# t362 | Planning a Team Lunch · Lên kế hoạch ăn trưa nhóm
+TIP Lên kế hoạch ăn trưa: nghe địa điểm, giờ, số người và thanh toán. Chú ý lựa chọn cuối.
+V team lunch || bữa trưa nhóm
+V reservation || đặt chỗ
+V split the bill || chia hoá đơn
+V vegetarian || ăn chay
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Should we have a team lunch on Friday to celebrate the project?
+B Good idea. How about the Italian place near the station?
+A It's nice, but there aren't many vegetarian dishes. Two of us don't eat meat.
+B Then let's try the Thai restaurant on Second Street. They have a lot of choices.
+A Great. I'll make a reservation for ten people at twelve thirty.
+B The company will cover the cost, so please tell everyone not to worry about the bill.
+1 What is the purpose of the lunch? = D = Mừng hoàn thành dự án | A A A birthday | B B A farewell | C C A meeting | D D To celebrate a project
+2 Why do they choose the Thai restaurant? = A = Có nhiều món chay | A A It has vegetarian choices | B B It is cheaper | C C It is closer | D D It is quieter
+3 What will the company do? = C = Trả tiền bữa ăn | A A Book a bus | B B Choose a menu | C C Pay for the meal | D D Order food
+
+# t363 | Asking for Directions · Hỏi đường
+TIP Hỏi đường: nghe thứ tự rẽ và mốc. Ghi lại các từ: turn left, go straight, next to.
+V directions || chỉ đường
+V intersection || ngã tư
+V block || dãy nhà
+V landmark || cột mốc
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Excuse me, could you tell me how to get to the City Library?
+B Sure. Go straight for two blocks until you reach the bank. Then turn left at the intersection.
+A Is it far from there?
+B Not at all. It's the large brick building next to the post office, about a three-minute walk.
+A Thank you. Is there anywhere nearby to park?
+B There's a public lot behind the library, and it's free on weekends.
+1 What does the woman want to find? = B = Thư viện thành phố | A A A bank | B B A library | C C A post office | D D A parking lot
+2 Where should the woman turn left? = A = Ở ngã tư gần ngân hàng | A A At the bank | B B At the library | C C At the post office | D D At the school
+3 What does the man say about the parking lot? = D = Miễn phí vào cuối tuần | A A It is full | B B It is closed | C C It is expensive | D D It is free on weekends
+
+# t364 | A Visa Appointment · Hẹn xin visa
+TIP Xin visa: nghe giấy tờ cần mang, ngày hẹn và phí. Chú ý danh sách giấy tờ.
+V visa || thị thực
+V passport || hộ chiếu
+V application form || đơn xin
+V processing time || thời gian xử lý
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A I'd like to make an appointment to apply for a business visa.
+B Certainly. The earliest slot is next Tuesday at eleven. Please bring your passport, the application form, and a letter from your employer.
+A How long does processing take?
+B Normally ten working days, but during busy periods, it can take up to three weeks.
+A I'm traveling in a month, so that should be fine. Is there a fee?
+B Yes, it's seventy dollars, payable by card on the day of the appointment.
+1 What kind of appointment is the woman making? = C = Hẹn xin thị thực công tác | A A A medical visit | B B A job interview | C C A visa application | D D A bank visit
+2 What should she bring? = A = Hộ chiếu, đơn và thư của chủ | A A A letter from her employer | B B A photo of her family | C C A plane ticket | D D A bank statement
+3 How can she pay? = D = Bằng thẻ vào ngày hẹn | A A In cash | B B By check | C C Online in advance | D D By card
+
+# t365 | Fixing a Website Bug · Sửa lỗi website
+TIP Sửa lỗi: nghe nguyên nhân, mức khẩn, giải pháp, thời hạn. Chú ý việc được giao.
+V bug || lỗi
+V update || cập nhật
+V test || kiểm tra
+V deadline || hạn chót
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Sam, customers are reporting that the search function on our website isn't working.
+B I know. I found the bug this morning. It started after Tuesday's update.
+A How long will it take to fix?
+B A few hours. I'll have a fix ready by two, but I need to test it carefully before it goes live.
+A Good. Please tell me as soon as it's working, so I can inform customer service.
+B Will do. I'll send you a message.
+1 What problem are the speakers discussing? = A = Chức năng tìm kiếm không hoạt động | A A A search function error | B B A slow server | C C A password issue | D D A missing page
+2 What caused the problem? = D = Bản cập nhật hôm thứ Ba | A A A power cut | B B A virus | C C A new user | D D An update
+3 What will the man do? = B = Nhắn khi đã chạy được | A A Call the customers | B B Send a message | C C Cancel the update | D D Hire a tester
+
+# t366 | A Retirement Party · Tiệc nghỉ hưu
+TIP Tiệc nghỉ hưu: nghe người được vinh danh, quà tặng và phân công. Chú ý thời gian.
+V retire || nghỉ hưu
+V gift || quà
+V speech || bài phát biểu
+V colleague || đồng nghiệp
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Mrs. Adams retires at the end of the month after twenty years with us. We should throw a party.
+B Absolutely. Let's hold it on Friday afternoon in the cafeteria. I'll ask the cafeteria staff about a cake.
+A I can collect money for a gift. People could give five or ten dollars.
+B Good. And someone should give a speech. Mr. Kim worked with her the longest.
+A I'll ask him tomorrow. We should also invite people from her old department.
+B I'll make a list and e-mail them today.
+1 What are the speakers planning? = D = Tiệc nghỉ hưu | A A A wedding | B B A promotion | C C A meeting | D D A retirement party
+2 What will the woman do? = A = Thu tiền mua quà | A A Collect money | B B Order a cake | C C Make a speech | D D Write invitations
+3 What will the man do today? = C = Gửi email mời người phòng cũ | A A Ask Mr. Kim | B B Buy a gift | C C Send invitations | D D Reserve a hall

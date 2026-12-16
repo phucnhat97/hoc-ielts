@@ -1,0 +1,119 @@
+# t455 | A Hotel Fire Alarm Notice · Thông báo báo cháy khách sạn
+TIP Báo cháy: nghe hướng dẫn, nơi tập trung, điều không làm. Chú ý "do not".
+V alarm || chuông báo
+V evacuate || sơ tán
+V stairs || cầu thang
+V assembly point || điểm tập trung
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+D May I have your attention, please. The fire alarm in the building is being tested this afternoon between two and two thirty. You may hear a loud sound, but there is no emergency. Guests do not need to leave their rooms. If the alarm continues after two thirty, please leave your room by the stairs and gather in the parking lot. Please do not use the elevators. We apologize for any inconvenience.
+1 What is happening this afternoon? = B = Thử chuông báo cháy | A A A real fire | B B An alarm test | C C A repair | D D A party
+2 What should guests do during the test? = A = Không cần rời phòng | A A Stay in their rooms | B B Go to the lobby | C C Call the desk | D D Use the stairs
+3 Where should guests go if the alarm continues? = D = Bãi đỗ xe | A A The pool | B B The restaurant | C C Their rooms | D D The parking lot
+
+# t456 | A New Cafeteria Menu · Thực đơn mới của căng tin
+TIP Thông báo thực đơn: nghe món mới, giá, giờ. Chú ý ưu đãi cho nhân viên.
+V cafeteria || căng tin
+V menu || thực đơn
+V healthy || lành mạnh
+V employee discount || giảm giá nhân viên
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Good morning, everyone. The cafeteria has a new menu starting next Monday. After the employee survey, we've added more healthy choices, including fresh salads, vegetable soups, and fruit plates. A hot meal will cost six dollars, and a salad costs four. Employees show their ID card to get a ten percent discount. The cafeteria will also stay open until three thirty in the afternoon for people who eat late. Thank you for your feedback.
+1 Why was the menu changed? = C = Do kết quả khảo sát nhân viên | A A Prices went up | B B A chef left | C C Employees gave feedback | D D A new rule
+2 How can employees get a discount? = A = Xuất trình thẻ nhân viên | A A By showing an ID card | B B By paying early | C C By ordering online | D D By joining a club
+3 What is mentioned about the cafeteria hours? = D = Mở đến 3:30 chiều | A A It will close earlier | B B It opens at six | C C It is closed Fridays | D D It stays open later
+
+# t457 | A Rental Car Return Policy · Chính sách trả xe thuê
+TIP Chính sách: nghe giờ trả, xăng, phí phát sinh. Chú ý điều gây phụ phí.
+V return || trả
+V late fee || phụ phí trễ
+V full tank || bình đầy
+V inspect || kiểm tra
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+B Thank you for renting from Speedy Cars. Please return your vehicle to the airport rental center by the time shown on your contract. If you return the car more than thirty minutes late, we will charge an extra hour. Please return the car with a full tank of gas, or you will be charged a refueling fee. An employee will inspect the car for damage when you return it. If you wish to return the car outside business hours, please use the key drop box and take photos of the car.
+1 What happens if the car is returned late? = A = Bị tính thêm một giờ | A A An extra hour is charged | B B The contract ends | C C Nothing | D D The car is reported
+2 What must customers do with the gas tank? = C = Đổ đầy trước khi trả | A A Leave it empty | B B Fill half | C C Fill it | D D Pay in advance
+3 What can customers do outside business hours? = D = Bỏ chìa khoá vào hộp và chụp ảnh xe | A A Call a driver | B B Wait until morning | C C Park outside | D D Use a key drop box
+
+# t458 | A Seminar on Online Safety · Hội thảo an toàn mạng
+TIP Hội thảo: nghe lời khuyên, số liệu, tài liệu. Chú ý "password", "update".
+V online safety || an toàn trên mạng
+V password || mật khẩu
+V scam || lừa đảo
+V update || cập nhật
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+C Good afternoon, and welcome to our seminar on online safety. Today I'll share three simple tips. First, use a different password for each account, and make sure each one is at least twelve characters long. Second, install updates as soon as they are available, because they fix security problems. Third, never click on links in e-mails from people you don't know. At the end, I'll give each of you a checklist to take home. Let's begin with passwords.
+1 How many tips will the speaker share? = B = Ba lời khuyên | A A Two | B B Three | C C Four | D D Five
+2 Why should people install updates? = A = Vì sửa lỗi bảo mật | A A They fix security problems | B B They make things faster | C C They are free | D D They are required
+3 What will each listener receive? = D = Danh sách kiểm tra mang về | A A A password | B B A software | C C A certificate | D D A checklist
+
+# t459 | A Boat Tour Announcement · Thông báo tour thuyền
+TIP Tour thuyền: nghe giờ, lộ trình, quy định an toàn. Chú ý "life jackets".
+V cruise || chuyến du thuyền
+V life jacket || áo phao
+V deck || boong tàu
+V sunscreen || kem chống nắng
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Good morning, passengers, and welcome aboard the Blue Wave. Our cruise today will last about two hours, and we'll pass the lighthouse and the old fort. Life jackets are stored under the seats, and I'll show you how to use them in a moment. Please stay seated while the boat is moving, and don't lean over the rails. Food and drinks are available at the café on the lower deck. We'll return to the dock at one thirty.
+1 How long is the cruise? = C = Khoảng hai tiếng | A A One hour | B B Thirty minutes | C C About two hours | D D Four hours
+2 Where are the life jackets? = A = Dưới các ghế ngồi | A A Under the seats | B B In the café | C C At the dock | D D On the deck
+3 What are passengers told not to do? = D = Nghiêng người qua lan can | A A Take photos | B B Eat | C C Talk | D D Lean over the rails
+
+# t460 | Opening of a Sports Center · Khai trương trung tâm thể thao
+TIP Khai trương: nghe ngày, ưu đãi, cơ sở. Chú ý "grand opening".
+V sports center || trung tâm thể thao
+V court || sân
+V membership || hội viên
+V open to the public || mở cho công chúng
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+B Great news for sports fans. The new Lakeside Sports Center opens its doors this Saturday. The center has two basketball courts, a swimming pool, and a running track. It is open to everyone, with a membership fee of twenty dollars per month. On opening day, all visitors can enter for free and join free classes in swimming and yoga. The first fifty visitors receive a free water bottle. The center is located on Park Road, next to the library.
+1 What is being announced? = D = Khai trương trung tâm thể thao | A A A sports match | B B A school event | C C A park | D D A sports center opening
+2 What is free on opening day? = A = Vào cửa và các lớp học | A A Entry and classes | B B Membership | C C Food | D D Equipment
+3 Who gets a water bottle? = C = 50 khách đầu tiên | A A Members | B B Children | C C The first fifty visitors | D D Teachers
+
+# t461 | A Customer Service Phone Menu · Tổng đài tự động
+TIP Menu tổng đài: nghe phím nào ứng với việc gì. Ghi nhanh các số.
+V press || bấm
+V account || tài khoản
+V billing || thanh toán
+V representative || nhân viên tư vấn
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+C Thank you for calling Metro Mobile. To pay your bill or check your balance, press one. To report a lost phone or request a new one, press two. For help with a technical problem, press three. To hear about our latest plans and offers, press four. To speak to a customer service representative, press zero. Our offices are open from eight to six on weekdays. You can also chat with us anytime on our website.
+1 Which number should callers press to pay a bill? = A = Bấm 1 | A A One | B B Two | C C Three | D D Zero
+2 What is the purpose of the number three? = D = Hỗ trợ kỹ thuật | A A Billing | B B A lost phone | C C New plans | D D Technical help
+3 What is mentioned about the website? = B = Có thể trò chuyện bất cứ lúc nào | A A It is closed at night | B B Customers can chat anytime | C C It sells phones | D D It has no help
+
+# t462 | Instructions for a Software Training · Hướng dẫn buổi tập huấn phần mềm
+TIP Tập huấn: nghe các bước, thiết bị cần, hỗ trợ. Chú ý "please bring".
+V software || phần mềm
+V laptop || máy tính xách tay
+V follow along || làm theo
+V handout || tài liệu phát
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+D Welcome to the training session on our new project management software. Please open your laptops and log in with the temporary password in your handout. We'll go through the main features step by step, so you can follow along on your own screen. The session will take about ninety minutes. If you get stuck, raise your hand, and one of the assistants will help you. At the end, you'll have a short quiz, and everyone who passes will receive a certificate.
+1 What is the purpose of the session? = C = Dạy dùng phần mềm quản lý dự án | A A To hire staff | B B To sell software | C C To teach new software | D D To fix computers
+2 What are listeners told to do first? = A = Mở máy tính và đăng nhập | A A Log in | B B Take a quiz | C C Read a book | D D Leave a message
+3 What will successful participants receive? = D = Chứng chỉ | A A A gift | B B A bonus | C C A new job | D D A certificate
+
+# t463 | A Local Business Award · Giải thưởng doanh nghiệp địa phương
+TIP Giải thưởng: nghe tên, lý do, người nhận. Chú ý số liệu thành tích.
+V award || giải thưởng
+V local business || doanh nghiệp địa phương
+V community || cộng đồng
+V proud || tự hào
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Good evening, everyone. It's my honor to announce this year's Local Business of the Year. The winner is Daisy's Bakery. Since opening ten years ago, Daisy's has grown from a small shop into a company with three stores and thirty employees. The bakery also donates bread to local shelters every week and offers jobs to young people from our community. Daisy Morgan, would you please come up to receive the award?
+1 What is the speaker announcing? = B = Giải doanh nghiệp địa phương của năm | A A A new law | B B An award winner | C C A bakery sale | D D A job opening
+2 How has the bakery grown? = A = Từ một tiệm nhỏ thành ba cửa hàng | A A To three stores | B B To a factory | C C To ten shops | D D To a restaurant
+3 What does the bakery do for the community? = D = Tặng bánh mì cho nơi trú ẩn hằng tuần | A A Sells cheap bread | B B Closes on Sundays | C C Gives free coffee | D D Donates bread
+
+# t464 | A Notice about Recycling · Thông báo về tái chế
+TIP Thông báo tái chế: nghe loại rác, màu thùng, lịch thu gom. Chú ý các thay đổi.
+V recycling || tái chế
+V collection || thu gom
+V bin || thùng rác
+V glass || thuỷ tinh
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+B Attention, residents. Starting next month, the city's recycling collection will change from every two weeks to every week. Please place your blue bin at the curb by seven a.m. on Wednesday. Paper, plastic bottles, and cans can go in the blue bin. Glass must now be placed in a separate green bin, which will be delivered to your home free of charge. Food waste and plastic bags should not be placed in either bin. For more information, visit the city website.
+1 What is changing? = C = Tần suất thu gom tái chế | A A The price | B B The day of the week | C C How often recycling is collected | D D The type of bin
+2 What should be placed in the green bin? = A = Thuỷ tinh | A A Glass | B B Paper | C C Cans | D D Plastic bags
+3 How will residents get the green bin? = D = Được giao tận nhà miễn phí | A A They must buy it | B B They must pick it up | C C They must order online | D D It will be delivered

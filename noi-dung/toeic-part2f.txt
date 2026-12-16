@@ -1,0 +1,579 @@
+# t219 | Bộ 19: Văn phòng phẩm và kho · Supplies and Storage
+TIP Câu hỏi về vật tư thường được đáp bằng vị trí hoặc người phụ trách. Cẩn thận đáp án lặp từ trong câu hỏi.
+V supply closet || tủ vật tư
+V stapler || cái dập ghim
+V inventory || hàng tồn
+V restock || bổ sung hàng
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Where can I find extra staples?
+B (A) In the supply closet.
+B (B) I'll staple them.
+B (C) Yes, they're sharp.
+C Who is responsible for ordering pens?
+D (A) The pens are blue.
+D (B) The office manager handles that.
+D (C) Order them to leave.
+A How often do you restock the break room?
+B (A) Once a week, usually on Mondays.
+B (B) The rock is heavy.
+B (C) In the break room.
+C Is there any more printer ink?
+D (A) I think there's a box under the desk.
+D (B) Yes, I think so too.
+D (C) The printer is new.
+A When was the last inventory count?
+B (A) In September.
+B (B) About two hundred boxes.
+B (C) It's an inventory of toys.
+C Do we need more folders?
+D (A) Not until next month.
+D (B) The foldable table.
+D (C) I'll need more time.
+A Why is the storage room locked?
+B (A) The key is at the front desk.
+B (B) It's a large room.
+B (C) I like storing things.
+C Could you carry these boxes to the warehouse?
+D (A) Sure, give me a moment.
+D (B) The house is big.
+D (C) Two boxes of chalk.
+A What's missing from the supply order?
+B (A) The staplers weren't included.
+B (B) It's an order to stop.
+B (C) A new supply of water.
+C How many notebooks are left?
+D (A) Only five or six.
+D (B) On the left side.
+D (C) The notes are good.
+1 = A = Tủ vật tư | A A | B B | C C
+2 = B = Quản lý văn phòng phụ trách | A A | B B | C C
+3 = A = Mỗi tuần một lần | A A | B B | C C
+4 = A = Có một hộp dưới bàn | A A | B B | C C
+5 = A = Hồi tháng 9 | A A | B B | C C
+6 = A = Chưa cần đến tháng sau | A A | B B | C C
+7 = A = Chìa khoá ở quầy lễ tân | A A | B B | C C
+8 = A = Sẵn lòng giúp | A A | B B | C C
+9 = A = Thiếu cái dập ghim | A A | B B | C C
+10 = A = Chỉ còn 5-6 cuốn | A A | B B | C C
+
+# t220 | Bộ 20: Họp với khách hàng · Client Meetings
+TIP Họp khách hàng: câu đáp hay nhắc đến thời gian, địa điểm, tài liệu cần mang. Nghe thông tin cụ thể, tránh câu nghe giống.
+V client || khách hàng
+V proposal || đề xuất
+V handout || tài liệu phát
+V sign || ký
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When is the client arriving?
+B (A) At ten fifteen, at the main entrance.
+B (B) She's a very good client.
+B (C) Yes, by plane.
+C Did you bring the handouts for the meeting?
+D (A) They're in my briefcase.
+D (B) I handed him the pen.
+D (C) The meeting was long.
+A Who will present the proposal?
+B (A) A proposal is a plan.
+B (B) Ms. Chung will give the presentation.
+B (C) At the proposal desk.
+C Where should we seat the clients?
+D (A) By the window, so they can see the harbor.
+D (B) They'll pay in cash.
+D (C) The seat is soft.
+A Has the contract been signed?
+B (A) Not yet. We're waiting for the lawyer.
+B (B) The sign is on the road.
+B (C) A signature pen.
+C How long will the presentation last?
+D (A) About twenty minutes, plus questions.
+D (B) At the last minute.
+D (C) A present for you.
+A Why did the client postpone the meeting?
+B (A) He had a family emergency.
+B (B) The post is late.
+B (C) Next Tuesday.
+C Are we having lunch with the clients?
+D (A) Yes, I booked a table for six.
+D (B) A client is always right.
+D (C) The lunch bag is heavy.
+A Could you e-mail me the agenda?
+B (A) I'll send it in a few minutes.
+B (B) It's a good age.
+B (C) At the end of the corridor.
+C What did the client think of our offer?
+D (A) She seemed very interested.
+D (B) The offer is on the shelf.
+D (C) We thought so.
+1 = A = Lúc 10:15 ở cửa chính | A A | B B | C C
+2 = A = Trong cặp của tôi | A A | B B | C C
+3 = B = Bà Chung trình bày | A A | B B | C C
+4 = A = Cạnh cửa sổ nhìn ra cảng | A A | B B | C C
+5 = A = Chưa, chờ luật sư | A A | B B | C C
+6 = A = Khoảng 20 phút | A A | B B | C C
+7 = A = Gia đình có việc gấp | A A | B B | C C
+8 = A = Có, đã đặt bàn 6 người | A A | B B | C C
+9 = A = Sẽ gửi sau vài phút | A A | B B | C C
+10 = A = Cô ấy có vẻ quan tâm | A A | B B | C C
+
+# t221 | Bộ 21: Đi công tác · Business Travel
+TIP Chuyện đi công tác: nghe thời gian bay, chỗ ở, chi phí. Đáp án đúng thường cho con số hoặc chi tiết hợp lý.
+V flight || chuyến bay
+V reimbursement || hoàn chi phí
+V travel agent || đại lý du lịch
+V itinerary || lịch trình
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When does your flight to Atlanta depart?
+B (A) At seven forty tomorrow morning.
+B (B) It's a flight of stairs.
+B (C) Yes, I like Atlanta.
+C Who booked your hotel?
+D (A) A hotel is a building.
+D (B) The travel agent did it for me.
+D (C) For three nights.
+A How much was the plane ticket?
+B (A) It was about six hundred dollars.
+B (B) A one-way trip.
+B (C) At the ticket counter.
+C Will the company reimburse my meals?
+D (A) Yes, up to fifty dollars a day.
+D (B) I'll meet you at the restaurant.
+D (C) The meals were great.
+A Is the conference far from your hotel?
+B (A) Just a ten-minute walk.
+B (B) I conferred with him.
+B (C) It's a nice hotel.
+C Did you receive the itinerary?
+D (A) Yes, it came by e-mail this morning.
+D (B) I'm very tired.
+D (C) The receipt is on the desk.
+A Why did you change your flight?
+B (A) The meeting ended earlier than planned.
+B (B) I don't like the plane.
+B (C) Yes, to Chicago.
+C Where do I pick up my rental car?
+D (A) At the airport, next to baggage claim.
+D (B) It's a rental agreement.
+D (C) The car is red.
+A What time is check-in at the hotel?
+B (A) Any time after three.
+B (B) I'll check the time.
+B (C) It's a fine hotel.
+C How long will you be away on this trip?
+D (A) Until the end of next week.
+D (B) The trip was great.
+D (C) Away from home.
+1 = A = 7:40 sáng mai | A A | B B | C C
+2 = B = Đại lý du lịch đặt | A A | B B | C C
+3 = A = Khoảng 600 đô | A A | B B | C C
+4 = A = Tối đa 50 đô mỗi ngày | A A | B B | C C
+5 = A = Đi bộ 10 phút | A A | B B | C C
+6 = A = Có, qua email sáng nay | A A | B B | C C
+7 = A = Cuộc họp kết thúc sớm | A A | B B | C C
+8 = A = Ở sân bay cạnh chỗ lấy hành lý | A A | B B | C C
+9 = A = Sau 3 giờ | A A | B B | C C
+10 = A = Đến cuối tuần sau | A A | B B | C C
+
+# t222 | Bộ 22: Nhà hàng và ăn uống · Restaurants and Dining
+TIP Ở nhà hàng: đặt bàn, gọi món, tính tiền. Câu đáp đúng thường cho lựa chọn món, giờ hoặc giá.
+V reservation || đặt chỗ
+V special || món đặc biệt
+V check || hoá đơn (Mỹ)
+V dessert || món tráng miệng
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Do you have a reservation?
+B (A) Yes, under the name Brown.
+B (B) I reserved the right.
+B (C) A table for dinner.
+C What's today's special?
+D (A) A special price for rent.
+D (B) Grilled salmon with vegetables.
+D (C) It's very special.
+A Could we get the check, please?
+B (A) I'll bring it right away.
+B (B) Check the time.
+B (C) A checked shirt.
+C Is the soup vegetarian?
+D (A) Yes, it's made with vegetable stock.
+D (B) The soup is hot.
+D (C) I'm a vegetarian.
+A How long is the wait for a table?
+B (A) About twenty minutes.
+B (B) The table is wooden.
+B (C) We waited yesterday.
+C Would you like dessert?
+D (A) Just coffee, please.
+D (B) The desert is hot.
+D (C) A dessert menu.
+A Can we sit outside?
+B (A) Of course, if you don't mind the heat.
+B (B) I sat inside.
+B (C) The side dish is cold.
+C Who recommended this restaurant?
+D (A) My colleague from the Boston office.
+D (B) A restaurant is a place to eat.
+D (C) It was very good.
+A Is tax included in the price?
+B (A) No, it's added to the final bill.
+B (B) I taxed my brain.
+B (C) The price is on the wall.
+C Do you take reservations for large groups?
+D (A) Yes, for parties of eight or more.
+D (B) Reserve a large table.
+D (C) A large group is coming.
+1 = A = Có, tên Brown | A A | B B | C C
+2 = B = Cá hồi nướng rau | A A | B B | C C
+3 = A = Mang ngay | A A | B B | C C
+4 = A = Có, nấu bằng nước dùng rau | A A | B B | C C
+5 = A = Khoảng 20 phút | A A | B B | C C
+6 = A = Chỉ cà phê | A A | B B | C C
+7 = A = Được, nếu không ngại nóng | A A | B B | C C
+8 = A = Đồng nghiệp ở Boston | A A | B B | C C
+9 = A = Chưa gồm, cộng vào cuối | A A | B B | C C
+10 = A = Có, từ 8 người | A A | B B | C C
+
+# t223 | Bộ 23: Bưu điện và giao hàng · Mail and Deliveries
+TIP Giao hàng: nghe ngày, người nhận, tình trạng. Đáp án thường nói "đã đến", "đang trên đường", "sẽ đến".
+V package || bưu kiện
+V tracking || theo dõi
+V sign for || ký nhận
+V courier || người giao hàng
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Has the package arrived?
+B (A) Not yet. The tracking says tomorrow.
+B (B) It's a big package.
+B (C) I packed it.
+C Who signed for the delivery?
+D (A) The receptionist did.
+D (B) A signal tower.
+D (C) At the delivery door.
+A How long does regular mail take?
+B (A) Usually three to five days.
+B (B) It's regular size.
+B (C) I mailed it.
+C Where do I drop off this envelope?
+D (A) In the box by the front door.
+D (B) It's a large envelope.
+D (C) She drops by sometimes.
+A Can I track my order online?
+B (A) Yes, with the number in your e-mail.
+B (B) The order is complete.
+B (C) A track meet.
+C Did the courier leave a note?
+D (A) Yes, on the door.
+D (B) The notes were high.
+D (C) A courier from France.
+A How much does overnight shipping cost?
+B (A) Twenty-five dollars.
+B (B) It's night now.
+B (C) By truck.
+C When is the next pickup?
+D (A) At four every afternoon.
+D (B) A truck is yellow.
+D (C) Pick up the phone.
+A Is this address correct?
+B (A) No, the street number is wrong.
+B (B) I addressed the crowd.
+B (C) It's a long street.
+C Why was my package returned?
+D (A) The address was incomplete.
+D (B) It was a nice return.
+D (C) On the package.
+1 = A = Chưa, ngày mai tới | A A | B B | C C
+2 = A = Lễ tân ký | A A | B B | C C
+3 = A = Thường 3-5 ngày | A A | B B | C C
+4 = A = Thùng cạnh cửa chính | A A | B B | C C
+5 = A = Có, bằng mã trong email | A A | B B | C C
+6 = A = Có, để trên cửa | A A | B B | C C
+7 = A = 25 đô | A A | B B | C C
+8 = A = 4 giờ chiều hằng ngày | A A | B B | C C
+9 = A = Không, số nhà sai | A A | B B | C C
+10 = A = Địa chỉ không đầy đủ | A A | B B | C C
+
+# t224 | Bộ 24: Phòng khám và sức khoẻ · Clinics and Health
+TIP Về sức khoẻ: câu hỏi hay xoay quanh lịch hẹn, triệu chứng, thuốc. Đáp án hợp lý với bối cảnh bệnh viện.
+V appointment || cuộc hẹn
+V prescription || đơn thuốc
+V symptom || triệu chứng
+V checkup || khám định kỳ
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When is my next appointment?
+B (A) On the ninth at two thirty.
+B (B) I appointed him.
+B (C) At the pharmacy.
+C Do I need a prescription for this medicine?
+D (A) No, you can buy it over the counter.
+D (B) It's a strong medicine.
+D (C) I prescribed it.
+A How long have you had these symptoms?
+B (A) For about three days.
+B (B) The symptoms are listed.
+B (C) Yes, I have.
+C Where is the pharmacy?
+D (A) Next to the main lobby.
+D (B) A pharmacy student.
+D (C) In the morning.
+A Should I fast before the blood test?
+B (A) Yes, no food after midnight.
+B (B) It was a fast test.
+B (C) A test of blood.
+C Who is the doctor on duty tonight?
+D (A) Dr. Evans is in charge until six.
+D (B) The duty is high.
+D (C) Tonight is cold.
+A Does the clinic accept my insurance?
+B (A) Let me check your card.
+B (B) The clinic is clean.
+B (C) I insured the car.
+C How often should I take this medicine?
+D (A) Twice a day, after meals.
+D (B) Medicine is expensive.
+D (C) At the clinic.
+A Is the doctor running late?
+B (A) About fifteen minutes behind.
+B (B) He runs every day.
+B (C) The doctor's late husband.
+C Can I reschedule my checkup?
+D (A) Certainly. Would next Friday work?
+D (B) The check is in the mail.
+D (C) A schedule of rates.
+1 = A = Ngày 9 lúc 2:30 | A A | B B | C C
+2 = A = Không, mua tự do | A A | B B | C C
+3 = A = Khoảng ba ngày | A A | B B | C C
+4 = A = Cạnh sảnh chính | A A | B B | C C
+5 = A = Có, không ăn sau nửa đêm | A A | B B | C C
+6 = A = Bác sĩ Evans đến 6 giờ | A A | B B | C C
+7 = A = Để tôi kiểm tra thẻ | A A | B B | C C
+8 = A = Hai lần mỗi ngày sau bữa ăn | A A | B B | C C
+9 = A = Trễ khoảng 15 phút | A A | B B | C C
+10 = A = Được, thứ Sáu tuần sau được không | A A | B B | C C
+
+# t225 | Bộ 25: Ngân hàng và vay tiền · Banking and Loans
+TIP Ngân hàng: mở tài khoản, lãi suất, vay. Đáp án thường nêu điều kiện, giấy tờ hoặc thời hạn.
+V interest rate || lãi suất
+V account || tài khoản
+V transfer || chuyển khoản
+V loan || khoản vay
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A What's the interest rate on this account?
+B (A) It's two point five percent.
+B (B) An interesting rate.
+B (C) The account is old.
+C What do I need to open an account?
+D (A) A photo ID and proof of address.
+D (B) An open door.
+D (C) Count the cash.
+A How long does a transfer take?
+B (A) One to two business days.
+B (B) It's a long transfer.
+B (C) By bus, I think.
+C Can I apply for a loan online?
+D (A) Yes, the form is on our website.
+D (B) A loan of books.
+D (C) On the line.
+A Where's the nearest ATM?
+B (A) Just outside the main entrance.
+B (B) At the end of the month.
+B (C) A late-night show.
+C Is there a fee for withdrawing cash?
+D (A) Not at our own machines.
+D (B) The width is two meters.
+D (C) Cash only, please.
+A When will my loan be approved?
+B (A) We'll notify you by next Wednesday.
+B (B) The approval was nice.
+B (C) I looked for it.
+C Who should I talk to about a mortgage?
+D (A) Ms. Gray in the loans department.
+D (B) The mortgage is in the garage.
+D (C) At the bank.
+A How can I check my balance?
+B (A) By using the mobile app.
+B (B) A balanced meal.
+B (C) The bank's closed.
+C Do you have a savings plan for students?
+D (A) Yes, with no monthly fee.
+D (B) A student saved.
+D (C) A plan for the weekend.
+1 = A = 2,5% | A A | B B | C C
+2 = A = Giấy tờ tuỳ thân và địa chỉ | A A | B B | C C
+3 = A = Một đến hai ngày làm việc | A A | B B | C C
+4 = A = Có, mẫu trên website | A A | B B | C C
+5 = A = Ngay ngoài cửa chính | A A | B B | C C
+6 = A = Không phí ở máy của ngân hàng | A A | B B | C C
+7 = A = Báo trước thứ Tư | A A | B B | C C
+8 = A = Bà Gray phòng cho vay | A A | B B | C C
+9 = A = Qua ứng dụng điện thoại | A A | B B | C C
+10 = A = Có, không phí hằng tháng | A A | B B | C C
+
+# t226 | Bộ 26: Bất động sản · Real Estate and Housing
+TIP Chủ đề thuê và mua nhà: nghe giá, diện tích, thời gian. Đáp án nên hợp lý với tình huống nhà ở.
+V rent || tiền thuê
+V landlord || chủ nhà
+V furnished || có sẵn đồ
+V lease || hợp đồng thuê
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A How much is the rent for this apartment?
+B (A) Eight hundred a month.
+B (B) A rental car.
+B (C) It's on the second floor.
+C Is the apartment furnished?
+D (A) Yes, except for the bedroom.
+D (B) A finished job.
+D (C) It's furnace repair.
+A When can I move in?
+B (A) The first of next month.
+B (B) A moving box.
+B (C) I live in a house.
+C Who is the landlord of this building?
+D (A) Mr. Vargas owns several buildings here.
+D (B) A land of lords.
+D (C) It's a big building.
+A Are pets allowed?
+B (A) Small ones only, with a deposit.
+B (B) I pet the dog.
+B (C) A pet shop nearby.
+C How long is the lease?
+D (A) One year, renewable.
+D (B) It's leased by the sea.
+D (C) A long lease of life.
+A Is parking included?
+B (A) There's one space per unit.
+B (B) The park is nice.
+B (C) I included her.
+C Why is the rent so high?
+D (A) The location is close to downtown.
+D (B) It's a high building.
+D (C) Rent a car.
+A Can we see the apartment tomorrow?
+B (A) I'm available after four.
+B (B) The apartment is tall.
+B (C) A sea of tomorrow.
+C Does the building have an elevator?
+D (A) Yes, and it was just repaired.
+D (B) A lever is on the wall.
+D (C) The building is old.
+1 = A = 800 đô mỗi tháng | A A | B B | C C
+2 = A = Có, trừ phòng ngủ | A A | B B | C C
+3 = A = Ngày 1 tháng sau | A A | B B | C C
+4 = A = Ông Vargas | A A | B B | C C
+5 = A = Chỉ vật nuôi nhỏ có đặt cọc | A A | B B | C C
+6 = A = Một năm, gia hạn được | A A | B B | C C
+7 = A = Mỗi căn một chỗ | A A | B B | C C
+8 = A = Gần trung tâm | A A | B B | C C
+9 = A = Rảnh sau 4 giờ | A A | B B | C C
+10 = A = Có, mới sửa xong | A A | B B | C C
+
+# t227 | Bộ 27: Sửa chữa và bảo trì · Repairs and Maintenance
+TIP Sửa chữa: câu đáp thường báo ai sẽ sửa, bao lâu, nguyên nhân. Nghe hành động và thời gian.
+V repair || sửa chữa
+V technician || kỹ thuật viên
+V broken || hỏng
+V estimate || ước tính
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When will the heater be fixed?
+B (A) The technician is coming this afternoon.
+B (B) It's a hot day.
+B (C) A fixed price.
+C What's wrong with the air conditioner?
+D (A) The filter is clogged.
+D (B) It's a cold drink.
+D (C) A wrong turn.
+A How much will the repair cost?
+B (A) I'll give you an estimate tomorrow.
+B (B) A cost of living.
+B (C) The pair is on sale.
+C Who should I call about the leak?
+D (A) The building manager.
+D (B) The lick of ice cream.
+D (C) A call from home.
+A Has the door been repaired?
+B (A) Yes, it opens smoothly now.
+B (B) The floor is clean.
+B (C) A pair of doors.
+C Could you replace the light bulb?
+D (A) Of course. Do we have a spare?
+D (B) A bulb of garlic.
+D (C) The light is bright.
+A How long will the maintenance take?
+B (A) About two hours.
+B (B) The main entrance.
+B (C) A tenant came.
+C Why is the elevator out of service?
+D (A) It's being inspected.
+D (B) A service for lunch.
+D (C) It's out of tea.
+A Is the printer broken again?
+B (A) No, it just needs paper.
+B (B) The printing press.
+B (C) A broken heart.
+C When did you notice the problem?
+D (A) This morning when I arrived.
+D (B) A noticeable color.
+D (C) The problem is hard.
+1 = A = Kỹ thuật viên đến chiều nay | A A | B B | C C
+2 = A = Bộ lọc bị nghẹt | A A | B B | C C
+3 = A = Ngày mai báo giá ước tính | A A | B B | C C
+4 = A = Quản lý toà nhà | A A | B B | C C
+5 = A = Rồi, giờ mở trơn tru | A A | B B | C C
+6 = A = Được, có bóng dự phòng không | A A | B B | C C
+7 = A = Khoảng 2 giờ | A A | B B | C C
+8 = A = Đang kiểm định | A A | B B | C C
+9 = A = Không, chỉ hết giấy | A A | B B | C C
+10 = A = Sáng nay khi tôi đến | A A | B B | C C
+
+# t228 | Bộ 28: Quảng cáo và tiếp thị · Advertising and Marketing
+TIP Marketing: câu hỏi về chiến dịch, ngân sách, khách hàng mục tiêu. Đáp án nêu hành động, thời hạn, người phụ trách.
+V campaign || chiến dịch
+V target audience || khách hàng mục tiêu
+V launch || ra mắt
+V brochure || tờ rơi
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When does the new campaign start?
+B (A) Early next month.
+B (B) It's a campaign for peace.
+B (C) A camp in the hills.
+C Who is our target audience?
+D (A) Young professionals, mostly.
+D (B) The audience clapped.
+D (C) A target for shooting.
+A How much is the advertising budget?
+B (A) Fifty thousand dollars for the year.
+B (B) It's an advertising agency.
+B (C) A budget of time.
+C Did the brochures arrive from the printer?
+D (A) They're in the lobby.
+D (B) A brochure of ideas.
+D (C) The printer is old.
+A Who designed the new logo?
+B (A) A freelance designer did.
+B (B) A logo for the new year.
+B (C) The new door.
+C How did customers respond to the ad?
+D (A) Sales rose twenty percent.
+D (B) The response was by mail.
+D (C) A shiny ad.
+A Where will the ad be placed?
+B (A) In the weekend newspaper.
+B (B) It's a placed order.
+B (C) An ad is an advertisement.
+C Can we use social media for the launch?
+D (A) That's a great idea.
+D (B) A launch is a boat.
+D (C) Media for all.
+A What's the slogan for the product?
+B (A) "Fresh every morning."
+B (B) A slow gun.
+B (C) The product is good.
+C Why did the campaign cost so much?
+D (A) We hired a famous actor.
+D (B) It's a costly mistake.
+D (C) The campaign was long.
+1 = A = Đầu tháng sau | A A | B B | C C
+2 = A = Chủ yếu người trẻ đi làm | A A | B B | C C
+3 = A = 50 nghìn đô cho cả năm | A A | B B | C C
+4 = A = Ở sảnh | A A | B B | C C
+5 = A = Một nhà thiết kế tự do | A A | B B | C C
+6 = A = Doanh số tăng 20% | A A | B B | C C
+7 = A = Trên báo cuối tuần | A A | B B | C C
+8 = A = Ý hay đấy | A A | B B | C C
+9 = A = "Tươi mỗi sáng" | A A | B B | C C
+10 = A = Thuê diễn viên nổi tiếng | A A | B B | C C

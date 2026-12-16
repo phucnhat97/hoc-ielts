@@ -1,0 +1,579 @@
+# t249 | Bộ 49: Sản xuất và kiểm tra chất lượng · Manufacturing and Quality Control
+TIP Nhiễu hay gặp: trả lời sai loại câu hỏi (hỏi Where mà đáp bằng giờ). Hãy xác định loại câu hỏi trước rồi mới nghe ba câu đáp.
+V assembly line || dây chuyền lắp ráp
+V defect || lỗi sản phẩm
+V quality control || kiểm soát chất lượng
+V shift || ca làm
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Where is the quality control office?
+B (A) At the end of the assembly line.
+B (B) Around nine o'clock.
+B (C) Yes, it's controlled.
+C How many defective units did you find?
+D (A) Only three out of a thousand.
+D (B) In the second shipment.
+D (C) The units are on the shelf.
+A When does the night shift start?
+B (A) Ten o'clock.
+B (B) In Building C.
+B (C) The shift manager.
+C Who inspects the machines every week?
+D (A) We use a new inspection form.
+D (B) Mr. Garcia's team does.
+D (C) On Friday afternoons.
+A Why was the production line stopped?
+B (A) A part was missing.
+B (B) For about an hour.
+B (C) The line is long.
+C Has the new machine been installed yet?
+D (A) The old one was sold.
+D (B) Technicians are setting it up now.
+D (C) I like the new design.
+A How often do you check the products?
+B (A) Every two hours.
+B (B) By the machine on the left.
+B (C) Yes, they're checked.
+C Could you show me how this tool works?
+D (A) Of course. Put on your gloves first.
+D (B) At the tool shop.
+D (C) Yes, it works well.
+A What caused the delay in production?
+B (A) A shortage of materials.
+B (B) By next Monday.
+B (C) It's a long production.
+C Is this batch ready to ship?
+D (A) It still needs a final check.
+D (B) To the Chicago warehouse.
+D (C) The batch was expensive.
+1 = A = Ở cuối dây chuyền | A A | B B | C C
+2 = A = Chỉ ba trong một nghìn | A A | B B | C C
+3 = A = 10 giờ | A A | B B | C C
+4 = B = Nhóm ông Garcia | A A | B B | C C
+5 = A = Thiếu một bộ phận | A A | B B | C C
+6 = B = Kỹ thuật viên đang lắp | A A | B B | C C
+7 = A = Hai tiếng một lần | A A | B B | C C
+8 = A = Được, đeo găng trước | A A | B B | C C
+9 = A = Thiếu nguyên liệu | A A | B B | C C
+10 = A = Vẫn cần kiểm tra lần cuối | A A | B B | C C
+
+# t250 | Bộ 50: Kho vận · Warehouse and Logistics
+TIP Kho vận: câu đáp thường nêu vị trí, thời gian, số lượng. Nhiễu hay đáp sai loại thông tin.
+V pallet || pa-lét hàng
+V forklift || xe nâng
+V loading dock || bến bốc hàng
+V stock || hàng tồn
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Where should I put these pallets?
+B (A) At the loading dock, please.
+B (B) By the end of the day.
+B (C) Yes, they're heavy.
+C When does the truck arrive?
+D (A) Around two thirty.
+D (B) At the loading dock.
+D (C) It's a large truck.
+A Who is driving the forklift today?
+B (A) It needs more fuel.
+B (B) Jorge has the license for it.
+B (C) At the back of the warehouse.
+C How many boxes are in stock?
+D (A) About four hundred.
+D (B) On the second shelf.
+D (C) They're all boxes.
+A Why is the shipment late?
+B (A) By express mail.
+B (B) The driver took the wrong road.
+B (C) Next Thursday.
+C Has the inventory been counted?
+D (A) The count was too high.
+D (B) Yes, it was done last weekend.
+D (C) In the main office.
+A How much does one pallet weigh?
+B (A) About two hundred kilograms.
+B (B) In the east corner.
+B (C) It's a wooden pallet.
+C Can you help me move these crates?
+D (A) Sure, let me get a cart.
+D (B) At the back door.
+D (C) Yes, they're crates.
+A What time do the deliveries come in?
+B (A) Usually before noon.
+B (B) To the front gate.
+B (C) The delivery was good.
+C Are all the orders ready for pickup?
+D (A) Everything except the last two.
+D (B) At the pickup station.
+D (C) I ordered a pizza.
+1 = A = Ở bến bốc hàng | A A | B B | C C
+2 = A = Khoảng 2:30 | A A | B B | C C
+3 = B = Jorge có bằng lái xe nâng | A A | B B | C C
+4 = A = Khoảng 400 | A A | B B | C C
+5 = B = Tài xế đi nhầm đường | A A | B B | C C
+6 = B = Rồi, cuối tuần trước | A A | B B | C C
+7 = A = Khoảng 200 kg | A A | B B | C C
+8 = A = Được, để tôi lấy xe đẩy | A A | B B | C C
+9 = A = Thường trước trưa | A A | B B | C C
+10 = A = Tất cả trừ hai đơn cuối | A A | B B | C C
+
+# t251 | Bộ 51: Cửa hàng bán lẻ · Retail Stores
+TIP Bán lẻ: câu đáp cho giá, kích cỡ, vị trí, chính sách. Nhiễu thường lặp từ hoặc đáp sai chủ đề.
+V cashier || thu ngân
+V aisle || lối đi
+V on sale || đang giảm giá
+V out of stock || hết hàng
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Which aisle has the batteries?
+B (A) In aisle seven.
+B (B) They're expensive.
+B (C) Yes, we have a sale.
+C When does the store close tonight?
+D (A) At nine, as usual.
+D (B) Near the exit.
+D (C) The store is large.
+A Who can help me find a size medium?
+B (A) Ask the sales associate in blue.
+B (B) It's too small.
+B (C) At the fitting room.
+C How much is this coat?
+D (A) It's marked down to eighty dollars.
+D (B) I like the color.
+D (C) On the third floor.
+A Do you have this in black?
+B (A) We only have it in gray.
+B (B) At the back of the store.
+B (C) I'll take it.
+C Is the cashier open?
+D (A) Lane three is open.
+D (B) Yes, I'm open to it.
+D (C) The cash is in the safe.
+A Why is this shelf empty?
+B (A) We're waiting for a new delivery.
+B (B) On the top shelf.
+B (C) It's a long shelf.
+C Can I use two coupons together?
+D (A) Only one coupon per purchase.
+D (B) They're in my wallet.
+D (C) The coupons expired.
+A Where can I find the shopping carts?
+B (A) Near the main entrance.
+B (B) For about twenty dollars.
+B (C) I'm shopping.
+C How long is the sale?
+D (A) Through the end of the week.
+D (B) At the store's entrance.
+D (C) Yes, it's a big sale.
+1 = A = Lối đi số 7 | A A | B B | C C
+2 = A = 9 giờ như thường lệ | A A | B B | C C
+3 = A = Hỏi nhân viên áo xanh | A A | B B | C C
+4 = A = Đã giảm còn 80 đô | A A | B B | C C
+5 = A = Chỉ có màu xám | A A | B B | C C
+6 = A = Quầy 3 đang mở | A A | B B | C C
+7 = A = Đang chờ hàng mới | A A | B B | C C
+8 = A = Mỗi lần mua chỉ một phiếu | A A | B B | C C
+9 = A = Gần cửa chính | A A | B B | C C
+10 = A = Đến cuối tuần | A A | B B | C C
+
+# t252 | Bộ 52: Đặt phòng qua điện thoại · Booking by Phone
+TIP Đặt chỗ qua điện thoại: câu đáp cho ngày, giá, xác nhận. Nhiễu hay lặp từ hoặc đáp sai chủ đề.
+V availability || còn chỗ
+V confirm || xác nhận
+V per night || mỗi đêm
+V cancel || huỷ
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Do you have any rooms available this weekend?
+B (A) Yes, we have two left.
+B (B) On Saturday afternoon.
+B (C) Rooms are on sale.
+C How much is a room per night?
+D (A) One hundred ten dollars.
+D (B) For two nights.
+D (C) A room with a view.
+A Can I cancel my reservation?
+B (A) Yes, up to forty-eight hours before.
+B (B) I'm staying two days.
+B (C) At the front desk.
+C What name is the reservation under?
+D (A) Under Jackson, J-A-C-K-S-O-N.
+D (B) For next Friday.
+D (C) Yes, I made it.
+A When would you like to check in?
+B (A) Around four in the afternoon.
+B (B) At the reception.
+B (C) It's a nice inn.
+C Would you like a single or a double room?
+D (A) A double, please.
+D (B) For three nights.
+D (C) Yes, it's single.
+A Will you confirm the booking by e-mail?
+B (A) I'll send it within the hour.
+B (B) A booking at the library.
+B (C) My e-mail is long.
+C How many guests will there be?
+D (A) Two adults and one child.
+D (B) At the pool.
+D (C) The guests were kind.
+A Is breakfast included in the rate?
+B (A) Yes, it's served in the lobby.
+B (B) I rate it highly.
+B (C) Six dollars more.
+C Could you send me the directions?
+D (A) I'll e-mail a map and instructions.
+D (B) Yes, direct flights only.
+D (C) At the corner.
+1 = A = Còn hai phòng | A A | B B | C C
+2 = A = 110 đô | A A | B B | C C
+3 = A = Được, đến 48 giờ trước | A A | B B | C C
+4 = A = Tên Jackson | A A | B B | C C
+5 = A = Khoảng 4 giờ chiều | A A | B B | C C
+6 = A = Phòng đôi | A A | B B | C C
+7 = A = Gửi trong vòng một giờ | A A | B B | C C
+8 = A = Hai người lớn một trẻ em | A A | B B | C C
+9 = A = Có, phục vụ ở sảnh | A A | B B | C C
+10 = A = Sẽ gửi bản đồ và hướng dẫn | A A | B B | C C
+
+# t253 | Bộ 53: Lịch hội thảo · Seminar Scheduling
+TIP Lịch: câu đáp chọn giờ hoặc nhờ đổi. Nhiễu hay đáp bằng thông tin không liên quan.
+V seminar || hội thảo
+V available || rảnh
+V schedule || lịch
+V postpone || hoãn
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When can you hold the seminar?
+B (A) Either Tuesday or Wednesday.
+B (B) In the training room.
+B (C) A seminar for sales staff.
+C Are you available on the tenth?
+D (A) I'm free all morning.
+D (B) The tenth floor.
+D (C) Yes, it's available online.
+A How long will each session last?
+B (A) Ninety minutes.
+B (B) In room three.
+B (C) It's a long seminar.
+C Who is scheduled to speak first?
+D (A) The company president.
+D (B) At nine sharp.
+D (C) A first-class ticket.
+A Can we postpone the seminar until next week?
+B (A) That works better for me too.
+B (B) On the second floor.
+B (C) Yes, it's quite post.
+C What time should the participants arrive?
+D (A) Thirty minutes before the start.
+D (B) By taxi.
+D (C) About fifty participants.
+A Where will the lunch be served?
+B (A) In the cafeteria next door.
+B (B) At noon.
+B (C) Lunch is included.
+C Did you send out the schedule?
+D (A) It went out this morning.
+D (B) Yes, it's tight.
+D (C) In the second drawer.
+A How many seminars are planned this year?
+B (A) Six, one every two months.
+B (B) On the last Friday.
+B (C) We planned them.
+C Is there a break between sessions?
+D (A) Yes, ten minutes.
+D (B) The sessions were long.
+D (C) For the afternoon only.
+1 = A = Thứ Ba hoặc thứ Tư | A A | B B | C C
+2 = A = Rảnh cả buổi sáng | A A | B B | C C
+3 = A = 90 phút | A A | B B | C C
+4 = A = Chủ tịch công ty | A A | B B | C C
+5 = A = Tôi cũng thấy hợp hơn | A A | B B | C C
+6 = A = 30 phút trước khi bắt đầu | A A | B B | C C
+7 = A = Ở căng tin bên cạnh | A A | B B | C C
+8 = A = Đã gửi sáng nay | A A | B B | C C
+9 = A = Sáu, hai tháng một lần | A A | B B | C C
+10 = A = Có, 10 phút | A A | B B | C C
+
+# t254 | Bộ 54: Hỗ trợ kỹ thuật · Technical Support
+TIP Hỗ trợ kỹ thuật: câu đáp đưa hướng xử lý. Nhiễu hay lặp từ trong câu hỏi.
+V troubleshoot || xử lý sự cố
+V restart || khởi động lại
+V error message || thông báo lỗi
+V ticket || phiếu yêu cầu
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A What does the error message say?
+B (A) It says the file can't be found.
+B (B) Around lunchtime.
+B (C) Yes, I messaged him.
+C Have you tried restarting the computer?
+D (A) Yes, but it didn't help.
+D (B) It's a nice computer.
+D (C) In the technician's room.
+A Who should I contact about this problem?
+B (A) Submit a ticket to the help desk.
+B (B) It's a big problem.
+B (C) At the end of the hall.
+C How long has the printer been offline?
+D (A) Since yesterday afternoon.
+D (B) On the first floor.
+D (C) It prints in color.
+A Can you fix it remotely?
+B (A) I'll connect to your computer now.
+B (B) It's a remote village.
+B (C) By the time you arrive.
+C Where can I download the software?
+D (A) From the company website.
+D (B) The software is expensive.
+D (C) Down the hallway.
+A When will my ticket be answered?
+B (A) Within twenty-four hours.
+B (B) Through the help line.
+B (C) A ticket to the concert.
+C Do I need to update my password?
+D (A) Yes, every ninety days.
+D (B) At the update meeting.
+D (C) The password is long.
+A Why can't I open this attachment?
+B (A) You need a newer version of the program.
+B (B) Attach it to the e-mail.
+B (C) Yes, on Monday.
+C Is the system working now?
+D (A) It's back online.
+D (B) Several systems.
+D (C) I'll work late.
+1 = A = Báo không tìm thấy tệp | A A | B B | C C
+2 = A = Rồi, nhưng không hiệu quả | A A | B B | C C
+3 = A = Gửi phiếu cho bộ phận hỗ trợ | A A | B B | C C
+4 = A = Từ chiều hôm qua | A A | B B | C C
+5 = A = Tôi kết nối vào máy bạn ngay | A A | B B | C C
+6 = A = Từ trang web công ty | A A | B B | C C
+7 = A = Trong vòng 24 giờ | A A | B B | C C
+8 = A = Có, mỗi 90 ngày | A A | B B | C C
+9 = A = Cần phiên bản mới hơn | A A | B B | C C
+10 = A = Đã hoạt động lại | A A | B B | C C
+
+# t255 | Bộ 55: Xem nhà và mua bán · Property Viewing
+TIP Xem nhà: câu đáp cho giá, lịch, tiện ích. Nhiễu hay đáp sai chủ đề hoặc lặp từ.
+V showing || buổi xem nhà
+V mortgage || thế chấp
+V square meters || mét vuông
+V neighborhood || khu dân cư
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A How big is the apartment?
+B (A) About eighty square meters.
+B (B) On the fourth floor.
+B (C) It's a big city.
+C When can we view the house?
+D (A) This Saturday at eleven.
+D (B) By the lake.
+D (C) A view of the garden.
+A Is the neighborhood quiet?
+B (A) Very, especially at night.
+B (B) Close to the subway.
+B (C) The neighbors left.
+C Who owns the property?
+D (A) A couple from Seattle.
+D (B) It was built in 1990.
+D (C) At the real estate office.
+A How much is the monthly mortgage?
+B (A) About twelve hundred dollars.
+B (B) For thirty years.
+B (C) A big house.
+C Does the house have a garage?
+D (A) Yes, for two cars.
+D (B) Near the garden.
+D (C) The house is old.
+A Why are the owners selling?
+B (A) They're moving abroad.
+B (B) For three hundred thousand dollars.
+B (C) At the agency.
+C Are there any schools nearby?
+D (A) An elementary school is two blocks away.
+D (B) Yes, I learned it.
+D (C) The school year starts in September.
+A Could we make an offer today?
+B (A) Of course. I'll prepare the papers.
+B (B) The offer was long.
+B (C) At the agent's office.
+C How old is the roof?
+D (A) It was replaced last year.
+D (B) On the top of the house.
+D (C) A very high roof.
+1 = A = Khoảng 80 mét vuông | A A | B B | C C
+2 = A = Thứ Bảy này lúc 11 giờ | A A | B B | C C
+3 = A = Rất yên, nhất là ban đêm | A A | B B | C C
+4 = A = Một cặp vợ chồng từ Seattle | A A | B B | C C
+5 = A = Khoảng 1.200 đô | A A | B B | C C
+6 = A = Có, cho hai xe | A A | B B | C C
+7 = A = Họ chuyển ra nước ngoài | A A | B B | C C
+8 = A = Có trường tiểu học cách hai dãy | A A | B B | C C
+9 = A = Được, tôi chuẩn bị giấy tờ | A A | B B | C C
+10 = A = Mới thay năm ngoái | A A | B B | C C
+
+# t256 | Bộ 56: Nhân viên nhà hàng · Restaurant Staff
+TIP Nhân viên nhà hàng: ca làm, thực đơn, phục vụ. Câu đáp phù hợp tình huống làm việc.
+V server || nhân viên phục vụ
+V kitchen || nhà bếp
+V shift || ca
+V tips || tiền boa
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Who is working the lunch shift tomorrow?
+B (A) Samantha and Paul.
+B (B) At eleven thirty.
+B (C) Lunch is good.
+C Where are the clean glasses?
+D (A) On the shelf above the sink.
+D (B) Yes, they're clean.
+D (C) At about four.
+A How many tables are reserved for tonight?
+B (A) Eleven so far.
+B (B) By the window.
+B (C) At seven.
+C Did the chef change the menu?
+D (A) He added two new desserts.
+D (B) The chef is on the left.
+D (C) A menu of drinks.
+A What time does the kitchen close?
+B (A) At ten thirty.
+B (B) Behind the bar.
+B (C) The kitchen is big.
+C Could you cover my shift on Friday?
+D (A) Let me check my schedule.
+D (B) At the cover charge.
+D (C) A shift in the wind.
+A Why is the dishwasher not working?
+B (A) It needs a new pump.
+B (B) By the sink.
+B (C) For about an hour.
+C Who is waiting on table twelve?
+D (A) I just took their order.
+D (B) The table is wooden.
+D (C) At twelve.
+A Are tips shared among the staff?
+B (A) Yes, divided equally at the end of the week.
+B (B) A tip for the road.
+B (C) To the cook.
+C How long is the break?
+D (A) Thirty minutes.
+D (B) By the back door.
+D (C) The break is long.
+1 = A = Samantha và Paul | A A | B B | C C
+2 = A = Trên kệ phía trên bồn rửa | A A | B B | C C
+3 = A = Đến giờ là 11 bàn | A A | B B | C C
+4 = A = Thêm hai món tráng miệng | A A | B B | C C
+5 = A = 10:30 | A A | B B | C C
+6 = A = Để tôi xem lịch | A A | B B | C C
+7 = A = Cần bơm mới | A A | B B | C C
+8 = A = Tôi vừa nhận gọi món | A A | B B | C C
+9 = A = Có, chia đều cuối tuần | A A | B B | C C
+10 = A = 30 phút | A A | B B | C C
+
+# t257 | Bộ 57: Studio thiết kế · Design and Photography Studios
+TIP Studio: câu đáp cho dự án, hạn, chi phí. Nhiễu hay lặp từ khoá nhưng nghĩa khác.
+V portfolio || hồ sơ năng lực
+V draft || bản nháp
+V deadline || hạn chót
+V client || khách hàng
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When will the first draft be ready?
+B (A) By Wednesday evening.
+B (B) In the design room.
+B (C) A draft of cold air.
+C Who is the client for this project?
+D (A) A hotel chain.
+D (B) It's due on Friday.
+D (C) A project at school.
+A Can I see your portfolio?
+B (A) Sure, I'll bring it over.
+B (B) At the port.
+B (C) Yes, it's folio.
+C How much do you charge for a photo session?
+D (A) A hundred and fifty dollars an hour.
+D (B) At the studio downtown.
+D (C) I took the photo.
+A Which colors does the client prefer?
+B (A) Blue and white.
+B (B) By the end of next week.
+B (C) A colorful client.
+C Where is the studio located?
+D (A) On Harbor Road, near the bridge.
+D (B) At ten o'clock.
+D (C) It's a nice studio.
+A Could you change the logo's font?
+B (A) I'll try a few different ones.
+B (B) At the print shop.
+B (C) The logo is red.
+C Did the client approve the design?
+D (A) She asked for small changes.
+D (B) In the design office.
+D (C) It was designed well.
+A How long does editing take?
+B (A) About three days.
+B (B) In the editing room.
+B (C) Yes, I edited it.
+C When is the deadline for the final version?
+D (A) The end of the month.
+D (B) A final version of the book.
+D (C) At the dead end.
+1 = A = Trước tối thứ Tư | A A | B B | C C
+2 = A = Một chuỗi khách sạn | A A | B B | C C
+3 = A = Được, tôi mang qua | A A | B B | C C
+4 = A = 150 đô một giờ | A A | B B | C C
+5 = A = Xanh dương và trắng | A A | B B | C C
+6 = A = Trên đường Harbor gần cầu | A A | B B | C C
+7 = A = Tôi sẽ thử vài phông | A A | B B | C C
+8 = A = Cô ấy yêu cầu sửa nhỏ | A A | B B | C C
+9 = A = Khoảng ba ngày | A A | B B | C C
+10 = A = Cuối tháng | A A | B B | C C
+
+# t258 | Bộ 58: Lễ tân và khách đến · Reception and Visitors
+TIP Lễ tân: câu đáp hướng dẫn khách, hẹn gặp, để lại lời nhắn. Nhiễu hay đáp sai chủ đề.
+V receptionist || lễ tân
+V appointment || cuộc hẹn
+V visitor || khách
+V lobby || sảnh
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Do you have an appointment?
+B (A) Yes, at three with Mr. Reid.
+B (B) On the third floor.
+B (C) A point of view.
+C Where should I wait?
+D (A) Please take a seat in the lobby.
+D (B) At about five.
+D (C) Yes, it's a long wait.
+A Who are you here to see?
+B (A) Ms. Anders in accounting.
+B (B) At the main entrance.
+B (C) Yes, I'm here.
+C Could you sign in, please?
+D (A) Of course. Where do I write?
+D (B) A sign on the door.
+D (C) At the entrance.
+A How long will Mr. Reid be?
+B (A) He should be free in ten minutes.
+B (B) On the fifth floor.
+B (C) He's a tall man.
+C Would you like some water?
+D (A) Yes, thank you.
+D (B) At the water cooler.
+D (C) It's very clean.
+A Can I leave my umbrella here?
+B (A) There's a stand by the door.
+B (B) It's raining outside.
+B (C) A nice umbrella.
+C Is the meeting still on for ten?
+D (A) It has been moved to eleven.
+D (B) In the conference room.
+D (C) The meeting was good.
+A Where is the restroom?
+B (A) Down the hall on the left.
+B (B) It's closed for repairs.
+B (C) At noon.
+C Is parking validated for visitors?
+D (A) Yes, I'll stamp your ticket.
+D (B) On the first level.
+D (C) Visitors are welcome.
+1 = A = Có, lúc 3 giờ với ông Reid | A A | B B | C C
+2 = A = Mời ngồi ở sảnh | A A | B B | C C
+3 = A = Bà Anders phòng kế toán | A A | B B | C C
+4 = A = Được, ký ở đâu | A A | B B | C C
+5 = A = Khoảng 10 phút nữa ông rảnh | A A | B B | C C
+6 = A = Vâng, cảm ơn | A A | B B | C C
+7 = A = Có giá để ô cạnh cửa | A A | B B | C C
+8 = A = Đã dời sang 11 giờ | A A | B B | C C
+9 = A = Cuối hành lang bên trái | A A | B B | C C
+10 = A = Có, tôi đóng dấu vé | A A | B B | C C
