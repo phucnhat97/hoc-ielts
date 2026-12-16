@@ -1,0 +1,347 @@
+# t201 | Bộ 1: Where, When, Who · Hỏi nơi chốn, thời gian, người
+TIP Nghe kỹ từ để hỏi đầu câu (Where, When, Who, Why, How). Đáp án đúng trả lời đúng loại thông tin đó. Cẩn thận câu có từ nghe giống câu hỏi nhưng nghĩa khác.
+V reception desk || quầy lễ tân
+V quarterly report || báo cáo hằng quý
+V deadline || hạn chót
+V be in charge of || phụ trách
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C, không in chữ như đề thật.
+A Where can I find the new printer paper?
+B (A) It's in the supply closet down the hall.
+B (B) Yes, the paper was very good.
+B (C) I'll print it tomorrow.
+C When is the quarterly report due?
+D (A) By the end of this week.
+D (B) In the conference room.
+D (C) Yes, it's quarterly.
+A Who is in charge of the Henderson account?
+B (A) The account is on the second floor.
+B (B) Ms. Park took it over last month.
+B (C) About twenty thousand dollars.
+C Where did you put the sales figures?
+D (A) They went up by ten percent.
+D (B) I'll figure it out.
+D (C) They're on your desk, next to the phone.
+A When does the new employee start?
+B (A) She starts on Monday morning.
+B (B) At the employee entrance.
+B (C) Yes, she's very good at it.
+C Who should I give this invoice to?
+D (A) Please send it to the accounting department.
+D (B) It's a very large voice.
+D (C) Sometime next week.
+A Where is the training session being held?
+B (A) For about three hours.
+B (B) In the east wing, room two oh four.
+B (C) Yes, I trained for a month.
+C When will the elevator be repaired?
+D (A) It's on the fourth floor.
+D (B) The technician said by this afternoon.
+D (C) No, I prefer the stairs.
+A Who sent the package that arrived this morning?
+B (A) I think it was from our supplier in Ohio.
+B (B) At about nine o'clock.
+B (C) It was a nice morning.
+C Where do we keep the visitor badges?
+D (A) The visitors left early.
+D (B) At the reception desk, in the top drawer.
+D (C) Yes, they keep them clean.
+1 = B = Câu hỏi hỏi vị trí giấy in: "in the supply closet" (trong tủ vật tư) trả lời đúng | A A | B B | C C
+2 = A = When hỏi thời hạn: "By the end of this week" | A A | B B | C C
+3 = B = Who hỏi người phụ trách: "Ms. Park" | A A | B B | C C
+4 = C = Where hỏi vị trí: "on your desk, next to the phone" | A A | B B | C C
+5 = A = When hỏi ngày bắt đầu: "on Monday morning" | A A | B B | C C
+6 = A = Who hỏi nên đưa cho ai: "the accounting department" (phòng kế toán) | A A | B B | C C
+7 = B = Where hỏi địa điểm: "In the east wing, room two oh four" | A A | B B | C C
+8 = B = When hỏi thời điểm sửa xong: "by this afternoon" | A A | B B | C C
+9 = A = Who hỏi người gửi: "our supplier in Ohio" | A A | B B | C C
+10 = B = Where hỏi chỗ để thẻ khách: "At the reception desk" | A A | B B | C C
+
+# t202 | Bộ 2: Why, How, What · Hỏi lý do, cách thức
+TIP Why thường được trả lời bằng "Because..." hoặc "To + động từ", nhưng cũng có thể không có từ Because. How many, How much, How long hỏi số lượng, giá, thời gian.
+V postpone || hoãn lại
+V reimburse || hoàn trả tiền
+V itinerary || lịch trình chuyến đi
+V attend || tham dự
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Why was the meeting postponed?
+B (A) Because the manager is out of town.
+B (B) At two thirty in the afternoon.
+B (C) I met him last year.
+C How many people are attending the workshop?
+D (A) It's on Thursday.
+D (B) About forty, I think.
+D (C) Yes, I took notes.
+A How long does the flight to Singapore take?
+B (A) Every morning at ten.
+B (B) About seven hours.
+B (C) Economy class, please.
+C Why did you change your hotel reservation?
+D (A) The first one was too far from the conference center.
+D (B) It was a great reservation.
+D (C) For three nights.
+A What's the best way to get to the airport?
+B (A) The airport is very busy.
+B (B) The shuttle bus leaves every twenty minutes.
+B (C) I'll get a ticket on Friday.
+C How much does a monthly parking pass cost?
+D (A) Fifty dollars for employees.
+D (B) I parked in the garage.
+D (C) It's next to the bank.
+A Why is the printer making that noise?
+B (A) It needs a new ink cartridge, I think.
+B (B) Please keep the noise down.
+B (C) No, it's a new model.
+C How do I submit an expense report?
+D (A) Through the online system on the intranet.
+D (B) It cost less than expected.
+D (C) The report is due Friday.
+A What time does the store open on Sundays?
+B (A) At noon, I believe.
+B (B) It's open to everyone.
+B (C) Sunday was fun.
+C Why hasn't Mr. Rossi answered my e-mail?
+D (A) He's been traveling all week.
+D (B) I sent it by e-mail.
+D (C) Yes, it's very expensive.
+1 = A = Why: lý do hoãn họp là quản lý đi vắng | A A | B B | C C
+2 = B = How many: số người, "About forty" | A A | B B | C C
+3 = B = How long: thời gian bay, "About seven hours" | A A | B B | C C
+4 = A = Why: "too far from the conference center" (quá xa trung tâm hội nghị) | A A | B B | C C
+5 = B = What's the best way: "The shuttle bus" | A A | B B | C C
+6 = A = How much: giá "Fifty dollars" | A A | B B | C C
+7 = A = Why: máy in kêu vì "needs a new ink cartridge" | A A | B B | C C
+8 = A = How do I: cách làm, "Through the online system" | A A | B B | C C
+9 = A = What time: "At noon" | A A | B B | C C
+10 = A = Why: lý do chưa trả lời, "traveling all week" | A A | B B | C C
+
+# t203 | Bộ 3: Yes/No và câu hỏi đuôi · Câu hỏi Yes/No
+TIP Với câu hỏi Yes/No, đáp án có thể không bắt đầu bằng Yes hay No mà trả lời gián tiếp. Câu hỏi đuôi (isn't it? don't you?) chỉ xác nhận lại thông tin.
+V reschedule || dời lịch
+V catering || dịch vụ ăn uống
+V proposal || đề xuất, bản đề án
+V in advance || trước, sớm
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Did you finish the budget proposal?
+B (A) Yes, I sent it to Mr. Chen this morning.
+B (B) The budget is on the shelf.
+B (C) No, I proposed it yesterday.
+C Is the conference room available at three?
+D (A) The conference lasts three days.
+D (B) I think it's booked for a client meeting.
+D (C) Yes, I'll room with him.
+A Do you know if the catering has been ordered?
+B (A) I'm not sure. Let me ask Linda.
+B (B) Yes, it was very tasty.
+B (C) I ordered the shirt in blue.
+C Haven't you received the updated schedule?
+D (A) Not yet. Could you forward it to me?
+D (B) Yes, I'll update my résumé.
+D (C) It starts at eight.
+A You're going to the sales seminar, aren't you?
+B (A) Yes, I signed up last week.
+B (B) The sales were very good.
+B (C) No, it's on the left.
+C Can I borrow your laptop charger?
+D (A) Sure, it's in my bag.
+D (B) The laptop is on sale.
+D (C) Yes, I'll charge you later.
+A Would you like to reschedule the interview?
+B (A) The view is wonderful.
+B (B) Yes, Thursday would work better for me.
+B (C) She interviewed me.
+C Has the shipment arrived yet?
+D (A) It was shipped in a blue box.
+D (B) The driver called to say he's on his way.
+D (C) Yes, we arrived on time.
+A Do I need to make a reservation in advance?
+B (A) It's best to, especially on weekends.
+B (B) I reserved the front seat.
+B (C) No, it's a long advance.
+C This restaurant is expensive, isn't it?
+D (A) It's near the station.
+D (B) Not really, compared with others in this area.
+D (C) Yes, I expect it will.
+1 = A = Did you finish: "Yes, I sent it to Mr. Chen" | A A | B B | C C
+2 = B = Hỏi phòng họp trống không: "I think it's booked" (nghĩa là không trống) | A A | B B | C C
+3 = A = Hỏi đã đặt đồ ăn chưa: "I'm not sure. Let me ask Linda." | A A | B B | C C
+4 = A = Haven't you received...: "Not yet" | A A | B B | C C
+5 = A = Câu hỏi đuôi xác nhận: "Yes, I signed up" | A A | B B | C C
+6 = A = Mượn sạc: "Sure, it's in my bag." | A A | B B | C C
+7 = B = Dời lịch phỏng vấn: "Thursday would work better" | A A | B B | C C
+8 = B = Hàng đến chưa: "the driver called... on his way" | A A | B B | C C
+9 = A = Có cần đặt trước: "It's best to" | A A | B B | C C
+10 = B = Đắt phải không: "Not really, compared with others" | A A | B B | C C
+
+# t204 | Bộ 4: Câu hỏi lựa chọn và đề nghị · Chọn, đề nghị, yêu cầu
+TIP Câu hỏi "A or B?" thường được trả lời bằng cách chọn một trong hai hoặc chọn cách khác, không dùng Yes hay No. Đề nghị (Would you like..., Why don't we...) thường được đáp bằng chấp nhận hoặc từ chối lịch sự.
+V prefer || thích hơn
+V conference call || cuộc họp qua điện thoại
+V carpool || đi chung xe
+V make it || có mặt được
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Would you prefer the window seat or the aisle seat?
+B (A) The aisle, please. I like to stretch my legs.
+B (B) Yes, I'd like to see it.
+B (C) The seat is broken.
+C Should we meet in the morning or after lunch?
+D (A) Either time is fine with me.
+D (B) We had lunch at noon.
+D (C) Yes, I'm meeting him.
+A Why don't we take a taxi to the airport?
+B (A) That's a good idea. It's faster.
+B (B) The taxes are included.
+B (C) The airplane was late.
+C Could you help me carry these boxes?
+D (A) I'd be glad to.
+D (B) They sell boxes next door.
+D (C) No, I haven't carried it.
+A Would you like some coffee while you wait?
+B (A) I waited for an hour.
+B (B) No, thanks. I just had some.
+B (C) A cup of tea is on the table.
+C Shall I send the documents by mail or by e-mail?
+D (A) E-mail would be quicker.
+D (B) She got the mail yesterday.
+D (C) Yes, the document is long.
+A How about carpooling to the conference next week?
+B (A) The conference was great.
+B (B) That would save us parking fees.
+B (C) I park behind the office.
+C Can you join the conference call at four?
+D (A) I have a client meeting then, but I can make it at five.
+D (B) The call came from the lobby.
+D (C) No, it's too long.
+A Which sample do you like better, the red one or the blue one?
+B (A) I like the blue one more.
+B (B) They're both samples.
+B (C) It's on the second shelf.
+C Do you want to go over the presentation now or after lunch?
+D (A) I prefer to do it now, if you have time.
+D (B) The presentation was in the lobby.
+D (C) It was a very long lunch.
+1 = A = Chọn ghế: "The aisle, please" (ghế lối đi) | A A | B B | C C
+2 = A = Chọn thời gian: "Either time is fine" | A A | B B | C C
+3 = A = Đề nghị đi taxi: "That's a good idea" | A A | B B | C C
+4 = A = Nhờ khiêng hộp: "I'd be glad to" | A A | B B | C C
+5 = B = Mời cà phê: "No, thanks. I just had some" | A A | B B | C C
+6 = A = Gửi thư hay email: "E-mail would be quicker" | A A | B B | C C
+7 = B = Đi chung xe: "save us parking fees" | A A | B B | C C
+8 = A = Họp qua điện thoại lúc 4 giờ: không được, đề nghị 5 giờ | A A | B B | C C
+9 = A = Chọn mẫu: "I like the blue one more" | A A | B B | C C
+10 = A = Xem lại bài thuyết trình lúc nào: "I prefer to do it now" | A A | B B | C C
+
+# t205 | Bộ 5: Câu khẳng định và câu đáp gián tiếp · Câu nói không phải câu hỏi
+TIP Ở Part 2 có câu nói bình thường (không phải câu hỏi). Hãy chọn câu đáp tự nhiên, thể hiện sự đồng ý, ngạc nhiên hay đưa thêm thông tin. Tránh câu có từ giống nhưng không liên quan.
+V out of order || hỏng, không hoạt động
+V extension || số máy lẻ, gia hạn
+V approve || phê duyệt
+V a copy of || một bản sao của
+G Nghe câu rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A The projector in room two isn't working.
+B (A) I'll call the technician right away.
+B (B) The room has two doors.
+B (C) Yes, the project is almost finished.
+C I'm having trouble logging in to my account.
+D (A) Have you tried resetting your password?
+D (B) The log is in the cabinet.
+D (C) Please sign in at the desk.
+A I'll need a copy of the contract by noon.
+B (A) I'll copy it right now.
+B (B) The contract was signed last year.
+B (C) I'll bring it to your office in ten minutes.
+C The elevator is out of order again.
+D (A) Let's take the stairs, then.
+D (B) I ordered it last week.
+D (C) Yes, it's on the third floor.
+A Our sales have increased by fifteen percent this quarter.
+B (A) That's wonderful news.
+B (B) I'll sell it for less.
+B (C) The quarter is on the table.
+C I think we should hire another designer.
+D (A) I agree. The team is overloaded.
+D (B) The design is excellent.
+D (C) Yes, she hired a car.
+A The manager hasn't approved my vacation request yet.
+B (A) I'll vacate the room.
+B (B) Maybe you should remind him.
+B (C) I took a vacation in July.
+C Extension 204 doesn't seem to be working.
+D (A) The extension is on page four.
+D (B) Try using the phone in the lobby.
+D (C) I'm sorry, it's not long enough.
+A I can't find the file you sent me yesterday.
+B (A) I'll send it to you again.
+B (B) The file was very thin.
+B (C) Yes, it was yesterday.
+C The new coffee machine is very noisy.
+D (A) I know. I'm asking maintenance to look at it.
+D (B) A cup of coffee, please.
+D (C) We bought it at a new store.
+1 = A = Máy chiếu hỏng: "I'll call the technician" | A A | B B | C C
+2 = A = Không đăng nhập được: "Have you tried resetting your password?" | A A | B B | C C
+3 = C = Cần bản hợp đồng trước trưa: "in ten minutes" | A A | B B | C C
+4 = A = Thang máy hỏng: "Let's take the stairs" | A A | B B | C C
+5 = A = Doanh số tăng: "That's wonderful news" | A A | B B | C C
+6 = A = Nên thuê thêm nhà thiết kế: "I agree" | A A | B B | C C
+7 = B = Chưa được duyệt phép: "you should remind him" | A A | B B | C C
+8 = B = Máy lẻ 204 không dùng được: "Try using the phone in the lobby" | A A | B B | C C
+9 = A = Không tìm thấy tệp: "I'll send it to you again" | A A | B B | C C
+10 = A = Máy pha cà phê ồn: "I'm asking maintenance" | A A | B B | C C
+
+# t206 | Bộ 6: Tổng hợp, mức khó hơn · Ôn tổng hợp
+TIP Bộ cuối trộn mọi dạng câu hỏi và nhiều bẫy: từ đồng âm, từ lặp lại từ trong câu hỏi, đáp án đúng nhưng trả lời câu hỏi khác. Nghe nghĩa cả câu, đừng chọn theo một từ quen.
+V shipment || lô hàng
+V invoice || hoá đơn
+V colleague || đồng nghiệp
+V renew || gia hạn
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When do you need to renew your passport?
+B (A) It expires in March.
+B (B) I passed the exam.
+B (C) At the airport, I suppose.
+C Who's going to present at the board meeting?
+D (A) The board is in the lobby.
+D (B) Our director, I believe.
+D (C) At nine o'clock tomorrow.
+A Why is the invoice higher than usual?
+B (A) It includes a charge for express shipping.
+B (B) Yes, it's on the highest shelf.
+B (C) He voiced his opinion.
+C Where should I leave the shipment?
+D (A) Just sign here, please.
+D (B) Behind the main counter would be fine.
+D (C) It was shipped last Friday.
+A Would you mind closing the window?
+B (A) Not at all. It's getting cold.
+B (B) The windows are very large.
+B (C) Yes, I mind the weather.
+C How often does the train to the city run?
+D (A) Every fifteen minutes during rush hour.
+D (B) It's a long train.
+D (C) I ran to the station.
+A What did your colleague say about the new policy?
+B (A) She thinks it's fair.
+B (B) Politely, I suppose.
+B (C) On the first of May.
+C Isn't the training session mandatory?
+D (A) Yes, all new staff have to attend.
+D (B) I'm very tired of training.
+D (C) It was a mandatory price.
+A Which department is handling the complaint?
+B (A) I complained to the manager.
+B (B) Customer service, I think.
+B (C) The department store closes at six.
+C Could you tell me how to get to the Grand Hotel?
+D (A) Take the second left and walk two blocks.
+D (B) It's a grand idea.
+D (C) I'll tell you tomorrow.
+1 = A = When: "It expires in March" | A A | B B | C C
+2 = B = Who: "Our director" | A A | B B | C C
+3 = A = Why: hoá đơn cao vì phí giao nhanh | A A | B B | C C
+4 = B = Where: "Behind the main counter" | A A | B B | C C
+5 = A = Would you mind...: "Not at all" (đồng ý) | A A | B B | C C
+6 = A = How often: "Every fifteen minutes" | A A | B B | C C
+7 = A = What did she say: "She thinks it's fair" | A A | B B | C C
+8 = A = Bắt buộc phải không: "Yes, all new staff have to attend" | A A | B B | C C
+9 = B = Which department: "Customer service" | A A | B B | C C
+10 = A = Hỏi đường: "Take the second left" | A A | B B | C C

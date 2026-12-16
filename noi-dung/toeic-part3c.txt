@@ -1,0 +1,75 @@
+# t309 | Planning a Business Trip · Chuyến công tác
+TIP Nghe các con số: ngày đi, ngày về, số tiền. Câu hỏi hay hỏi "when" hoặc "how much", và đáp án thường khác con số đầu tiên.
+V itinerary || lịch trình
+V boarding pass || thẻ lên máy bay
+V per diem || phụ cấp mỗi ngày
+V layover || thời gian nối chuyến
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hi, Grace. I'm traveling to the Berlin office next week. Could you book my flight?
+B Of course, Tom. When would you like to leave?
+A I need to be there for the Tuesday morning meeting, so I'd like to fly out on Monday afternoon.
+B There's a direct flight at four fifteen, but it's quite expensive. A flight with a layover in Amsterdam costs two hundred dollars less.
+A I'd rather take the direct one. Time is important on this trip.
+B Understood. And when would you like to return?
+A Friday evening, if possible. Oh, and do I get a daily allowance for meals?
+B Yes, it's sixty dollars per day. I'll send your itinerary by e-mail this afternoon.
+1 What does the man ask the woman to do? = A = Đặt vé máy bay cho chuyến đi Berlin | A A Book a flight | B B Change a meeting | C C Reserve a hotel | D D Order some food
+2 Why does the man choose the more expensive flight? = D = Anh coi trọng thời gian | A A It has better seats | B B It leaves later | C C It includes meals | D D It saves time
+3 What will the woman send this afternoon? = B = Cô gửi lịch trình qua email | A A A receipt | B B An itinerary | C C A boarding pass | D D A payment form
+
+# t310 | A Project Budget · Ngân sách dự án
+TIP Khi có ba người nói, hãy để ý ai đưa vấn đề, ai đề nghị, ai quyết định. Quyết định cuối cùng thường nằm ở người có chức vụ cao nhất.
+V budget || ngân sách
+V cut back || cắt giảm
+V approve || duyệt
+V overtime || làm thêm giờ
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Thanks for joining me. We need to talk about the budget for the website redesign. Dana, where do we stand?
+C We've spent about seventy percent of the money, but the project is only half finished.
+B That's worrying. Part of the problem is overtime. The designers have been working late for weeks.
+A Could we hire a freelancer to help with the coding?
+C That would cost less than paying overtime. I can ask the finance department to approve it.
+B And maybe we could cut back on the printed materials. We can share the brochures online instead.
+A I like that idea. Dana, please talk to finance today. Ahmed, make a list of what we can move online.
+B I'll have it ready by tomorrow morning.
+1 What is the main topic of the conversation? = C = Họ bàn về ngân sách cho dự án thiết kế lại trang web | A A A hiring plan | B B A client complaint | C C A project budget | D D A new product
+2 What does Dana suggest? = A = Thuê một người làm tự do | A A Hiring a freelancer | B B Asking for a bonus | C C Delaying the project | D D Selling the website
+3 What will Ahmed do by tomorrow morning? = B = Lập danh sách tài liệu chuyển lên mạng | A A Meet the clients | B B Make a list | C C Talk to finance | D D Write the code
+
+# t311 | Repairing Equipment · Sửa thiết bị
+TIP Câu hỏi suy luận hay dùng "probably" hoặc "suggest". Hãy nghe ý ngầm, không chỉ câu nói trực tiếp.
+V technician || kỹ thuật viên
+V warranty || bảo hành
+V replace || thay thế
+V malfunction || trục trặc
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Maintenance desk, Luis speaking.
+B Hi, Luis. It's Hannah from the print shop on the third floor. Our large printer keeps jamming, and we have a rush order due at five.
+A I'll send a technician right away. When did the problem start?
+B It started this morning. We cleaned it twice, but it still doesn't work.
+C Hannah, I'm over here at the supply closet. I found a spare printer from last year's order. It's already set up.
+B Oh, that's perfect, Ms. Okafor. Could you bring it down?
+C Sure, but it's quite heavy. Luis, can you help me carry it?
+A No problem. I'll meet you at the elevator, and the technician can look at the broken one afterward.
+1 Where does the woman work? = B = Hannah làm ở tiệm in tầng ba | A A At a hotel | B B At a print shop | C C At a bakery | D D At a bank
+2 What does Ms. Okafor suggest? = D = Dùng một chiếc máy in dự phòng đã cài sẵn | A A Buying a new printer | B B Calling the manufacturer | C C Postponing the order | D D Using a spare printer
+3 What will Luis probably do next? = A = Anh sẽ gặp bà Okafor ở thang máy để giúp khiêng | A A Help carry a machine | B B Order more paper | C C Call a technician | D D Clean the printer
+
+# t312 | A Farewell and a Promotion · Tiệc chia tay và thăng chức
+TIP Chú ý lý do và dịp: "retire", "transfer", "promote". Câu hỏi thường hỏi ai làm gì cho buổi tiệc.
+V retire || nghỉ hưu
+V promote || thăng chức
+V colleague || đồng nghiệp
+V gift card || thẻ quà tặng
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Did you hear that Mr. Wilson is retiring at the end of next month?
+B I did. He's been with the company for thirty years. We should organize a farewell party.
+C Good idea. I heard that Alice Moreno is going to replace him as head of the sales department.
+A That's well deserved. She's been the top salesperson for three years in a row.
+B Let's do one party for both of them. We could have it on the last Friday of the month.
+C I'll check with the manager about using the conference room. Should we collect money for a gift?
+A Yes, a gift card for a restaurant would be nice. Everyone can contribute ten dollars.
+B I'll make a card for people to sign. Can you two invite the other departments?
+1 What are the speakers planning? = C = Họ lên kế hoạch cho tiệc chia tay và chúc mừng thăng chức | A A A training day | B B A client lunch | C C A party | D D A product launch
+2 What will the woman (C) do? = A = Cô hỏi quản lý về việc dùng phòng họp | A A Ask about a room | B B Buy a card | C C Order food | D D Write a speech
+3 What does the man (B) say he will do? = B = Anh làm tấm thiệp để mọi người ký | A A Collect money | B B Make a card | C C Give a speech | D D Invite guests

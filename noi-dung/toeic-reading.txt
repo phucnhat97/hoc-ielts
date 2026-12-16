@@ -1,0 +1,91 @@
+# t701 | Order Confirmation E-mail · Email xác nhận đơn hàng
+TIP Đọc câu hỏi trước, rồi tìm thông tin trong bài. Với email, nhìn dòng tiêu đề, người gửi và câu mở đầu để biết mục đích.
+V confirm || xác nhận
+V shipping || vận chuyển
+V estimated || ước tính
+V tracking number || mã theo dõi đơn
+P To: Ms. Helen Ortiz. From: Customer Service, BrightHome. Subject: Your order has been confirmed.
+P Dear Ms. Ortiz, thank you for shopping at BrightHome. We have received your order for one desk lamp and two storage boxes. The total, including shipping, is $64.50.
+P Your order will leave our warehouse on Tuesday, and the estimated delivery date is Friday. You will receive a tracking number by e-mail once the package has shipped.
+P If you need to change your delivery address, please call us before Tuesday at noon. After that time, we cannot guarantee any changes. Thank you again for your business.
+G Đọc email rồi chọn đáp án đúng cho mỗi câu hỏi.
+1 What is the purpose of the e-mail? = B = Email xác nhận đơn hàng | A A To advertise a sale | B B To confirm an order | C C To offer a refund | D D To ask for a review
+2 When will the order probably arrive? = D = Dự kiến giao vào thứ Sáu | A A Monday | B B Tuesday | C C Wednesday | D D Friday
+3 What should Ms. Ortiz do if she wants to change her address? = A = Gọi cho công ty trước trưa thứ Ba | A A Call before Tuesday noon | B B Send a new order | C C Visit the store | D D Reply with her tracking number
+
+# t702 | A Building Notice · Thông báo trong toà nhà
+TIP Thông báo thường nêu: chuyện gì, khi nào, ai bị ảnh hưởng, và cần làm gì. Gạch chân ngày giờ khi đọc.
+V maintenance || bảo trì
+V inconvenience || phiền toái
+V parking garage || bãi xe có mái
+V resume || tiếp tục lại
+P NOTICE TO ALL TENANTS of the Riverside Office Tower.
+P The parking garage will be closed for maintenance from Friday, June 6, at 6:00 p.m. until Monday, June 9, at 7:00 a.m. During this time, tenants may park in the lot across the street at the Grand Hotel at a reduced rate of five dollars per day. Please show your tenant card at the hotel's front desk to receive this price.
+P Elevator inspections will also take place on Saturday, June 7, between 9:00 a.m. and noon. Elevators may be unavailable during this time, and we ask visitors to use the stairs.
+P We apologize for any inconvenience. Questions may be directed to the building manager, Mr. Evans, at extension 210.
+G Đọc thông báo rồi chọn đáp án đúng cho mỗi câu hỏi.
+1 Who is the notice for? = C = Dành cho người thuê văn phòng | A A Hotel guests | B B Building managers | C C Office tenants | D D Delivery drivers
+2 How can tenants get the reduced parking rate? = A = Xuất trình thẻ cư dân ở quầy khách sạn | A A By showing a tenant card | B B By calling Mr. Evans | C C By paying in advance | D D By parking before six
+3 What will happen on Saturday morning? = B = Kiểm tra thang máy | A A The garage will reopen | B B The elevators will be inspected | C C The lobby will close | D D The hotel will open
+
+# t703 | A Job Advertisement · Quảng cáo tuyển dụng
+TIP Ở quảng cáo tuyển dụng, tìm: vị trí, yêu cầu, hạn nộp và cách nộp. Câu hỏi hay hỏi yêu cầu mà ứng viên "không" cần, nên hãy loại trừ từng ý.
+V position || vị trí công việc
+V qualification || trình độ, yêu cầu
+V applicant || người nộp đơn
+V deadline || hạn chót
+P WANTED: Customer Service Representative, Bayside Travel.
+P Bayside Travel, a growing agency, is looking for a friendly and organized person to join our service team. The employee will answer phone calls and e-mails from customers, help them book trips, and solve problems.
+P Qualifications: at least one year of customer service experience; good communication skills; ability to work some weekends. A college degree is not required, but knowledge of a second language is an advantage.
+P To apply, send your résumé and a short cover letter to jobs@baysidetravel.example by March 15. Selected applicants will be contacted for an interview during the last week of March.
+G Đọc quảng cáo rồi chọn đáp án đúng cho mỗi câu hỏi.
+1 What will the employee mainly do? = A = Trả lời khách và giúp đặt chuyến đi | A A Help customers | B B Plan tours abroad | C C Manage the accounts | D D Train new staff
+2 What is NOT required for the position? = C = Không yêu cầu bằng đại học | A A Customer service experience | B B Good communication skills | C C A college degree | D D Weekend availability
+3 What must applicants send? = D = Gửi sơ yếu lý lịch và một thư xin việc ngắn | A A A reference letter | B B A photograph | C C A certificate | D D A résumé and a cover letter
+
+# t704 | An Internal Memo · Bản ghi nhớ nội bộ
+TIP Memo có phần "To/From/Date/Subject". Hãy đọc dòng Subject trước. Chú ý những thay đổi và ngày hiệu lực.
+V memo || bản ghi nhớ
+V recycle || tái chế
+V implement || triển khai
+V employee || nhân viên
+P MEMO. To: All employees. From: Office Manager. Date: September 2. Subject: New recycling program.
+P Starting on September 15, our office will begin a recycling program. Blue bins for paper and plastic will be placed near each printer and in the break room. Please do not put food waste in these bins.
+P In addition, to reduce paper use, the printers will be set to print on both sides by default. If you need to print on one side only, you can change the setting before printing.
+P A short information session will be held on September 10 at 12:30 in the cafeteria. Lunch will be provided. Please let me know by September 8 if you plan to attend.
+G Đọc bản ghi nhớ rồi chọn đáp án đúng cho mỗi câu hỏi.
+1 What is the memo about? = B = Chương trình tái chế mới | A A A new printer | B B A recycling program | C C A cafeteria menu | D D A holiday schedule
+2 What will change with the printers? = A = Mặc định in hai mặt | A A They will print on both sides | B B They will print in color | C C They will move to the break room | D D They will be replaced
+3 What should employees do by September 8? = D = Báo cho quản lý nếu muốn dự buổi giới thiệu | A A Place a bin | B B Order lunch | C C Move a printer | D D Tell the manager if they will attend
+
+# t705 | A News Article · Bài báo về công ty
+TIP Bài báo thường nêu sự kiện ở đoạn đầu, chi tiết ở đoạn giữa, và kế hoạch tương lai ở cuối. Câu hỏi "What is suggested" cần suy luận nhẹ từ chi tiết.
+V expand || mở rộng
+V headquarters || trụ sở chính
+V workforce || lực lượng lao động
+V announce || công bố
+P GREENVALE (May 12). Hartman Foods, a maker of frozen meals, announced yesterday that it will open a second factory in Greenvale next spring.
+P The company, whose headquarters are in Denver, has grown quickly over the past three years as more customers have chosen ready-made meals. "Our current factory can't keep up with demand," said CEO Julia Hartman.
+P The new factory is expected to create about two hundred jobs. Local officials welcomed the news. "This investment will help our community," said Mayor Dan Reyes, who added that the city will help improve the road leading to the site.
+P Hartman Foods plans to hire most of the workforce locally. Job fairs will be held in the fall, and details will be posted on the company's website.
+G Đọc bài báo rồi chọn đáp án đúng cho mỗi câu hỏi.
+1 Why is Hartman Foods opening a new factory? = C = Vì nhu cầu tăng, nhà máy hiện tại không đủ | A A To save money | B B To move its headquarters | C C To meet growing demand | D D To test a new product
+2 What will the city do? = A = Thành phố sẽ cải thiện con đường tới địa điểm | A A Improve a road | B B Build houses | C C Give a tax break | D D Hold a festival
+3 How can people find out about jobs? = D = Xem thông tin trên trang web của công ty | A A Calling the mayor | B B Visiting Denver | C C Reading a newspaper | D D Checking a website
+
+# t706 | A Text Message Chain · Chuỗi tin nhắn
+TIP Chuỗi tin nhắn có câu hỏi kiểu "At 10:15, what does Ms. Wu most likely mean when she writes ...?". Hãy hiểu ý trong ngữ cảnh, đừng dịch từng chữ.
+V text message || tin nhắn
+V pick up || đón, lấy
+V running late || đang trễ
+V on my way || đang trên đường
+P Ana Silva (10:02): Are you at the office yet, Tom? The client is arriving at eleven.
+P Tom Weber (10:04): I'm running late. There was an accident on the highway. I should be there by 10:40.
+P Ana Silva (10:05): No problem. Could you pick up the sample boxes from the printer first? They called and said they're ready.
+P Tom Weber (10:07): The print shop is on my way. I'll get them.
+P Ana Silva (10:08): Great. I'll set up the conference room and get the presentation started on the screen.
+P Tom Weber (10:09): Thanks, Ana. Please tell the client we'll begin right on time.
+G Đọc chuỗi tin nhắn rồi chọn đáp án đúng cho mỗi câu hỏi.
+1 Why is Tom late? = B = Vì có tai nạn trên đường cao tốc | A A His car broke down | B B There was an accident | C C He missed a train | D D He was at the printer
+2 What does Ana ask Tom to do? = A = Lấy các hộp mẫu ở tiệm in | A A Pick up some boxes | B B Call the client | C C Set up the room | D D Print a presentation
+3 What will Ana most likely do next? = D = Chuẩn bị phòng họp và bài thuyết trình | A A Go to the print shop | B B Cancel the meeting | C C Meet the client outside | D D Prepare the conference room

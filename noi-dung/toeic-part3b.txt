@@ -1,0 +1,75 @@
+# t305 | Catering a Client Event · Tiệc cho khách hàng
+TIP Hai người cùng lên kế hoạch thường chia việc: "I'll... You could...". Nghe xem ai nhận việc gì.
+V catering || dịch vụ ăn uống
+V vegetarian || đồ chay
+V venue || địa điểm tổ chức
+V head count || số người dự
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Jun, have you finalized the plans for the client dinner on the twentieth?
+B Almost. I booked the Harbor Room, and the caterer has sent us two menu options.
+A Great. How many guests are we expecting?
+B The head count is thirty-five, but two of the guests are vegetarian, so I'll ask the caterer to add a meatless dish.
+A Good thinking. Do we have a speaker for the evening?
+B Mr. Alvarez has agreed to give a short welcome speech. I still need to find someone to present the awards.
+A I could do that, if you like. I've met most of the award winners already.
+B That would be a big help. I'll put your name in the program.
+1 What event are the speakers planning? = D = Họ lên kế hoạch cho bữa tối với khách hàng | A A A product demonstration | B B A staff training | C C A press conference | D D A client dinner
+2 What does the man say he will ask the caterer to do? = B = Thêm món chay cho hai vị khách | A A Lower the price | B B Add a vegetarian dish | C C Deliver early | D D Provide a speaker
+3 What does the woman offer to do? = A = Cô đề nghị trao giải thưởng | A A Present the awards | B B Book the venue | C C Print the menus | D D Invite more guests
+
+# t306 | Software Training · Học phần mềm mới
+TIP Khi có người "complain" hoặc "worry", câu hỏi sau thường hỏi giải pháp. Giải pháp thường nằm ở lượt nói cuối của người kia.
+V training session || buổi tập huấn
+V user manual || sách hướng dẫn
+V accounting software || phần mềm kế toán
+V access || quyền truy cập
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hi, Peter. Are you going to the training session on the new accounting software this afternoon?
+B I'm planning to, but I'm worried. I have a client call at two, and the session starts at one thirty.
+A It's supposed to last two hours. Maybe you could join late?
+B I'd miss the most important part. Is there a recording?
+A I don't think so, but the trainer will hand out a user manual, and there's a second session on Thursday morning.
+B Thursday works. Do I need to register again?
+A Yes. You can sign up on the intranet. Remember to use your employee ID to get access.
+B Thanks. I'll do it right after lunch.
+1 What is the man worried about? = C = Buổi tập huấn trùng với cuộc gọi khách hàng | A A Losing his password | B B Learning a new language | C C A scheduling conflict | D D The cost of a course
+2 What does the woman suggest? = B = Dự buổi thứ Năm | A A Skipping the call | B B Attending a later session | C C Watching a recording | D D Asking his manager
+3 What will the man probably do after lunch? = A = Anh sẽ đăng ký trên mạng nội bộ | A A Register online | B B Call a client | C C Read a manual | D D Meet the trainer
+
+# t307 | Moving the Office · Chuyển văn phòng
+TIP Nếu có người "I'm afraid..." hoặc "Unfortunately...", đó là tin xấu. Câu hỏi về vấn đề hay hỏi ngay những chỗ này.
+V relocate || chuyển chỗ
+V lease || hợp đồng thuê
+V commute || đi làm hằng ngày
+V furniture || đồ nội thất
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Mr. Costa, I have the details about our move to the new building on Elm Street.
+B Good. When is the move date?
+A The lease starts on the first of June, but the movers can only come on the fifteenth.
+B That's two weeks later than I hoped. Who's going to pay for the extra rent?
+A The landlord has agreed to waive it, so we won't pay anything until the move.
+B That's a relief. How will it affect people's commute?
+A The new office is closer to the subway, so most staff should save about twenty minutes each way.
+B Excellent. Please send an announcement to everyone today and ask them to label their boxes.
+1 What are the speakers discussing? = B = Họ bàn về việc chuyển văn phòng | A A A new hire | B B An office move | C C A budget cut | D D A product recall
+2 What problem does the woman mention? = A = Người vận chuyển chỉ đến được vào ngày 15 | A A The movers' schedule | B B A broken contract | C C A lack of space | D D A price increase
+3 What does the man ask the woman to do? = D = Gửi thông báo cho mọi người và nhắc dán nhãn thùng | A A Hire more movers | B B Call the landlord | C C Cancel the lease | D D Notify the staff
+
+# t308 | A Customer Complaint · Khách phàn nàn
+TIP Nhân viên dịch vụ thường xin lỗi rồi đưa hai cách giải quyết. Hãy nghe người khách chọn cách nào.
+V defective || bị lỗi
+V exchange || đổi hàng
+V receipt || biên lai
+V warranty || bảo hành
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Customer service, this is Paula. How can I help you?
+B Hi. I bought a coffee maker from your store two weeks ago, and it stopped working yesterday.
+A I'm sorry to hear that. Do you have your receipt?
+B Yes, I have it right here. And the machine is still under warranty.
+A Then you have two options. We can send you a replacement, or I can refund the full price to your credit card.
+B A refund would be better. I've been thinking of buying a different brand.
+A No problem. It takes about five business days. I'll e-mail you a return label so you can send the machine back free of charge.
+B That's great. Thank you for being so helpful.
+1 Why is the man calling? = C = Máy pha cà phê của ông bị hỏng | A A To buy a product | B B To change an address | C C To report a faulty item | D D To ask about opening hours
+2 What does the man decide to do? = A = Ông chọn nhận lại tiền | A A Get a refund | B B Get a replacement | C C Visit the store | D D Extend the warranty
+3 What will the woman send the man? = B = Cô gửi email nhãn trả hàng | A A A receipt | B B A return label | C C A new machine | D D A gift card

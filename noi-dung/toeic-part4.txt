@@ -1,0 +1,71 @@
+# t401 | A Store Announcement · Thông báo giảm giá
+TIP Với thông báo trong cửa hàng, các thông tin hay được hỏi là: bán gì, giảm bao nhiêu, đến khi nào, và cách nhận ưu đãi.
+V sale || đợt giảm giá
+V discount || giảm giá
+V checkout || quầy thanh toán
+V loyalty card || thẻ khách hàng thân thiết
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Attention, shoppers. Welcome to Baxter's Home Store. This weekend only, all kitchen appliances are thirty percent off. That includes blenders, coffee makers, and toasters. Items in the garden department are also reduced by fifteen percent. To receive the discount, simply show your loyalty card at the checkout. If you don't have a card yet, you can sign up for free at the customer service desk near the entrance. The sale ends Sunday at nine p.m. Thank you for shopping at Baxter's.
+1 What type of items are thirty percent off? = A = Đồ gia dụng nhà bếp giảm 30% | A A Kitchen appliances | B B Garden tools | C C Furniture | D D Cleaning supplies
+2 How can customers get the discount? = C = Xuất trình thẻ khách hàng thân thiết ở quầy thanh toán | A A By using a coupon | B B By shopping online | C C By showing a card | D D By paying cash
+3 When does the sale end? = D = Chủ nhật lúc 9 giờ tối | A A Friday at noon | B B Saturday at six | C C Sunday at noon | D D Sunday at nine
+
+# t402 | A Dental Office Voicemail · Tin nhắn thoại của phòng khám
+TIP Tin nhắn thoại thường có: ai gọi, vì sao gọi, và việc người nghe cần làm (gọi lại, mang theo gì, đến lúc nào).
+V appointment || cuộc hẹn
+V cancellation || việc huỷ
+V insurance || bảo hiểm
+V confirm || xác nhận
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+B Hello, Ms. Kim. This is Dr. Hall's office calling about your appointment this Thursday at ten thirty. Unfortunately, Dr. Hall has to attend a medical conference, so we need to reschedule. We have openings next Monday at nine or Tuesday at two. Please call us back at five five five, zero one four two, before the end of the day tomorrow to confirm. And remember to bring your updated insurance card to your next visit. We apologize for any inconvenience.
+1 Why is the speaker calling? = B = Phòng khám cần dời cuộc hẹn | A A To confirm a payment | B B To reschedule an appointment | C C To sell insurance | D D To announce a new location
+2 Why does the doctor need to change the date? = A = Bác sĩ phải dự một hội nghị y khoa | A A He will attend a conference | B B He is sick | C C He is on vacation | D D He is moving offices
+3 What is the listener asked to do? = D = Gọi lại trước cuối ngày mai và mang thẻ bảo hiểm mới | A A Pay a fee | B B Send an e-mail | C C Fill out a form | D D Call the office
+
+# t403 | An Airport Announcement · Thông báo ở sân bay
+TIP Thông báo sân bay hay có thay đổi cổng, giờ bay hoặc chuyến bị hoãn. Hãy nghe kỹ lý do và hướng dẫn tiếp theo.
+V boarding || lên máy bay
+V gate || cổng ra máy bay
+V delayed || bị hoãn
+V compensation || bồi thường
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+C May I have your attention, please. Flight two one seven to Chicago has been delayed due to heavy fog. The new departure time is seven forty-five p.m., and boarding will now take place at Gate twelve instead of Gate eight. Passengers affected by this delay may receive a meal voucher at the information desk near Gate ten. We apologize for the inconvenience and thank you for your patience. Please keep your boarding pass with you at all times, and listen for further announcements.
+1 What is the reason for the delay? = C = Sương mù dày | A A A mechanical problem | B B A staff shortage | C C Bad weather | D D A security check
+2 What has changed about the flight? = B = Giờ khởi hành và cổng lên máy bay | A A The destination | B B The gate and the time | C C The airline | D D The number of seats
+3 Where can passengers get a meal voucher? = A = Ở quầy thông tin gần cổng 10 | A A At an information desk | B B At Gate twelve | C C At a restaurant | D D At the ticket counter
+
+# t404 | A Radio Traffic Report · Bản tin giao thông
+TIP Bản tin giao thông nói nhanh về tên đường và thời gian. Hãy tập trung vào: đường nào bị tắc, vì sao, và khuyên đi đường nào.
+V traffic || giao thông
+V lane || làn đường
+V detour || đường vòng
+V commuter || người đi làm
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+D Good morning, commuters. This is your eight o'clock traffic update. There's a serious delay on Highway Nine heading into the city. An overturned truck is blocking two of the three lanes near exit fourteen, and traffic is backed up for about five miles. Crews are working to clear it, but it may take until ten o'clock. If you're driving downtown, we recommend taking Maple Avenue, which is moving well. The Eastside Bridge is also open, but expect some slowdowns. Stay tuned for the next update at eight thirty.
+1 What has caused the delay? = D = Một chiếc xe tải bị lật | A A A road repair | B B A parade | C C A power outage | D D A truck accident
+2 When will the road probably be cleared? = B = Khoảng 10 giờ | A A By eight thirty | B B By ten o'clock | C C By noon | D D By tomorrow
+3 What do the listeners recommend? = A = Chạy qua đại lộ Maple | A A Taking Maple Avenue | B B Using public transport | C C Waiting at home | D D Taking the bridge only
+
+# t405 | A Museum Tour · Hướng dẫn tham quan bảo tàng
+TIP Hướng dẫn viên thường nói thứ tự tham quan và quy định. Đáp án câu 3 hay là điều "please do / please don't".
+V exhibit || triển lãm
+V gallery || phòng trưng bày
+V flash photography || chụp ảnh có đèn flash
+V gift shop || cửa hàng lưu niệm
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Welcome to the City Art Museum. My name is Rosa, and I'll be your guide this morning. Our tour will last about ninety minutes. We'll begin in the modern art gallery, where you'll see works from the last fifty years, and then move upstairs to our new exhibit of photographs from the early twentieth century. Please remember that flash photography is not permitted, but you're welcome to take pictures without it. At the end of the tour, you can visit our gift shop on the ground floor. Now, if you'll follow me, we'll get started.
+1 Who most likely is the speaker? = B = Hướng dẫn viên bảo tàng | A A A security guard | B B A museum guide | C C An artist | D D A ticket seller
+2 How long will the tour last? = C = Khoảng 90 phút | A A Thirty minutes | B B An hour | C C Ninety minutes | D D Two hours
+3 What are the listeners told not to do? = A = Không dùng đèn flash khi chụp | A A Use a flash | B B Take photos | C C Visit the gift shop | D D Go upstairs
+
+# t406 | A Staff Meeting Talk · Buổi họp về chính sách mới
+TIP Trong buổi họp nhân viên, người quản lý thường nêu thay đổi, lý do, và ngày áp dụng. Chú ý từ "starting" và "effective".
+V policy || chính sách
+V remote work || làm việc từ xa
+V effective || có hiệu lực
+V feedback || phản hồi
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+B Good morning, everyone. Thanks for coming. I want to share a change to our work-from-home policy. Starting next month, employees may work remotely up to two days a week, as long as they come to the office for team meetings on Tuesdays. We made this change after reading the survey results, where most of you said you wanted more flexibility. To make it work, each manager will approve schedules by the end of this week. If you have questions or feedback, please send them to the human resources office.
+1 What is the main topic of the talk? = D = Chính sách làm việc từ xa mới | A A A new office location | B B A salary increase | C C A training program | D D A new work policy
+2 Why was the change made? = A = Do kết quả khảo sát nhân viên | A A Employees asked for it | B B Costs were too high | C C The office was too small | D D A client requested it
+3 What are listeners asked to do if they have questions? = C = Gửi cho phòng nhân sự | A A Ask their manager | B B Attend a meeting | C C Contact human resources | D D Check the website

@@ -1,0 +1,75 @@
+# t301 | Ordering Office Supplies · Đặt văn phòng phẩm
+TIP Đọc trước ba câu hỏi và các lựa chọn khi đang chờ audio. Câu 1 thường hỏi chủ đề hoặc nơi diễn ra, câu 3 thường hỏi việc sẽ làm tiếp theo.
+V supplies || vật tư, đồ dùng
+V on backorder || đang chờ hàng về
+V bulk || số lượng lớn
+V delivery fee || phí giao hàng
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hi, Daniel. Did you place the order for the printer paper yet? We're almost out.
+B Not yet, Rachel. I was checking prices. The supplier we usually use has raised its rates by ten percent.
+A Oh, that's a lot. Is there another company we could try?
+B Yes, Office Direct. Their paper is cheaper, and they don't charge a delivery fee if we order more than fifty boxes.
+A Fifty boxes is a bit much. Where would we store them?
+B There's some space in the storage room on the second floor. And we'd probably use them all by summer anyway.
+A Fine, but let's make sure they can deliver before Friday. We have a big mailing to send out.
+B Good point. I'll call them right now and ask. If they have the paper on backorder, I'll go back to our old supplier.
+1 What are the speakers mainly discussing? = B = Họ bàn về việc đặt giấy in cho văn phòng | A A staff schedule | B B an order for office paper | C C a mailing address | D D storage room repairs
+2 Why does the man suggest a new supplier? = C = Công ty mới rẻ hơn và miễn phí giao hàng khi đặt trên 50 hộp | A A The old one is closed | B B The old one is too far away | C C The new one is cheaper | D D The new one is faster
+3 What will the man do next? = A = Anh ấy nói sẽ gọi ngay để hỏi xem có giao được trước thứ Sáu không | A A Call a supplier | B B Move some boxes | C C Send a mailing | D D Check the storage room
+
+# t302 | Scheduling an Interview · Hẹn phỏng vấn
+TIP Khi hai người đang thương lượng thời gian, hãy ghi lại cả giờ bị từ chối lẫn giờ cuối cùng được chọn. Đáp án thường là giờ cuối cùng.
+V candidate || ứng viên
+V available || rảnh, có mặt được
+V reception || lễ tân, sảnh
+V résumé || sơ yếu lý lịch
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Good morning. This is Karen Lee from Brightway Design. I'm calling about the marketing position you applied for.
+B Oh, hello. Thank you for calling. I'm still very interested in the job.
+A Wonderful. We'd like to invite you for an interview. Would Tuesday at ten o'clock work for you?
+B I'm afraid I have a dentist appointment on Tuesday morning. Could we do the afternoon, maybe around two?
+A Let me check. Our design director is in a meeting until three, but Wednesday at two is open.
+B Wednesday is perfect. Where should I go when I arrive?
+A Come to the reception desk on the fourth floor. And please bring a printed copy of your résumé and three samples of your work.
+B Of course. I'll have those with me. Thanks again, Ms. Lee.
+1 Why is the woman calling? = A = Cô mời ứng viên đến phỏng vấn | A A To arrange an interview | B B To offer a job | C C To cancel an appointment | D D To ask for a reference
+2 Why can't the man come on Tuesday? = D = Anh có lịch khám nha sĩ buổi sáng thứ Ba | A A He is traveling | B B He has a meeting | C C He is on vacation | D D He has a medical appointment
+3 What does the woman ask the man to bring? = C = Bản in sơ yếu lý lịch và ba mẫu sản phẩm | A A A letter of reference | B B A photo ID | C C Examples of his work | D D A laptop
+
+# t303 | A Delayed Shipment · Hàng giao chậm
+TIP Khi có sự cố, người nói thường nêu nguyên nhân rồi đưa giải pháp. Câu hỏi hay hỏi "What is the problem?" và "What does the man offer to do?".
+V shipment || lô hàng
+V customs || hải quan
+V expedite || xúc tiến, giao nhanh
+V refund || hoàn tiền
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hello, this is Maria Santos at Greenfield Bakery. We were supposed to receive our flour shipment yesterday, but it hasn't arrived.
+B I'm sorry about that, Ms. Santos. Let me look at your order. Ah, it looks like the shipment is being held at customs.
+A Customs? But the flour comes from Canada, and we've never had a problem before.
+B There was a change in the paperwork this month. One form was missing a signature, so they stopped the shipment.
+A That's frustrating. I have a large wedding order to bake on Saturday.
+B I understand. I'll send the corrected form today and ask them to expedite it. You should have the flour by Friday morning.
+A If it doesn't come by then, I'll have to buy flour locally. Will I get a refund for the shipping cost?
+B Yes, absolutely. I'll note that on your account.
+1 What is the problem? = B = Lô bột mì đang bị giữ ở hải quan | A A The wrong flour was sent | B B A shipment is delayed | C C A price has increased | D D An order was canceled
+2 What caused the problem? = A = Một biểu mẫu thiếu chữ ký | A A A missing signature | B B A broken truck | C C A weather delay | D D A wrong address
+3 What does the man offer? = D = Gửi lại biểu mẫu, đẩy nhanh giao hàng và hoàn phí vận chuyển | A A A discount on the next order | B B A free sample | C C A local supplier | D D A refund of shipping costs
+
+# t304 | Booking a Conference · Đặt phòng hội nghị
+TIP Chú ý con số: số người, số đêm, giá tiền, ngày tháng. Câu hỏi chi tiết thường dùng số đã bị đổi trong cuộc trò chuyện.
+V attendee || người tham dự
+V banquet || tiệc lớn
+V rate || mức giá
+V block of rooms || nhóm phòng đặt trước
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Thank you for calling the Lakeside Hotel. How may I help you?
+B Hi, I'm organizing a sales conference for our company in October. We expect about eighty attendees.
+A Wonderful. Will they need rooms as well as meeting space?
+B Yes. We'd like a block of forty rooms for two nights, and one large meeting room with a projector.
+A We can offer you a special group rate of one hundred twenty dollars per night, if you book before the end of the month.
+B That sounds good. Is there a restaurant on site? We'd also like to hold a dinner on the second evening.
+A Yes, our banquet hall seats up to one hundred people. I can send you a menu and a quote by e-mail.
+B Please do. My address is on the website under Contact Us.
+1 What is the man planning? = C = Ông tổ chức hội nghị bán hàng | A A A wedding | B B A training course | C C A business conference | D D A product launch
+2 What is the group rate if the man books this month? = B = Giá nhóm 120 đô mỗi đêm nếu đặt trước cuối tháng | A A $80 | B B $120 | C C $140 | D D $200
+3 What will the woman send the man? = A = Cô gửi thực đơn và bảng báo giá qua email | A A A menu and a quote | B B A floor plan | C C A contract | D D A map

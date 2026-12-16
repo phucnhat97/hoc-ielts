@@ -1,0 +1,71 @@
+# t407 | A Restaurant Advertisement · Quảng cáo nhà hàng mới
+TIP Quảng cáo luôn có: tên, điểm đặc biệt, ưu đãi và cách liên hệ. Câu hỏi hay hỏi ưu đãi dành cho ai và trong thời gian nào.
+V grand opening || khai trương
+V cuisine || ẩm thực
+V reservation || đặt chỗ
+V complimentary || miễn phí
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+C Are you tired of the same old lunch? Then come to Olive Garden Bistro, opening this Saturday on Fifth Street. We serve fresh Mediterranean cuisine made with local ingredients, from grilled fish to homemade pasta. To celebrate our grand opening, all guests who arrive before noon on Saturday will receive a complimentary dessert. Reservations are recommended for groups of six or more. Call five five five, zero one nine eight, or visit our website to book a table. Olive Garden Bistro. Fresh food, friendly service.
+1 What is being advertised? = B = Một nhà hàng mới sắp khai trương | A A A cooking class | B B A new restaurant | C C A food truck | D D A grocery store
+2 Who will receive a free dessert? = A = Khách đến trước 12 giờ trưa thứ Bảy | A A Guests arriving before noon on Saturday | B B Anyone with a coupon | C C Groups of six or more | D D Customers who book online
+3 What does the speaker recommend for large groups? = D = Nên đặt chỗ trước | A A Arriving early | B B Ordering online | C C Paying in advance | D D Making a reservation
+
+# t408 | A Factory Safety Briefing · An toàn lao động
+TIP Bài hướng dẫn an toàn có nhiều câu mệnh lệnh: "always", "never", "make sure". Câu hỏi hay hỏi quy định bắt buộc và chỗ cần đến khi có sự cố.
+V safety glasses || kính bảo hộ
+V hazard || mối nguy
+V emergency exit || lối thoát hiểm
+V supervisor || người giám sát
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+D Welcome to your first day at Delta Manufacturing. Before you begin, I want to go over three important safety rules. First, always wear safety glasses and a hard hat when you're on the factory floor. Second, never operate a machine unless you've been trained to use it. If you see a hazard, such as a wet floor or a damaged cable, tell your supervisor immediately. Finally, learn where the emergency exits are. A map is posted near every door. If you have any questions, please ask me now.
+1 Who is the speaker most likely addressing? = C = Nhân viên mới của nhà máy | A A Customers | B B Inspectors | C C New employees | D D Delivery drivers
+2 What are listeners told to wear? = A = Kính bảo hộ và mũ cứng | A A Safety glasses and a hard hat | B B Gloves | C C Uniforms with names | D D Ear plugs
+3 What should listeners do if they see a hazard? = B = Báo ngay cho người giám sát | A A Fix it themselves | B B Tell a supervisor | C C Leave the building | D D Write a report
+
+# t409 | A Product Introduction · Giới thiệu sản phẩm
+TIP Khi người nói giới thiệu sản phẩm, câu hỏi thường hỏi điểm khác biệt mới và khi nào có bán. Chú ý từ "new", "improved", "available".
+V launch || ra mắt
+V battery life || thời lượng pin
+V feature || tính năng
+V available || có bán
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Thank you all for coming to today's launch event. I'm excited to introduce the Zenith X, our newest tablet. Compared with last year's model, the Zenith X is thinner, lighter, and has a battery that lasts up to fifteen hours. It also includes a new camera feature that automatically improves photos taken in low light. The tablet will be available in stores and online beginning the first of next month, at a starting price of four hundred ninety-nine dollars. Now, let me show you how it works.
+1 What is the speaker announcing? = D = Ra mắt một máy tính bảng mới | A A A store opening | B B A price cut | C C A company merger | D D A new product
+2 What is mentioned as an improvement? = A = Pin dùng được đến 15 giờ | A A Battery life | B B Screen size | C C Memory | D D Speaker quality
+3 When will the product be available? = C = Từ ngày 1 tháng sau | A A Today | B B Next week | C C Next month | D D Next year
+
+# t410 | A Conference Welcome · Khai mạc hội nghị
+TIP Bài khai mạc hay nêu lịch trình trong ngày, điều thay đổi và hướng dẫn thực tế (đăng ký, ăn trưa, wifi). Nghe thứ tự sự kiện.
+V keynote speaker || diễn giả chính
+V registration || đăng ký
+V session || phiên họp
+V refreshments || đồ ăn nhẹ
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+B Good morning and welcome to the Annual Marketing Conference. We have a full schedule today. The keynote speaker, Dr. Evelyn Ross, will begin in this hall at nine thirty. After that, you can choose from three breakout sessions. Please note that the session on social media has been moved from Room A to Room C because of the large number of participants. Lunch will be served at twelve thirty in the garden, and refreshments are available all day in the lobby. If you haven't picked up your name badge, please go to the registration desk. Enjoy the conference.
+1 Where is the talk most likely taking place? = B = Tại một hội nghị marketing | A A At a school | B B At a conference | C C At a hotel opening | D D At a trade show for cars
+2 What change does the speaker mention? = C = Phiên về mạng xã hội chuyển sang phòng C | A A The keynote time | B B The lunch menu | C C A room for a session | D D The registration fee
+3 What are some listeners asked to do? = A = Những ai chưa nhận thẻ tên thì đến quầy đăng ký | A A Get a name badge | B B Pay a fee | C C Fill in a survey | D D Take a seat in the garden
+
+# t411 | A Bank Recorded Message · Thông điệp ghi âm của ngân hàng
+TIP Tin nhắn ghi âm thường là menu: "Press one for...". Hãy ghi lại số nào ứng với việc gì và giờ mở cửa.
+V account balance || số dư tài khoản
+V press || bấm phím
+V representative || nhân viên tư vấn
+V business hours || giờ làm việc
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+C Thank you for calling Harbor Bank. Our branches are open Monday through Friday from nine a.m. to five p.m., and on Saturday from ten a.m. to two p.m. To check your account balance, press one. To report a lost or stolen card, press two. For information about loans and mortgages, press three. To speak with a customer service representative, press zero. Please note that due to high call volume, wait times are currently longer than usual. You can also manage your account at any time through our mobile app.
+1 What is the purpose of the message? = A = Hướng dẫn người gọi đến ngân hàng | A A To direct callers | B B To advertise a loan | C C To announce a merger | D D To apologize for an error
+2 Which number should callers press to report a lost card? = B = Bấm phím 2 | A A One | B B Two | C C Three | D D Zero
+3 What does the speaker suggest? = D = Dùng ứng dụng điện thoại để quản lý tài khoản | A A Visiting a branch | B B Sending an e-mail | C C Calling later | D D Using a mobile app
+
+# t412 | New Employee Orientation · Định hướng nhân viên mới
+TIP Bài định hướng thường kể lịch của buổi: ai gặp ai, lúc nào, nhận gì. Nghe từ chỉ thứ tự: first, then, after that, finally.
+V orientation || buổi định hướng
+V benefits || phúc lợi
+V ID badge || thẻ nhân viên
+V payroll || bảng lương
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+D Hello, everyone, and welcome to Crestview Insurance. I'm Walter from human resources. This morning's orientation will take about three hours. First, we'll go over your employee benefits, including health insurance and vacation days. Then, at ten thirty, you'll meet with the payroll team to set up direct deposit. After a short break, a security officer will take your photos for your ID badges. Lunch is on us, and afterward your department managers will show you your workspaces. Please turn off your phones during the sessions. Let's begin.
+1 Who is the speaker? = B = Người của phòng nhân sự | A A A security officer | B B A human resources employee | C C A department manager | D D A payroll clerk
+2 What will happen at ten thirty? = A = Gặp nhóm bảng lương để thiết lập nhận lương | A A The listeners will meet the payroll team | B B Lunch will be served | C C Photos will be taken | D D Managers will give a tour
+3 What are the listeners asked to do? = C = Tắt điện thoại trong buổi học | A A Sign a contract | B B Wear their badges | C C Turn off their phones | D D Take notes

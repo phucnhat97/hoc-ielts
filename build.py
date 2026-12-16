@@ -20,6 +20,11 @@ sys.path.insert(0, str(APP))
 
 OSE_URL = "https://github.com/nishkalavallabhi/OneStopEnglishCorpus"
 VOICES = {"A": "bf_emma", "B": "bm_george"}
+# TOEIC nghe có đủ giọng Mỹ và Anh, như đề thật
+TOEIC_VOICES = {"A": "af_heart", "B": "am_michael", "C": "bf_emma", "D": "bm_george", "E": "af_bella", "F": "am_adam"}
+TOEIC_PLAN = ("t201 t301 t401 t302 t402 t701|t202 t303 t403 t304 t404 t702|t203 t305 t405 t306 t406 t703|"
+              "t204 t307 t407 t308 t408 t704|t205 t309 t409 t310 t410 t705|t206 t311 t411 t312 t412 t706")
+LABEL = re.compile(r"^\([A-D]\)\s*")
 DAYS = ("s01 l01 r01 s02 l02|r02 s03 w01 l03 r03|s04 l04 s05 r04 w02|"
         "l05 r05 s06 s07 l06|r06 w03 s08 l07 r07|s09 l08 r08 s10 w04")
 
@@ -45,7 +50,8 @@ def split(text):
 
 def lessons(name):
     current = None
-    for raw in (SRC / f"{name}.txt").read_text(encoding="utf-8").splitlines():
+    text = "\n".join(f.read_text(encoding="utf-8") for f in sorted(SRC.glob(f"{name}*.txt")))
+    for raw in text.splitlines():
         line = raw.strip()
         if not line:
             continue
@@ -64,11 +70,22 @@ def pairs(rows):
     return [[x.strip() for x in v.split("||")] for t, v in rows if t == "V"]
 
 
+def option(o):
+    """"B B an order" → ["B", "An order"]; "C C" → ["C", "C"] (Part 2 không in chữ)."""
+    letter, *words = o.strip().split(" ")
+    if words and words[0] == letter:
+        words = words[1:]
+    text = " ".join(words)
+    return [letter, text[:1].upper() + text[1:] if text else letter]
+
+
 def question(tag, rest):
+    if rest.startswith("= "):
+        rest = " " + rest
     head, *options = rest.split(" | ")
     text, answer, why = head.split(" = ", 2)
     return {"q": tag, "text": text, "answer": answer, "why": why, "count": 1,
-            **({"opts": [[o.strip().split(" ", 1)[0], o.strip().split(" ", 1)[1]] for o in options]} if options else {}),
+            **({"opts": [option(o) for o in options]} if options else {}),
             **({"opts": [[x, x] for x in ("TRUE", "FALSE", "NOT GIVEN")]} if answer in ("TRUE", "FALSE") else {}),
             **({"opts": [[x, x] for x in ("YES", "NO", "NOT GIVEN")]} if answer in ("YES", "NO") else {})}
 
@@ -79,6 +96,49 @@ def fix_not_given(questions):
     for q in questions:
         if q["answer"] == "NOT GIVEN":
             q["opts"] = family
+
+
+def toeic():
+    """TOEIC: nghe Part 2, 3, 4 (nhiều bài) và đọc Part 7."""
+    courses, reads, tracks = [], {}, {}
+    names = {"t2": ("Part 2 · Hỏi và đáp", "Nghe câu hỏi rồi chọn câu đáp lại hợp nhất trong A, B, C. Mỗi bài 10 câu, đề không in chữ như đề thật."),
+             "t3": ("Part 3 · Hội thoại ngắn", "Nghe cuộc trò chuyện giữa 2 đến 3 người ở chỗ làm, mỗi bài 3 câu hỏi 4 lựa chọn."),
+             "t4": ("Part 4 · Bài nói ngắn", "Thông báo, tin nhắn thoại, quảng cáo, buổi giới thiệu... mỗi bài 3 câu hỏi 4 lựa chọn.")}
+    for key, name in (("t2", "toeic-part2"), ("t3", "toeic-part3"), ("t4", "toeic-part4")):
+        items = []
+        for item in lessons(name):
+            tip = next((v for t, v in item["rows"] if t == "TIP"), None)
+            script = [(t, v) for t, v in item["rows"] if t in ("A", "B", "C", "D", "E", "F")]
+            lesson = {"id": item["id"], "title": item["title"], "kind": "listening", "tip": tip, "vocab": pairs(item["rows"]),
+                      "tracks": [], "questions": [question(t, v) for t, v in item["rows"] if t.isdigit()], "pages": None,
+                      "answer_pages": None,
+                      "doc": {"type": "listening", "guide": next(v for t, v in item["rows"] if t == "G"),
+                              "script": [[t, v] for t, v in script], "two": len({t for t, _ in script}) > 1}}
+            tracks[item["id"]] = [(t, s) for t, v in script for s in split(LABEL.sub("", v))]
+            lesson["tracks"] = [{"id": item["id"], "label": item["title"].split(" · ")[0], "note": None, "page": None}]
+            items.append(lesson)
+        title, desc = names[key]
+        courses.append({"id": "p-" + key, "title": "TOEIC Listening " + title, "desc": desc,
+                        "sections": [{"title": f"{len(items)} bài nghe", "lessons": items}]})
+    items = []
+    for item in lessons("toeic-reading"):
+        paras = [v for t, v in item["rows"] if t == "P"]
+        items.append({"id": item["id"], "title": item["title"], "kind": "reading", "tip": next((v for t, v in item["rows"] if t == "TIP"), None),
+                      "vocab": pairs(item["rows"]), "tracks": [], "questions": [question(t, v) for t, v in item["rows"] if t.isdigit()],
+                      "pages": None, "answer_pages": None, "reader": item["id"],
+                      "doc": {"type": "reading", "guide": next(v for t, v in item["rows"] if t == "G"), "paras": paras}})
+        reads[item["id"]] = {"title": item["title"].split(" · ")[0], "keys": items[-1]["vocab"], "i": [split(p) for p in paras]}
+    courses.append({"id": "p-t7", "title": "TOEIC Reading Part 7", "desc": "Email, thông báo, quảng cáo, bản ghi nhớ kèm câu hỏi dạng thi và chỗ chứng minh trong bài",
+                    "sections": [{"title": f"{len(items)} bài đọc", "lessons": items}]})
+    plan = [{"days": [{"lessons": [], "note": ""} for _ in range(5)]} for _ in TOEIC_PLAN.split("|")]
+    for w, week in zip(plan, TOEIC_PLAN.split("|")):
+        ids = ["p-" + x for x in week.split()]
+        for d, group in zip(w["days"], ([ids[0]], [ids[1], ids[2]], [ids[3]], [ids[4]], [ids[5]])):
+            d["lessons"] = group
+    known = {l["id"] for c in courses for sec in c["sections"] for l in sec["lessons"]}
+    used = [x for w in plan for d in w["days"] for x in d["lessons"]]
+    assert sorted(used) == sorted(known), sorted(set(known) ^ set(used))
+    return courses, plan, reads, tracks
 
 
 def own():
@@ -310,23 +370,25 @@ def translate(texts):
 def record(tracks, vi):
     """Thu từng câu rồi ghép, nên biết chính xác câu nào nằm ở giây nào."""
     import numpy as np
-    pipe = None
+    pipes = {}
     for tid, rows in tracks.items():
         target, lines = HERE / "audio" / f"{tid}.mp3", HERE / "lines" / f"{tid}.json"
+        voices = TOEIC_VOICES if tid.startswith("p-t") else VOICES
         if target.exists() and lines.exists() and [x[2] for x in json.loads(lines.read_text(encoding="utf-8"))] == [s for _, s in rows]:
             lines.write_text(json.dumps([[*x[:3], vi.get(x[2], "")] for x in json.loads(lines.read_text(encoding="utf-8"))],
                                         ensure_ascii=False), encoding="utf-8")
             continue
-        if pipe is None:
-            from kokoro import KPipeline
-            pipe = KPipeline(lang_code="b", repo_id="hexgrad/Kokoro-82M")
+        from kokoro import KPipeline
+        for lang in "ab":
+            if lang not in pipes:
+                pipes[lang] = KPipeline(lang_code=lang, repo_id="hexgrad/Kokoro-82M")
         parts, out, at, last = [], [], 0.4, None
         parts.append(np.zeros(int(24000 * 0.4), np.float32))
         for who, text in rows:
             gap = 0.0 if last is None else (0.75 if who != last else 0.35)
             parts.append(np.zeros(int(24000 * gap), np.float32))
             at += gap
-            wav = np.concatenate([np.asarray(a, np.float32) for _, _, a in pipe(text, voice=VOICES[who], speed=0.95)])
+            wav = np.concatenate([np.asarray(a, np.float32) for _, _, a in pipes["a" if voices[who][0] == "a" else "b"](text, voice=voices[who], speed=0.95)])
             out.append([round(at, 2), round(at + len(wav) / 24000, 2), text, vi.get(text, "")])
             parts.append(wav)
             at += len(wav) / 24000
@@ -342,6 +404,9 @@ def main():
     for folder in ("audio", "lines", "read"):
         (HERE / folder).mkdir(exist_ok=True)
     courses, reads, tracks = own()
+    t_courses, t_plan, t_reads, t_tracks = toeic()
+    reads.update(t_reads)
+    tracks.update(t_tracks)
     topics, more = library(Path(sys.argv[1]))
     reads.update(more)
     plan = [{"days": [{"lessons": ["p-" + x for x in week.split()][n:n + 1], "note": ""} for n in range(5)]} for week in DAYS.split("|")]
@@ -358,6 +423,7 @@ def main():
         data = {"id": code, "title": r["title"], "vi": r.get("vi", ""), "keys": r.get("keys", []), "ose": bool(r.get("ose")),
                 "lv": {k: [[n, s] for n, p in enumerate(r[k], 1) for s in p] for k in "eia" if k in r}}
         (HERE / "read" / f"{code}.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    (HERE / "toeic.json").write_text(json.dumps({"courses": t_courses, "plan": t_plan}, ensure_ascii=False), encoding="utf-8")
     (HERE / "content.json").write_text(json.dumps({"courses": courses, "plan": plan, "library": topics}, ensure_ascii=False), encoding="utf-8")
     record(tracks, vi)
     print("xong", flush=True)
