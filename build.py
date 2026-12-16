@@ -23,7 +23,8 @@ VOICES = {"A": "bf_emma", "B": "bm_george"}
 # TOEIC nghe có đủ giọng Mỹ và Anh, như đề thật
 TOEIC_VOICES = {"A": "af_heart", "B": "am_michael", "C": "bf_emma", "D": "bm_george", "E": "af_bella", "F": "am_adam"}
 TOEIC_PLAN = ("t201 t301 t401 t302 t402 t701|t202 t303 t403 t304 t404 t702|t203 t305 t405 t306 t406 t703|"
-              "t204 t307 t407 t308 t408 t704|t205 t309 t409 t310 t410 t705|t206 t311 t411 t312 t412 t706")
+              "t204 t307 t407 t308 t408 t704|t205 t309 t409 t310 t410 t705|t206 t311 t411 t312 t412 t706|"
+              "t207 t313 t314|t208 t315 t316|t209 t317 t318|t210 t319 t320|t211 t321 t322|t212 t323 t324")
 LABEL = re.compile(r"^\([A-D]\)\s*")
 DAYS = ("s01 l01 r01 s02 l02|r02 s03 w01 l03 r03|s04 l04 s05 r04 w02|"
         "l05 r05 s06 s07 l06|r06 w03 s08 l07 r07|s09 l08 r08 s10 w04")
@@ -98,6 +99,31 @@ def fix_not_given(questions):
             q["opts"] = family
 
 
+def shuffled(seed, script, questions):
+    """Part 2: xáo thứ tự A, B, C của từng câu (cố định theo bài) để đáp án đúng rải đều."""
+    import random
+    rng = random.Random(seed)
+    groups = []
+    for who, text in script:
+        if LABEL.match(text):
+            groups[-1][1].append((who, LABEL.sub("", text)))
+        else:
+            groups.append(((who, text), []))
+    assert len(groups) == len(questions), (seed, len(groups), len(questions))
+    targets = [i % 3 for i in range(len(groups))]
+    rng.shuffle(targets)
+    out = []
+    for (question_line, replies), q, target in zip(groups, questions, targets):
+        right = replies[ord(q["answer"]) - 65]
+        others = [r for r in replies if r is not right]
+        rng.shuffle(others)
+        order = others[:target] + [right] + others[target:]
+        q["answer"] = "ABC"[target]
+        out.append(question_line)
+        out += [(who, f"({'ABC'[i]}) {text}") for i, (who, text) in enumerate(order)]
+    return out
+
+
 def toeic():
     """TOEIC: nghe Part 2, 3, 4 (nhiều bài) và đọc Part 7."""
     courses, reads, tracks = [], {}, {}
@@ -109,8 +135,11 @@ def toeic():
         for item in lessons(name):
             tip = next((v for t, v in item["rows"] if t == "TIP"), None)
             script = [(t, v) for t, v in item["rows"] if t in ("A", "B", "C", "D", "E", "F")]
+            questions = [question(t, v) for t, v in item["rows"] if t.isdigit()]
+            if key == "t2":
+                script = shuffled(item["id"], script, questions)
             lesson = {"id": item["id"], "title": item["title"], "kind": "listening", "tip": tip, "vocab": pairs(item["rows"]),
-                      "tracks": [], "questions": [question(t, v) for t, v in item["rows"] if t.isdigit()], "pages": None,
+                      "tracks": [], "questions": questions, "pages": None,
                       "answer_pages": None,
                       "doc": {"type": "listening", "guide": next(v for t, v in item["rows"] if t == "G"),
                               "script": [[t, v] for t, v in script], "two": len({t for t, _ in script}) > 1}}
@@ -130,11 +159,11 @@ def toeic():
         reads[item["id"]] = {"title": item["title"].split(" · ")[0], "keys": items[-1]["vocab"], "i": [split(p) for p in paras]}
     courses.append({"id": "p-t7", "title": "TOEIC Reading Part 7", "desc": "Email, thông báo, quảng cáo, bản ghi nhớ kèm câu hỏi dạng thi và chỗ chứng minh trong bài",
                     "sections": [{"title": f"{len(items)} bài đọc", "lessons": items}]})
-    plan = [{"days": [{"lessons": [], "note": ""} for _ in range(5)]} for _ in TOEIC_PLAN.split("|")]
-    for w, week in zip(plan, TOEIC_PLAN.split("|")):
+    plan = []
+    for week in TOEIC_PLAN.split("|"):
         ids = ["p-" + x for x in week.split()]
-        for d, group in zip(w["days"], ([ids[0]], [ids[1], ids[2]], [ids[3]], [ids[4]], [ids[5]])):
-            d["lessons"] = group
+        groups = [[ids[0]], [ids[1], ids[2]], [ids[3]], [ids[4]], [ids[5]]] if len(ids) == 6 else [[x] for x in ids]
+        plan.append({"days": [{"lessons": g, "note": ""} for g in groups]})
     known = {l["id"] for c in courses for sec in c["sections"] for l in sec["lessons"]}
     used = [x for w in plan for d in w["days"] for x in d["lessons"]]
     assert sorted(used) == sorted(known), sorted(set(known) ^ set(used))

@@ -1,0 +1,227 @@
+# t313 | Hiring an Assistant · Tuyển trợ lý
+TIP Khi hai người bàn về ứng viên, hãy chú ý điểm mạnh được nêu và điểm lo ngại. Quyết định cuối thường ở cuối cuộc nói.
+V candidate || ứng viên
+V experience || kinh nghiệm
+V shortlist || danh sách rút gọn
+V reference || thư giới thiệu
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Mark, I finished reading the résumés for the assistant position. I've chosen three candidates for interviews.
+B Great, Julia. Tell me about them.
+A The first, Mr. Ibrahim, has five years of experience in a law office, but he wants a high salary. The second, Ms. Cole, is a recent graduate, but her references are excellent.
+B And the third?
+A Mr. Nguyen worked at a travel agency for three years. He's also fluent in Spanish, which would help with our clients in Mexico.
+B That's a big advantage. Let's interview him first.
+A Okay. I'll call him this afternoon and ask if he can come in on Thursday.
+B Good. And please send the other two candidates an e-mail about next week.
+1 What are the speakers discussing? = A = Họ bàn việc chọn ứng viên cho vị trí trợ lý | A A Choosing job candidates | B B Planning a trip | C C Ordering supplies | D D Changing a schedule
+2 Why does the man like Mr. Nguyen? = D = Anh nói tiếng Tây Ban Nha, hữu ích với khách ở Mexico | A A He asked for a low salary | B B He has a law degree | C C He has excellent references | D D He speaks Spanish
+3 What will the woman do this afternoon? = B = Gọi cho ông Nguyen để hỏi lịch phỏng vấn thứ Năm | A A Write a report | B B Call a candidate | C C Visit a client | D D Hire an assistant
+
+# t314 | Double-Booked Room · Phòng họp bị đặt trùng
+TIP Khi có hai nhóm cùng đặt một phòng, thường có ba bước: nêu vấn đề, đưa giải pháp, xác nhận. Nghe giải pháp được chọn.
+V double-booked || bị đặt trùng
+V reserve || đặt trước
+V projector || máy chiếu
+V available || trống
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hi, Olivia. My team has the large conference room booked for two o'clock, but there's another group in there.
+B Oh no. Let me check the schedule. It looks like both of you were scheduled by mistake. I'm sorry about that.
+A We have a client presentation, and we need a projector.
+B The other group is only planning a brainstorming session. I'll ask them if they can use the small room on the third floor.
+A Would they mind? It doesn't have a projector.
+B They don't need one. I'll also give them a voucher for free coffee at the cafeteria.
+A That's very thoughtful. Thanks so much for sorting it out.
+B No problem. I'll update the booking system so this doesn't happen again.
+1 What is the problem? = C = Phòng họp lớn bị đặt trùng | A A A projector is broken | B B A client is late | C C A room was double-booked | D D A meeting was canceled
+2 What does the woman offer the other group? = B = Phòng nhỏ ở tầng ba và phiếu cà phê | A A A larger room | B B A different room | C C A later time | D D A projector
+3 What will the woman do next? = A = Cập nhật hệ thống đặt phòng | A A Update a system | B B Call the client | C C Order coffee | D D Move a table
+
+# t315 | Presentation Feedback · Góp ý bài thuyết trình
+TIP Ở cuộc trò chuyện góp ý, người nói thường khen trước rồi đề nghị thay đổi. Câu hỏi hay hỏi "What does the man suggest?".
+V slide || trang trình chiếu
+V chart || biểu đồ
+V audience || khán giả
+V revise || chỉnh sửa
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hi, Dan. Did you get a chance to look at my slides for the investor meeting?
+B Yes, Sara. They look really professional, and the charts are clear. I have just one suggestion.
+A Sure, go ahead.
+B The section about expenses has too many numbers on one slide. Investors won't be able to read it quickly. Maybe you could split it into two slides.
+A Good point. I could also move the summary to the beginning, so the audience knows what to expect.
+B Exactly. And practice the timing. You only have fifteen minutes.
+A I'll revise the slides tonight and rehearse tomorrow morning. Would you like to watch?
+B Definitely. Let's do it at nine.
+1 What did the man do? = D = Anh xem các trang trình chiếu của cô | A A Prepared a budget | B B Met an investor | C C Wrote a report | D D Reviewed some slides
+2 What does the man suggest? = B = Tách phần chi phí thành hai trang | A A Using more charts | B B Dividing a slide | C C Shortening the talk | D D Adding photos
+3 What will the speakers do tomorrow morning? = A = Họ sẽ tập thuyết trình lúc 9 giờ | A A Practice a presentation | B B Meet investors | C C Print documents | D D Visit a bank
+
+# t316 | Office Renovation · Sửa chữa văn phòng
+TIP Chú ý ngày bắt đầu, thời gian kéo dài, và ai bị ảnh hưởng. Nếu có thay đổi, câu hỏi thường hỏi "How will employees be affected?".
+V renovation || sửa chữa lớn
+V temporary || tạm thời
+V noise || tiếng ồn
+V relocate || chuyển chỗ
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Mr. Reyes, I've seen the plan for the renovation of our floor. When will it start?
+B On the first of October, Ms. Park. The work should take about three weeks.
+A Three weeks of noise will be hard for the accounting team. Where will they work?
+B We're setting up temporary desks on the sixth floor. People can also work from home on Mondays and Fridays.
+A That helps. What about the break room? Will it be open?
+B It'll be closed during the second week. We'll set up a coffee station in the lobby.
+A Sounds fine. Will there be an e-mail with all the details?
+B Yes, I'll send it to the whole staff on Friday.
+1 What is being discussed? = C = Việc sửa chữa một tầng văn phòng | A A A new hire | B B A holiday schedule | C C Office renovations | D D A budget report
+2 Where will the accounting team work? = B = Ở bàn tạm trên tầng sáu | A A At home all week | B B On the sixth floor | C C In the lobby | D D In the break room
+3 What will the man do on Friday? = A = Gửi email chi tiết cho toàn bộ nhân viên | A A Send an e-mail | B B Open the break room | C C Start the work | D D Hold a meeting
+
+# t317 | Website Problem · Sự cố trang web
+TIP Hội thoại có ba người thường có một người báo vấn đề, một người giải thích nguyên nhân và một người nhận việc. Ghi lại ai làm gì.
+V customer || khách hàng
+V checkout page || trang thanh toán
+V server || máy chủ
+V fix || sửa
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Customers are complaining that they can't pay on our website. The checkout page just keeps loading.
+B Yes, I got seven e-mails about it this morning. Kenji, do you know what's happening?
+C I do. Last night we updated the server, and it looks like the update affected the payment system. I'm working on a fix now.
+A How long will it take?
+C Probably until noon. I need to test it carefully so we don't lose any orders.
+B In the meantime, I'll post a message on our home page, and I can offer a ten percent discount to customers who had problems.
+A Good idea. Let me know when it's working again, and I'll reply to the complaints.
+C Will do. I'll message you both as soon as it's fixed.
+1 What problem are the speakers discussing? = A = Khách không thanh toán được trên website | A A A payment page isn't working | B B A package is late | C C A price is wrong | D D An e-mail was lost
+2 What caused the problem? = D = Bản cập nhật máy chủ tối qua | A A A power cut | B B A virus | C C A missing product | D D A server update
+3 What does the second speaker offer to do? = B = Đăng thông báo và giảm giá 10% | A A Write code | B B Post a message and offer a discount | C C Test a system | D D Call customers
+
+# t318 | Ordering Lunch for a Meeting · Đặt bữa trưa cho buổi họp
+TIP Đặt đồ ăn là tình huống rất hay gặp: số người, món, giờ giao, thanh toán. Số lượng thường đổi giữa cuộc nói.
+V order || đặt hàng
+V deliver || giao
+V sandwich platter || khay bánh mì
+V dietary || chế độ ăn
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Good morning, Tasty Corner. How can I help you?
+B Hi, I'd like to order lunch for a meeting tomorrow. We'll have twelve people.
+A For twelve, I recommend two sandwich platters and a large salad. Would that be enough?
+B Let me think. Actually, two of our guests just confirmed, so make it fourteen. Can you add some fruit?
+A Of course. Any dietary needs?
+B One person is allergic to nuts, and another is vegetarian.
+A No problem. I'll make sure the salad has no nuts, and we'll add a vegetarian sandwich. When should we deliver?
+B At twelve fifteen, please. The meeting room is on the fourth floor, so call me when you arrive in the lobby.
+1 Why is the man calling? = B = Anh đặt bữa trưa cho buổi họp | A A To cancel a meeting | B B To order food | C C To book a room | D D To complain about a bill
+2 What does the man change in his order? = A = Số người tăng từ 12 lên 14 | A A The number of guests | B B The delivery time | C C The address | D D The payment method
+3 What does the man ask the woman to do? = C = Gọi anh khi giao đến sảnh | A A Send a menu | B B Deliver to the fourth floor | C C Call when she arrives | D D Take payment by card
+
+# t319 | Expense Report · Báo cáo chi phí
+TIP Với chuyện tiền bạc, đáp án hay nằm ở lý do bị từ chối hoặc điều cần bổ sung. Chú ý "receipt" (biên lai), "approve" (duyệt), "reimburse" (hoàn tiền).
+V expense report || báo cáo chi phí
+V receipt || biên lai
+V reimburse || hoàn tiền
+V approve || duyệt
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hi, Neil. I'm checking your expense report from the Chicago trip, and I'm missing a receipt for the taxi on the second day.
+B Oh, I must have lost it. It was about thirty dollars. Can I still be reimbursed?
+A Company policy requires a receipt for every expense over twenty dollars. But if you write a short explanation and your manager signs it, I can accept it.
+B That's easy. Anything else?
+A Yes, the hotel charged you for breakfast. The policy covers breakfast only if it isn't included in the room rate.
+B I think it was included. I'll check my booking confirmation and get back to you.
+A Please do that by Friday. Once everything is approved, you'll receive the payment within five working days.
+B Thank you, Alice. I'll send everything this afternoon.
+1 What is the woman's job? = D = Cô xử lý báo cáo chi phí | A A A travel agent | B B A hotel clerk | C C A taxi driver | D D A finance employee
+2 What is the problem with the report? = A = Thiếu biên lai tiền taxi | A A A receipt is missing | B B A total is wrong | C C A date is late | D D A form is blank
+3 What does the man say he will do? = B = Kiểm tra xác nhận đặt phòng và gửi lại | A A Call the hotel | B B Check his booking | C C Pay for breakfast | D D Meet his manager
+
+# t320 | Reviewing Sales Figures · Xem số liệu bán hàng
+TIP Khi nói về số liệu, chú ý hướng thay đổi: increase, drop, flat. Câu hỏi hay hỏi về lý do và kế hoạch tiếp theo.
+V figures || số liệu
+V decline || giảm
+V promotion || khuyến mãi
+V target || mục tiêu
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Have you seen the sales figures for the second quarter, Paul?
+B I have. They're up eight percent from last year, but below our target.
+A Our online sales are strong, but the stores have declined. The new location downtown hasn't attracted many customers.
+B Maybe we should run a promotion there. Something like a discount for first-time buyers.
+A I like that. Let's also advertise on the radio during the morning commute.
+B Radio is expensive. What about handing out coupons at the nearby train station?
+A That's cheaper, and we can start next week. Could you design the coupon?
+B Sure. I'll have a draft by Wednesday.
+1 What are the speakers mainly discussing? = B = Doanh số quý hai | A A A store opening | B B Sales results | C C A radio show | D D A job opening
+2 What is the problem? = C = Doanh số ở các cửa hàng giảm | A A Online sales declined | B B Prices increased | C C Store sales decreased | D D A product was recalled
+3 What will the man do? = A = Thiết kế phiếu giảm giá | A A Design a coupon | B B Buy radio time | C C Visit the station | D D Hire a designer
+
+# t321 | Overseas Shipping · Gửi hàng ra nước ngoài
+TIP Gửi hàng quốc tế thường có các chi tiết: thời gian, phí, giấy tờ hải quan. Nghe phương án rẻ hơn hay nhanh hơn được chọn.
+V overseas || ở nước ngoài
+V parcel || bưu kiện
+V customs form || tờ khai hải quan
+V express || chuyển phát nhanh
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Welcome to Swift Post. How can I help you?
+B I need to send this package to my sister in Australia. What are my options?
+A Standard shipping takes about ten days and costs twenty-two dollars. Express takes three days, but it's fifty-eight dollars.
+B Hmm. It's a birthday gift, and her birthday is next Tuesday. Today is Thursday.
+A Then express would be safer. You'll also need to fill out a customs form. Do you know the value of the contents?
+B About sixty dollars. It's a scarf and some books.
+A Okay. Write that on the form here. And would you like insurance? It's only three dollars more.
+B Yes, please. I don't want it to get lost.
+1 What does the man want to do? = A = Gửi một bưu kiện cho chị gái ở Úc | A A Send a package abroad | B B Pick up a parcel | C C Buy a gift card | D D Return an item
+2 Why does the man choose express shipping? = D = Sinh nhật chị gái vào thứ Ba tới | A A It is cheaper | B B It includes insurance | C C It is the only option | D D He needs it to arrive soon
+3 What does the woman ask the man to do? = C = Điền tờ khai hải quan | A A Show his ID | B B Pay in cash | C C Complete a form | D D Return tomorrow
+
+# t322 | A Job Resignation · Xin nghỉ việc
+TIP Cuộc nói về nghỉ việc thường nêu lý do, ngày cuối cùng và việc bàn giao. Chú ý ngày và tên người nhận bàn giao.
+V resign || xin nghỉ việc
+V notice || thời gian báo trước
+V transition || bàn giao
+V replacement || người thay thế
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Mr. Garcia, do you have a few minutes? I need to tell you something important.
+B Of course, Tina. Have a seat.
+A I've decided to resign. I've accepted a job at a software company closer to my home.
+B I'm sorry to hear that, but congratulations. When would you like your last day to be?
+A The contract says one month's notice, so the end of next month, on the thirtieth.
+B That works. Could you write a list of your current projects so the next person can take over?
+A Yes. I can also train my replacement for a week, if you hire someone soon.
+B That would be a great help. Let's tell the team on Monday.
+1 What is the woman's news? = B = Cô xin nghỉ việc | A A She got a promotion | B B She is leaving the company | C C She is moving abroad | D D She wants a raise
+2 When will the woman's last day be? = C = Ngày 30 của tháng sau | A A This Friday | B B In a week | C C At the end of next month | D D In two days
+3 What does the man ask the woman to do? = A = Lập danh sách các dự án đang làm | A A List her current projects | B B Hire a replacement | C C Tell the team today | D D Move her desk
+
+# t323 | Renting a Car · Thuê xe
+TIP Ở quầy thuê xe có: loại xe, số ngày, giá, bảo hiểm, giờ trả. Nghe số ngày và giá cuối cùng sau khi đổi.
+V rental || thuê
+V compact car || xe cỡ nhỏ
+V insurance || bảo hiểm
+V return || trả
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Welcome to Prime Car Rental. Do you have a reservation?
+B Yes, under the name Delgado. I booked a compact car for three days.
+A I see it. Unfortunately, we're out of compact cars today. I can give you a mid-size car for the same price.
+B That's fine. Does it come with a navigation system?
+A Yes, it does. Would you like to add full insurance for fifteen dollars a day?
+B I think my credit card already covers that. I'll skip it.
+A All right. Please return the car with a full tank of gas by five o'clock on Saturday. Otherwise we'll charge a fee.
+B Understood. Where is the return desk?
+1 What problem does the woman mention? = D = Hết xe cỡ nhỏ | A A The price is higher | B B The system is down | C C The reservation was lost | D D A type of car is unavailable
+2 Why does the man decline the insurance? = A = Thẻ tín dụng của anh đã bao gồm | A A His credit card covers it | B B It is too expensive | C C He is a member | D D He has his own car
+3 What must the man do on Saturday? = C = Trả xe với bình xăng đầy trước 5 giờ | A A Pay in cash | B B Fill a form | C C Return the car on time | D D Call the office
+
+# t324 | Team-Building Event · Hoạt động gắn kết nhóm
+TIP Ba người cùng chọn một phương án: nghe ai đề xuất, ai phản đối và quyết định cuối. Câu hỏi hay hỏi lý do bị loại.
+V team-building || gắn kết nhóm
+V outdoor || ngoài trời
+V budget || ngân sách
+V vote || bỏ phiếu
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A We have to decide on our team-building event for next month. Any ideas?
+B How about a day at the lake? We could hire boats and have a picnic.
+C It sounds fun, but the weather in November can be cold and rainy. And it's outdoors only.
+A Good point. What about a cooking class? It's indoors and everyone participates.
+C I like that. A chef at the Olive Kitchen offers group classes for about forty dollars per person.
+B That's within our budget. Let's ask everyone to vote this week, just to be sure.
+A Okay. Chris, could you send out a short survey?
+C Sure. I'll send it right after this meeting, and I'll call the restaurant to check dates.
+1 What are the speakers trying to decide? = A = Hoạt động gắn kết nhóm tháng sau | A A An event for the team | B B A new product name | C C A vacation plan | D D A budget cut
+2 Why does the woman (C) reject the lake idea? = C = Thời tiết tháng 11 lạnh và hay mưa | A A It's too expensive | B B It's too far | C C The weather may be bad | D D It's too crowded
+3 What will the woman (C) do after the meeting? = B = Gửi khảo sát và gọi nhà hàng | A A Book the lake | B B Send a survey | C C Pay a deposit | D D Hire a chef

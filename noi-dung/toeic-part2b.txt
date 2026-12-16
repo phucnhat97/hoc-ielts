@@ -1,0 +1,173 @@
+# t207 | Bộ 7: Where, When, Who ở nơi làm việc · Hỏi nơi chốn, thời gian, người (2)
+TIP Câu đáp đúng đôi khi không nêu thẳng nơi chốn hay thời gian mà chỉ nói cách khác, như "Ask Mr. Lee" cho câu hỏi Who. Loại ngay câu đáp lặp lại từ trong câu hỏi mà nghĩa không liên quan.
+V supervisor || người giám sát
+V storage room || phòng kho
+V lunch break || giờ nghỉ trưa
+V be held || được tổ chức
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Where is the staff meeting being held today?
+B (A) Until three o'clock.
+B (B) In the large conference room on the fifth floor.
+B (C) Yes, it was a good meeting.
+C When does the bank close on Fridays?
+D (A) At four thirty, I think.
+D (B) It's on Main Street.
+D (C) Yes, we closed the account.
+A Who ordered the new chairs for the lobby?
+B (A) The chairs are very comfortable.
+B (B) In the lobby near the door.
+B (C) I believe it was Mr. Torres.
+C Where can I get a copy of the safety rules?
+D (A) Ask the human resources office.
+D (B) Safety first, please.
+D (C) I copied them yesterday.
+A When is your lunch break today?
+B (A) I'll have a sandwich, thanks.
+B (B) Usually from twelve to one.
+B (C) It broke last night.
+C Who's going to drive the clients to the hotel?
+D (A) A hotel near the station.
+D (B) I'd be glad to do it.
+D (C) They're meeting at noon.
+A Where did you store the extra brochures?
+B (A) They were stored by the printer.
+B (B) In the cabinet next to the storage room.
+B (C) They're very colorful.
+C When will the new software be installed?
+D (A) Technicians will do it over the weekend.
+D (B) I'll install a new window.
+D (C) It's very soft.
+A Who's my supervisor on the night shift?
+B (A) Ms. Zhang oversees all the night staff.
+B (B) The shift starts at ten.
+B (C) Yes, it's quite super.
+C Where should I put these invoices?
+D (A) In the blue folder on Linda's desk, please.
+D (B) The invoice is incorrect.
+D (C) At the end of the month.
+1 = B = Where: "In the large conference room" | A A | B B | C C
+2 = A = When: "At four thirty" | A A | B B | C C
+3 = C = Who: "I believe it was Mr. Torres" | A A | B B | C C
+4 = A = Where: gợi ý hỏi phòng nhân sự | A A | B B | C C
+5 = B = When: "from twelve to one" | A A | B B | C C
+6 = B = Who: "I'd be glad to do it" (tình nguyện) | A A | B B | C C
+7 = B = Where: "In the cabinet next to the storage room" | A A | B B | C C
+8 = A = When: "over the weekend" | A A | B B | C C
+9 = A = Who: "Ms. Zhang" | A A | B B | C C
+10 = A = Where: "In the blue folder" | A A | B B | C C
+
+# t208 | Bộ 8: Why, How, What ở nơi làm việc · Hỏi lý do, cách thức (2)
+TIP How + tính từ (How long, How far, How soon) hỏi mức độ; đáp án thường có con số. What kind of... hỏi loại, hãy chọn câu nêu đúng loại đó.
+V on schedule || đúng tiến độ
+V submit || nộp
+V transfer || chuyển
+V in person || trực tiếp
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Why did the shipment arrive late?
+B (A) The truck broke down on the way.
+B (B) It's very late in the evening.
+B (C) By express mail.
+C How soon can you finish the report?
+D (A) By tomorrow morning at the latest.
+D (B) It's a short report.
+D (C) Yes, I'm finishing.
+A What kind of training did you attend?
+B (A) A course on customer service.
+B (B) The trains were crowded.
+B (C) It was last Wednesday.
+C How far is the convention center from here?
+D (A) About ten minutes by bus.
+D (B) Yes, it's a big center.
+D (C) Next to the train station, I guess.
+A Why was the product launch moved to June?
+B (A) I launched it on time.
+B (B) The design team needs more time.
+B (C) To the second floor.
+C How do I transfer money to this account?
+D (A) The accounts are on the right.
+D (B) You can do it through the mobile app.
+D (C) Fifty dollars, please.
+A What does the manager think of the proposal?
+B (A) She hasn't read it yet.
+B (B) It's a proper size.
+B (C) Not until Friday.
+C Why are you leaving early today?
+D (A) I have a dental appointment.
+D (B) Yes, he's early.
+D (C) Because it's too early.
+A How many copies of the brochure should I print?
+B (A) At least two hundred.
+B (B) On both sides.
+B (C) I prefer color.
+C Why is this room so cold?
+D (A) The air conditioner is set too low.
+D (B) Yes, it's a cold room.
+D (C) On the third floor.
+1 = A = Why: xe tải hỏng giữa đường | A A | B B | C C
+2 = A = How soon: "By tomorrow morning" | A A | B B | C C
+3 = A = What kind: "A course on customer service" | A A | B B | C C
+4 = A = How far: "About ten minutes by bus" | A A | B B | C C
+5 = B = Why: nhóm thiết kế cần thêm thời gian | A A | B B | C C
+6 = B = How: "through the mobile app" | A A | B B | C C
+7 = A = What does she think: "She hasn't read it yet" | A A | B B | C C
+8 = A = Why: "I have a dental appointment" | A A | B B | C C
+9 = A = How many: "At least two hundred" | A A | B B | C C
+10 = A = Why: điều hoà để quá thấp | A A | B B | C C
+
+# t209 | Bộ 9: Câu hỏi Yes/No và câu hỏi đuôi (2) · Yes/No, đuôi, phủ định
+TIP Câu hỏi phủ định (Didn't you..., Haven't they...) vẫn trả lời bình thường: Yes là có, No là không. Nhưng câu đáp đúng thường thêm thông tin, không chỉ Yes hay No.
+V review || xem lại
+V already || đã
+V on time || đúng giờ
+V mandatory || bắt buộc
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Have you reviewed the contract yet?
+B (A) Yes, I made a few changes.
+B (B) The view is nice.
+B (C) A new contract starts tomorrow.
+C Didn't the train leave already?
+D (A) No, it's delayed by ten minutes.
+D (B) The trainer left his bag.
+D (C) Yes, I'll leave a message.
+A Is the new manager coming to the party?
+B (A) I haven't seen the party.
+B (B) She said she'd try to stop by after work.
+B (C) Yes, the manager is new.
+C Do all employees have to attend the seminar?
+D (A) It's mandatory for the sales team only.
+D (B) The seminar is on the table.
+D (C) Yes, they emptied it.
+A The flight leaves at six, doesn't it?
+B (A) The flight attendant was kind.
+B (B) Actually, it was moved to seven.
+B (C) No, I'll leave at seven.
+C Are you free for lunch tomorrow?
+D (A) I'd love to, but I'm in meetings all day.
+D (B) Lunch was delicious.
+D (C) Free of charge.
+A Has the delivery company called yet?
+B (A) Not since this morning.
+B (B) Yes, I called a delivery.
+B (C) The company is large.
+C Can you work an extra shift on Saturday?
+D (A) Let me check my calendar.
+D (B) The shift key is broken.
+D (C) It's a work of art.
+A Is the printer on the second floor working?
+B (A) I have a second copy.
+B (B) It was fixed this morning.
+B (C) The floor is wet.
+C You're coming to the awards dinner, aren't you?
+D (A) The awards are very big.
+D (B) I wouldn't miss it.
+D (C) I'm having dinner at six.
+1 = A = Yes + thêm chi tiết đã sửa | A A | B B | C C
+2 = A = "No, it's delayed" trả lời Didn't...already | A A | B B | C C
+3 = B = Cô ấy nói sẽ cố ghé qua | A A | B B | C C
+4 = A = Bắt buộc chỉ với nhóm bán hàng | A A | B B | C C
+5 = B = "Actually, it was moved to seven" | A A | B B | C C
+6 = A = Từ chối lịch sự vì họp cả ngày | A A | B B | C C
+7 = A = "Not since this morning" | A A | B B | C C
+8 = A = "Let me check my calendar" | A A | B B | C C
+9 = B = "It was fixed this morning" | A A | B B | C C
+10 = B = "I wouldn't miss it" = chắc chắn đến | A A | B B | C C

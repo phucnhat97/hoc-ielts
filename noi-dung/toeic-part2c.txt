@@ -1,0 +1,173 @@
+# t210 | Bộ 10: Chọn, đề nghị, mời (2) · Lựa chọn và lời mời
+TIP Với lời mời và đề nghị, câu đáp đúng thường nhận lời, từ chối kèm lý do, hoặc hỏi lại chi tiết. Câu đáp chỉ lặp từ trong câu hỏi gần như luôn sai.
+V suggest || gợi ý
+V accept || chấp nhận
+V decline || từ chối
+V reservation || đặt chỗ
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Would you like to join us for dinner after work?
+B (A) I'm afraid I already have plans.
+B (B) The work was finished.
+B (C) Dinner is on the table.
+C Which candidate do you prefer, Mr. Han or Ms. Lopez?
+D (A) The interview starts at ten.
+D (B) Ms. Lopez has more experience.
+D (C) I prefer the second floor.
+A Why don't we order some pizza for the team?
+B (A) The pizza oven is broken.
+B (B) I'll be there by six.
+B (C) Sounds great. Let's get a few large ones.
+C Could you recommend a good hotel near the airport?
+D (A) The Skyline has free shuttle service.
+D (B) I'm flying to Denver.
+D (C) Yes, it's quite near.
+A Would you rather take the morning session or the afternoon one?
+B (A) Morning is better for me.
+B (B) I took a session last week.
+B (C) She'll arrive in the afternoon.
+C How about taking a short break?
+D (A) The brake needs fixing.
+D (B) I'd like that. My eyes are tired.
+D (C) She broke the vase.
+A Do you want me to carry your bags to the car?
+B (A) That's very kind, but I can manage.
+B (B) The car is parked outside.
+B (C) I bought two new bags.
+C Shall we start the presentation now or wait for Mr. Reed?
+D (A) Let's wait five more minutes.
+D (B) He presented last week.
+D (C) Now it's time to go.
+A Can I get you something to drink?
+B (A) Water would be fine, thanks.
+B (B) A drink costs two dollars.
+B (C) I'll think about the dinner.
+C Would you like to see a sample of our work?
+D (A) She was my sample.
+D (B) Yes, I'd like to see it.
+D (C) The work is done.
+1 = A = Từ chối kèm lý do | A A | B B | C C
+2 = B = Chọn Ms. Lopez vì nhiều kinh nghiệm | A A | B B | C C
+3 = C = Đồng ý với đề nghị gọi pizza | A A | B B | C C
+4 = A = Gợi ý khách sạn có xe đưa đón | A A | B B | C C
+5 = A = Chọn buổi sáng | A A | B B | C C
+6 = B = Nhận lời nghỉ giải lao | A A | B B | C C
+7 = A = Từ chối lịch sự | A A | B B | C C
+8 = A = Đợi thêm 5 phút | A A | B B | C C
+9 = A = Chọn nước | A A | B B | C C
+10 = B = Nhận lời xem mẫu | A A | B B | C C
+
+# t211 | Bộ 11: Câu nói và câu đáp khéo léo (2) · Câu khẳng định
+TIP Khi người nói đưa ra khó khăn, câu đáp thường là lời đề nghị giúp, giải pháp hoặc lời cảm thông. Đừng chọn câu chỉ nghe giống mà không liên quan tình huống.
+V frustrating || bực mình
+V out of stock || hết hàng
+V reschedule || dời lịch
+V look into || xem xét
+G Nghe câu rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A The item you ordered is out of stock.
+B (A) Please stock the shelves.
+B (B) When will it be available again?
+B (C) I ordered it on Monday.
+C I accidentally deleted the spreadsheet.
+D (A) The sheet is on the bed.
+D (B) Check the recycle bin. It may still be there.
+D (C) I need a special deal.
+A I have too much work to finish by Friday.
+B (A) I can take some of it if you like.
+B (B) It's a friendly Friday.
+B (C) Yes, the work is wonderful.
+C The client wants to reschedule our meeting.
+D (A) The schedule is very long.
+D (B) Which day does she prefer?
+D (C) I met him yesterday.
+A There's a leak in the ceiling of the kitchen.
+B (A) I'll call a plumber right now.
+B (B) The kitchen is on the left.
+B (C) I like the ceiling.
+C Our website was down for two hours this morning.
+D (A) I'll ask the IT team to look into it.
+D (B) The morning was quiet.
+D (C) It's a good website name.
+A I won't be able to attend tomorrow's meeting.
+B (A) I'll send you the notes afterward.
+B (B) Meeting you was a pleasure.
+B (C) It's at nine o'clock.
+C The conference room is too small for the whole team.
+D (A) Let's move to the auditorium.
+D (B) It's a room with two doors.
+D (C) The team won the game.
+A I can't find a parking space anywhere.
+B (A) There's usually space behind the library.
+B (B) I parked the car last night.
+B (C) It's a long parking.
+C The projector is displaying a blank screen.
+D (A) Try checking the cable.
+D (B) The screen is on sale.
+D (C) She projects a good image.
+1 = B = Hỏi lại khi nào có hàng | A A | B B | C C
+2 = B = Gợi ý kiểm tra thùng rác | A A | B B | C C
+3 = A = Đề nghị nhận bớt việc | A A | B B | C C
+4 = B = Hỏi khách muốn ngày nào | A A | B B | C C
+5 = A = Gọi thợ ống nước | A A | B B | C C
+6 = A = Nhờ IT xem xét | A A | B B | C C
+7 = A = Gửi biên bản họp sau | A A | B B | C C
+8 = A = Chuyển sang hội trường | A A | B B | C C
+9 = A = Gợi ý chỗ đỗ xe sau thư viện | A A | B B | C C
+10 = A = Kiểm tra dây cáp | A A | B B | C C
+
+# t212 | Bộ 12: Tổng hợp nâng cao (2) · Ôn tổng hợp mức khó
+TIP Bộ cuối khó hơn: câu hỏi dài, đáp án gián tiếp, bẫy đồng âm (their/there, weather/whether, right/write). Chọn câu hợp ngữ cảnh nhất, không chọn theo từ nghe quen.
+V indirect || gián tiếp
+V whether || liệu có
+V postpone || hoãn
+V attendee || người tham dự
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Do you know whether the board approved the new budget?
+B (A) Yes, it passed last Thursday.
+B (B) The weather was cold.
+B (C) A budget airline, I think.
+C Who's responsible for ordering lunch for the training day?
+D (A) The training starts at nine.
+D (B) I think the administrative team is.
+D (C) Lunch was very good.
+A Would it be possible to extend the deadline by a week?
+B (A) Let me ask the client.
+B (B) It's the longest week ever.
+B (C) The deadline is in blue.
+C How did the interview with the candidate go?
+D (A) The candidate is interested in the Internet.
+D (B) Very well. I think she'd be a great fit.
+D (C) At two thirty in room four.
+A What's the point of having two separate meetings?
+B (A) Because different teams are involved.
+B (B) At the point of the pen.
+B (C) Yes, they met them.
+C When was the last time the equipment was inspected?
+D (A) In March, according to the log.
+D (B) It's an expensive piece.
+D (C) The inspector is tall.
+A Would you mind if I opened the window?
+B (A) Windows are cheaper than doors.
+B (B) Go ahead. It's a little warm in here.
+B (C) I never mind the wind.
+C Where did the attendees park their cars?
+D (A) In the lot behind the stadium.
+D (B) They attended the lecture.
+D (C) A car is parked nearby.
+A Why hasn't anyone replied to my invitation?
+B (A) The reply was filed.
+B (B) Many people are still on vacation, I suppose.
+B (C) They're inviting everyone.
+C It looks like we're going to have to postpone the launch.
+D (A) What's the new date?
+D (B) The post office is closed.
+D (C) It's launching a boat.
+1 = A = Họ đã duyệt vào thứ Năm tuần trước | A A | B B | C C
+2 = B = Hỏi Who: "the administrative team" | A A | B B | C C
+3 = A = Xin kéo dài hạn: "Let me ask the client" | A A | B B | C C
+4 = B = "Very well. a great fit" | A A | B B | C C
+5 = A = "Because different teams are involved" | A A | B B | C C
+6 = A = "In March, according to the log" | A A | B B | C C
+7 = B = "Go ahead. It's a little warm" | A A | B B | C C
+8 = A = "In the lot behind the stadium" | A A | B B | C C
+9 = B = "Many people are still on vacation" | A A | B B | C C
+10 = A = Hỏi lại ngày mới | A A | B B | C C
