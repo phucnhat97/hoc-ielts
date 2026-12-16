@@ -1,0 +1,201 @@
+# l25 | Reporting a Lost Wallet · Báo mất ví
+TIP Chữ cái dễ nhầm khi đánh vần: A/E/I, B/D/P, M/N. Ghi cả chữ rồi kiểm tra với tên quen.
+V lost property || đồ thất lạc
+V describe || miêu tả
+V contents || đồ bên trong
+V reward || phần thưởng
+G Hoàn thành mẫu báo mất. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Lost property office, how can I help?
+B Hello, I think I left my wallet on the number twelve bus this morning.
+A I'm sorry to hear that. Can I take your name?
+B Carlos Mendes. That's C, A, R, L, O, S, and Mendes is M, E, N, D, E, S.
+A What time did you get on the bus?
+B At about eight fifteen, near the library. I got off at the hospital stop.
+A Can you describe the wallet?
+B It's small and brown, made of leather, with a silver button on the front.
+A What was inside?
+B My driving licence, two bank cards and about forty pounds in cash.
+A Anything else of value?
+B A photo of my daughter. That's the most important thing.
+A I'll check with the bus company. If it's found, we'll call you. Which number should I use?
+B Oh seven seven one, three five five, eight nine two.
+A And if we can't reach you?
+B You can email me at work. The address is carlos at brightsolutions dot com.
+1 Surname: ____ = Mendes = M, E, N, D, E, S
+2 Bus number: ____ = 12/twelve = the number twelve bus
+3 Time of boarding: ____ = 8:15/eight fifteen = about eight fifteen
+4 Colour of wallet: ____ = brown = small and brown
+5 Cash in wallet: £____ = 40/forty = about forty pounds
+6 Most important item: a ____ of his daughter = photo/photograph = A photo of my daughter
+7 Work email: carlos@____.com = brightsolutions = brightsolutions dot com
+
+# l26 | Information about a Community Garden · Giới thiệu vườn cộng đồng
+TIP Danh sách thường có mục đối lập "but" hoặc "however". Nghe kỹ phần sau từ đó.
+V plot || mảnh đất
+V tools || dụng cụ
+V member || thành viên
+V harvest || thu hoạch
+G Câu 1–4: điền MỘT TỪ và/hoặc MỘT SỐ. Câu 5–7: chọn A, B hoặc C.
+A Thank you for joining us at the Hillside Community Garden. I'm going to tell you how it works.
+A We have forty plots, each about ten square metres, and every plot is shared by two families. The yearly fee is twenty-five pounds, which pays for water and seeds.
+A The garden is open every day from sunrise to sunset, except in January, when it's closed for repairs. Tools are kept in the blue shed by the gate, and you can borrow them free of charge.
+A There are a few simple rules. Chemical sprays are not allowed, because many plots grow food for children. Also, please do not pick vegetables from someone else's plot.
+A Once a month, on the first Saturday, all members gather for a work morning at ten o'clock. We clean the paths, turn the compost and share a lunch.
+A If you grow more than you can eat, you can sell the extra at our stall outside the school, though the profit goes to the garden fund.
+A Finally, we have a waiting list, which at the moment has about twelve people on it, so new members should expect to wait around six months.
+1 Each plot is about ____ square metres = 10/ten = about ten square metres
+2 The yearly fee is £____ = 25/twenty-five = twenty-five pounds
+3 Tools are kept in the ____ shed = blue = the blue shed by the gate
+4 The garden closes in ____ = January = except in January
+5 What is not allowed? = B = Chemical sprays | A Selling vegetables | B Using chemical sprays | C Borrowing tools
+6 When is the work morning? = A = first Saturday | A First Saturday of the month | B Every Sunday | C Last Friday
+7 How long is the wait for new members? = C = around six months | A Two weeks | B Three months | C Six months
+
+# l27 | Choosing a Research Method · Chọn phương pháp nghiên cứu
+TIP Khi có nhiều phương án, nghe lý do để loại từng phương án. Đáp án cuối thường là phương án còn lại.
+V questionnaire || bảng câu hỏi
+V interview || phỏng vấn
+V sample || mẫu
+V reliable || đáng tin cậy
+G Chọn A, B hoặc C cho mỗi câu hỏi.
+A Nadia, we need to decide how to collect data for the sociology assignment.
+B I think a questionnaire is the quickest. We could put it online and get hundreds of answers.
+A Yes, but online surveys are often answered by the same type of person, so the sample wouldn't be balanced.
+B That's a fair point. What about interviews?
+A They'd give us more detailed answers, but each takes at least half an hour, and we only have two weeks.
+B So we couldn't interview more than ten people, which might not be reliable.
+A Right. How about a mixture? A short questionnaire in the street for a hundred people, and then three or four longer interviews.
+B I like that. The questionnaire gives numbers, and the interviews give examples to illustrate them.
+A Exactly. Who should we ask?
+B People over sixty-five, about how they use technology.
+A That's interesting. Shall I write the questions tonight?
+B Yes, and I'll ask the tutor if we can borrow a voice recorder.
+1 What is the problem with online surveys? = C = answered by the same type of person | A They are expensive | B They are slow | C The sample may be unbalanced
+2 Why are interviews difficult? = A = each takes at least half an hour | A They take a lot of time | B People refuse | C They are expensive
+3 What do they decide to use? = B = a mixture | A Only interviews | B Both methods | C Only a questionnaire
+4 Who will they ask? = A = people over sixty-five | A Older people | B Students | C Teachers
+5 What will Nadia ask the tutor for? = C = a voice recorder | A More time | B A topic | C A recorder
+
+# l28 | Lecture: The Science of Colour · Bài giảng: Khoa học về màu sắc
+TIP Từ viết có thể có hai cách (colour/color). Cả hai đều được chấp nhận nếu bạn viết đúng.
+V wavelength || bước sóng
+V spectrum || quang phổ
+V pigment || sắc tố
+V perceive || cảm nhận
+G Hoàn thành ghi chú. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A This morning, we're going to look at how we see colour, and why it matters in design and in nature.
+A White light, such as sunlight, is a mixture of all the colours. In the seventeenth century, Isaac Newton showed this by passing light through a glass prism, which split it into a rainbow, or spectrum.
+A Each colour has a different wavelength. Red has the longest, at about seven hundred nanometres, and violet has the shortest, at about four hundred.
+A An object appears red because it absorbs most other colours and reflects red light into our eyes. A black object absorbs almost everything.
+A The human eye has three types of cells, called cones, which respond to red, green and blue. Our brain combines the signals to produce the millions of colours we can see.
+A About eight percent of men have some difficulty telling red from green, compared with less than one percent of women. This is called colour blindness.
+A Colour also affects emotion. Blue is often associated with calm, which is why many hospitals use it, while red can increase heart rate.
+A Finally, in nature, bright colours can be a warning. Poison frogs, for instance, have vivid skin to tell predators to stay away.
+1 Newton used a glass ____ to split light = prism = a glass prism
+2 The spectrum is another word for a ____ = rainbow = into a rainbow, or spectrum
+3 Red has the ____ wavelength = longest = Red has the longest
+4 Violet is about ____ nanometres = 400/four hundred = about four hundred
+5 The eye has three types of ____ = cones = called cones
+6 About ____ percent of men have colour blindness = 8/eight = about eight percent of men
+7 Hospitals often use ____ because it is calm = blue = Blue is often associated with calm
+
+# l29 | Hiring a Bicycle · Thuê xe đạp
+TIP Giá thuê thường tính theo giờ và theo ngày. Ghi rõ đơn vị bên cạnh mỗi con số.
+V hire || thuê
+V helmet || mũ bảo hiểm
+V lock || khóa
+V insurance || bảo hiểm
+G Hoàn thành phiếu thuê xe. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Good morning, Lakeside Bike Hire.
+B Hi, I'd like to rent two bicycles for tomorrow, please.
+A Certainly. For how long?
+B All day, from nine until about five.
+A The price is eight pounds an hour, or thirty pounds for the whole day.
+B The whole day, then. Do the bikes come with helmets?
+A Yes, they're included, and also a lock. But we need a deposit of fifty pounds, which is returned when you bring the bikes back.
+B What about insurance?
+A That's optional. It costs four pounds per bike per day, and it covers theft but not accidents.
+B We'll take it. Could we have bikes with baskets?
+A Yes, we have several. What are your names?
+B Hannah Lee and my husband, Marcus.
+A Great. We also have maps of the lake path, which is twenty-two kilometres around.
+B Are there places to eat on the way?
+A There's a cafe at the halfway point, near the old mill, and picnic tables by the boat house.
+1 Time of hire: from nine until about ____ = 5/five = until about five
+2 Cost for the whole day: £____ = 30/thirty = thirty pounds for the whole day
+3 Deposit: £____ = 50/fifty = a deposit of fifty pounds
+4 Insurance: £____ per bike per day = 4/four = four pounds per bike
+5 Length of the lake path: ____ km = 22/twenty-two = twenty-two kilometres
+6 The cafe is near the old ____ = mill = near the old mill
+7 There are picnic tables by the ____ house = boat = by the boat house
+
+# l30 | A Talk by a Museum Curator · Bài nói của người phụ trách bảo tàng
+TIP Khi nghe mô tả bố cục, hãy hình dung sơ đồ và đánh dấu từng điểm theo thứ tự được nhắc.
+V curator || người phụ trách
+V artefact || hiện vật
+V display || trưng bày
+V ancient || cổ đại
+G Câu 1–4: điền MỘT TỪ và/hoặc MỘT SỐ. Câu 5–7: chọn A, B hoặc C.
+A Hello, everyone, and welcome to the Maritime Museum. I'm one of the curators, and I'd like to introduce you to our newest exhibition.
+A It's called "Lost at Sea", and it tells the story of a ship that sank off our coast in eighteen eighty-six. The wreck was found only seven years ago by a team of divers.
+A In the first room, you'll see objects brought up from the seabed, such as plates, coins and a captain's compass. These are still being cleaned, so they're kept in water tanks.
+A The second room is devoted to the passengers. There were one hundred and ten people on board, many of them emigrants hoping to start a new life in America. We have letters that some of them wrote, but sadly, they never reached the post.
+A The third room has a model of the ship, which is four metres long. You can use a touch screen to see how the ship was built.
+A The exhibition is free, but donations are welcome, and we have a special children's trail with a prize at the end.
+A It will run until the end of September. Please be careful not to touch the objects in the water tanks.
+1 The ship sank in ____ = 1886 = in eighteen eighty-six
+2 The wreck was found ____ years ago = 7/seven = only seven years ago
+3 The number of people on board was ____ = 110/one hundred and ten = one hundred and ten people
+4 The model of the ship is ____ metres long = 4/four = which is four metres long
+5 What is in the first room? = A = objects from the seabed | A Objects from the sea | B Letters | C A model
+6 Where did most of the passengers want to go? = B = America | A Australia | B America | C Canada
+7 When does the exhibition end? = C = the end of September | A In July | B In August | C In September
+
+# l31 | A Tutorial on a Dissertation · Buổi hướng dẫn luận văn
+TIP Lời khuyên của giáo viên thường bắt đầu bằng "I'd suggest", "you might want to". Đó là chỗ có đáp án.
+V dissertation || luận văn
+V outline || dàn ý
+V literature review || tổng quan tài liệu
+V reference || trích dẫn
+G Chọn A, B hoặc C cho mỗi câu hỏi.
+A Come in, Ben. How is the dissertation going?
+B Slowly, I'm afraid. I've collected a lot of articles, but I don't know how to organise them.
+A Have you made an outline?
+B I started one, but it has too many sections.
+A I'd suggest limiting it to four chapters: introduction, literature review, results and conclusion.
+B That sounds more manageable. How long should the literature review be?
+A About a quarter of the whole text, around three thousand words in your case.
+B And what about the references?
+A Use the department's style guide, and keep a list as you read, because it's very hard to do it at the end.
+B I'll do that from now on. Could you look at my first chapter?
+A Of course. Send it by Friday, and I'll give you comments by the following Wednesday.
+B Thank you. One more thing, my interviews are going to take longer than I planned.
+A Then consider reducing the number from twenty to twelve. Quality matters more than quantity.
+1 What is Ben's problem? = A = how to organise his articles | A Organising his material | B Finding articles | C Writing quickly
+2 How many chapters does the tutor suggest? = C = four chapters | A Two | B Three | C Four
+3 How long should the literature review be? = B = around three thousand words | A 1,000 words | B 3,000 words | C 6,000 words
+4 When will Ben get comments? = A = by the following Wednesday | A The following Wednesday | B On Friday | C Next month
+5 What does the tutor suggest about the interviews? = C = reduce the number | A Add more | B Cancel them | C Do fewer
+
+# l32 | Lecture: The Origins of Coffee · Bài giảng: Nguồn gốc cà phê
+TIP Tên riêng có thể được đánh vần hoặc đọc chậm. Viết theo phát âm rồi so khớp sau.
+V bean || hạt
+V roast || rang
+V plantation || đồn điền
+V trade || buôn bán
+G Hoàn thành ghi chú. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A This lecture is about a drink that most of us have already had today: coffee.
+A According to a popular legend, coffee was discovered by an Ethiopian goat herder called Kaldi in around the ninth century. He noticed that his goats became very lively after eating the berries of a certain bush.
+A By the fifteenth century, coffee was being grown in Yemen, and it was drunk by monks who wanted to stay awake during night prayers.
+A The drink spread through the Arab world, and the first coffee houses opened in Constantinople in around fifteen fifty. People went there to talk, play chess and listen to music.
+A Coffee reached Europe in the seventeenth century. In England, coffee houses were nicknamed "penny universities", because for one penny you could buy a cup and join in an intelligent conversation.
+A In the eighteenth century, European powers began to grow coffee in their colonies, and Brazil became the main producer, a position it still holds today.
+A Now, around one hundred and sixty million bags are produced every year, and over twenty-five million farmers depend on coffee for their living.
+A Many farmers receive very little of the price we pay in cafes, which is why fair trade schemes were created.
+1 The goat herder was called ____ = Kaldi = called Kaldi
+2 Monks drank coffee to stay ____ = awake = stay awake
+3 The first coffee houses opened in ____ = Constantinople = in Constantinople
+4 English coffee houses were called "penny ____" = universities = penny universities
+5 The main producer is ____ = Brazil = Brazil became the main producer
+6 Annual production is about ____ million bags = 160/one hundred and sixty = one hundred and sixty million bags
+7 More than ____ million farmers depend on coffee = 25/twenty-five = over twenty-five million farmers

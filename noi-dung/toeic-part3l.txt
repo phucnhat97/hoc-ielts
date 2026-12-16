@@ -1,0 +1,237 @@
+# t387 | Changing a Flight · Đổi chuyến bay
+TIP Đổi chuyến bay: nghe lý do đổi, giờ mới, phí phát sinh. Chú ý con số cuối cùng người nói chốt.
+V flight || chuyến bay
+V fee || phí
+V depart || khởi hành
+V confirm || xác nhận
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hello, I'd like to change my flight to Seattle on Thursday.
+B Certainly. Is there a problem with the original time?
+A Yes, my meeting was moved to the afternoon, so I can't leave at seven in the morning.
+B I can offer you a flight at one fifteen. There's a change fee of forty dollars.
+A That's fine. Can you send me the new confirmation by e-mail?
+B Of course. It should arrive within five minutes.
+1 Why does the man want to change his flight? = A = His meeting was moved | A A His meeting was moved | B B He is sick | C C The airport is closed | D D He lost his ticket
+2 What time is the new flight? = B = 1:15 | A A 7:00 | B B 1:15 | C C 4:00 | D D 5:30
+3 What will the woman send to the man? = C = A confirmation by e-mail | A A A boarding pass | B B A refund | C C A confirmation by e-mail | D D A map
+
+# t388 | A Late Delivery · Giao hàng trễ
+TIP Giao hàng trễ: nghe nguyên nhân và cách bù đắp. Chú ý lời đề nghị cuối của người bán.
+V delivery || việc giao hàng
+V apologize || xin lỗi
+V coupon || phiếu giảm giá
+V shipping || vận chuyển
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hi, I ordered a desk lamp last week and it still hasn't come.
+B I'm sorry about that. Let me look at your order. It seems the package was sent to the wrong warehouse.
+A Oh no. When can I expect it?
+B We'll ship a new one today, and it should reach you by Tuesday.
+A That's a relief. I need it for my new office.
+B To apologize, I'll include a coupon for twenty percent off your next order, and the shipping is free.
+1 What is the problem? = D = The package was sent to the wrong place | A A The lamp is broken | B B The price is too high | C C The color is wrong | D D The package was sent to the wrong place
+2 When will the new lamp arrive? = B = By Tuesday | A A Today | B B By Tuesday | C C Next month | D D On Friday
+3 What will the woman include? = A = A discount coupon | A A A discount coupon | B B A gift card | C C A free lamp | D D A catalog
+
+# t389 | Planning an Office Party · Lên kế hoạch tiệc văn phòng
+TIP Tiệc văn phòng: nghe ngày, địa điểm, ngân sách, ai phụ trách việc gì. Chú ý ai nhận nhiệm vụ nào.
+V budget || ngân sách
+V catering || dịch vụ ăn uống
+V venue || địa điểm
+V invitation || thiệp mời
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Have we decided where to hold the year-end party?
+B The conference room is free on the twentieth, so we can save on the venue.
+A Good idea. What about food? Our budget is eight hundred dollars.
+B A local restaurant offers catering for about fifteen dollars a person.
+A With fifty people, that's seven hundred and fifty. I'll call them this afternoon.
+B Great. I'll design the invitations and send them out tomorrow.
+1 Where will the party be held? = C = In the conference room | A A At a restaurant | B B At a hotel | C C In the conference room | D D In a park
+2 What will the woman do this afternoon? = B = Call the restaurant | A A Design the invitations | B B Call the restaurant | C C Count the guests | D D Pay the venue
+3 What will the man do tomorrow? = D = Send out invitations | A A Order the cake | B B Book the room | C C Cancel the party | D D Send out invitations
+
+# t390 | A Software Problem · Sự cố phần mềm
+TIP Sự cố phần mềm: nghe triệu chứng, nguyên nhân, cách xử lý tạm thời. Chú ý lời khuyên "In the meantime".
+V software || phần mềm
+V crash || bị treo
+V update || cập nhật
+V technician || kỹ thuật viên
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A The accounting program keeps crashing every time I open the monthly report.
+B Did you install the latest update?
+A I tried, but the system says there isn't enough storage space.
+B That's the problem. A technician can free up space this afternoon.
+A Can I still work in the meantime?
+B Yes, you can use the older version on the shared computer in room 104.
+1 What problem does the woman describe? = A = A program keeps crashing | A A A program keeps crashing | B B Her screen is dark | C C Her password is lost | D D The printer is broken
+2 What does the man say is the cause? = B = Not enough storage space | A A A virus | B B Not enough storage space | C C An old keyboard | D D A power cut
+3 What does the man suggest she do for now? = C = Use the older version in room 104 | A A Go home | B B Call the manufacturer | C C Use the older version in room 104 | D D Restart the building
+
+# t391 | Reserving a Catering Service · Đặt dịch vụ ăn uống
+TIP Dịch vụ ăn uống: nghe số khách, thực đơn, giá và hạn đặt cọc. Chú ý yêu cầu đặc biệt.
+V catering || dịch vụ ăn uống
+V vegetarian || ăn chay
+V deposit || tiền cọc
+V headcount || số người dự
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hello, I'm calling about catering for a company lunch on the fourteenth.
+B Of course. How many people should we plan for?
+A About sixty. Several of them are vegetarian, so we'll need a few special dishes.
+B No problem. We require a deposit of twenty percent by the end of the week.
+A I'll send it today. Can you give me a final price by tomorrow?
+B Yes, once I have the exact headcount, I'll e-mail a full quote.
+1 What is the woman planning? = D = A company lunch | A A A wedding | B B A training day | C C A concert | D D A company lunch
+2 What does the woman say about some guests? = A = They are vegetarian | A A They are vegetarian | B B They will arrive late | C C They are children | D D They are allergic to dust
+3 What will the man do tomorrow? = B = E-mail a full quote | A A Cancel the order | B B E-mail a full quote | C C Visit the site | D D Pay a deposit
+
+# t392 | Asking about a Job Opening · Hỏi về vị trí tuyển dụng
+TIP Tuyển dụng: nghe vị trí, yêu cầu, hạn nộp hồ sơ. Chú ý yêu cầu về kinh nghiệm và tài liệu cần nộp.
+V opening || vị trí còn trống
+V qualification || bằng cấp, trình độ
+V application || đơn xin việc
+V portfolio || hồ sơ năng lực
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hi, I saw the posting for a graphic designer. Is the position still open?
+B Yes, it is. We're looking for someone with at least three years of experience.
+A I have four. Do I need to send a portfolio with my application?
+B Yes, please include samples of your best work, and send everything by the thirtieth.
+A Thanks. Who should I address the e-mail to?
+B Send it to Ms. Ito in human resources.
+1 What position is the woman asking about? = C = Graphic designer | A A Accountant | B B Sales manager | C C Graphic designer | D D Receptionist
+2 What must the woman include? = A = A portfolio | A A A portfolio | B B A photo | C C A reference letter | D D A passport
+3 Who should she contact? = D = Ms. Ito | A A The director | B B Mr. Brown | C C Ms. Lee | D D Ms. Ito
+
+# t393 | A Broken Projector · Máy chiếu hỏng
+TIP Thiết bị hỏng: nghe sự cố, giải pháp, thời gian. Chú ý có phòng hoặc thiết bị thay thế không.
+V projector || máy chiếu
+V replacement || vật thay thế
+V presentation || bài thuyết trình
+V borrow || mượn
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A The projector in the meeting room won't turn on, and my presentation starts in twenty minutes.
+B Let me check. The bulb must have burned out. We have a spare in the storeroom.
+A It might take too long to fix. Is there another projector?
+B The marketing department has one. I'll borrow it and bring it over.
+A Thank you. I'll move my slides to the other room's computer.
+B Good idea. I'll meet you there in five minutes.
+1 What is the problem? = B = A projector doesn't work | A A The room is full | B B A projector doesn't work | C C A file is missing | D D The air conditioning is off
+2 Where will the man get another projector? = A = From the marketing department | A A From the marketing department | B B From a store | C C From the storeroom | D D From his home
+3 What will the woman do? = C = Move her slides to another room | A A Cancel the talk | B B Buy a bulb | C C Move her slides to another room | D D Call a technician
+
+# t394 | Booking a Rental Car · Thuê xe
+TIP Thuê xe: nghe loại xe, số ngày, giá, bảo hiểm. Chú ý lựa chọn bảo hiểm và nơi trả xe.
+V rental || thuê
+V insurance || bảo hiểm
+V mileage || số dặm
+V return || trả lại
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A I'd like to rent a compact car for four days starting Friday.
+B We have one for fifty-two dollars a day. Would you like to add insurance?
+A Yes, please. And can I return it at the airport instead of here?
+B You can, but there's a fifteen-dollar drop-off fee.
+A That's fine. Is the mileage unlimited?
+B Yes, there are no limits, and the first full tank is on us.
+1 How long does the woman want the car? = C = Four days | A A One day | B B Two days | C C Four days | D D A month
+2 What extra does the woman choose? = A = Insurance | A A Insurance | B B A navigation system | C C A child seat | D D A second driver
+3 What does the man say is included? = D = Unlimited mileage | A A A driver | B B A free upgrade | C C A map | D D Unlimited mileage
+
+# t395 | Scheduling a Dentist Appointment · Hẹn nha sĩ
+TIP Hẹn khám: nghe ngày giờ, lý do khám, việc cần chuẩn bị. Chú ý giờ đến sớm và giấy tờ mang theo.
+V appointment || cuộc hẹn
+V cleaning || lấy cao răng
+V insurance card || thẻ bảo hiểm
+V cancel || hủy
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Good morning, I'd like to schedule a cleaning with Dr. Wong.
+B Her next opening is next Wednesday at three thirty. Does that work?
+A I have a class then. Is anything available in the morning?
+B Thursday at nine o'clock. Please arrive fifteen minutes early and bring your insurance card.
+A Perfect. What if I need to cancel?
+B Just call us at least a day before, and there's no charge.
+1 What does the man want to schedule? = B = A cleaning | A A A surgery | B B A cleaning | C C A consultation | D D A photo
+2 When is the appointment? = D = Thursday at nine | A A Wednesday at three thirty | B B Friday at noon | C C Monday at ten | D D Thursday at nine
+3 What should the man bring? = A = His insurance card | A A His insurance card | B B A payment | C C An X-ray | D D A list of questions
+
+# t396 | Ordering Uniforms · Đặt đồng phục
+TIP Đặt đồng phục: nghe số lượng, kích cỡ, ngày giao. Chú ý chi tiết thay đổi so với đơn ban đầu.
+V uniform || đồng phục
+V size || kích cỡ
+V logo || biểu tượng
+V rush order || đơn gấp
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A We need thirty polo shirts for our new restaurant staff, with our logo on the chest.
+B What sizes do you need?
+A Ten small, fifteen medium, and five large. Actually, make it twelve small and three large.
+B Understood. Normal delivery takes two weeks, but a rush order costs twenty percent more.
+A We open in ten days, so we'll need the rush order.
+B Then I'll have it shipped by next Friday.
+1 What is the woman ordering? = A = Polo shirts | A A Polo shirts | B B Aprons | C C Hats | D D Jackets
+2 What change does the woman make? = C = The sizes | A A The color | B B The delivery address | C C The sizes | D D The logo
+3 Why does the woman choose a rush order? = B = The restaurant opens soon | A A It is cheaper | B B The restaurant opens soon | C C Her boss asked | D D The store is closing
+
+# t397 | A Mix-up at the Front Desk · Nhầm lẫn ở quầy lễ tân
+TIP Nhầm lẫn lịch hẹn: nghe cái gì bị nhầm, ai chịu trách nhiệm, cách giải quyết. Chú ý lời đề nghị cuối.
+V mix-up || nhầm lẫn
+V double-booked || đặt trùng
+V available || còn trống
+V compensate || bù đắp
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Good evening. I have a reservation for a room under the name Ramirez.
+B I'm very sorry, Mr. Ramirez. It seems we double-booked your room.
+A That's a problem. I've been traveling all day.
+B We've arranged a larger suite at our sister hotel, five minutes from here, at the same price.
+A Does it include breakfast?
+B Yes, and we'll pay for the taxi and give you a free dinner tonight.
+1 What is the problem? = D = The room was double-booked | A A The elevator is broken | B B The bill is too high | C C The key is lost | D D The room was double-booked
+2 What does the man offer? = B = A larger room at another hotel | A A A refund only | B B A larger room at another hotel | C C A later checkout | D D A tour
+3 What will the hotel pay for? = A = Taxi fare | A A Taxi fare | B B A flight | C C A laundry service | D D A conference room
+
+# t398 | Choosing a Gift for a Colleague · Chọn quà cho đồng nghiệp
+TIP Chọn quà: nghe ngân sách, lựa chọn, quyết định cuối. Chú ý ý kiến được cả hai đồng ý.
+V retire || nghỉ hưu
+V gift certificate || phiếu quà tặng
+V contribute || đóng góp
+V card || thiệp
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Mr. Chen is retiring next month. What should we get him?
+B A watch would be nice, but it might be too expensive.
+A How about a gift certificate for his favorite bookstore? Everyone could contribute ten dollars.
+B Good idea. He reads constantly. I'll collect the money this week.
+A I'll buy a card for everyone to sign.
+B Perfect. Let's give it to him at the farewell lunch on the twenty-ninth.
+1 What are the speakers discussing? = C = A retirement gift | A A A new project | B B A holiday schedule | C C A retirement gift | D D A farewell song
+2 What do they decide to buy? = A = A gift certificate | A A A gift certificate | B B A watch | C C A book | D D A plant
+3 What will the man do this week? = B = Collect money | A A Buy a card | B B Collect money | C C Book a restaurant | D D Write a speech
+
+# t399 | Asking about Office Hours · Hỏi giờ làm việc
+TIP Giờ làm việc: nghe giờ mới, ngày đặc biệt, cách liên hệ. Chú ý thay đổi theo mùa hoặc ngày lễ.
+V hours || giờ làm việc
+V holiday || ngày lễ
+V extend || kéo dài
+V voicemail || hộp thư thoại
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hello, is your office open on Saturday?
+B Normally we close on weekends, but starting next month we'll be open from ten to two on Saturdays.
+A That's helpful. What about the national holiday on Monday?
+B We'll be closed that day. If you call, you can leave a message on voicemail.
+A I'll just come on Tuesday, then. Do I need an appointment?
+B Not for simple questions, but for tax matters it's better to book.
+1 What is the woman asking about? = D = Office hours | A A A price | B B A parking space | C C A job | D D Office hours
+2 What will happen on Monday? = A = The office will be closed | A A The office will be closed | B B The office will close early | C C There will be a sale | D D A new staff will start
+3 When is an appointment recommended? = C = For tax matters | A A For all visits | B B For simple questions | C C For tax matters | D D For parking
+
+# t400 | Moving to a New Office · Chuyển văn phòng
+TIP Chuyển văn phòng: nghe ngày chuyển, việc cần làm, người phụ trách. Chú ý việc nhân viên phải làm trước ngày chuyển.
+V relocate || chuyển địa điểm
+V pack || đóng gói
+V label || dán nhãn
+V mover || nhân viên chuyển nhà
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Our company will relocate to the new building on the first of March.
+B That's soon. What do we need to do?
+A Everyone must pack their own desk by Friday and put a label with their name on each box.
+B What about the large equipment?
+A The movers will handle it over the weekend, so the offices will be ready on Monday.
+B Great. I'll remind my team at the morning meeting.
+1 What will happen on March 1? = B = The company will move | A A A new boss will start | B B The company will move | C C A sale will begin | D D A party will be held
+2 What must employees do by Friday? = D = Pack their desks | A A Sign a contract | B B Clean the lobby | C C Buy boxes | D D Pack their desks
+3 Who will move the large equipment? = A = The movers | A A The movers | B B The employees | C C The managers | D D A truck driver

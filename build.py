@@ -7,6 +7,7 @@ Ghi ra content.json, lines/, read/, audio/. Bản dịch lưu ở dich.json, gi�
 import csv
 import io
 import json
+import os
 import re
 import subprocess
 import sys
@@ -27,8 +28,20 @@ TOEIC_PLAN = ("t201 t301 t401 t302 t402 t701|t202 t303 t403 t304 t404 t702|t203 
               "t207 t313 t314|t208 t315 t316|t209 t317 t318|t210 t319 t320|t211 t321 t322|t212 t323 t324|"
               "t213 t325 t413 t326 t414|t214 t327 t415 t328 t416|t215 t329 t417 t330 t418|"
               "t216 t331 t419 t332 t420|t217 t333 t421 t334 t422|t218 t335 t423 t336 t424")
-# tuần 19 trở đi: mỗi ngày một bài Part 2, Part 3 và Part 4 (50 ngày)
-TOEIC_PLAN += "".join("|" + " ".join(f"t{219 + 5 * w + d} t{337 + 5 * w + d} t{425 + 5 * w + d}" for d in range(5)) for w in range(10))
+# tuần 19 trở đi: mỗi ngày một bài Part 2, Part 3 và Part 4, rải đều cho đến hết
+def _tail():
+    p2 = [f"t{n}" for n in range(219, 301)]
+    p3 = [f"t{n}" for n in range(337, 401)]
+    p4 = [f"t{n}" for n in range(425, 501)]
+    days = []
+    for d in range(len(p2)):
+        day = [p2[d]]
+        for lst in (p3, p4):
+            lo, hi = d * len(lst) // len(p2), (d + 1) * len(lst) // len(p2)
+            day += lst[lo:hi]
+        days.append(" ".join(day))
+    return "".join("|" + "/".join(days[i:i + 5]) for i in range(0, len(days), 5))
+TOEIC_PLAN += _tail()
 LABEL = re.compile(r"^\([A-D]\)\s*")
 DAYS = ("s01 l01 r01 s02 l02|r02 s03 w01 l03 r03|s04 l04 s05 r04 w02|"
         "l05 r05 s06 s07 l06|r06 w03 s08 l07 r07|s09 l08 r08 s10 w04")
@@ -190,8 +203,10 @@ def toeic():
                     "sections": [{"title": f"{len(items)} bài đọc", "lessons": items}]})
     plan = []
     for week in TOEIC_PLAN.split("|"):
-        ids = ["p-" + x for x in week.split()]
-        if len(ids) == 15:
+        ids = ["p-" + x for x in week.replace("/", " ").split()]
+        if "/" in week:
+            groups = [["p-" + x for x in d.split()] for d in week.split("/")]
+        elif len(ids) == 15:
             groups = [ids[i:i + 3] for i in range(0, 15, 3)]
         else:
             groups = [[ids[0]], [ids[1], ids[2]], [ids[3]], [ids[4]], [ids[5]]] if len(ids) == 6 else [[x] for x in ids]
@@ -216,7 +231,8 @@ def own():
                 "tracks": [], "questions": [], "pages": None, "answer_pages": None}
 
     def course(key, title, desc, section, items):
-        courses.append({"id": "p-" + key, "title": title, "desc": desc, "sections": [{"title": section, "lessons": items}]})
+        secs = [{"title": section, "lessons": items}] if section else chunks(items, "bài")
+        courses.append({"id": "p-" + key, "title": title, "desc": desc, "sections": secs})
 
     items = []
     for item in lessons("speaking"):
@@ -237,7 +253,7 @@ def own():
         reads[item["id"]] = {"title": item["title"].split(" · ")[0], "keys": lesson["vocab"],
                              "i": [split(x) for p in parts for qa in p["qa"] for x in qa]}
         items.append(lesson)
-    course("speaking", "Speaking", "10 chủ đề hay gặp, đủ 3 phần thi, có bài mẫu để nghe và nhại", "10 chủ đề", items)
+    course("speaking", "Speaking", f"{len(items)} chủ đề hay gặp, đủ 3 phần thi, có bài mẫu để nghe và nhại", None, items)
 
     items = []
     for item in lessons("listening"):
@@ -252,7 +268,7 @@ def own():
             if not q.get("opts") and not any(v.lower().strip(".") for _, v in script):
                 raise ValueError(q)
         items.append(lesson)
-    course("listening", "Listening", "8 bài nghe theo đủ 4 section, có lời thoại và giải thích đáp án", "8 bài nghe", items)
+    course("listening", "Listening", f"{len(items)} bài nghe theo đủ 4 section, có lời thoại và giải thích đáp án", None, items)
 
     items = []
     for item in lessons("reading"):
@@ -436,7 +452,10 @@ def record(tracks, vi):
     """Thu từng câu rồi ghép, nên biết chính xác câu nào nằm ở giây nào."""
     import numpy as np
     pipes = {}
+    only = tuple(x for x in os.environ.get("CHI", "").split(",") if x)
     for tid, rows in tracks.items():
+        if only and not tid.startswith(only):
+            continue
         target, lines = HERE / "audio" / f"{tid}.mp3", HERE / "lines" / f"{tid}.json"
         voices = TOEIC_VOICES if tid.startswith("p-t") else VOICES
         if target.exists() and lines.exists() and [x[2] for x in json.loads(lines.read_text(encoding="utf-8"))] == [s for _, s in rows]:
@@ -475,6 +494,12 @@ def main():
     topics, more = library(Path(sys.argv[1]))
     reads.update(more)
     plan = [{"days": [{"lessons": ["p-" + x for x in week.split()][n:n + 1], "note": ""} for n in range(5)]} for week in DAYS.split("|")]
+    sp = sorted(l["id"] for c in courses if c["id"] == "p-speaking" for sec in c["sections"] for l in sec["lessons"])
+    li = sorted(l["id"] for c in courses if c["id"] == "p-listening" for sec in c["sections"] for l in sec["lessons"])
+    sp, li = [x for x in sp if int(x[3:]) > 10], [x for x in li if int(x[3:]) > 8]
+    more_days = [[x for x in (sp[i:i + 1] + li[i:i + 1])] for i in range(max(len(sp), len(li)))]
+    for i in range(0, len(more_days), 5):
+        plan.append({"days": [{"lessons": d, "note": ""} for d in more_days[i:i + 5]]})
     known = {l["id"] for c in courses for s in c["sections"] for l in s["lessons"]}
     used = [x for w in plan for d in w["days"] for x in d["lessons"]]
     assert sorted(used) == sorted(known), set(known) ^ set(used)

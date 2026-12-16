@@ -1,0 +1,193 @@
+# l41 | Car Insurance Enquiry · Hỏi về bảo hiểm xe
+TIP Số xe và ngày sinh thường đọc nhanh. Nghe từng cặp số, đừng cố ghi cả dãy một lúc.
+V policy || hợp đồng bảo hiểm
+V premium || phí bảo hiểm
+V excess || mức tự chịu
+V comprehensive || toàn diện
+G Hoàn thành phiếu. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A SafeDrive Insurance. How can I help you today?
+B I'd like a quote for car insurance, please.
+A Of course. May I have your name?
+B Lucas Adeyemi. That's A, D, E, Y, E, M, I.
+A What kind of car do you have?
+B A silver Toyota Corolla, registered four years ago.
+A And what's the main use of the car?
+B Mainly driving to work, which is about twelve miles each way.
+A Have you had any accidents in the last five years?
+B Just one, three years ago. It was a minor one in a car park.
+A I see. We offer two types of cover. Third party costs three hundred and ten pounds a year, and comprehensive costs four hundred and eighty.
+B What's the excess on the comprehensive?
+A Two hundred pounds. If you pay by monthly instalments, there's an added interest of five percent.
+B I'll take the comprehensive. Can I pay in full, by card?
+A Yes, and I'll email the documents today.
+1 Surname: ____ = Adeyemi = A, D, E, Y, E, M, I
+2 Car: silver ____ = Toyota = a silver Toyota Corolla
+3 Distance to work: ____ miles each way = 12/twelve = twelve miles each way
+4 Accidents: ____ years ago = 3/three = three years ago
+5 Comprehensive cover costs £____ = 480/four hundred and eighty = four hundred and eighty
+6 Excess: £____ = 200/two hundred = Two hundred pounds
+7 Interest for monthly payment: ____ percent = 5/five = five percent
+
+# l42 | An Introduction to a Sports Centre · Giới thiệu trung tâm thể thao
+TIP Giờ mở cửa có thể khác nhau theo ngày. Ghi rõ ngày nào đi kèm giờ nào.
+V facility || tiện ích
+V lane || làn bơi
+V session || buổi tập
+V changing room || phòng thay đồ
+G Câu 1–4: điền MỘT TỪ và/hoặc MỘT SỐ. Câu 5–7: chọn A, B hoặc C.
+A Welcome to the new Greenway Sports Centre. I'd like to tell you about our facilities.
+A We have a twenty-five-metre pool with six lanes. Lane one is for slow swimmers and lane six is for fast ones. The pool is open from six in the morning until nine at night on weekdays, and from eight until six at weekends.
+A Upstairs, the gym has more than fifty machines. Beginners can ask for a free induction, which lasts forty-five minutes. Just book at the front desk.
+A There are also four squash courts and two badminton halls, which you can book online up to seven days in advance. A court costs eleven pounds an hour.
+A The changing rooms are on the ground floor, with free lockers if you bring a pound coin, which is returned afterwards.
+A For children, we run swimming lessons on Saturday mornings. The classes are small, with a maximum of eight pupils.
+A Parking is free for the first three hours, and there is a cafe next to the pool serving drinks and light meals.
+1 The pool has ____ lanes = 6/six = with six lanes
+2 The pool opens at ____ on weekdays = 6/six = from six in the morning
+3 The free gym induction lasts ____ minutes = 45/forty-five = forty-five minutes
+4 A squash court costs £____ an hour = 11/eleven = eleven pounds an hour
+5 How far ahead can courts be booked? = B = up to seven days | A One day | B Seven days | C One month
+6 What do you need for a locker? = A = a pound coin | A A coin | B A key | C A card
+7 How many pupils in each swimming class? = C = a maximum of eight | A Four | B Six | C Eight
+
+# l43 | Writing a Group Report · Viết báo cáo nhóm
+TIP Nghe xem ai nhận phần nào. Thường mỗi người giữ một phần, đáp án là tên người hoặc tên phần.
+V section || phần
+V draft || bản nháp
+V proofread || soát lỗi
+V reference list || danh mục tham khảo
+G Chọn A, B hoặc C cho mỗi câu hỏi.
+A The group report on tourism is due on the twelfth. How should we divide the work, Ravi?
+B There are four sections, so there's one each, I suppose.
+A I'd like to do the introduction, since I've already read most of the background material.
+B Fine. I'll take the section on environmental effects. What about Hana?
+A She's good with numbers, so she could do the economic part, with the charts.
+B And that leaves the conclusion for Mark, who can also check the reference list.
+A But Mark is away until the sixth. Maybe we should do the conclusion together.
+B Agreed. We can write it at the end, when we know what each section says.
+A When should we finish the first drafts?
+B By the eighth, so that we have four days to improve them.
+A And I'll proofread everything, if you don't mind. I'm quite fussy about grammar.
+B That's great. Let's tell the others about the plan this afternoon.
+1 How many sections does the report have? = C = four sections | A Two | B Three | C Four
+2 Who will write the economic section? = B = Hana | A Mark | B Hana | C Ravi
+3 Why can't Mark write the conclusion alone? = A = away until the sixth | A He is away | B He is ill | C He is busy
+4 When should first drafts be finished? = C = by the eighth | A The sixth | B The tenth | C The eighth
+5 Who will proofread? = A = I'll proofread everything | A The woman | B Ravi | C Hana
+
+# l44 | Lecture: The Development of Writing · Bài giảng: Sự phát triển của chữ viết
+TIP Các mốc lịch sử thường kèm tên nền văn minh. Ghi cả hai để dễ nhớ.
+V alphabet || bảng chữ cái
+V symbol || ký hiệu
+V clay tablet || bảng đất sét
+V scribe || người ghi chép
+G Hoàn thành ghi chú. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Writing is one of the most important inventions in human history, and today I'd like to follow its development.
+A The earliest known writing appeared in Mesopotamia, in what is now Iraq, around thirty-two hundred BC. It was invented by the Sumerians, who pressed marks into soft clay with a sharp reed. This type of writing is called cuneiform.
+A At first, the symbols were simple pictures used to record trade, such as the number of sheep or bags of grain. Later, they began to represent sounds.
+A Meanwhile, in Egypt, hieroglyphs were developed. They were used mainly on temple walls and on papyrus, a paper-like material made from a plant.
+A The first true alphabet, where each symbol represented a sound, was created by people in the eastern Mediterranean, around one thousand BC. The Greeks later added vowels.
+A The Roman alphabet, which developed from the Greek one, is used by most European languages today, including English.
+A For many centuries, only a small group of scribes could read and write. Mass literacy came much later, after the invention of the printing press in the fifteenth century.
+1 Earliest writing appeared in ____ = Mesopotamia = in Mesopotamia
+2 It was invented by the ____ = Sumerians = by the Sumerians
+3 Writing was pressed into soft ____ = clay = into soft clay
+4 First symbols were used to record ____ = trade = used to record trade
+5 Egyptians wrote on temple walls and ____ = papyrus = on papyrus
+6 The first alphabet was around ____ BC = 1000/one thousand = one thousand BC
+7 Printing press was invented in the ____ century = fifteenth/15th = in the fifteenth century
+
+# l45 | Joining a Gym · Đăng ký phòng tập
+TIP Có nhiều loại thẻ hội viên. Ghi lại loại được chọn và giá của chính loại đó.
+V membership || thẻ hội viên
+V off-peak || giờ thấp điểm
+V trainer || huấn luyện viên
+V cancel || hủy
+G Hoàn thành mẫu đăng ký. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Good evening, FitLife Gym. Are you interested in joining?
+B Yes, I'd like to know about your memberships.
+A We have three types. The standard one costs thirty-five pounds a month. The off-peak one, which you can use only on weekdays before four, is twenty-two pounds. And the premium one is fifty-five pounds, with unlimited classes.
+B The off-peak looks good for me, because I work night shifts. Is there a contract?
+A It's for twelve months, but you can cancel with one month's notice after the first six.
+B Do I get any help with exercises?
+A Yes, a free session with a trainer in your first week.
+B Great. What do I need to bring?
+A A towel and indoor shoes. The lockers need a lock, but you can buy one here for three pounds.
+B All right. My name is Keiko Tanaka, T, A, N, A, K, A.
+A And your date of birth?
+B The ninth of March, nineteen ninety.
+1 Standard membership: £____ a month = 35/thirty-five = thirty-five pounds a month
+2 Off-peak: weekdays before ____ = 4/four = before four
+3 Off-peak membership: £____ = 22/twenty-two = twenty-two pounds
+4 Contract length: ____ months = 12/twelve = twelve months
+5 Free session with a ____ = trainer = a trainer in your first week
+6 A lock costs £____ = 3/three = three pounds
+7 Date of birth: 9 ____ = March = the ninth of March
+
+# l46 | Notes on the Town Museum · Ghi chú về bảo tàng thị trấn
+TIP Khi có sơ đồ, nghe các vị trí tương đối: opposite, next to, at the end of, behind.
+V gallery || phòng trưng bày
+V entrance || lối vào
+V staircase || cầu thang
+V opposite || đối diện
+G Câu 1–4: điền MỘT TỪ và/hoặc MỘT SỐ. Câu 5–7: chọn A, B hoặc C.
+A Welcome to the Town Museum. Let me show you how the building is arranged.
+A When you come in through the main entrance, the ticket desk is on your right, and the cloakroom is opposite, on your left.
+A Straight ahead is the Roman gallery, which contains a mosaic floor from the second century. Behind it is the medieval gallery, where you can try on replica armour.
+A To reach the upstairs galleries, take the staircase at the end of the corridor, next to the toilets. Upstairs, the first room shows costumes from the nineteenth century, and the second room is about the town's industrial past.
+A The museum shop is also on the ground floor, to the left of the cafe. It sells postcards, local honey and handmade candles.
+A The museum is open from ten until five, every day except Monday. Entry costs seven pounds for adults, but it's free on the first Sunday of each month.
+1 The ticket desk is on the ____ = right = on your right
+2 The Roman gallery has a ____ floor = mosaic = a mosaic floor
+3 It dates from the ____ century = second/2nd = from the second century
+4 The shop sells local ____ = honey = local honey
+5 The cloakroom is ____ the ticket desk = A = opposite | A opposite | B behind | C next to
+6 What can visitors try on? = B = replica armour | A Roman clothes | B Armour | C Hats
+7 When is entry free? = C = the first Sunday of each month | A Every Monday | B On Saturdays | C First Sunday of the month
+
+# l47 | Choosing a Dissertation Supervisor · Chọn người hướng dẫn luận văn
+TIP Nghe kỹ lý do mỗi người đưa ra. Lý do thường được nói bằng "because" hoặc "since".
+V supervisor || người hướng dẫn
+V expertise || chuyên môn
+V availability || lịch rảnh
+V proposal || đề xuất
+G Chọn A, B hoặc C cho mỗi câu hỏi.
+A Have you chosen a supervisor yet, Lena? We have to hand in our proposals by Friday.
+B I'm choosing between Dr. Walsh and Professor Kim. My topic is about migration and language.
+A Dr. Walsh has written a book about that, hasn't he?
+B Yes, so his expertise is perfect, although he's only available on Tuesdays.
+A And Professor Kim?
+B She's more flexible, but her area is education, which isn't quite the same.
+A Which one would be better for your future career?
+B I'd like to work in a research institute, and Dr. Walsh knows many people in that field.
+A Then he sounds like the better option.
+B I think so. I'll write him an email tonight, and attach my proposal.
+A Don't forget to mention your timetable. It'd be easier to meet if you have no lectures on Tuesdays.
+B Good point. I'm free on Tuesday afternoons, so that should work.
+1 What is Lena's topic about? = A = migration and language | A Migration and language | B Education | C Careers
+2 What is the problem with Dr. Walsh? = C = only available on Tuesdays | A He is strict | B He is far away | C He is rarely available
+3 Why does Lena prefer Dr. Walsh? = B = he knows many people | A He is friendly | B His contacts in research | C He is younger
+4 What will Lena do tonight? = A = write him an email | A Email him | B Visit him | C Call Professor Kim
+5 When is Lena free? = C = Tuesday afternoons | A Monday mornings | B Friday | C Tuesday afternoons
+
+# l48 | Lecture: The Psychology of Happiness · Bài giảng: Tâm lý học về hạnh phúc
+TIP Phần cuối bài giảng thường đưa lời khuyên. Đáp án thường nằm ở danh sách các lời khuyên đó.
+V happiness || hạnh phúc
+V income || thu nhập
+V relationship || mối quan hệ
+V gratitude || lòng biết ơn
+G Hoàn thành ghi chú. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A For centuries, philosophers have asked what makes people happy, but in recent decades psychologists have tried to answer the question with data.
+A One famous study at Harvard has followed the lives of seven hundred and twenty-four men since nineteen thirty-eight. Its main finding is that the quality of our relationships is the strongest predictor of a happy and healthy old age.
+A Money matters, but only up to a point. Research shows that happiness increases with income until basic needs are met, and after that the effect becomes small.
+A Genes also play a part. Scientists estimate that around forty percent of our happiness is influenced by personality, while only ten percent is determined by life circumstances such as wealth or job.
+A That leaves about fifty percent, which can be influenced by our daily habits.
+A So, what can we do? First, spend time with friends and family. Second, practise gratitude, for example by writing down three good things each evening. Third, do regular exercise, because it improves mood as well as health.
+A Finally, acts of kindness seem to boost happiness more than spending money on ourselves.
+1 The Harvard study began in ____ = 1938 = since nineteen thirty-eight
+2 The number of men in the study was ____ = 724/seven hundred and twenty-four = seven hundred and twenty-four men
+3 The strongest predictor is the quality of ____ = relationships = quality of our relationships
+4 Happiness increases with income until basic ____ are met = needs = until basic needs are met
+5 About ____ percent of happiness is influenced by personality = 40/forty = around forty percent
+6 Writing down three good things practises ____ = gratitude = practise gratitude
+7 ____ of kindness boost happiness = acts/Acts = acts of kindness

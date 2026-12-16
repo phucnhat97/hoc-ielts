@@ -1,0 +1,203 @@
+# l09 | Booking a Hotel Room · Đặt phòng khách sạn
+TIP Section 1: tên và số hay được đánh vần. Viết từng chữ cái khi nghe, rồi kiểm tra lại sau.
+V reception || quầy lễ tân
+V double room || phòng đôi
+V breakfast || bữa sáng
+V deposit || tiền cọc
+G Hoàn thành phiếu đặt phòng. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Good afternoon, Riverside Hotel. How can I help you?
+B Hello. I'd like to book a double room for the weekend, please.
+A Certainly. Which dates would you like?
+B We'd arrive on Friday the ninth and leave on Sunday the eleventh.
+A That's two nights. May I have your name?
+B It's Graham, G, R, A, H, A, M, and my first name is Paula.
+A Thank you, Ms. Graham. A double room costs ninety pounds a night, and breakfast is another twelve pounds per person.
+B We'll take breakfast on Saturday only.
+A Fine. Would you like a room with a view of the river or of the garden?
+B The river, please.
+A That's a little more, five pounds extra per night. We also need a deposit of thirty pounds by credit card.
+B That's all right. My card number is on the form online, I think.
+A Yes, I can see it. Finally, is there anything special you need?
+B We'll arrive late, at about eleven at night.
+A No problem. Reception is open twenty-four hours.
+1 Surname: ____ = Graham = G, R, A, H, A, M
+2 Arrival date: Friday the ____ = 9/ninth = arrive on Friday the ninth
+3 Cost of a double room per night: £____ = 90/ninety = ninety pounds a night
+4 Breakfast on ____ only = Saturday = breakfast on Saturday only
+5 Extra cost for a river view per night: £____ = 5/five = five pounds extra per night
+6 Deposit: £____ = 30/thirty = a deposit of thirty pounds
+7 Expected arrival time: ____ at night = 11/eleven = about eleven at night
+
+# l10 | Welcome to a Science Centre · Giới thiệu trung tâm khoa học
+TIP Section 2 là một người nói. Nghe cách họ chia thông tin theo tầng, khu vực hoặc thời gian.
+V exhibit || triển lãm
+V planetarium || nhà vòm chiếu thiên văn
+V workshop || buổi thực hành
+V souvenir || quà lưu niệm
+G Câu 1–4: điền MỘT TỪ. Câu 5–7: chọn A, B hoặc C.
+A Welcome to the Harbour Science Centre. I'd like to explain how to get the best out of your visit today.
+A On the ground floor, you'll find the dinosaur gallery, which is very popular with children. Just beyond it is the cafe, where you can buy hot meals until three o'clock.
+A The first floor is devoted to space. The planetarium shows a film about the planets every hour, starting at ten past ten, and tickets cost an extra four pounds.
+A On the second floor, there's a workshop where children can build small robots. These sessions are free, but you need to book at the information desk on the ground floor.
+A Our souvenir shop is next to the main entrance, and it sells books, puzzles and models of the solar system.
+A Please remember that photographs are welcome, but you cannot use a flash in the planetarium. The centre closes at five thirty, and the last entry to the planetarium is at four.
+A Finally, if you get lost, ask any member of staff in a green jacket. Enjoy your visit.
+1 The dinosaur gallery is on the ____ floor = ground = On the ground floor, you'll find the dinosaur gallery
+2 The cafe serves hot food until ____ o'clock = 3/three = hot meals until three o'clock
+3 The planetarium film costs an extra £____ = 4/four = tickets cost an extra four pounds
+4 Robot workshops must be booked at the ____ desk = information = book at the information desk
+5 Where is the souvenir shop? = C = next to the main entrance | A On the first floor | B In the cafe | C By the entrance
+6 What is not allowed in the planetarium? = A = you cannot use a flash | A Using a flash | B Taking photographs | C Eating
+7 What colour jackets do the staff wear? = B = a member of staff in a green jacket | A Red | B Green | C Blue
+
+# l11 | Choosing a Group Project Topic · Chọn đề tài làm nhóm
+TIP Section 3: hai sinh viên đổi ý nhiều lần. Chỉ chọn đáp án khi cả hai đã đồng ý.
+V topic || đề tài
+V survey || khảo sát
+V supervisor || người hướng dẫn
+V deadline || hạn nộp
+G Chọn A, B hoặc C cho mỗi câu hỏi.
+A Have you decided on a topic for our group project yet, Daniel?
+B I was thinking about food waste in cafeterias, but now I'm not sure.
+A Why not?
+B Last year, another group did almost the same topic, and our supervisor said she wanted something new.
+A That's true. What about how students travel to university?
+B That could work. We could do a survey on the main campus, and compare cars, buses and bicycles.
+A I like it, but a survey needs lots of answers. Do we have enough time?
+B The deadline is the end of November, so we have six weeks.
+A That should be enough if we start next week. Who will design the questionnaire?
+B I'll do that, since I did a similar one in the spring. You could analyse the results.
+A All right. Shall we meet our supervisor tomorrow?
+B She's free on Thursday at two. I'll email her tonight.
+1 Why does Daniel change his mind about food waste? = B = another group did almost the same topic | A It is too difficult | B It was done before | C It is not interesting
+2 What do they decide to study? = A = how students travel to university | A Student transport | B Food prices | C Library use
+3 What worries the woman about the survey? = C = a survey needs lots of answers | A The cost | B The questions | C The number of answers
+4 Who will design the questionnaire? = B = I'll do that | A The woman | B Daniel | C The supervisor
+5 When will they meet their supervisor? = A = She's free on Thursday at two | A Thursday | B Tomorrow morning | C Next week
+
+# l12 | Lecture: The Rise of Urban Farming · Bài giảng: Nông nghiệp đô thị
+TIP Section 4: bạn chỉ nghe một lần. Hãy đọc trước câu hỏi và đoán loại từ cần điền.
+V urban || đô thị
+V rooftop || mái nhà
+V yield || sản lượng
+V sustainable || bền vững
+G Hoàn thành ghi chú. Mỗi chỗ trống điền MỘT TỪ.
+A Today I'd like to look at a trend that is changing the way cities think about food, and that is urban farming.
+A Traditionally, food was grown in the countryside and transported to cities, sometimes over thousands of kilometres. This uses a lot of fuel and means that vegetables are often several days old by the time we buy them.
+A Urban farming offers an alternative. Farmers grow crops on rooftops, in empty car parks or even inside old buildings, using shelves with artificial light.
+A One benefit is freshness. A lettuce grown on a rooftop can reach a nearby restaurant within an hour of being cut.
+A Another benefit is water. In vertical farms, plants grow in water with nutrients, and this method can use up to ninety percent less water than ordinary fields.
+A However, there are challenges. The main one is electricity, because lights and pumps need a lot of power. If this energy comes from coal, the environmental benefit is lost.
+A The second challenge is cost. Starting a vertical farm requires expensive equipment, so most produce is more costly than normal vegetables.
+A Despite this, cities such as Singapore have set a target to produce thirty percent of their own food by the year twenty-thirty. For them, it's a question of security.
+A To finish, let me suggest that urban farming will not replace traditional agriculture, but it could play a useful supporting role.
+1 Food used to travel thousands of ____ to cities = kilometres/kilometers = over thousands of kilometres
+2 Rooftop vegetables can be fresh within an ____ = hour = within an hour of being cut
+3 Vertical farms use up to ninety percent less ____ = water = ninety percent less water
+4 The main challenge is ____ = electricity = The main one is electricity
+5 Equipment makes the produce more ____ = costly/expensive = most produce is more costly
+6 Singapore wants thirty percent of its food by ____ = 2030 = by the year twenty-thirty
+7 Urban farming will play a ____ role = supporting = a useful supporting role
+
+# l13 | Joining a Library · Đăng ký thư viện
+TIP Số điện thoại thường đọc theo nhóm. Ghi từng nhóm số, đừng đợi người nói đọc xong.
+V library card || thẻ thư viện
+V proof of address || giấy tờ chứng minh địa chỉ
+V borrow || mượn
+V fine || tiền phạt
+G Hoàn thành thông tin. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Good morning. I'd like to join the library, please.
+B Of course. I just need to take some details. What's your full name?
+A Yusuf Rahman. Rahman is spelt R, A, H, M, A, N.
+B And your address?
+A Fourteen Birch Road, in the Eastfield area.
+B Do you have something showing your address, such as a bill?
+A I've got my bank statement.
+B That will do. And a phone number, please.
+A It's oh seven nine, one two four, six six seven.
+B Thank you. You can borrow up to eight books at one time, for three weeks.
+A Can I borrow DVDs as well?
+B Yes, but only four, and for one week. There's no charge for books, but DVDs cost one pound each.
+A What if I'm late?
+B The fine is ten pence per day for each book.
+A Is the library open on Sundays?
+B Only from ten until two. On weekdays we close at eight.
+1 Surname: ____ = Rahman = R, A, H, M, A, N
+2 Address: 14 ____ Road = Birch = Fourteen Birch Road
+3 Proof of address: bank ____ = statement = I've got my bank statement
+4 Maximum books: ____ = 8/eight = up to eight books
+5 Loan period for books: ____ weeks = 3/three = for three weeks
+6 DVDs cost £____ each = 1/one = one pound each
+7 Library closes on weekdays at ____ = 8/eight = we close at eight
+
+# l14 | A Tour of the Old Town · Tham quan phố cổ
+TIP Section 2 hay tả đường đi. Theo dõi các từ chỉ hướng: turn left, opposite, next to, behind.
+V cathedral || nhà thờ lớn
+V stall || quầy hàng
+V square || quảng trường
+V bridge || cầu
+G Câu 1–4: điền MỘT TỪ. Câu 5–7: chọn A, B hoặc C.
+A Welcome to our walking tour of the Old Town. We'll start here in Market Square, which has been the heart of the town for eight hundred years.
+A In front of us is the town hall. It was built in fifteen forty, and the clock on the tower still keeps perfect time.
+A Now, please follow me to the left of the town hall, along Baker Street. At the end, you'll see the cathedral, with its two tall towers. Inside, there's a famous window of coloured glass.
+A After the cathedral, we'll turn right and cross the stone bridge over the river. You'll notice a row of small stalls selling cheese, honey and handmade soap. The stalls are open only on Saturdays.
+A Then we'll walk up the hill to the castle, which has the best view of the town. The path is a bit steep, so please take your time.
+A At the end of the tour, we'll have a short break in a cafe next to the castle gate. The tour lasts about two hours in total, and it finishes back in the square.
+A One last tip: wear comfortable shoes, because the streets are made of stone and can be slippery when it rains.
+1 Market Square has been the centre for ____ years = 800/eight hundred = for eight hundred years
+2 The town hall was built in ____ = 1540/fifteen forty = built in fifteen forty
+3 The cathedral window is made of ____ glass = coloured/colored = a famous window of coloured glass
+4 The stalls sell cheese, honey and ____ = soap = handmade soap
+5 When are the stalls open? = C = open only on Saturdays | A Every day | B On Sundays | C On Saturdays
+6 Where is the cafe? = A = next to the castle gate | A Near the castle gate | B In the square | C By the bridge
+7 How long is the tour? = B = about two hours | A One hour | B Two hours | C Half a day
+
+# l15 | Discussing a Work Placement · Bàn về kỳ thực tập
+TIP Cẩn thận với từ nối "but" và "however": ý sau thường là ý cuối cùng người nói chọn.
+V placement || kỳ thực tập
+V mentor || người kèm cặp
+V report || báo cáo
+V assessment || đánh giá
+G Chọn A, B hoặc C cho mỗi câu hỏi.
+A So, Mei, how was your work placement at the advertising agency?
+B It was great, but very tiring. I worked from nine until six, and I wasn't used to that.
+A What did you do there?
+B Mostly I helped the design team. I made a poster, and they let me present it to a client.
+A That's impressive. Did you have a mentor?
+B Yes, a woman called Sarah. She gave me feedback every Friday afternoon, which was the most useful part.
+A Was there anything you disliked?
+B Well, I spent the first week making coffee and answering the phone, which was boring.
+A And now you have to write a report about it, don't you?
+B Yes, two thousand words, and the assessment counts for twenty percent of the course mark.
+A Are you going to describe the poster project?
+B I think I'll focus on the feedback sessions, since I learned more from them than from the poster.
+A That sounds sensible. Shall we check your plan together on Monday?
+B Yes, please. Could we meet after the lecture?
+1 What was difficult about the placement? = A = very tiring | A The long hours | B The travel | C The clients
+2 What did Mei do for the design team? = B = I made a poster | A Wrote a report | B Made a poster | C Took photographs
+3 What did Mei find most useful? = C = feedback every Friday afternoon | A Making coffee | B The poster | C The feedback sessions
+4 How much does the assessment count for? = A = twenty percent | A 20 percent | B 40 percent | C 50 percent
+5 What will the report focus on? = B = the feedback sessions | A The poster | B The feedback sessions | C The office
+
+# l16 | Lecture: The History of the Bicycle · Bài giảng: Lịch sử xe đạp
+TIP Số năm thường đọc theo cặp: "eighteen seventeen" là 1817. Nghe kỹ để không nhầm với số lượng.
+V invention || phát minh
+V wooden || bằng gỗ
+V pedal || bàn đạp
+V chain || xích
+G Hoàn thành ghi chú. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Today's lecture is about the bicycle, an invention that changed the way people travel.
+A The first version appeared in eighteen seventeen, when a German inventor, Karl von Drais, built a wooden machine with two wheels. It had no pedals, so riders pushed themselves along with their feet.
+A The next big step came in the eighteen sixties, in France, when pedals were attached directly to the front wheel. These machines were nicknamed "boneshakers", because the roads were rough and the wheels were made of iron.
+A In the eighteen seventies, the front wheel became much bigger, to make the bicycle go faster. The result was known as the penny-farthing. It was fast but dangerous, because riders sat very high and fell often.
+A The breakthrough was the safety bicycle in the eighteen eighties. It had two wheels of equal size and a chain that drove the back wheel. This design is still the basis of modern bicycles.
+A Soon after, rubber tyres filled with air made rides much more comfortable.
+A The bicycle also had a social effect. In the nineties, many women gained a new sense of freedom by cycling, and the clothes they wore began to change.
+A Today, there are more than one billion bicycles in the world. Many cities are building special lanes to encourage cycling for health and for the environment.
+1 The first bicycle was made of ____ = wood/wooden = a wooden machine
+2 It was invented in ____ = 1817/eighteen seventeen = eighteen seventeen
+3 Early French bicycles were nicknamed ____ = boneshakers = nicknamed boneshakers
+4 The penny-farthing was dangerous because riders sat very ____ = high = riders sat very high
+5 The safety bicycle had a ____ that drove the back wheel = chain = a chain that drove the back wheel
+6 Air-filled ____ made riding more comfortable = tyres/tires = rubber tyres filled with air
+7 There are over one ____ bicycles in the world = billion = more than one billion

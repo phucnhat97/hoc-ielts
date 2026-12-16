@@ -1,0 +1,23 @@
+# t475 | A Voicemail from a Dentist's Office · Tin nhắn thoại từ phòng nha
+TIP Tin nhắn thoại: nghe người gọi là ai, vì sao gọi, bạn cần làm gì. Câu cuối thường là yêu cầu hành động.
+V reminder || nhắc nhở
+V appointment || cuộc hẹn
+V reschedule || dời lịch
+V arrive || đến nơi
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hello, Ms. Park, this is a reminder from Bright Smile Dental. You have an appointment tomorrow at four fifteen with Dr. Wong. Please arrive ten minutes early to fill out a new form. If you need to reschedule, call us before noon today at 555-0147.
+1 Why is the speaker calling? = B = Nhắc lịch hẹn | A A To sell a product | B B To remind about an appointment | C C To ask for payment | D D To offer a job
+2 What should Ms. Park do tomorrow? = D = Đến sớm 10 phút | A A Bring a gift | B B Call a doctor | C C Pay in cash | D D Arrive early
+3 What can Ms. Park do before noon? = A = Gọi để dời lịch | A A Reschedule | B B Pay a bill | C C Meet a manager | D D Download a form
+
+# t476 | Closing of a Road · Đóng một đoạn đường
+TIP Thông báo giao thông: nghe tên đường, thời gian, đường thay thế. Chú ý "detour" và "alternate route".
+V closure || việc đóng đường
+V construction || thi công
+V detour || đường vòng
+V commuter || người đi làm hằng ngày
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A This is a traffic update for commuters. Because of construction, Elm Bridge will be closed to all vehicles from Monday through Thursday. Drivers should use Highway 9 instead, and the city expects an extra fifteen minutes of travel time. Buses will keep running, but they will stop at the east side of the bridge.
+1 What is the announcement about? = C = Việc đóng cầu | A A A new bus | B B A parade | C C A bridge closure | D D A road race
+2 What are drivers asked to do? = A = Đi Highway 9 | A A Use Highway 9 | B B Park downtown | C C Walk across | D D Stay home
+3 What will happen to buses? = D = Dừng ở phía đông cầu | A A They will stop running | B B They will be free | C C They will use the bridge | D D They will stop on the east side

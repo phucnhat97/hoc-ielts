@@ -1,0 +1,197 @@
+# l33 | Booking Cinema Tickets · Đặt vé xem phim
+TIP Ngày giờ hay bị nói lại để sửa. Nghe đến hết câu rồi mới viết đáp án.
+V screening || suất chiếu
+V row || hàng ghế
+V concession || giá ưu đãi
+V refund || hoàn tiền
+G Hoàn thành phiếu đặt vé. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Starlight Cinema, how can I help you?
+B I'd like to book tickets for the new science fiction film, please.
+A Which day?
+B This Saturday, the fourteenth, in the evening.
+A There are two screenings, at six forty-five and at nine fifteen.
+B The earlier one, please. We have a child with us, so we can't stay up late.
+A How many tickets?
+B Two adults and one child. How much is it?
+A Adults are nine pounds each, and the child ticket is five pounds fifty. Altogether that's twenty-three fifty.
+B That's fine. Can we sit near the back?
+A Row K has three seats together, in the middle.
+B Perfect. My name is Priya Nair, N, A, I, R.
+A Thank you. You can collect the tickets from the machine in the lobby up to half an hour before the film. Just take your credit card.
+B And if we can't come?
+A You'll get a refund if you tell us at least twenty-four hours before.
+1 Date: Saturday the ____ = 14/fourteenth = the fourteenth
+2 Start time: ____ = 6:45/six forty-five = the earlier one
+3 Adult ticket price: £____ = 9/nine = nine pounds each
+4 Total cost: £____ = 23.50/twenty-three fifty = twenty-three fifty
+5 Seats in row ____ = K = Row K
+6 Surname: ____ = Nair = N, A, I, R
+7 Refund only if told ____ hours before = 24/twenty-four = at least twenty-four hours
+
+# l34 | Orientation for New Students · Hướng dẫn sinh viên mới
+TIP Section 2: lịch trình thường có nhiều địa điểm. Gạch nhanh từng mốc giờ khi người nói chuyển sang ý mới.
+V orientation || buổi định hướng
+V registration || đăng ký
+V student card || thẻ sinh viên
+V society || câu lạc bộ
+G Câu 1–4: điền MỘT TỪ và/hoặc MỘT SỐ. Câu 5–7: chọn A, B hoặc C.
+A Hello, new students, and welcome. I'm going to tell you what will happen during your first week.
+A On Monday, you'll register at the main hall between nine and twelve. Please bring your passport and the letter we sent you, and you'll receive your student card there.
+A On Tuesday morning, there's a campus tour, which starts at ten in front of the library. The tour lasts about ninety minutes.
+A On Wednesday, we hold a fair where all the student societies have stalls. There are over eighty, from chess to mountain climbing, and joining costs only five pounds.
+A On Thursday, each department will hold a welcome meeting. Check the timetable on your card to see the room.
+A The last event is on Friday evening, a party in the students' union, from seven until midnight. It's free, but you need to show your student card at the door.
+A If you need any help during the week, our team in red T-shirts will be at every entrance. Have a great week.
+1 Registration takes place in the ____ = main hall = at the main hall
+2 Students need to bring a ____ = passport = bring your passport
+3 The campus tour lasts about ____ minutes = 90/ninety = about ninety minutes
+4 Joining a society costs £____ = 5/five = only five pounds
+5 Where does the campus tour begin? = A = in front of the library | A At the library | B At the main hall | C At the students' union
+6 What is needed to enter the Friday party? = C = student card | A A ticket | B Money | C A student card
+7 What colour are the helpers' T-shirts? = B = red T-shirts | A Blue | B Red | C Green
+
+# l35 | Planning a Class Presentation · Chuẩn bị bài thuyết trình lớp
+TIP Chú ý số liệu bị sửa lại: "Actually, make that...". Số sau mới là đáp án.
+V slide || trang chiếu
+V rehearse || tập dượt
+V handout || tài liệu phát
+V audience || khán giả
+G Chọn A, B hoặc C cho mỗi câu hỏi.
+A Our presentation on renewable energy is on Friday, Tom. Have you finished your slides?
+B Almost. I've done twelve, but I think that's too many for ten minutes.
+A I'd say eight is plenty. Remember that the audience needs time to read each one.
+B You're right. I'll cut the ones about history, since they aren't essential.
+A Good. And I'll prepare the handout with a summary and some graphs.
+B Should we rehearse together?
+A Yes, tomorrow after class, in the small meeting room on the second floor.
+B I can only do it at four, because I have football practice at five.
+A That's fine. By the way, the teacher said that we should finish with a question to the audience.
+B Like what?
+A How about asking which kind of energy they'd like to see in their own city?
+B Great idea. They'll enjoy having the chance to give their opinion.
+1 How many slides does the man think is too many? = B = twelve is too many | A Eight | B Twelve | C Ten
+2 What will the man remove? = A = the ones about history | A The history slides | B The graphs | C The summary
+3 What will the woman prepare? = C = the handout | A The slides | B The questions | C A handout
+4 Where will they rehearse? = A = the small meeting room on the second floor | A A meeting room | B The library | C A cafe
+5 How will they end the presentation? = B = with a question to the audience | A With a video | B With a question | C With a summary
+
+# l36 | Lecture: How Earthquakes Happen · Bài giảng: Động đất xảy ra thế nào
+TIP Từ chuyên ngành thường được giải thích ngay sau đó. Đừng hoảng nếu chưa biết từ.
+V crust || vỏ Trái Đất
+V plate || mảng kiến tạo
+V fault || đứt gãy
+V magnitude || cường độ
+G Hoàn thành ghi chú. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A In today's lecture, I'll explain what causes earthquakes and how we measure them.
+A The outer layer of the Earth, known as the crust, is not one solid piece. It is broken into about fifteen large plates that move very slowly, at roughly the speed at which fingernails grow.
+A Where two plates meet, they can get stuck. Pressure builds up over many years, and when the rock finally breaks, the energy is released as waves. The place where this happens is called a fault.
+A The point underground where the movement starts is the focus, and the point on the surface directly above it is the epicentre.
+A The size of an earthquake is described by its magnitude. Each step on the scale means about thirty-two times more energy, so a magnitude seven earthquake is far more powerful than a six.
+A Around the Pacific Ocean there is a belt called the Ring of Fire, where about ninety percent of all earthquakes take place.
+A We cannot yet predict exactly when an earthquake will happen. However, we can reduce damage by building flexible structures and by teaching people what to do.
+A For example, if you're indoors, you should drop to the floor, take cover under a table and hold on until the shaking stops.
+1 The crust is broken into about ____ plates = 15/fifteen = about fifteen large plates
+2 The point underground where it starts is the ____ = focus = the focus
+3 The point on the surface is the ____ = epicentre/epicenter = the epicentre
+4 Each step on the scale means ____ times more energy = 32/thirty-two = thirty-two times more energy
+5 The Pacific belt is called the Ring of ____ = Fire = Ring of Fire
+6 About ____ percent of earthquakes happen there = 90/ninety = about ninety percent
+7 During shaking, take cover under a ____ = table = take cover under a table
+
+# l37 | Ordering Catering for an Event · Đặt tiệc cho sự kiện
+TIP Số người và giá thường đi cùng nhau. Nghe cả hai để tránh nhầm khi người nói đổi số lượng.
+V catering || dịch vụ ăn uống
+V buffet || tiệc tự chọn
+V vegetarian || ăn chay
+V delivery || giao hàng
+G Hoàn thành phiếu đặt. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Good morning, Fresh Plate Catering. How may I help?
+B Hello, I need food for a retirement party next month.
+A What date is the event?
+B Saturday the twenty-first of June, at one o'clock.
+A And how many guests?
+B About sixty, but it might go up to seventy.
+A Let's plan for seventy. We have two options, a buffet at fourteen pounds per person or a sit-down lunch at twenty-two pounds.
+B The buffet, please. Do you have vegetarian dishes?
+A Yes, there are three, and we can make some with no nuts if anyone has an allergy.
+B Two guests are allergic to nuts, so that's important.
+A No problem. We deliver at no extra cost within ten miles. Where is the venue?
+B The Garden Hall, in Millbrook, which is about seven miles from you.
+A Good. We would need to set up by twelve. A twenty percent deposit is required.
+B I'll pay by card today. My name is Elaine Foster, F, O, S, T, E, R.
+1 Event: ____ party = retirement = a retirement party
+2 Date: 21 ____ = June = the twenty-first of June
+3 Number of guests to plan for: ____ = 70/seventy = plan for seventy
+4 Buffet price: £____ per person = 14/fourteen = fourteen pounds per person
+5 Special requirement: no ____ = nuts = no nuts
+6 Venue: ____ Hall = Garden = The Garden Hall
+7 Deposit: ____ percent = 20/twenty = twenty percent deposit
+
+# l38 | Recommendations for Visitors to a Lake District · Lời khuyên cho du khách
+TIP Khi người nói liệt kê gợi ý, từ "best" hoặc "most popular" thường báo hiệu đáp án.
+V trail || đường mòn
+V rental || cho thuê
+V ferry || phà
+V guide || hướng dẫn viên
+G Câu 1–4: điền MỘT TỪ và/hoặc MỘT SỐ. Câu 5–7: chọn A, B hoặc C.
+A Welcome to the Lake District Information Centre. I'll give you a few suggestions for the next three days.
+A The most popular activity is the lake cruise. The ferry leaves from the main pier every hour from ten, and the full trip takes fifty minutes. A return ticket costs eight pounds.
+A If you prefer walking, I recommend the Eagle Trail, which is six kilometres long. It's quite steep at the beginning, but the view from the top is spectacular. Allow about three hours.
+A For something quieter, you could hire a rowing boat on the north side of the lake. They're available from nine until six, and the price is twelve pounds an hour.
+A The village has a small museum about the poet who lived here. It's open from Tuesday to Sunday, and entry is free.
+A The weather can change very quickly, so take a waterproof jacket, even if it's sunny when you set off.
+A Finally, if you want to see wildlife, join our evening walk with a local guide. It starts at seven, and you should book at least a day earlier.
+1 The ferry leaves from the main ____ = pier = from the main pier
+2 The cruise takes ____ minutes = 50/fifty = fifty minutes
+3 The Eagle Trail is ____ kilometres long = 6/six = six kilometres
+4 A rowing boat costs £____ per hour = 12/twelve = twelve pounds an hour
+5 When is the museum closed? = A = open from Tuesday to Sunday | A Mondays | B Sundays | C Saturdays
+6 What should visitors take? = C = a waterproof jacket | A A map | B A camera | C A waterproof jacket
+7 When does the evening walk start? = B = starts at seven | A At six | B At seven | C At eight
+
+# l39 | Deciding on a Course Option · Chọn môn học tự chọn
+TIP Khi hai người cân nhắc, từ "although" và "whereas" giúp bạn phân biệt ưu và nhược của từng lựa chọn.
+V option || môn tự chọn
+V module || học phần
+V assignment || bài tập
+V workload || khối lượng công việc
+G Chọn A, B hoặc C cho mỗi câu hỏi.
+A Have you chosen your optional module for next term, Jasmine?
+B Not yet. I'm trying to decide between marketing and psychology.
+A Marketing sounds practical. You could use it in any job.
+B True, but it has two long essays and an exam, whereas psychology is assessed by one big project.
+A Which one do you prefer?
+B I enjoy projects more, because I can choose the topic, although the psychology lecturer is quite strict about deadlines.
+A What about the timetable?
+B Marketing is on Monday mornings, and psychology is on Thursday afternoons. Thursday is better for me, as I work on Monday.
+A Then it seems clear. Don't you think so?
+B Yes, I'll tell the tutor on Friday that I choose psychology.
+A Good luck. I'm taking statistics, and I'm already worried about the workload.
+B You'll be fine. Come and study with me at the library if you want.
+1 What are the two options? = A = marketing and psychology | A Marketing and psychology | B Statistics and marketing | C Psychology and history
+2 How is psychology assessed? = B = one big project | A By an exam | B By a project | C By two essays
+3 Why does Jasmine prefer Thursday? = C = she works on Monday | A Classes are shorter | B The room is nearer | C She works on Mondays
+4 When will she tell the tutor? = A = on Friday | A Friday | B Monday | C Thursday
+5 What is the man worried about? = B = the workload | A The timetable | B The workload | C The lecturer
+
+# l40 | Lecture: The Importance of Wetlands · Bài giảng: Tầm quan trọng của đất ngập nước
+TIP Nhiều đáp án là danh từ chỉ lợi ích. Đoán trước đó là loại từ nào, rồi lắng nghe cụm từ đi kèm.
+V wetland || đất ngập nước
+V flood || lũ lụt
+V filter || lọc
+V biodiversity || đa dạng sinh học
+G Hoàn thành ghi chú. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Wetlands such as marshes, swamps and mangrove forests cover only about six percent of the Earth's surface, but their importance is far greater than their size.
+A First, they act like giant sponges. During heavy rain, wetlands absorb a large amount of water and release it slowly, which helps to prevent floods in nearby towns.
+A Second, wetlands filter water. Plants and soil trap pollution, including chemicals from farms, so the water leaving a wetland is much cleaner than the water entering it.
+A Third, they are rich in biodiversity. Around forty percent of the world's species live or breed in wetlands, including many fish and migrating birds.
+A Wetlands also store carbon. Peat bogs cover only three percent of the land, but they hold twice as much carbon as all the world's forests combined.
+A Unfortunately, about thirty-five percent of the wetlands existing in nineteen seventy have been lost, mostly because they were drained for farming or building.
+A To protect them, an international agreement was signed in the Iranian city of Ramsar in nineteen seventy-one, and more than two thousand sites are now protected.
+1 Wetlands cover about ____ percent of the surface = 6/six = about six percent
+2 They absorb rain and help prevent ____ = floods = prevent floods
+3 Plants and soil trap ____ = pollution = trap pollution
+4 About ____ percent of species live in wetlands = 40/forty = around forty percent
+5 Peat bogs hold twice as much ____ as forests = carbon = twice as much carbon
+6 About ____ percent of wetlands have been lost = 35/thirty-five = about thirty-five percent
+7 The agreement was signed in ____ = Ramsar = in Ramsar

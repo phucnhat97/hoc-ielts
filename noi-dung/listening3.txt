@@ -1,0 +1,202 @@
+# l17 | Booking a Taxi to the Airport · Đặt taxi ra sân bay
+TIP Giờ giấc thường bị đổi giữa chừng. Đáp án là giờ được xác nhận sau cùng.
+V pick up || đón
+V terminal || nhà ga sân bay
+V luggage || hành lý
+V fare || giá cước
+G Hoàn thành phiếu đặt xe. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A City Cabs, good evening.
+B Hello, I'd like to book a taxi to the airport for next Tuesday morning.
+A What time is your flight?
+B It leaves at ten forty, so I need to be there at eight thirty.
+A Then I'd pick you up at seven forty-five. Is that all right?
+B Could we make it seven thirty? There's often traffic on the ring road.
+A Of course. Where should the driver collect you?
+B From thirty-two Maple Close, near the station.
+A And your name?
+B It's Tom Wetherby. That's W, E, T, H, E, R, B, Y.
+A Which terminal are you flying from?
+B Terminal two, I think, because I'm flying with Delta Air.
+A Right. How much luggage will you have?
+B Two large suitcases and a small bag.
+A We'll send a larger car, then. The fare to the airport is thirty-eight pounds, and you pay the driver.
+B Can I pay by card?
+A Yes, but there's a one pound extra charge.
+1 Day of travel: ____ = Tuesday = next Tuesday morning
+2 Pick-up time: ____ = 7:30/seven thirty = make it seven thirty
+3 Address: 32 ____ Close = Maple = thirty-two Maple Close
+4 Surname: ____ = Wetherby = W, E, T, H, E, R, B, Y
+5 Terminal: ____ = 2/two = Terminal two
+6 Fare: £____ = 38/thirty-eight = thirty-eight pounds
+7 Extra charge for card: £____ = 1/one = one pound extra charge
+
+# l18 | A Local Recycling Scheme · Chương trình tái chế địa phương
+TIP Section 2: chú ý từ chỉ ngày trong tuần và loại rác. Hai thứ này thường là chỗ trống.
+V collection || việc thu gom
+V bin || thùng rác
+V compost || phân hữu cơ
+V council || hội đồng thành phố
+G Câu 1–4: điền MỘT TỪ và/hoặc MỘT SỐ. Câu 5–7: chọn A, B hoặc C.
+A Good evening, everyone, and thank you for coming. I'm here to explain the council's new recycling scheme, which starts next month.
+A From the first of the month, every household will receive three bins. The green bin is for paper and cardboard, the blue bin is for plastic bottles and metal cans, and the brown bin is for garden and food waste.
+A Collection days will change. The green bin will be collected on Mondays, the blue one on Wednesdays, and the brown bin every Friday. Ordinary rubbish will be taken only once every two weeks.
+A Please rinse all plastic containers before you put them in the bin. Dirty items can spoil a whole load.
+A Glass should not go in any of these bins. You can take it to the bottle banks, which are at the supermarket car park and outside the sports centre.
+A Large objects, such as old sofas, can be collected from your door for a fee of fifteen pounds. You need to book at least one week in advance, by telephone.
+A If you have any questions, you can ring the council helpline, which is open from eight until six on weekdays. Thank you.
+1 The green bin is for paper and ____ = cardboard = paper and cardboard
+2 The green bin is collected on ____ = Monday/Mondays = collected on Mondays
+3 The brown bin is collected on ____ = Friday/Fridays = every Friday
+4 Collecting a large object costs £____ = 15/fifteen = a fee of fifteen pounds
+5 What should people do before recycling plastic? = B = rinse | A Crush it | B Wash it | C Weigh it
+6 Where can glass be taken? = A = bottle banks | A To bottle banks | B In the blue bin | C To the council office
+7 How far ahead should large collections be booked? = C = at least one week in advance | A One day | B Three days | C One week
+
+# l19 | Planning a Study Trip · Lên kế hoạch chuyến học tập
+TIP Section 3 thường có ba lựa chọn và quyết định cuối. Gạch đi những lựa chọn đã bị loại.
+V field trip || chuyến thực địa
+V budget || ngân sách
+V accommodation || chỗ ở
+V itinerary || lịch trình
+G Chọn A, B hoặc C cho mỗi câu hỏi.
+A Have you looked at the possible destinations for our geology field trip, Ana?
+B Yes. There are three: the coast in Wales, the mountains in Scotland, or the volcanic area in Iceland.
+A Iceland would be the most exciting, but it's very expensive. What's our budget?
+B Four hundred pounds each, and the flight alone would cost three hundred.
+A Then we can forget Iceland. What about Scotland?
+B The train takes eight hours, and the hostels there are quite expensive in summer.
+A And Wales?
+B It's only three hours by coach, and the university has a cheap cabin we can rent.
+A That sounds like the best choice. When shall we go?
+B Our professor suggested the second week of June, when the weather should be mild.
+A Fine. We'll need to make a plan for each day. Can you draw up the itinerary?
+B Yes, if you collect the money from the other students.
+A Deal. I'll start asking for deposits tomorrow.
+1 Why can they not go to Iceland? = C = it's very expensive | A It is too far | B It is closed | C It costs too much
+2 How long does the coach to Wales take? = A = three hours by coach | A Three hours | B Five hours | C Eight hours
+3 Where will they stay in Wales? = B = a cheap cabin | A A hotel | B A cabin | C A hostel
+4 When will the trip take place? = C = the second week of June | A In May | B In April | C In June
+5 What will Ana do? = A = collect the money | A Collect the money | B Draw up the itinerary | C Book the coach
+
+# l20 | Lecture: How Bees Communicate · Bài giảng: Ong giao tiếp thế nào
+TIP Từ chỉ số lượng và khoảng cách thường là đáp án. Nghe kỹ sau các từ như "within", "about", "up to".
+V hive || tổ ong
+V nectar || mật hoa
+V waggle dance || điệu nhảy lắc
+V angle || góc
+G Hoàn thành ghi chú. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A In today's lecture, we'll examine one of the most remarkable forms of animal communication: the dance of the honeybee.
+A A worker bee that finds a good source of nectar flies back to the hive and performs a dance on the vertical surface of the honeycomb. This is known as the waggle dance.
+A The dance tells the other bees two things: the direction of the flowers and the distance.
+A The direction is shown by the angle of the dance in relation to the sun. If the bee dances straight up, the flowers are in the direction of the sun. If she dances thirty degrees to the right of vertical, the food is thirty degrees to the right of the sun.
+A The distance is shown by the length of the waggle part of the dance. Roughly speaking, each second of waggling means about one kilometre.
+A The scientist who first decoded this system was Karl von Frisch, who received a Nobel Prize in nineteen seventy-three for his work.
+A Interestingly, bees can still tell the direction on cloudy days, because they sense a pattern of polarised light in the sky.
+A Another surprise is that a colony can contain up to sixty thousand bees, and yet the dance helps them to share information very quickly.
+1 The bee performs the dance on the ____ of the honeycomb = surface = on the vertical surface
+2 The dance shows direction and ____ = distance = the distance
+3 Dancing straight up means flowers are towards the ____ = sun = in the direction of the sun
+4 One second of waggling means about one ____ = kilometre/kilometer = about one kilometre
+5 The scientist who decoded the dance was Karl von ____ = Frisch = Karl von Frisch
+6 He won the Nobel Prize in ____ = 1973 = nineteen seventy-three
+7 A colony can contain up to ____ bees = 60,000/sixty thousand = up to sixty thousand bees
+
+# l21 | Enrolling in an Evening Class · Đăng ký lớp buổi tối
+TIP Giá có thể có ưu đãi cho nhóm hoặc sinh viên. Nghe cả giá gốc và giá giảm.
+V enrol || ghi danh
+V beginner || người mới học
+V tuition fee || học phí
+V session || buổi học
+G Hoàn thành mẫu đăng ký. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Hello, Westbury Adult Education. Can I help you?
+B Yes, I'd like to find out about your evening classes in photography.
+A Of course. We have a course for beginners that runs on Thursday evenings.
+B What time is that?
+A From six thirty until eight thirty, for ten weeks, starting on the fourth of October.
+B And how much does it cost?
+A The tuition fee is one hundred and twenty pounds, but if you're a student or over sixty, you pay only eighty.
+B I'm a student. Do I need to bring my own camera?
+A Yes, any digital camera is fine, but you'll need a laptop in the last three sessions for editing.
+B Where are the classes held?
+A In Room fourteen of the Arts Building, on Green Lane.
+B Could I enrol now?
+A Certainly. Could I have your name and email?
+B Anita Joshi, J, O, S, H, I. And the email is anita dot joshi at mailbox dot com.
+A Thank you. You'll receive a confirmation within two days.
+1 Course: ____ for beginners = photography = classes in photography
+2 Day of the week: ____ = Thursday = Thursday evenings
+3 Start date: 4 ____ = October = the fourth of October
+4 Number of weeks: ____ = 10/ten = for ten weeks
+5 Student fee: £____ = 80/eighty = you pay only eighty
+6 Laptop needed in the last ____ sessions = 3/three = the last three sessions
+7 Room number: ____ = 14/fourteen = Room fourteen
+
+# l22 | A Talk on Fire Safety · Bài nói về an toàn cháy nổ
+TIP Câu hỏi chọn đáp án thường dùng từ khác với bài nghe. Hãy tìm nghĩa, không chỉ tìm từ giống nhau.
+V alarm || chuông báo
+V assembly point || điểm tập trung
+V extinguisher || bình chữa cháy
+V evacuate || sơ tán
+G Câu 1–4: điền MỘT TỪ và/hoặc MỘT SỐ. Câu 5–7: chọn A, B hoặc C.
+A Good morning, everybody. Before you start work, I'd like to talk about fire safety in the building.
+A If you hear the alarm, which is a loud, continuous bell, stop what you are doing and leave at once. Do not collect your belongings.
+A Use the nearest stairs. The lifts must never be used during a fire, because they may stop between floors.
+A The assembly point is the car park behind the building, next to the recycling bins. Your floor manager will check names against a list, so please stay with your group.
+A There are fire extinguishers on every floor, near the staircase. Only use one if the fire is small and you have been trained. Otherwise, leave the building and call the emergency number, nine nine nine.
+A We'll test the alarm every Wednesday at ten o'clock, so please don't be alarmed when it rings. There'll also be a full practice evacuation twice a year, the next one in March.
+A Visitors must always sign in at reception, because we need to know who is in the building. Thank you for listening.
+1 The alarm is a continuous ____ = bell = a loud, continuous bell
+2 The assembly point is the ____ behind the building = car park = the car park behind the building
+3 The alarm is tested every ____ = Wednesday = every Wednesday
+4 The alarm test is at ____ o'clock = 10/ten = ten o'clock
+5 Why should lifts not be used? = A = may stop between floors | A They may get stuck | B They are slow | C They are broken
+6 When should an extinguisher be used? = B = if the fire is small and you've been trained | A In every fire | B In a small fire by trained people | C Never
+7 When is the next practice evacuation? = C = the next one in March | A In January | B In June | C In March
+
+# l23 | A Seminar on Renewable Energy · Thảo luận về năng lượng tái tạo
+TIP Trong thảo luận, người nói hay đồng ý một phần rồi đổi ý. Chú ý "I agree, but...".
+V wind farm || trang trại điện gió
+V output || sản lượng
+V storage || lưu trữ
+V grid || lưới điện
+G Chọn A, B hoặc C cho mỗi câu hỏi.
+A For our seminar, I've been reading about wind farms, Paul. They seem to be growing fast.
+B They are, but there's a problem I noticed in my research. The wind doesn't always blow.
+A True, but the newer turbines are efficient even in light winds.
+B I agree, but the output still changes from day to day, so the grid needs a way to store energy.
+A Batteries?
+B Yes, although they're expensive. Some countries use water instead, pumping it uphill when there's extra power and releasing it when needed.
+A That's interesting. Which method is cheaper?
+B Pumped water, by a long way, but it needs mountains and a lot of space.
+A So it depends on the geography.
+B Exactly. For our presentation, I think we should compare three countries, one with mountains, one with a flat coast, and one that's very small.
+A Good idea. I'll look at Norway and the Netherlands, if you take Singapore.
+B Fine. I'll find the data for Singapore by the end of the week.
+1 What problem does Paul mention? = B = The wind doesn't always blow | A Turbines are noisy | B The wind is not constant | C Wind farms are ugly
+2 What is a cheaper way of storing energy? = A = pumped water | A Pumping water uphill | B Using batteries | C Burning coal
+3 What does pumped water need? = C = mountains and a lot of space | A Cold weather | B Small areas | C Mountains and space
+4 How many countries will they compare? = A = three countries | A Three | B Two | C Four
+5 Which country will Paul research? = B = I'll find the data for Singapore | A Norway | B Singapore | C The Netherlands
+
+# l24 | Lecture: Why We Dream · Bài giảng: Vì sao ta mơ
+TIP Chú ý các từ liệt kê "firstly, secondly, finally": chúng báo hiệu số lượng chỗ trống.
+V dream || giấc mơ
+V REM sleep || giấc ngủ REM
+V memory || trí nhớ
+V emotion || cảm xúc
+G Hoàn thành ghi chú. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Today, I'd like to discuss a question that has puzzled people for centuries: why do we dream?
+A Most vivid dreams occur during a stage called REM sleep, which stands for rapid eye movement. During this phase, the brain is almost as active as when we are awake, but the body is nearly paralysed.
+A An average person spends about two hours a night dreaming, although many people forget most of their dreams within a few minutes of waking.
+A There are three main theories. Firstly, some scientists suggest that dreams help us process emotions. People who have had a stressful day often dream about it, and this may help them to cope.
+A Secondly, others believe that dreams help to sort memories. The brain decides which information to keep and which to throw away.
+A The third theory is that dreams are a kind of practice. For example, many animals appear to dream about activities such as running or hunting, which may help them to prepare for real life.
+A However, no single theory has been proven. One interesting finding is that people who are woken up during REM sleep often feel much worse the next day.
+A So, whatever the reason, dreaming seems to be an essential part of healthy sleep.
+1 REM stands for rapid eye ____ = movement = rapid eye movement
+2 During REM sleep, the body is almost ____ = paralysed/paralyzed = nearly paralysed
+3 People spend about ____ hours a night dreaming = 2/two = about two hours
+4 One theory says dreams help us process ____ = emotions = process emotions
+5 Another theory says dreams help to sort ____ = memories = sort memories
+6 Animals may dream about running or ____ = hunting = running or hunting
+7 People woken in REM sleep often feel ____ the next day = worse = feel much worse

@@ -1,0 +1,143 @@
+# t489 | An Introduction to a Guest Speaker · Giới thiệu diễn giả
+TIP Giới thiệu diễn giả: nghe tên, chuyên môn, chủ đề bài nói. Chú ý thành tựu được nhắc đến.
+V author || tác giả
+V award || giải thưởng
+V topic || chủ đề
+V welcome || chào đón
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Good evening, everyone. It's my pleasure to introduce tonight's speaker, Dr. Helen Cho. Dr. Cho has worked as an environmental engineer for twenty years, and her latest book on clean water won a national award last spring. Tonight she'll talk about how small towns can reduce waste. Please join me in welcoming Dr. Cho.
+1 What is Dr. Cho's profession? = C = Kỹ sư môi trường | A A A teacher | B B A doctor | C C An environmental engineer | D D A journalist
+2 What did Dr. Cho's book receive? = A = Một giải thưởng quốc gia | A A A national award | B B A movie deal | C C A new title | D D A free trip
+3 What will she discuss? = B = Cách giảm rác ở thị trấn nhỏ | A A New buildings | B B Reducing waste in small towns | C C Online shopping | D D Water sports
+
+# t490 | A Radio Ad for a Language School · Quảng cáo trường ngoại ngữ
+TIP Quảng cáo: nghe lợi ích, mức giá, cách đăng ký. Chú ý ưu đãi cho người đăng ký sớm.
+V language || ngôn ngữ
+V beginner || người mới bắt đầu
+V enroll || ghi danh
+V early || sớm
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Want to speak Spanish, French or German? Global Language School offers small classes for beginners and advanced learners, taught by native speakers. New courses begin on the first of October. Enroll before September twentieth and receive twenty percent off, plus a free textbook. Call 555-0198 or visit our office on Maple Avenue.
+1 What is being advertised? = D = Khóa học ngoại ngữ | A A A bookstore | B B A travel agency | C C A restaurant | D D Language courses
+2 When do the new courses begin? = A = Ngày 1 tháng 10 | A A October 1 | B B September 20 | C C Next week | D D December 1
+3 What will early registrants receive? = C = Giảm 20% và sách | A A A free trip | B B A tablet | C C A discount and a textbook | D D Free lunch
+
+# t491 | A Message about a Meeting Room Change · Thông báo đổi phòng họp
+TIP Đổi phòng: nghe phòng cũ, phòng mới, giờ họp, lý do. Chú ý số phòng và tầng.
+V relocate || chuyển sang
+V conference room || phòng họp
+V floor || tầng
+V attendee || người dự họp
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hi everyone, this is Rachel from the planning team. The two o'clock sales meeting has been moved from Room 3B to Room 5A on the fifth floor because the projector in 3B is broken. The meeting length is still one hour. Please bring your quarterly reports, and let me know if you can't attend.
+1 What is the purpose of the message? = B = Báo đổi phòng họp | A A To cancel a meeting | B B To announce a room change | C C To introduce a manager | D D To order supplies
+2 Why was the room changed? = A = Máy chiếu hỏng | A A The projector is broken | B B It is too small | C C It is being painted | D D It is too noisy
+3 What should attendees bring? = D = Báo cáo quý | A A Lunch | B B Laptops | C C Notebooks | D D Quarterly reports
+
+# t492 | A Tour of a Winery · Tham quan nhà máy rượu
+TIP Tour: nghe điểm dừng, thời gian, hoạt động cuối. Chú ý thứ tự các điểm dừng.
+V winery || nhà máy rượu vang
+V vineyard || vườn nho
+V tasting || nếm thử
+V cellar || hầm rượu
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Welcome to Hillside Winery. Our tour will take about one hour. We'll begin in the vineyard, where you can see how the grapes grow. Then we'll move to the cellar, where the wine is stored in large wooden barrels. The tour ends with a tasting in the garden. Photographs are welcome, but please don't touch the equipment.
+1 Where does the tour begin? = C = Ở vườn nho | A A In the cellar | B B In the garden | C C In the vineyard | D D At the store
+2 How long is the tour? = A = Khoảng một tiếng | A A About one hour | B B About ten minutes | C C Half a day | D D Two hours
+3 What are visitors asked not to do? = B = Chạm vào thiết bị | A A Take photos | B B Touch the equipment | C C Ask questions | D D Taste the wine
+
+# t493 | A Job Fair Announcement · Thông báo ngày hội việc làm
+TIP Hội việc làm: nghe ngày, nơi, công ty tham gia, việc cần mang. Chú ý lời khuyên chuẩn bị.
+V job fair || ngày hội việc làm
+V employer || nhà tuyển dụng
+V resume || sơ yếu lý lịch
+V interview || phỏng vấn
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A The city's annual job fair will take place on Saturday, March ninth, at the Riverside Convention Center. More than eighty employers will attend, including companies in health care, technology and education. Job seekers should bring at least ten copies of their resume and dress for an interview. Admission is free, and workshops on interview skills will run all day.
+1 Who is the announcement for? = D = Người tìm việc | A A Business owners | B B Students under ten | C C Retired people | D D Job seekers
+2 What should listeners bring? = A = Nhiều bản lý lịch | A A Copies of their resume | B B A laptop | C C Lunch | D D A reference book
+3 What is available all day? = C = Hội thảo kỹ năng phỏng vấn | A A Free food | B B A concert | C C Interview skills workshops | D D Medical tests
+
+# t494 | A News Report on a Company Merger · Tin về việc sáp nhập
+TIP Tin kinh tế: nghe hai công ty, lý do sáp nhập, tác động. Chú ý thời điểm và số việc làm.
+V merger || sáp nhập
+V announce || công bố
+V employee || nhân viên
+V expand || mở rộng
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A In business news today, Norton Foods and Clearwater Beverages announced that they will merge next January. The new company, called NC Group, hopes to expand to six new countries within three years. Executives said that no employees will lose their jobs, and the company plans to hire two hundred more workers in the first year.
+1 What is the news about? = B = Sáp nhập hai công ty | A A A product recall | B B A company merger | C C A new law | D D A strike
+2 What does the company plan to do? = A = Mở rộng sang sáu nước | A A Expand to six countries | B B Close factories | C C Sell its brand | D D Move headquarters
+3 What do executives say about employees? = D = Không ai mất việc | A A Salaries will drop | B B Everyone will move | C C Some will be fired | D D No one will lose a job
+
+# t495 | A Parking Rule Change · Thay đổi quy định đỗ xe
+TIP Quy định đỗ xe: nghe thay đổi, ngày áp dụng, mức phạt. Chú ý lựa chọn thay thế dành cho nhân viên.
+V parking lot || bãi đỗ xe
+V permit || thẻ đỗ xe
+V violation || vi phạm
+V shuttle || xe đưa đón
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Attention all employees. Starting next Monday, the north parking lot will be reserved for visitors only. Employees with a permit should use the south lot, which has two hundred spaces. Cars without a permit will be fined fifty dollars. If the south lot is full, a free shuttle will take you from the train station to the main entrance every ten minutes.
+1 What change is being announced? = C = Bãi phía bắc chỉ dành cho khách | A A A new office | B B A price rise | C C A parking lot will be for visitors only | D D A new bus
+2 What will happen to cars without a permit? = A = Bị phạt 50 đô | A A They will be fined | B B They will be moved | C C They will be sold | D D They will get a gift
+3 What is available if the south lot is full? = D = Xe đưa đón miễn phí | A A A taxi | B B A new space | C C A refund | D D A free shuttle
+
+# t496 | A Product Demonstration · Giới thiệu sản phẩm
+TIP Giới thiệu sản phẩm: nghe tính năng nổi bật, giá, bảo hành. Chú ý điều kiện của ưu đãi.
+V feature || tính năng
+V battery || pin
+V warranty || bảo hành
+V lightweight || nhẹ
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Thank you for joining the demonstration of the new Zenith tablet. It weighs less than half a kilogram, and the battery lasts for twenty hours. You can also store more than ten thousand photos in its memory. The tablet comes with a two-year warranty, and customers who order this week will receive a protective case at no extra charge.
+1 What is special about the tablet? = B = Nhẹ và pin lâu | A A Its low price | B B It is light with a long battery life | C C It is waterproof | D D It is foldable
+2 How long is the warranty? = A = Hai năm | A A Two years | B B Six months | C C One year | D D Five years
+3 What will customers get if they order this week? = C = Ốp bảo vệ miễn phí | A A A free tablet | B B A refund | C C A protective case | D D A coupon
+
+# t497 | A Lecture Introduction · Mở đầu bài giảng
+TIP Mở đầu bài giảng: nghe chủ đề, cấu trúc, yêu cầu của lớp. Chú ý bài tập và hạn nộp.
+V lecture || bài giảng
+V assignment || bài tập
+V due || đến hạn
+V syllabus || đề cương
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Welcome to Introduction to Marketing. During this course, we'll study how companies understand customers and promote their products. You can find the syllabus on our class website. There will be one short quiz each week and a group project at the end of the term. The first assignment, a one-page summary of a famous advertisement, is due next Tuesday.
+1 What is the course about? = D = Tiếp thị | A A Accounting | B B Computer science | C C History | D D Marketing
+2 What will happen each week? = A = Một bài kiểm tra ngắn | A A A short quiz | B B A field trip | C C A group project | D D A guest speaker
+3 What is due next Tuesday? = C = Bản tóm tắt một trang | A A A group project | B B A final exam | C C A one-page summary | D D A syllabus
+
+# t498 | A Hotel Shuttle Message · Thông báo xe đưa đón khách sạn
+TIP Xe đưa đón: nghe giờ chạy, điểm đón, cách đặt. Chú ý giờ chuyến đầu và chuyến cuối.
+V shuttle || xe đưa đón
+V pick up || đón
+V lobby || sảnh
+V luggage || hành lý
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Welcome to the Harbor View Hotel. A free shuttle runs between the hotel and the airport every thirty minutes. The first shuttle leaves the lobby at five thirty in the morning, and the last one leaves at ten at night. Please tell the front desk at least four hours before you leave if you need help with your luggage.
+1 How often does the shuttle run? = A = 30 phút một chuyến | A A Every thirty minutes | B B Every hour | C C Every ten minutes | D D Once a day
+2 What time does the last shuttle leave? = C = 10 giờ tối | A A 5:30 A.M. | B B Noon | C C 10:00 P.M. | D D Midnight
+3 What should guests do to get help with luggage? = B = Báo lễ tân trước 4 tiếng | A A Pay a fee | B B Tell the front desk early | C C Use a cart | D D Call a taxi
+
+# t499 | An Award Ceremony Speech · Phát biểu ở lễ trao giải
+TIP Lễ trao giải: nghe người nhận, lý do trao, lời cảm ơn. Chú ý thành tích cụ thể.
+V award || giải thưởng
+V achievement || thành tích
+V outstanding || xuất sắc
+V recipient || người nhận
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Ladies and gentlemen, this year's Employee of the Year award goes to Tom Reyes from our customer service team. Over the past twelve months, Tom answered more than four thousand calls and received the highest satisfaction score in the company. He also trained six new employees. Please join me in congratulating Tom.
+1 Who is being honored? = B = Tom Reyes | A A The company president | B B Tom Reyes | C C A new employee | D D A customer
+2 What is Tom's department? = A = Chăm sóc khách hàng | A A Customer service | B B Sales | C C Finance | D D Marketing
+3 What else did Tom do? = D = Huấn luyện sáu nhân viên mới | A A Wrote a book | B B Opened an office | C C Won a trip | D D Trained six new employees
+
+# t500 | A Gym Promotion · Khuyến mãi phòng tập
+TIP Khuyến mãi phòng tập: nghe ưu đãi, hạn, điều kiện. Chú ý "limited time" và "bring a friend".
+V membership || hội viên
+V promotion || khuyến mãi
+V trainer || huấn luyện viên
+V free trial || dùng thử miễn phí
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Start your year strong at Fit Zone Gym. For a limited time, new members can join for half the usual price for the first three months. Every member also gets a free session with a personal trainer. Bring a friend, and both of you will receive a week of free classes. This offer ends on January thirty-first.
+1 What is being promoted? = C = Hội viên phòng tập | A A A diet plan | B B A sports store | C C A gym membership | D D A health drink
+2 What do all members receive? = A = Một buổi tập với huấn luyện viên | A A A trainer session | B B A towel | C C A water bottle | D D A bag
+3 What happens if a member brings a friend? = D = Cả hai được tuần học miễn phí | A A The price doubles | B B They get a trophy | C C They must pay | D D Both get a week of free classes

@@ -1,0 +1,143 @@
+# t477 | A Store Anniversary Sale · Khuyến mãi kỷ niệm cửa hàng
+TIP Quảng cáo khuyến mãi: nghe mức giảm, thời hạn, điều kiện. Chú ý "only", "until" và "with this coupon".
+V anniversary || kỷ niệm
+V discount || giảm giá
+V coupon || phiếu giảm giá
+V while supplies last || đến khi hết hàng
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Come celebrate our tenth anniversary at Hudson's Furniture. This weekend only, everything in the store is thirty percent off, and customers who spend over five hundred dollars will receive a free lamp. Bring the coupon from today's newspaper for an extra ten dollars off. Gifts are available while supplies last.
+1 What is being advertised? = A = Đợt khuyến mãi kỷ niệm | A A An anniversary sale | B B A new store | C C A job fair | D D A cooking class
+2 What can customers get for spending over $500? = C = Đèn miễn phí | A A A coupon | B B A chair | C C A free lamp | D D A gift card
+3 What should customers bring for extra savings? = B = Phiếu trong báo | A A An ID | B B A newspaper coupon | C C A receipt | D D A photo
+
+# t478 | A Welcome to New Employees · Chào mừng nhân viên mới
+TIP Chào nhân viên mới: nghe lịch buổi định hướng, nơi gặp, việc cần làm. Chú ý thứ tự các hoạt động.
+V orientation || buổi định hướng
+V badge || thẻ nhân viên
+V benefits || phúc lợi
+V tour || tham quan
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Welcome to Delta Logistics, everyone. This morning's orientation will begin with a short video about our company history. After that, you'll receive your security badge and meet your team leaders. At eleven, Ms. Gomez from human resources will explain the benefits package, and we'll finish with a tour of the warehouse before lunch.
+1 Who is the audience? = D = Nhân viên mới | A A Customers | B B Team leaders | C C Visitors | D D New employees
+2 What will the listeners receive? = A = Thẻ an ninh | A A A security badge | B B A laptop | C C A uniform | D D A schedule
+3 What will happen at eleven? = C = Giải thích phúc lợi | A A A lunch | B B A tour | C C A talk on benefits | D D A video
+
+# t479 | A Radio Weather Report · Bản tin thời tiết
+TIP Dự báo thời tiết: nghe từng ngày và hiện tượng. Chú ý sự thay đổi giữa các ngày.
+V forecast || dự báo
+V temperature || nhiệt độ
+V shower || mưa rào
+V weekend || cuối tuần
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Good morning, here's your weather forecast. Today will be sunny with a high of twenty-eight degrees. Tomorrow clouds will move in, and we can expect showers in the afternoon. The weekend looks cooler, with temperatures around eighteen degrees, so if you're planning to hike, Saturday morning is your best chance.
+1 What will the weather be like tomorrow? = B = Mưa rào buổi chiều | A A Sunny all day | B B Showers in the afternoon | C C Snow | D D Very hot
+2 What is the temperature on the weekend? = A = Khoảng 18 độ | A A About 18 degrees | B B About 28 degrees | C C Below zero | D D About 38 degrees
+3 When is the best time to hike? = D = Sáng thứ Bảy | A A Today | B B Tomorrow afternoon | C C Sunday | D D Saturday morning
+
+# t480 | A Museum Closing Announcement · Thông báo bảo tàng sắp đóng cửa
+TIP Thông báo đóng cửa: nghe còn bao lâu, lối ra, việc nên làm trước khi rời. Chú ý nơi nhận lại đồ gửi.
+V closing || sắp đóng cửa
+V exit || lối ra
+V coat check || nơi gửi áo
+V gift shop || cửa hàng quà tặng
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Attention, visitors. The museum will close in fifteen minutes. Please make your way to the main exit on the ground floor. If you left a coat or a bag at the coat check, please collect it before six. The gift shop will remain open for ten more minutes. We hope to see you again tomorrow, when a new painting exhibition opens.
+1 Where is the announcement being made? = C = Ở bảo tàng | A A At a theater | B B At a hotel | C C At a museum | D D At a school
+2 What are listeners asked to do? = A = Ra cửa chính | A A Go to the main exit | B B Buy tickets | C C Take a tour | D D Wait in line
+3 What will open tomorrow? = B = Triển lãm tranh mới | A A A cafe | B B A painting exhibition | C C A gift shop | D D A garden
+
+# t481 | An Airline Delay Notice · Thông báo hoãn chuyến bay
+TIP Thông báo hoãn bay: nghe lý do, giờ mới, hỗ trợ cho hành khách. Chú ý voucher và cổng mới.
+V delay || trì hoãn
+V gate || cổng
+V voucher || phiếu
+V passenger || hành khách
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Attention passengers on Flight 82 to Denver. Because of heavy fog, the flight has been delayed by about two hours and will now depart at four thirty from Gate 14. We apologize for the inconvenience. Passengers may collect a meal voucher at the service desk near Gate 12. Please remain close to the gate in case the schedule changes again.
+1 Why is the flight delayed? = D = Do sương mù | A A A mechanical problem | B B A strike | C C A late crew | D D Fog
+2 What time will the flight depart? = A = 4 giờ 30 | A A 4:30 | B B 2:00 | C C 6:00 | D D 8:30
+3 What can passengers get at the service desk? = C = Phiếu ăn | A A A new ticket | B B A hotel room | C C A meal voucher | D D A map
+
+# t482 | Opening of a New Restaurant · Khai trương nhà hàng
+TIP Khai trương: nghe ngày mở, món đặc biệt, ưu đãi. Chú ý ưu đãi dành cho một nhóm đối tượng cụ thể.
+V grand opening || lễ khai trương
+V cuisine || ẩm thực
+V special || món đặc biệt
+V reservation || đặt bàn
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Looking for something new? Sakura Kitchen is having its grand opening this Saturday on Pine Street. Our chefs bring you fresh Japanese cuisine, with a lunch special at only eight dollars. On opening day, the first fifty guests will receive a free dessert. Reservations are recommended and can be made on our website.
+1 What is being announced? = B = Nhà hàng khai trương | A A A cooking class | B B A restaurant opening | C C A job offer | D D A new menu app
+2 What will the first fifty guests receive? = A = Món tráng miệng miễn phí | A A A free dessert | B B A discount card | C C A free drink | D D A gift bag
+3 How can listeners make a reservation? = D = Trên trang web | A A By phone only | B B In person | C C By mail | D D On the website
+
+# t483 | A Software Update Message · Thông báo cập nhật phần mềm
+TIP Thông báo cập nhật: nghe thời gian cập nhật, ảnh hưởng, việc người dùng nên làm. Chú ý "save your work".
+V update || cập nhật
+V maintenance || bảo trì
+V save || lưu
+V restart || khởi động lại
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A This is an announcement from the IT department. Tonight at ten o'clock, the company e-mail system will be updated, and it will be unavailable for about two hours. Please save your work and log out before leaving the office. When you return tomorrow, you'll need to restart your computer to see the new features. If you have problems, call the help desk.
+1 What will happen at ten tonight? = C = Hệ thống e-mail được cập nhật | A A The office will close | B B A meeting will begin | C C The e-mail system will be updated | D D A party will start
+2 What are employees asked to do before leaving? = A = Lưu việc và đăng xuất | A A Save work and log out | B B Call the help desk | C C Turn off the lights | D D Attend training
+3 What should employees do tomorrow? = B = Khởi động lại máy | A A Change passwords | B B Restart computers | C C Buy software | D D Send e-mail
+
+# t484 | A Charity Run Announcement · Chạy từ thiện
+TIP Sự kiện chạy bộ: nghe ngày, quãng đường, đăng ký, mục đích quyên góp. Chú ý hạn đăng ký.
+V charity || từ thiện
+V register || đăng ký
+V route || tuyến đường
+V proceeds || số tiền thu được
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Join us for the annual River Run on the second Sunday of May. The five-kilometer route begins at City Park and follows the river. All proceeds will help build a new children's library. To register, visit our website before May first and pay a ten-dollar fee. Every runner will receive a T-shirt and a bottle of water.
+1 What will the money be used for? = D = Xây thư viện thiếu nhi | A A A new park | B B A bike path | C C A bridge | D D A children's library
+2 When must runners register? = A = Trước ngày 1 tháng 5 | A A Before May 1 | B B On race day | C C After the race | D D On May 10
+3 What will each runner receive? = C = Áo thun và nước | A A A medal | B B A hat | C C A T-shirt and water | D D A trophy
+
+# t485 | A Library Closure Notice · Thông báo thư viện đóng cửa
+TIP Thông báo đóng cửa: nghe vì sao đóng, bao lâu, dịch vụ thay thế. Chú ý chi nhánh khác còn mở.
+V renovation || cải tạo
+V branch || chi nhánh
+V return || trả
+V online || trực tuyến
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Thank you for calling the Central Library. Our main building will be closed for renovation from July first to August fifteenth. During this time, you can return books at the Westside Branch or at the drop box outside. Online services, including e-books, will remain available all day. We will reopen on August sixteenth with a larger children's section.
+1 Why will the library close? = B = Để cải tạo | A A A holiday | B B Renovation | C C A staff meeting | D D A power failure
+2 Where can people return books? = A = Chi nhánh Westside | A A At the Westside Branch | B B At the post office | C C At a bookstore | D D At city hall
+3 What will be new when it reopens? = D = Khu thiếu nhi lớn hơn | A A A cafe | B B A parking lot | C C A theater | D D A larger children's section
+
+# t486 | A Factory Safety Briefing · Hướng dẫn an toàn nhà máy
+TIP Hướng dẫn an toàn: nghe quy tắc, thiết bị bắt buộc, ai liên hệ khi có sự cố. Chú ý từ "must" và "never".
+V safety glasses || kính bảo hộ
+V machinery || máy móc
+V emergency || khẩn cấp
+V report || báo cáo
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Before we begin the morning shift, I'd like to go over some safety rules. Everyone on the factory floor must wear safety glasses and closed shoes. Never reach into the machinery while it is running. If a machine makes an unusual noise, stop it and report it to your supervisor immediately. In an emergency, use the green exit doors on the east wall.
+1 Who is the speaker most likely talking to? = C = Công nhân nhà máy | A A Visitors | B B Drivers | C C Factory workers | D D Inspectors
+2 What must employees wear? = A = Kính bảo hộ | A A Safety glasses | B B Gloves | C C Helmets | D D Aprons
+3 What should employees do if a machine makes a strange noise? = B = Dừng máy và báo | A A Keep working | B B Stop it and report it | C C Fix it themselves | D D Leave the building
+
+# t487 | A Train Station Announcement · Thông báo ở nhà ga
+TIP Thông báo nhà ga: nghe đổi sân ga, giờ tàu, lý do. Chú ý số sân ga mới.
+V platform || sân ga
+V express || tàu nhanh
+V cancel || hủy
+V board || lên tàu
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A May I have your attention, please. The nine fifteen express train to Greenville has been moved to Platform 6 because of track work. The nine thirty local train to Eastport is canceled today, and passengers should take the next one at ten. Please check the display screens for the latest information, and board only from the front doors.
+1 What has changed for the Greenville train? = D = Sân ga | A A The price | B B The time | C C The driver | D D The platform
+2 What is true about the Eastport train? = A = Chuyến 9:30 bị hủy | A A The 9:30 one is canceled | B B It is free | C C It is faster | D D It has a new route
+3 What are passengers advised to do? = C = Xem màn hình thông tin | A A Call a taxi | B B Wait outside | C C Check the display screens | D D Buy tickets onboard
+
+# t488 | A Recorded Message from a Bank · Tin nhắn ghi âm của ngân hàng
+TIP Tin nhắn tự động: nghe các phím lựa chọn, giờ làm việc, cách liên hệ người thật. Chú ý số bấm cho từng việc.
+V press || bấm phím
+V account || tài khoản
+V representative || nhân viên tư vấn
+V hours || giờ làm việc
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Thank you for calling Metro Bank. For account balances, press one. To report a lost card, press two. For loan information, press three. To speak with a representative, please stay on the line, and your call will be answered in the order it was received. Our office hours are nine to five, Monday through Friday.
+1 Where would you hear this message? = B = Ở ngân hàng | A A At a hospital | B B At a bank | C C At a school | D D At a hotel
+2 What should callers press to report a lost card? = A = Phím 2 | A A Two | B B One | C C Three | D D Zero
+3 What are the office hours? = D = 9 đến 5, thứ Hai đến thứ Sáu | A A All day, every day | B B Weekends only | C C Ten to two | D D Nine to five on weekdays

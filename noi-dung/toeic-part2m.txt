@@ -1,0 +1,463 @@
+# t285 | Bộ 85: Đổi trả hàng · Returns and Refunds
+TIP Đổi trả: nghe hóa đơn, thời hạn, hoàn tiền. "Receipt" và "refund" là hai từ chủ chốt.
+V receipt || hóa đơn
+V refund || hoàn tiền
+V exchange || đổi hàng
+V warranty || bảo hành
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Can I return this jacket?
+B (A) Yes, if you have the receipt.
+B (B) It's a warm jacket.
+B (C) On the second rack.
+C How long do I have to exchange it?
+D (A) Thirty days from purchase.
+D (B) In exchange for cash.
+D (C) At the customer desk.
+A Would you like a refund or store credit?
+B (A) A refund, please.
+B (B) No, thanks, I credit it.
+B (C) At the store entrance.
+C Why is the toaster not working?
+D (A) It's still under warranty.
+D (B) Yes, I toast bread.
+D (C) At the kitchen counter.
+A Where's the customer service desk?
+B (A) Past the electronics section.
+B (B) A very good service.
+B (C) It's closed on Sundays.
+C Who can authorize the refund?
+D (A) The store manager.
+D (B) By credit card.
+D (C) A fund for refunds.
+A Do you have this shirt in a larger size?
+B (A) I'll check the stockroom.
+B (B) A large number of shirts.
+B (C) It's a cotton shirt.
+C How will I get my money back?
+D (A) It goes back to your card.
+D (B) A bank in the back.
+D (C) Money is tight.
+A Was the item damaged when you bought it?
+B (A) No, it broke after a week.
+B (B) Yes, I bought it online.
+B (C) A damaged road.
+C Should I keep the original packaging?
+D (A) It helps, but it isn't required.
+D (B) A package of paper.
+D (C) Yes, it's original.
+1 = A = Được, nếu có hóa đơn | A A | B B | C C
+2 = A = 30 ngày kể từ lúc mua | A A | B B | C C
+3 = A = Hoàn tiền, cảm ơn | A A | B B | C C
+4 = A = Vẫn còn bảo hành | A A | B B | C C
+5 = A = Qua khu điện tử | A A | B B | C C
+6 = A = Quản lý cửa hàng | A A | B B | C C
+7 = A = Để tôi xem trong kho | A A | B B | C C
+8 = A = Tiền sẽ hoàn về thẻ | A A | B B | C C
+9 = A = Không, nó hỏng sau một tuần | A A | B B | C C
+10 = A = Có thì tốt, nhưng không bắt buộc | A A | B B | C C
+
+# t286 | Bộ 86: Hội nghị · Conferences
+TIP Hội nghị: nghe lịch trình, diễn giả, phòng. Chú ý "keynote" (bài phát biểu chính) và "registration".
+V keynote || bài phát biểu chính
+V registration || đăng ký
+V badge || thẻ tên
+V schedule || lịch trình
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Who is giving the keynote speech?
+B (A) The CEO of Harlow Systems.
+B (B) At nine in the main hall.
+B (C) A key to the room.
+C Where do I pick up my badge?
+D (A) At the registration desk.
+D (B) A bad idea.
+D (C) With my name on it.
+A When does the afternoon session begin?
+B (A) At one fifteen.
+B (B) In room 210.
+B (C) Yes, it's a session.
+C Is lunch provided for attendees?
+D (A) Yes, a buffet in the lobby.
+D (B) A long lunch break.
+D (C) At noon, I believe.
+A How much is the registration fee?
+B (A) One hundred fifty dollars.
+B (B) At the front table.
+B (C) Online or in person.
+C Could I get a copy of the schedule?
+D (A) They're on the table by the door.
+D (B) Copy it twice.
+D (C) A tight schedule.
+A Why was the panel discussion moved?
+B (A) A speaker was delayed.
+B (B) To the next room.
+B (C) Yes, it was good.
+C Which session do you recommend?
+D (A) The one on customer service.
+D (B) At the second session.
+D (C) A recommendation letter.
+A Are there any seats left in the workshop?
+B (A) Just a few in the back.
+B (B) A shop on the left.
+B (C) In the workshop.
+C How do I get to the convention center?
+D (A) There's a free shuttle from the hotel.
+D (B) A convention of doctors.
+D (C) About three hundred people.
+1 = A = Giám đốc điều hành Harlow Systems | A A | B B | C C
+2 = A = Ở bàn đăng ký | A A | B B | C C
+3 = A = 1 giờ 15 | A A | B B | C C
+4 = A = Có, tiệc buffet ở sảnh | A A | B B | C C
+5 = A = 150 đô | A A | B B | C C
+6 = A = Ở bàn cạnh cửa | A A | B B | C C
+7 = A = Một diễn giả bị trễ | A A | B B | C C
+8 = A = Buổi về chăm sóc khách hàng | A A | B B | C C
+9 = A = Chỉ còn vài chỗ phía sau | A A | B B | C C
+10 = A = Có xe đưa đón miễn phí từ khách sạn | A A | B B | C C
+
+# t287 | Bộ 87: Bảo trì tòa nhà · Building Maintenance
+TIP Bảo trì: nghe sự cố, người sửa, thời gian. "Leak", "broken" và "repair" báo hiệu một vấn đề cần xử lý.
+V leak || rò rỉ
+V repair || sửa chữa
+V maintenance || bảo trì
+V inspect || kiểm tra
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A There's a leak in the ceiling.
+B (A) I'll call maintenance right away.
+B (B) On the sixth floor.
+B (C) A leaf on the tree.
+C When will the elevator be fixed?
+D (A) By the end of the day.
+D (B) It's on the third floor.
+D (C) A fixed price.
+A Who is inspecting the building?
+B (A) A city inspector.
+B (B) Yes, it's inspected.
+B (C) At two o'clock.
+C Why is the air conditioner so loud?
+D (A) The filter needs changing.
+D (B) In the conference room.
+D (C) Yes, loud and clear.
+A Where can I report a broken window?
+B (A) Fill out the form at the front desk.
+B (B) It's a big window.
+B (C) Report cards are out.
+C How long will the repair take?
+D (A) Just a couple of hours.
+D (B) At the repair shop.
+D (C) No, not at all.
+A Could someone replace this light bulb?
+B (A) I'll bring a new one.
+B (B) A bright idea.
+B (C) The light is on.
+C Is the water going to be shut off?
+D (A) Yes, from nine to eleven tomorrow.
+D (B) A water bottle.
+D (C) It's off the main road.
+A Which door is locked?
+B (A) The one to the storage room.
+B (B) At the lock shop.
+B (C) The key is gold.
+C Do we need to move our desks?
+D (A) Only the ones near the wall.
+D (B) A moving truck.
+D (C) A desk lamp.
+1 = A = Tôi gọi bảo trì ngay | A A | B B | C C
+2 = A = Trước cuối ngày | A A | B B | C C
+3 = A = Một thanh tra của thành phố | A A | B B | C C
+4 = A = Cần thay bộ lọc | A A | B B | C C
+5 = A = Điền mẫu ở quầy lễ tân | A A | B B | C C
+6 = A = Chỉ vài tiếng | A A | B B | C C
+7 = A = Tôi mang bóng mới | A A | B B | C C
+8 = A = Có, từ 9 đến 11 giờ ngày mai | A A | B B | C C
+9 = A = Cửa vào kho | A A | B B | C C
+10 = A = Chỉ những bàn sát tường | A A | B B | C C
+
+# t288 | Bộ 88: Nhân sự · Human Resources
+TIP Nhân sự: nghe phúc lợi, nghỉ phép, hợp đồng. "Benefits" và "leave" là từ khóa hay gặp.
+V benefits || phúc lợi
+V leave || nghỉ phép
+V payroll || bảng lương
+V promotion || thăng chức
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A How many vacation days do I get?
+B (A) Fifteen a year.
+B (B) At the beach.
+B (C) Yes, I vacation often.
+C Who should I talk to about my benefits?
+D (A) Someone in human resources.
+D (B) A bonus for everyone.
+D (C) It's very beneficial.
+A When is payday this month?
+B (A) The twenty-eighth.
+B (B) A pay phone.
+B (C) Directly to the bank.
+C Can I take leave next week?
+D (A) You need your manager's approval.
+D (B) A leaf of lettuce.
+D (C) Next to the week.
+A Who got the promotion?
+B (A) Ms. Tanaka from accounting.
+B (B) It's a big motion.
+B (C) Last Friday.
+C Why was the position posted again?
+D (A) They haven't found the right person.
+D (B) On the job board.
+D (C) A good position.
+A Where do I submit this form?
+B (A) To the HR office on the fourth floor.
+B (B) A submarine.
+B (C) It's a formal dress.
+C Could you explain the new policy?
+D (A) It's in the staff handbook.
+D (B) A police officer.
+D (C) Yes, the pole is new.
+A Is overtime paid?
+B (A) Yes, at one and a half times.
+B (B) A time of year.
+B (C) Over there.
+C How long is the probation period?
+D (A) Three months.
+D (B) On probation.
+D (C) A long period.
+1 = A = 15 ngày mỗi năm | A A | B B | C C
+2 = A = Ai đó ở phòng nhân sự | A A | B B | C C
+3 = A = Ngày 28 | A A | B B | C C
+4 = A = Cần quản lý đồng ý | A A | B B | C C
+5 = A = Cô Tanaka bên kế toán | A A | B B | C C
+6 = A = Họ chưa tìm được người phù hợp | A A | B B | C C
+7 = A = Cho phòng nhân sự tầng bốn | A A | B B | C C
+8 = A = Có trong sổ tay nhân viên | A A | B B | C C
+9 = A = Có, gấp rưỡi | A A | B B | C C
+10 = A = Ba tháng | A A | B B | C C
+
+# t289 | Bộ 89: Tiếp thị · Marketing
+TIP Tiếp thị: nghe chiến dịch, đối tượng, ngân sách. "Campaign" và "target" là từ chính.
+V campaign || chiến dịch
+V target || nhắm tới
+V survey || khảo sát
+V launch || triển khai
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When does the new campaign start?
+B (A) Next month.
+B (B) A new camp.
+B (C) By email.
+C Who is our target audience?
+D (A) Young professionals.
+D (B) An arrow on the wall.
+D (C) At the target store.
+A How did the survey turn out?
+B (A) Most people preferred the blue design.
+B (B) By the end of the week.
+B (C) A survey of the land.
+C Could you review the advertisement?
+D (A) I'll look at it this afternoon.
+D (B) An advertisement for shoes.
+D (C) Yes, it's a review.
+A Where will the posters be displayed?
+B (A) In the subway stations.
+B (B) With a bold design.
+B (C) Posted yesterday.
+C Why did sales increase in May?
+D (A) The discount drew more customers.
+D (B) Five percent.
+D (C) A sale on shoes.
+A Who designed the new logo?
+B (A) An outside design firm.
+B (B) It's blue and white.
+B (C) A log on the fire.
+C How much is the advertising budget?
+D (A) Thirty thousand dollars.
+D (B) On a billboard.
+D (C) Budget airlines.
+A Is the social media page up yet?
+B (A) It goes live on Monday.
+B (B) A page of the book.
+B (C) A lot of media.
+C Should we send the newsletter today?
+D (A) Let's wait until the data is ready.
+D (B) A news story.
+D (C) Today is Tuesday.
+1 = A = Tháng sau | A A | B B | C C
+2 = A = Dân văn phòng trẻ | A A | B B | C C
+3 = A = Đa số thích mẫu màu xanh | A A | B B | C C
+4 = A = Chiều nay tôi xem | A A | B B | C C
+5 = A = Trong các ga tàu điện ngầm | A A | B B | C C
+6 = A = Đợt giảm giá thu hút thêm khách | A A | B B | C C
+7 = A = Một công ty thiết kế bên ngoài | A A | B B | C C
+8 = A = 30.000 đô | A A | B B | C C
+9 = A = Thứ Hai sẽ hoạt động | A A | B B | C C
+10 = A = Chờ khi có số liệu đã | A A | B B | C C
+
+# t290 | Bộ 90: Phản hồi khách hàng · Customer Feedback
+TIP Phản hồi: nghe lời phàn nàn, lời xin lỗi, hướng xử lý. Câu đáp tốt thường có "I'm sorry" hoặc "I'll".
+V complaint || phàn nàn
+V feedback || phản hồi
+V apologize || xin lỗi
+V compensation || bồi thường
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A I'd like to make a complaint.
+B (A) I'm sorry, how can I help?
+B (B) A complete meal.
+B (C) At the complaint department.
+C Why was my order late?
+D (A) We apologize, the kitchen was busy.
+D (B) Yes, it's late.
+D (C) By taxi.
+A Who can I speak to about this problem?
+B (A) The shift supervisor.
+B (B) It's a big problem.
+B (C) Yes, I speak English.
+C Could I have a replacement?
+D (A) Of course, I'll get one now.
+D (B) A place in the shade.
+D (C) At the replacement desk.
+A Did you read the customer reviews?
+B (A) Most of them were positive.
+B (B) A review of the book.
+B (C) At the customer's house.
+C How should I send my feedback?
+D (A) Through the website form.
+D (B) A feed for the birds.
+D (C) A good back.
+A Will I receive compensation?
+B (A) You'll get a discount on your next visit.
+B (B) A compensation of bags.
+B (C) Yes, I received it.
+C What happened to my reservation?
+D (A) It seems it wasn't saved.
+D (B) A reserve force.
+D (C) For four people.
+A Is this the right form for complaints?
+B (A) No, you need the yellow one.
+B (B) Yes, I'm right-handed.
+B (C) A form of exercise.
+C Can we offer a refund to this customer?
+D (A) Let me check the policy first.
+D (B) A fund for customers.
+D (C) The customer is nice.
+1 = A = Xin lỗi, tôi giúp gì được? | A A | B B | C C
+2 = A = Xin lỗi, nhà bếp đang bận | A A | B B | C C
+3 = A = Giám sát ca | A A | B B | C C
+4 = A = Được, tôi lấy cái mới ngay | A A | B B | C C
+5 = A = Đa số đều tích cực | A A | B B | C C
+6 = A = Qua mẫu trên trang web | A A | B B | C C
+7 = A = Bạn được giảm giá lần sau | A A | B B | C C
+8 = A = Có vẻ đặt chỗ chưa được lưu | A A | B B | C C
+9 = A = Không, cần mẫu màu vàng | A A | B B | C C
+10 = A = Để tôi xem chính sách trước | A A | B B | C C
+
+# t291 | Bộ 91: Taxi và giao thông · Taxis and Transport
+TIP Phương tiện: nghe điểm đến, giá, thời gian. "How far" hỏi khoảng cách, "how long" hỏi thời gian.
+V fare || giá vé
+V route || tuyến đường
+V transfer || đổi tuyến
+V pass || thẻ đi lại
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A How much is the fare to the airport?
+B (A) About thirty dollars.
+B (B) At terminal two.
+B (C) A fair price.
+C How far is the train station?
+D (A) Ten minutes on foot.
+D (B) A far trip.
+D (C) At five thirty.
+A Which bus goes downtown?
+B (A) Number forty-two.
+B (B) A town house.
+B (C) Down the street.
+C Do I need to transfer?
+D (A) Yes, at Central Station.
+D (B) A transfer of funds.
+D (C) It's on the transfer list.
+A Can you take me to the Grand Hotel?
+B (A) Sure, hop in.
+B (B) A grand piano.
+B (C) Yes, I took it.
+C How often do the trains run?
+D (A) Every twenty minutes.
+D (B) A fast train.
+D (C) On the main track.
+A Where can I buy a monthly pass?
+B (A) At the ticket machine.
+B (B) A passing grade.
+B (C) Twice a month.
+C Why is the traffic so heavy?
+D (A) There's a parade downtown.
+D (B) A heavy bag.
+D (C) At the traffic light.
+A Is this seat reserved?
+B (A) No, you can sit there.
+B (B) Yes, it's a nice seat.
+B (C) A reserve tank.
+C What time is the last bus?
+D (A) Eleven forty.
+D (B) Bus number five.
+D (C) At the last stop.
+1 = A = Khoảng 30 đô | A A | B B | C C
+2 = A = Đi bộ 10 phút | A A | B B | C C
+3 = A = Số 42 | A A | B B | C C
+4 = A = Có, ở ga Trung tâm | A A | B B | C C
+5 = A = Được, mời lên xe | A A | B B | C C
+6 = A = Cứ 20 phút một chuyến | A A | B B | C C
+7 = A = Ở máy bán vé | A A | B B | C C
+8 = A = Có diễu hành ở trung tâm | A A | B B | C C
+9 = A = Không, bạn ngồi đó được | A A | B B | C C
+10 = A = 11 giờ 40 | A A | B B | C C
+
+# t292 | Bộ 92: Sửa nhà · Home Renovation
+TIP Sửa nhà: nghe vật liệu, chi phí, tiến độ. "Estimate" là báo giá, "contractor" là nhà thầu.
+V contractor || nhà thầu
+V estimate || báo giá
+V paint || sơn
+V permit || giấy phép
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A How much will the renovation cost?
+B (A) The estimate is ten thousand.
+B (B) A new kitchen.
+B (C) Yes, it's costly.
+C When will the work be finished?
+D (A) By the end of August.
+D (B) A work of art.
+D (C) At the construction site.
+A Who is the contractor?
+B (A) Mr. Brown's company.
+B (B) A contract for two years.
+B (C) A tractor in the field.
+C Which color should we paint the walls?
+D (A) Something light, like cream.
+D (B) A paint brush.
+D (C) On the north wall.
+A Do we need a permit for this?
+B (A) Yes, from the city office.
+B (B) A permanent address.
+B (C) Perfectly fine.
+C Why is the kitchen floor torn up?
+D (A) They're laying new tiles.
+D (B) On the first floor.
+D (C) A torn paper.
+A Where should I put the old furniture?
+B (A) In the garage for now.
+B (B) A furnished apartment.
+B (C) By the new sofa.
+C Can the crew start earlier?
+D (A) Not before seven o'clock.
+D (B) A crew of ten.
+D (C) Early in the year.
+A Will the noise be a problem?
+B (A) Only during the day.
+B (B) A nice noise.
+B (C) Yes, a problem set.
+C How many rooms are being renovated?
+D (A) Three, including the bathroom.
+D (B) A room with a view.
+D (C) Renovation is hard.
+1 = A = Báo giá là 10.000 | A A | B B | C C
+2 = A = Trước cuối tháng 8 | A A | B B | C C
+3 = A = Công ty của ông Brown | A A | B B | C C
+4 = A = Màu nhạt, như màu kem | A A | B B | C C
+5 = A = Cần, từ văn phòng thành phố | A A | B B | C C
+6 = A = Họ đang lát gạch mới | A A | B B | C C
+7 = A = Tạm để trong ga ra | A A | B B | C C
+8 = A = Không sớm hơn 7 giờ | A A | B B | C C
+9 = A = Chỉ trong ban ngày | A A | B B | C C
+10 = A = Ba phòng, kể cả phòng tắm | A A | B B | C C

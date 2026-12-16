@@ -1,0 +1,463 @@
+# t269 | Bộ 69: Khách sạn · Hotel Check-in
+TIP Khách sạn: nghe giờ nhận phòng, loại phòng, tiện nghi. Câu hỏi Yes/No thường được đáp bằng một lời giải thích ngắn.
+V check in || nhận phòng
+V reservation || đặt phòng
+V complimentary || miễn phí (đi kèm)
+V checkout || trả phòng
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A What time can I check in?
+B (A) After two o'clock.
+B (B) In room 305.
+B (C) I'll check the list.
+C Is breakfast included in the price?
+D (A) Yes, it's complimentary.
+D (B) At the restaurant downstairs.
+D (C) Around eight o'clock.
+A Do you have a reservation under Miller?
+B (A) Yes, for three nights.
+B (B) He's a good reader.
+B (C) At the front desk.
+C Could I get a room with an ocean view?
+D (A) Let me see what's available.
+D (B) Yes, we went last summer.
+D (C) The view was lovely.
+A How do I connect to the Wi-Fi?
+B (A) The password is on your key card.
+B (B) By the pool.
+B (C) Wi-Fi is fast.
+C Where is the elevator?
+D (A) Next to the gift shop.
+D (B) It's on the fifth floor.
+D (C) About a minute ago.
+A Would you like a wake-up call?
+B (A) Yes, at six thirty, please.
+B (B) I woke up late.
+B (C) A call from the manager.
+C Why was my room changed?
+D (A) The air conditioner was broken.
+D (B) Room 410, I think.
+D (C) A change of clothes.
+A Can I leave my luggage here after checkout?
+B (A) Of course, we'll store it for you.
+B (B) The check is on the table.
+B (C) Until noon.
+C Who should I call for extra towels?
+D (A) Just dial zero for housekeeping.
+D (B) Two blue ones.
+D (C) At the swimming pool.
+1 = A = Sau 2 giờ | A A | B B | C C
+2 = A = Có, miễn phí | A A | B B | C C
+3 = A = Có, ba đêm | A A | B B | C C
+4 = A = Để tôi xem còn phòng nào | A A | B B | C C
+5 = A = Mật khẩu ở trên thẻ phòng | A A | B B | C C
+6 = A = Cạnh cửa hàng quà tặng | A A | B B | C C
+7 = A = Có, 6 giờ 30 | A A | B B | C C
+8 = A = Máy lạnh bị hỏng | A A | B B | C C
+9 = A = Được, chúng tôi sẽ giữ giúp | A A | B B | C C
+10 = A = Bấm số 0 gọi bộ phận buồng phòng | A A | B B | C C
+
+# t270 | Bộ 70: Thư viện · At the Library
+TIP Thư viện: nghe hạn trả, thẻ, phí phạt. Chú ý "renew" (gia hạn) và "overdue" (quá hạn).
+V borrow || mượn
+V renew || gia hạn
+V overdue || quá hạn
+V section || khu
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A How many books can I borrow at once?
+B (A) Up to five.
+B (B) It's a long book.
+B (C) At the circulation desk.
+C When is this novel due?
+D (A) On the twentieth.
+D (B) It's a new novel.
+D (C) Because it's popular.
+A Can I renew my books online?
+B (A) Yes, through your account.
+B (B) A renewed library.
+B (C) About two weeks.
+C Where are the travel guides?
+D (A) In the section by the window.
+D (B) On a trip to Spain.
+D (C) They're free guides.
+A Do you charge for overdue books?
+B (A) Ten cents a day.
+B (B) Yes, it's due on Friday.
+B (C) In the return box.
+C Who can I ask about research materials?
+D (A) The librarian at the second desk.
+D (B) In the research center.
+D (C) Last month's materials.
+A Is the library open on Sundays?
+B (A) Only from noon to five.
+B (B) The library is quiet.
+B (C) Sundays are nice.
+C How do I get a library card?
+D (A) Fill out this form and show an ID.
+D (B) A birthday card.
+D (C) It's in my wallet now.
+A Why is the reading room closed?
+B (A) They're replacing the carpet.
+B (B) Yes, I like reading.
+B (C) Room two hundred.
+C Could you print this article for me?
+D (A) The printer is on the left.
+D (B) It's a short article.
+D (C) A print of a painting.
+1 = A = Tối đa năm cuốn | A A | B B | C C
+2 = A = Ngày 20 | A A | B B | C C
+3 = A = Được, qua tài khoản của bạn | A A | B B | C C
+4 = A = Ở khu cạnh cửa sổ | A A | B B | C C
+5 = A = 10 xu mỗi ngày | A A | B B | C C
+6 = A = Thủ thư ở bàn thứ hai | A A | B B | C C
+7 = A = Chỉ từ trưa đến 5 giờ | A A | B B | C C
+8 = A = Điền mẫu này và đưa giấy tờ tùy thân | A A | B B | C C
+9 = A = Họ đang thay thảm | A A | B B | C C
+10 = A = Máy in ở bên trái | A A | B B | C C
+
+# t271 | Bộ 71: Phỏng vấn xin việc · Job Interviews
+TIP Phỏng vấn: nghe lịch hẹn, vị trí, kinh nghiệm. Câu hỏi "Would you..." thường được đáp bằng lời đồng ý hoặc từ chối lịch sự.
+V candidate || ứng viên
+V position || vị trí
+V resume || sơ yếu lý lịch
+V reference || người giới thiệu
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When is my interview scheduled?
+B (A) Tomorrow at ten.
+B (B) With the director.
+B (C) For the sales position.
+C Did you bring a copy of your resume?
+D (A) Yes, I have three here.
+D (B) At the main entrance.
+D (C) It was a resume of tests.
+A Which position are you applying for?
+B (A) Assistant marketing manager.
+B (B) Last Wednesday.
+B (C) Yes, I applied online.
+C Who will be interviewing me?
+D (A) The head of the department.
+D (B) For about an hour.
+D (C) In the conference room.
+A How long have you worked in sales?
+B (A) For six years.
+B (B) At a sales event.
+B (C) Yes, it's long.
+C Would you mind waiting a few minutes?
+D (A) Not at all.
+D (B) A few more minutes.
+D (C) It's on the minute hand.
+A Why did you leave your last job?
+B (A) The company moved abroad.
+B (B) By the end of May.
+B (C) Left at the lobby.
+C Can you start next month?
+D (A) I'll need to give two weeks' notice.
+D (B) At the start of the month.
+D (C) A monthly report.
+A Where should I park for the interview?
+B (A) Visitor parking is behind the building.
+B (B) I park at noon.
+B (C) It was an interesting interview.
+C Do you have any references?
+D (A) Yes, two former managers.
+D (B) Thanks for the reference book.
+D (C) At the reference desk.
+1 = A = Ngày mai lúc 10 giờ | A A | B B | C C
+2 = A = Có, tôi mang ba bản | A A | B B | C C
+3 = A = Phó phòng marketing | A A | B B | C C
+4 = A = Trưởng phòng | A A | B B | C C
+5 = A = Sáu năm | A A | B B | C C
+6 = A = Không hề gì | A A | B B | C C
+7 = A = Công ty chuyển ra nước ngoài | A A | B B | C C
+8 = A = Tôi cần báo trước hai tuần | A A | B B | C C
+9 = A = Chỗ đậu xe khách ở sau tòa nhà | A A | B B | C C
+10 = A = Có, hai quản lý cũ | A A | B B | C C
+
+# t272 | Bộ 72: Bãi đỗ xe · Parking
+TIP Bãi đỗ xe: nghe tầng, giấy phép, giá. Câu đáp đúng thường nêu vị trí hoặc con số cụ thể.
+V permit || giấy phép
+V garage || nhà để xe
+V level || tầng
+V full || đầy
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Where can I park my car?
+B (A) On level two of the garage.
+B (B) It's a nice car.
+B (C) Until six o'clock.
+C Do I need a permit to park here?
+D (A) Yes, you can get one at the office.
+D (B) A parking space.
+D (C) About ten cars.
+A How much is parking per hour?
+B (A) Three dollars.
+B (B) At the entrance.
+B (C) Every hour on the hour.
+C Is the garage full?
+D (A) There are a few spaces on the roof.
+D (B) Yes, he's full of ideas.
+D (C) It's a large garage.
+A Who do I call if my car is blocked?
+B (A) Security at extension 22.
+B (B) A blocked phone number.
+B (C) In the back row.
+C When does the garage close?
+D (A) At midnight.
+D (B) To the right.
+D (C) It's a closed door.
+A Can I pay by credit card?
+B (A) Cash only, I'm afraid.
+B (B) Yes, a nice card.
+B (C) At the pay station.
+C Why are the gates closed?
+D (A) There's a delivery truck inside.
+D (B) On the east side.
+D (C) I'll close it later.
+A Would you move your car, please?
+B (A) Sorry, I'll do it right away.
+B (B) Yes, it's moving day.
+B (C) A car from Italy.
+C How long can visitors stay?
+D (A) Up to four hours.
+D (B) They stayed at a hotel.
+D (C) Visitors are welcome.
+1 = A = Ở tầng 2 của nhà để xe | A A | B B | C C
+2 = A = Có, lấy ở văn phòng | A A | B B | C C
+3 = A = 3 đô | A A | B B | C C
+4 = A = Còn vài chỗ trên mái | A A | B B | C C
+5 = A = Bảo vệ, số máy lẻ 22 | A A | B B | C C
+6 = A = Nửa đêm | A A | B B | C C
+7 = A = Xin lỗi, chỉ nhận tiền mặt | A A | B B | C C
+8 = A = Có xe giao hàng bên trong | A A | B B | C C
+9 = A = Xin lỗi, tôi dời ngay | A A | B B | C C
+10 = A = Tối đa bốn tiếng | A A | B B | C C
+
+# t273 | Bộ 73: Ngân hàng · At the Bank
+TIP Ngân hàng: nghe tài khoản, phí, giờ giao dịch. Phân biệt "deposit" (gửi) và "withdraw" (rút).
+V deposit || gửi tiền
+V withdraw || rút tiền
+V balance || số dư
+V transfer || chuyển khoản
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A How do I open a savings account?
+B (A) You'll need a photo ID.
+B (B) It's a safe place.
+B (C) Last Saturday.
+C What's my current balance?
+D (A) Let me check for you.
+D (B) A balanced meal.
+D (C) At the second window.
+A Is there a fee for the transfer?
+B (A) Not for transfers under a thousand dollars.
+B (B) Yes, a long transfer.
+B (C) By online banking.
+C When does the branch close today?
+D (A) At four thirty.
+D (B) In the downtown branch.
+D (C) The door is closed.
+A Can I withdraw cash from this machine?
+B (A) Yes, up to five hundred a day.
+B (B) A cash register.
+B (C) With my card.
+C Who handles loan applications?
+D (A) Ms. Reyes in the back office.
+D (B) A low interest rate.
+D (C) Last year's applications.
+A Where do I sign this form?
+B (A) At the bottom of the page.
+B (B) A sign on the door.
+B (C) Yes, it's a long form.
+C Would you like to deposit this check?
+D (A) Yes, into my checking account.
+D (B) The check is in the mail.
+D (C) A deposit of flowers.
+A Why was my card declined?
+B (A) The daily limit was reached.
+B (B) A credit of five dollars.
+B (C) In the card shop.
+C How long will the transfer take?
+D (A) One or two business days.
+D (B) By bank transfer.
+D (C) Two transfers.
+1 = A = Bạn cần giấy tờ có ảnh | A A | B B | C C
+2 = A = Để tôi kiểm tra giúp | A A | B B | C C
+3 = A = Không tính phí dưới 1.000 đô | A A | B B | C C
+4 = A = 4 giờ 30 | A A | B B | C C
+5 = A = Được, tối đa 500 mỗi ngày | A A | B B | C C
+6 = A = Cô Reyes ở phòng sau | A A | B B | C C
+7 = A = Ở cuối trang | A A | B B | C C
+8 = A = Có, vào tài khoản thanh toán của tôi | A A | B B | C C
+9 = A = Đã chạm hạn mức trong ngày | A A | B B | C C
+10 = A = Một đến hai ngày làm việc | A A | B B | C C
+
+# t274 | Bộ 74: Thời tiết và đi lại · Weather and Commuting
+TIP Đi lại: nghe lý do chậm trễ và phương án thay thế. "Because..." và "instead" là tín hiệu quan trọng.
+V commute || đi làm hằng ngày
+V delay || chậm trễ
+V detour || đường vòng
+V forecast || dự báo
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A What's the weather forecast for tomorrow?
+B (A) Heavy rain in the morning.
+B (B) Yes, it's a forecast.
+B (C) About eight degrees.
+C Why was the train late today?
+D (A) There was a signal problem.
+D (B) At platform three.
+D (C) It leaves at nine.
+A How long is your commute?
+B (A) About forty minutes by bus.
+B (B) Yes, I commute daily.
+B (C) The bus is blue.
+C Should we take the highway?
+D (A) There's a detour, so no.
+D (B) Yes, it's a high way.
+D (C) At the next exit.
+A Is the road open after the storm?
+B (A) Only one lane, I think.
+B (B) A stormy night.
+B (C) It's on the map.
+C Who told you about the delay?
+D (A) The announcement at the station.
+D (B) For two hours.
+D (C) A delayed flight.
+A Can we work from home if it snows?
+B (A) Yes, as long as you tell your manager.
+B (B) Snow is white.
+B (C) At home, I think.
+C Where's the closest subway station?
+D (A) Two blocks north of here.
+D (B) Every five minutes.
+D (C) By subway.
+A When does the bus come next?
+B (A) In about ten minutes.
+B (B) To the city center.
+B (C) A new bus pass.
+C Do you want to carpool this week?
+D (A) That would save me gas money.
+D (B) A car and a pool.
+D (C) A pool in the park.
+1 = A = Mưa lớn vào buổi sáng | A A | B B | C C
+2 = A = Có sự cố tín hiệu | A A | B B | C C
+3 = A = Khoảng 40 phút đi xe buýt | A A | B B | C C
+4 = A = Có đường vòng nên đừng | A A | B B | C C
+5 = A = Hình như chỉ mở một làn | A A | B B | C C
+6 = A = Thông báo ở nhà ga | A A | B B | C C
+7 = A = Được, miễn là báo quản lý | A A | B B | C C
+8 = A = Cách đây hai dãy nhà về phía bắc | A A | B B | C C
+9 = A = Khoảng 10 phút nữa | A A | B B | C C
+10 = A = Vậy tôi tiết kiệm được tiền xăng | A A | B B | C C
+
+# t275 | Bộ 75: Đặt bàn nhà hàng · Restaurant Reservations
+TIP Nhà hàng: nghe số người, giờ, yêu cầu đặc biệt. "Table for..." và "party of..." là cách nói về số khách.
+V reserve || đặt bàn
+V party || nhóm khách
+V menu || thực đơn
+V allergic || dị ứng
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A How many people are in your party?
+B (A) Six, including two children.
+B (B) A birthday party.
+B (C) At seven o'clock.
+C Would you like to see the menu?
+D (A) Yes, and a glass of water, please.
+D (B) The men are here.
+D (C) On the second floor.
+A What time would you like the table?
+B (A) Around seven thirty.
+B (B) Near the window.
+B (C) A table for two.
+C Do you have a vegetarian option?
+D (A) Yes, several, on the back page.
+D (B) A very large option.
+D (C) I'm not hungry.
+A Are you allergic to any food?
+B (A) Yes, to peanuts.
+B (B) No, it's not allergic.
+B (C) At the grill.
+C Can we sit outside?
+D (A) The patio is open if it doesn't rain.
+D (B) It's outside the building.
+D (C) A side dish.
+A Why is the dessert menu different today?
+B (A) The chef added some new items.
+B (B) I'll have the cake.
+B (C) It's on the dessert plate.
+C Where should we wait for our table?
+D (A) In the lounge, please.
+D (B) For twenty minutes.
+D (C) A table for six.
+A Could I change my reservation to Friday?
+B (A) Let me check availability.
+B (B) Yes, it's friendly.
+B (C) The restaurant is nearby.
+C Who is the best server here?
+D (A) Everyone is good, but try Daniel.
+D (B) A serve of rice.
+D (C) Next to the kitchen.
+1 = A = Sáu người, kể cả hai trẻ em | A A | B B | C C
+2 = A = Có, và cho tôi ly nước | A A | B B | C C
+3 = A = Khoảng 7 giờ 30 | A A | B B | C C
+4 = A = Có, nhiều món, ở trang cuối | A A | B B | C C
+5 = A = Có, dị ứng đậu phộng | A A | B B | C C
+6 = A = Sân hiên mở nếu trời không mưa | A A | B B | C C
+7 = A = Đầu bếp thêm vài món mới | A A | B B | C C
+8 = A = Xin chờ ở phòng chờ | A A | B B | C C
+9 = A = Để tôi kiểm tra còn chỗ không | A A | B B | C C
+10 = A = Ai cũng giỏi, nhưng thử Daniel | A A | B B | C C
+
+# t276 | Bộ 76: Văn phòng phẩm · Office Supplies
+TIP Văn phòng phẩm: nghe món đồ, số lượng, nơi lấy. Câu hỏi "Where" thường được đáp bằng vị trí tủ hoặc phòng.
+V supply closet || tủ đồ dùng
+V order || đặt hàng
+V run out of || hết
+V stapler || cái dập ghim
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Where do we keep the printer paper?
+B (A) In the supply closet.
+B (B) It's a paper cut.
+B (C) Four hundred sheets.
+C Have we run out of pens again?
+D (A) I just ordered a box.
+D (B) Black and blue.
+D (C) Out in the hallway.
+A Who orders the office supplies?
+B (A) The administrative assistant does.
+B (B) Yes, it's an order.
+B (C) By the end of the week.
+C How many folders do you need?
+D (A) About twenty.
+D (B) In the cabinet.
+D (C) The folder is blue.
+A Could I borrow your stapler?
+B (A) Sure, it's on my desk.
+B (B) No, a table.
+B (C) A stable job.
+C When will the new chairs arrive?
+D (A) They should be delivered Monday.
+D (B) In the meeting room.
+D (C) Yes, the chairs are new.
+A Why is the copier making that noise?
+B (A) It needs more toner.
+B (B) At the copy shop.
+B (C) No, thank you.
+C Do you want me to order more notebooks?
+D (A) Only if they're on sale.
+D (B) A note from the boss.
+D (C) Down the hall.
+A Which printer should I use?
+B (A) The one near the window works.
+B (B) Print it in color.
+B (C) The prince is here.
+C Are these envelopes the right size?
+D (A) They're a bit too small.
+D (B) Yes, I'll mail it today.
+D (C) At the post office.
+1 = A = Trong tủ đồ dùng | A A | B B | C C
+2 = A = Tôi vừa đặt một hộp | A A | B B | C C
+3 = A = Trợ lý hành chính | A A | B B | C C
+4 = A = Khoảng 20 | A A | B B | C C
+5 = A = Được, ở trên bàn tôi | A A | B B | C C
+6 = A = Dự kiến giao thứ Hai | A A | B B | C C
+7 = A = Nó cần thêm mực | A A | B B | C C
+8 = A = Chỉ khi có giảm giá | A A | B B | C C
+9 = A = Cái gần cửa sổ dùng được | A A | B B | C C
+10 = A = Hơi nhỏ quá | A A | B B | C C

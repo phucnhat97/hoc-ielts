@@ -1,0 +1,251 @@
+# l61 | Renting a Holiday Cottage · Thuê nhà nghỉ
+TIP Số điện thoại và mã bưu điện thường được nhóm lại. Tập viết từng nhóm ngay khi nghe.
+V cottage || nhà nhỏ ở vùng quê
+V bedroom || phòng ngủ
+V fireplace || lò sưởi
+V booking || việc đặt chỗ
+G Hoàn thành phiếu đặt. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Seaview Cottages, good morning.
+B Good morning. I'd like to rent a cottage for a week in September.
+A How many people?
+B Six: four adults and two teenagers.
+A Then you'd need the Lighthouse Cottage, which has three bedrooms and a fireplace. It sleeps up to seven.
+B How much is it?
+A For the week from the seventh of September, it's six hundred and twenty pounds. The same cottage costs eight hundred in August.
+B That's good. Is it near the beach?
+A Two minutes on foot. The shops are about ten minutes away by car.
+B Are pets allowed?
+A Yes, one dog, with a charge of thirty pounds for the week.
+B And can we get fresh bedding?
+A It's provided, along with towels, but you need to bring your own food.
+B Fine. I'll need a booking form.
+A I'll email it today. What's your email address?
+B It's nina dot walsh at postbox dot net, and the postcode is S, K, four, eight, T, R.
+1 Number of adults: ____ = 4/four = four adults
+2 Cottage: ____ Cottage = Lighthouse = the Lighthouse Cottage
+3 Price for September: £____ = 620/six hundred and twenty = six hundred and twenty pounds
+4 Time to beach: ____ minutes on foot = 2/two = Two minutes on foot
+5 Charge for a dog: £____ = 30/thirty = thirty pounds
+6 Supplied: bedding and ____ = towels = along with towels
+7 Postcode: SK48 ____ = TR = S, K, four, eight, T, R
+
+# l62 | Information about a Nature Park · Giới thiệu công viên thiên nhiên
+TIP Khi nghe khoảng cách, chú ý đơn vị: metre, kilometre hay mile.
+V entrance || cổng vào
+V picnic area || khu dã ngoại
+V viewing platform || đài ngắm cảnh
+V permit || giấy phép
+G Câu 1–4: điền MỘT TỪ và/hoặc MỘT SỐ. Câu 5–7: chọn A, B hoặc C.
+A Welcome to Cedar Hills Nature Park. I'd like to explain what you can do in the park today.
+A The main entrance is where you are now. From here, a path leads to the lake, which is eight hundred metres away. Along the path, there are information boards about the trees.
+A The picnic area is next to the lake, and it has tables and barbecues. Barbecues must be booked in advance, because they're very popular in summer.
+A If you walk up the hill beyond the lake for about forty minutes, you'll reach a viewing platform, from which, on a clear day, you can see the sea, thirty kilometres away.
+A Fishing is allowed in the lake, but you need a permit, which costs six pounds for the day. There is a limit of two fish per person.
+A Camping is not permitted in the park, but there's a campsite a mile from the gate, on the road to the village.
+A The cafe is open every day, but the toilets near the lake close at five. The car park is free for the first two hours, then it's two pounds an hour.
+1 The lake is ____ metres from the entrance = 800/eight hundred = eight hundred metres
+2 The walk to the platform takes ____ minutes = 40/forty = about forty minutes
+3 A fishing permit costs £____ = 6/six = six pounds
+4 The limit is ____ fish per person = 2/two = two fish
+5 What must be booked? = A = barbecues | A Barbecues | B Boats | C Tables
+6 Where is the campsite? = C = a mile from the gate | A In the park | B Near the lake | C Outside the park
+7 What happens at five o'clock? = B = toilets close | A The cafe closes | B The toilets close | C The park closes
+
+# l63 | Choosing a Student Society · Chọn câu lạc bộ sinh viên
+TIP Khi có hai người, hãy ghi ai nói gì. Câu hỏi thường hỏi ý kiến của một người cụ thể.
+V society || câu lạc bộ
+V committee || ban điều hành
+V membership fee || phí hội viên
+V social || hoạt động giao lưu
+G Chọn A, B hoặc C cho mỗi câu hỏi.
+A Have you decided which society to join, Sam?
+B I'm interested in the hiking club, but I also like the film society.
+A The hiking club has a trip every second Sunday. Is that too often for you?
+B It isn't too often, but I work on Sundays at the moment.
+A Then film society might be better. They meet on Tuesday evenings, don't they?
+B Yes, and they show a film in the old lecture hall, followed by a short discussion.
+A How much is the fee?
+B It's ten pounds for the whole year, which is cheaper than the hiking club, which charges fifteen.
+A And is it easy to make friends?
+B I think so. They also have a social event at the start of every term, like a quiz night.
+A I might join with you. I love old films, especially from the nineteen fifties.
+B Great. The committee members will be at the fair on Wednesday, so we can sign up then.
+1 Why can't Sam go hiking? = C = he works on Sundays | A It is too far | B It is expensive | C He works on Sundays
+2 When does the film society meet? = A = Tuesday evenings | A Tuesday | B Sunday | C Wednesday
+3 What is the film society fee? = B = ten pounds | A Five | B Ten | C Fifteen
+4 What kind of film does the woman like? = C = old films | A Comedies | B New films | C Old films
+5 When can they sign up? = A = at the fair on Wednesday | A Wednesday | B Tuesday | C Sunday
+
+# l64 | Lecture: The Role of Bacteria · Bài giảng: Vai trò của vi khuẩn
+TIP Con số lớn thường đi với "trillion" hoặc "billion". Nghe kỹ đơn vị đó.
+V bacteria || vi khuẩn
+V gut || ruột
+V digest || tiêu hóa
+V antibiotic || thuốc kháng sinh
+G Hoàn thành ghi chú. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A When we hear the word bacteria, most of us think of illness, but in fact, the majority of bacteria are harmless, and many are helpful.
+A The human body contains about thirty-eight trillion bacteria, slightly more than the number of human cells. Most of them live in the gut, where they help us to digest food and to produce vitamins.
+A These bacteria also train our immune system. Children who grow up on farms, with more contact with animals and soil, tend to have fewer allergies.
+A Bacteria are also essential in food. Yoghurt, cheese and bread all depend on them, and in many cultures, fermented vegetables such as kimchi are eaten every day.
+A In nature, bacteria in the soil break down dead plants and animals, and they fix nitrogen from the air so that plants can use it.
+A Of course, a small group of bacteria cause serious diseases. Antibiotics, first discovered in nineteen twenty-eight by Alexander Fleming, were a major breakthrough.
+A Unfortunately, overusing antibiotics has led to resistant bacteria, which is now one of the biggest threats to global health.
+1 The body contains about ____ trillion bacteria = 38/thirty-eight = about thirty-eight trillion
+2 Most live in the ____ = gut = live in the gut
+3 Children on farms tend to have fewer ____ = allergies = fewer allergies
+4 Fermented vegetables such as ____ = kimchi = such as kimchi
+5 Bacteria in soil fix ____ from the air = nitrogen = fix nitrogen
+6 Antibiotics were discovered in ____ = 1928 = nineteen twenty-eight
+7 Overuse of antibiotics leads to ____ bacteria = resistant = resistant bacteria
+
+# l65 | Enquiring at an Employment Agency · Hỏi ở trung tâm giới thiệu việc làm
+TIP Trong mẫu hồ sơ, tên và địa chỉ thường được đánh vần. Nghe kỹ các chữ cái cuối từ.
+V agency || công ty giới thiệu
+V temporary || tạm thời
+V experience || kinh nghiệm
+V availability || thời gian rảnh
+G Hoàn thành mẫu đăng ký. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Good morning, Careerline Employment Agency.
+B Hello, I'm looking for temporary work for the summer.
+A Are you a student?
+B Yes, I'm in my second year at the university, studying business.
+A What kind of work are you looking for?
+B Something in an office would be best, but I'd also do shop or restaurant work.
+A Do you have any previous experience?
+B I worked as a receptionist in a hotel last summer, for two months.
+A That's useful. Which languages do you speak?
+B English, Polish and some German.
+A Excellent. What days could you work?
+B Monday to Friday, from the end of June until the end of September.
+A We have a position at a travel company for six hundred pounds a week.
+B That sounds good. How can I apply?
+A Come to our office on Station Road, with your CV and passport. We're open from nine until half past five.
+B I'll come on Thursday. My name is Marta Kowalski, K, O, W, A, L, S, K, I.
+1 Work wanted: ____ work for the summer = temporary = temporary work
+2 Studying: ____ = business = studying business
+3 Previous job: ____ in a hotel = receptionist = worked as a receptionist
+4 Languages: English, Polish and ____ = German = some German
+5 Available until the end of ____ = September = end of September
+6 Weekly pay: £____ = 600/six hundred = six hundred pounds a week
+7 Surname: ____ = Kowalski = K, O, W, A, L, S, K, I
+
+# l66 | A Talk about Local Transport Changes · Thay đổi giao thông địa phương
+TIP Ngày bắt đầu và ngày kết thúc thường nằm gần nhau. Ghi từng ngày vào đúng chỗ.
+V route || tuyến
+V timetable || lịch chạy
+V ticket || vé
+V extension || mở rộng
+G Câu 1–4: điền MỘT TỪ và/hoặc MỘT SỐ. Câu 5–7: chọn A, B hoặc C.
+A Good evening, everyone. I'm from the city transport office, and I'm here to explain some changes to local bus services.
+A From the first of next month, the number nine bus will no longer go through the town centre. It will use the new ring road, which should save about ten minutes on each journey.
+A To make up for that, a new route, the number fourteen, will connect the hospital, the library and the main station every fifteen minutes.
+A Fares will rise by ten pence on all routes, but the weekly ticket stays at eighteen pounds.
+A From January, people over sixty-five will be able to travel for half price after nine thirty in the morning.
+A We're also planning to extend the tram line to the airport, and work should begin in the spring of next year. It's expected to take two years.
+A If you would like to suggest changes, you can fill in a form at the information stand or email us at the address on the screen.
+1 The number nine will use the new ____ road = ring = the new ring road
+2 It will save about ____ minutes = 10/ten = about ten minutes
+3 The number fourteen runs every ____ minutes = 15/fifteen = every fifteen minutes
+4 The weekly ticket costs £____ = 18/eighteen = eighteen pounds
+5 Who gets half-price travel from January? = B = people over sixty-five | A Students | B Older people | C Children
+6 When will tram works begin? = A = in the spring of next year | A Next spring | B In January | C This summer
+7 How long will the tram works take? = C = two years | A Six months | B One year | C Two years
+
+# l67 | Planning a Fundraising Event · Lên kế hoạch gây quỹ
+TIP Khi có bảng giá hoặc danh sách, mỗi người thường phụ trách một việc. Nghe tên rồi nghe nhiệm vụ.
+V fundraising || gây quỹ
+V auction || bán đấu giá
+V raffle || bốc thăm
+V donate || quyên góp
+G Chọn A, B hoặc C cho mỗi câu hỏi.
+A So, Leila, we want to raise two thousand pounds for the children's hospital. What kind of event should we organise?
+B How about a charity dinner? We could ask the local restaurant to give us a discount.
+A That's possible, but dinners cost a lot, and people may not want to spend the money.
+B Then what about a sports day in the park? We could charge an entry fee and sell refreshments.
+A That seems easier. We should also have a raffle, with prizes donated by local shops.
+B Good idea. When should we do it?
+A Probably the first Saturday in June, when the weather is better.
+B I'm worried about rain. Can we have a plan B?
+A We could use the school hall. I'll ask the head teacher on Monday.
+B And who will advertise it?
+A Dev can design the posters, and I'll put an announcement on the radio.
+B Perfect. I'll prepare a list of volunteers and contact the shops about the prizes.
+1 How much do they want to raise? = A = two thousand pounds | A £2,000 | B £200 | C £20,000
+2 Why do they reject the dinner? = C = costs a lot | A It is boring | B No restaurant | C It is expensive
+3 What will they sell at the sports day? = B = refreshments | A Tickets for the raffle | B Refreshments | C Clothes
+4 What is the plan in case of rain? = A = use the school hall | A The school hall | B Cancel | C Move to Sunday
+5 Who will contact the shops? = C = I'll contact the shops | A The man | B Dev | C Leila
+
+# l68 | Lecture: Migration of Birds · Bài giảng: Chim di cư
+TIP Khi người nói giải thích nguyên nhân, nghe "because", "due to", "as a result of".
+V migration || sự di cư
+V instinct || bản năng
+V navigate || định hướng
+V magnetic field || từ trường
+G Hoàn thành ghi chú. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Every year, billions of birds travel thousands of kilometres between their breeding places and their winter homes. Today, I'd like to explain how and why they do it.
+A The main reason for migration is food. In the northern summer, there are plenty of insects, and the long days give birds more time to feed their young. When winter arrives, the food disappears, so the birds fly south.
+A One of the most impressive migrants is the Arctic tern, which flies about seventy thousand kilometres each year, from the Arctic to the Antarctic and back. It sees more daylight than any other animal.
+A How do birds find their way? Scientists have discovered that they use several methods. They use the sun during the day and the stars at night. They can also sense the Earth's magnetic field, as if they carried a built-in compass.
+A Young birds often migrate alone for the first time, without parents to guide them, which suggests that part of the knowledge is instinct.
+A However, migration is dangerous. Many birds die from storms, from lack of food, or when they hit tall buildings with bright lights at night.
+A To help them, some cities now turn off their lights during peak migration periods in spring and autumn.
+1 The main reason for migration is ____ = food = The main reason is food
+2 In summer there are plenty of ____ = insects = plenty of insects
+3 The Arctic tern flies ____ km a year = 70,000/seventy thousand = about seventy thousand kilometres
+4 Birds use the sun by day and ____ by night = stars/the stars = the stars at night
+5 They sense the Earth's ____ field = magnetic = the Earth's magnetic field
+6 Part of the knowledge is ____ = instinct = suggests that part of the knowledge is instinct
+7 Some cities turn off their ____ = lights = turn off their lights
+
+# l69 | Booking a Language Exchange · Đăng ký trao đổi ngôn ngữ
+TIP Lịch hẹn thường gồm ngày, giờ và nơi. Viết cả ba trước khi qua câu tiếp theo.
+V language exchange || trao đổi ngôn ngữ
+V partner || bạn học cùng
+V native speaker || người bản ngữ
+V level || trình độ
+G Hoàn thành mẫu đăng ký. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Hello, International Language Club.
+B Hi, I'd like to join the language exchange programme.
+A Of course. What's your name?
+B Kenji Mori, M, O, R, I.
+A Which language do you speak natively?
+B Japanese, and I want to practise English.
+A Which level would you say you are?
+B Intermediate. I can have simple conversations but I often forget words.
+A We'll find an English-speaking partner who wants to learn Japanese. When are you free?
+B Tuesday and Thursday evenings, after seven.
+A Meetings take place at the club on Mill Street, in the cafe area. Each session is one hour, half in English and half in Japanese.
+B What does it cost?
+A It's free for members. The membership is twenty pounds per year.
+B Can I pay today?
+A Yes, at the desk. We'll call you within three days with details of your partner.
+1 Surname: ____ = Mori = M, O, R, I
+2 Native language: ____ = Japanese = Japanese
+3 Level: ____ = intermediate = Intermediate
+4 Free on ____ and Thursday evenings = Tuesday = Tuesday and Thursday
+5 Sessions take place on ____ Street = Mill = the club on Mill Street
+6 Each session lasts ____ hour(s) = 1/one = one hour
+7 Membership: £____ per year = 20/twenty = twenty pounds per year
+
+# l70 | A Tour of a Chocolate Factory · Tham quan nhà máy sô cô la
+TIP Chú ý trình tự các công đoạn: first, then, after that, finally. Hình dung quy trình như một sơ đồ.
+V cocoa || ca cao
+V mould || khuôn
+V wrap || gói
+V sample || nếm thử
+G Câu 1–4: điền MỘT TỪ và/hoặc MỘT SỐ. Câu 5–7: chọn A, B hoặc C.
+A Welcome to the Dale Chocolate Factory. During the next forty-five minutes, I'll show you how our chocolate is made.
+A It starts with cocoa beans, which come from Ghana. First, the beans are roasted at about one hundred and thirty degrees, which gives them their rich smell.
+A Next, the shells are removed, and the beans are crushed into a thick paste. This is mixed with sugar and milk powder.
+A The mixture then goes into a machine called a conch, which stirs it for up to seventy-two hours to make it smooth. This is the secret of really good chocolate.
+A After that, the liquid chocolate is poured into moulds, cooled and wrapped by machine. We produce about twenty thousand bars per day.
+A At the end of the tour, you'll be able to taste samples in the shop and buy chocolate at a ten percent discount.
+A For safety reasons, please do not touch the machines, and stay behind the yellow line. Photographs are allowed only in the shop.
+1 The cocoa beans come from ____ = Ghana = come from Ghana
+2 Beans are roasted at ____ degrees = 130/one hundred and thirty = about one hundred and thirty degrees
+3 The conch stirs for up to ____ hours = 72/seventy-two = seventy-two hours
+4 The factory makes ____ bars per day = 20,000/twenty thousand = about twenty thousand bars
+5 What is added to the paste? = A = sugar and milk powder | A Sugar and milk | B Salt | C Water
+6 What discount is offered in the shop? = C = ten percent | A Five percent | B Twenty percent | C Ten percent
+7 Where are photographs allowed? = B = only in the shop | A Everywhere | B In the shop | C In the factory

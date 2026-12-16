@@ -1,0 +1,252 @@
+# l71 | Buying Theatre Tickets · Mua vé nhà hát
+TIP Tên vở diễn, ngày và chỗ ngồi là ba thông tin quan trọng. Nghe cả ba trước khi viết.
+V box office || quầy bán vé
+V stalls || khu ghế tầng trệt
+V interval || giờ nghỉ giữa giờ
+V performance || buổi diễn
+G Hoàn thành phiếu mua vé. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Box office, good morning.
+B Hello, I'd like to buy tickets for the musical this weekend.
+A Which performance would you like?
+B The Saturday matinee, which starts at two thirty, I think.
+A That's correct. How many seats?
+B Four. Two adults and two children, aged eight and ten.
+A In the stalls, adult tickets are thirty-two pounds and children's tickets are eighteen. In the circle, they're twenty-six and fifteen.
+B We'll take the circle, as it's cheaper.
+A Seats D one to D four are free. They're in the middle, with a good view.
+B Wonderful. Is there a discount for families?
+A Not for this show, but you get ten percent off if you book online.
+B Oh, then I'll do it online. What's the website?
+A It's www dot royalstage dot com. The show lasts two hours and forty minutes, including a twenty-minute interval.
+B Thank you. Can we buy drinks for the interval beforehand?
+A Yes, you can order them when you book.
+1 Performance: Saturday ____ = matinee = The Saturday matinee
+2 Start time: ____ = 2:30/two thirty = two thirty
+3 Number of children: ____ = 2/two = two children
+4 Circle adult ticket: £____ = 26/twenty-six = twenty-six
+5 Seats: D1 to D____ = 4/four = D one to D four
+6 Online discount: ____ percent = 10/ten = ten percent off
+7 Length of interval: ____ minutes = 20/twenty = a twenty-minute interval
+
+# l72 | Welcome to a Business Conference · Chào mừng hội nghị kinh doanh
+TIP Lịch hội nghị có nhiều phòng. Ghi lại tên phòng và giờ kèm theo từng phiên.
+V keynote || bài phát biểu chính
+V workshop || buổi thực hành
+V delegate || đại biểu
+V badge || thẻ tên
+G Câu 1–4: điền MỘT TỪ và/hoặc MỘT SỐ. Câu 5–7: chọn A, B hoặc C.
+A Good morning, delegates, and welcome to the annual Business Leaders Conference. I'd like to run through today's programme.
+A Registration is in the main lobby, where you'll collect your badge and a conference bag. Please wear the badge at all times, because it gives you access to meals.
+A The keynote speech begins at nine thirty in the Grand Hall. It will be given by Alicia Moreno, who founded three technology companies.
+A Between eleven and twelve thirty, there are four parallel workshops: marketing in Room one, finance in Room two, leadership in Room three and sustainability in Room four.
+A Lunch will be served from twelve thirty in the restaurant on the first floor, and vegetarian meals are available on request.
+A The afternoon includes a panel discussion at two o'clock and a networking session at four, with refreshments. The conference ends at five thirty.
+A There will be a feedback form in your bag. We'd be grateful if you could complete it and leave it at the desk on your way out.
+1 Delegates collect a badge and a conference ____ = bag = a conference bag
+2 The keynote starts at ____ = 9:30/nine thirty = nine thirty
+3 The leadership workshop is in Room ____ = 3/three = leadership in Room three
+4 Lunch is served from ____ = 12:30/twelve thirty = from twelve thirty
+5 Who is giving the keynote? = A = Alicia Moreno | A A company founder | B A professor | C A student
+6 What is at two o'clock? = C = a panel discussion | A Lunch | B A workshop | C A panel discussion
+7 What should delegates do with the feedback form? = B = leave it at the desk | A Post it | B Return it at the desk | C Keep it
+8 When does the conference end? = A = five thirty | A 5:30 | B 5:00 | C 6:00
+
+# l73 | Talking about Study Habits · Trao đổi thói quen học
+TIP Hai người có thể có thói quen khác nhau. Gạch đi thông tin của người không được hỏi.
+V habit || thói quen
+V concentrate || tập trung
+V distraction || sự xao nhãng
+V routine || thói quen hằng ngày
+G Chọn A, B hoặc C cho mỗi câu hỏi.
+A How do you usually study, Hugo?
+B I prefer the library, because at home I get distracted by my phone and the television.
+A I'm the opposite. I can't concentrate in the library, because people whisper and move around.
+B Where do you study, then?
+A In my room, with soft music playing. I also use a timer, working for twenty-five minutes, then resting for five.
+B That's the Pomodoro technique, isn't it? Does it help?
+A A lot. It stops me from getting bored, and I feel that I'm making progress.
+B I might try it. I usually just study for hours until I'm exhausted.
+A Do you take notes?
+B Yes, in a notebook, but I'm thinking of using an app so that I can search them.
+A I prefer paper. Writing by hand helps me to remember.
+B Maybe I should test both and compare which works better for the exams.
+1 Why does Hugo avoid studying at home? = C = distracted by phone and TV | A It is cold | B It is noisy | C He gets distracted
+2 Why does the woman not like the library? = A = people whisper and move around | A It is noisy | B It is far | C It is closed
+3 How long does she work before a break? = B = twenty-five minutes | A Fifteen | B Twenty-five | C Forty-five
+4 What does Hugo think of using? = A = an app | A An app | B A timer | C A diary
+5 What does the woman say about handwriting? = C = helps her to remember | A It is slow | B It is tidy | C It helps memory
+
+# l74 | Lecture: The Growth of Cities · Bài giảng: Sự phát triển của đô thị
+TIP Số liệu dân số thường là chỗ trống. Nghe cả con số lẫn đơn vị (million, billion).
+V urbanisation || đô thị hóa
+V population || dân số
+V megacity || siêu đô thị
+V housing || nhà ở
+G Hoàn thành ghi chú. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Today's topic is urbanisation, the movement of people from rural areas to cities, which is one of the biggest changes of our age.
+A In nineteen hundred, only about fifteen percent of the world's population lived in cities. By two thousand and seven, the figure passed fifty percent for the first time, and the United Nations expects it to reach sixty-eight percent by twenty-fifty.
+A The fastest growth is in Asia and Africa. Lagos, in Nigeria, had fewer than one million people in nineteen fifty, but today it has more than fifteen million.
+A A city with over ten million inhabitants is called a megacity. There were only two in nineteen fifty, New York and Tokyo, and there are now more than thirty.
+A People move to cities for jobs, schools and hospitals. But rapid growth causes problems, particularly housing. In many cities, about one in four people lives in a slum.
+A Cities also produce about seventy percent of the world's carbon emissions, even though they cover only two percent of the land.
+A On the positive side, dense cities can be more efficient, since public transport and shared services use less energy per person.
+1 In 1900, about ____ percent lived in cities = 15/fifteen = about fifteen percent
+2 The figure passed 50 percent in ____ = 2007 = two thousand and seven
+3 By 2050, it will reach ____ percent = 68/sixty-eight = sixty-eight percent
+4 Lagos has more than ____ million people = 15/fifteen = more than fifteen million
+5 A megacity has over ____ million inhabitants = 10/ten = over ten million
+6 Cities produce about ____ percent of emissions = 70/seventy = about seventy percent
+7 Cities cover only ____ percent of the land = 2/two = only two percent
+
+# l75 | Moving House: Getting a Quote · Chuyển nhà: hỏi báo giá
+TIP Với báo giá, nghe kỹ các khoản cộng thêm. Tổng cuối thường khác con số đầu.
+V quote || báo giá
+V removal || chuyển nhà
+V van || xe tải nhỏ
+V fragile || dễ vỡ
+G Hoàn thành phiếu báo giá. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Swift Removals, good afternoon.
+B Hello, I'd like a quote for moving house in about a month.
+A Certainly. What's your name and where are you moving from?
+B Ahmed Hassan, H, A, S, S, A, N. I'm moving from a two-bedroom flat in Leeds.
+A And where to?
+B A house in York, about thirty miles away.
+A What date?
+B Saturday the eighteenth of October.
+A How much furniture do you have?
+B A sofa, two beds, a table with six chairs and about thirty boxes.
+A That would need a medium van and two men. The price is three hundred and twenty pounds.
+B Does that include packing?
+A No, packing costs extra, sixty pounds for the boxes and the paper. We can also provide special cases for fragile items for fifteen pounds.
+B I'll pack myself, but I'd like those cases.
+A So the total is three hundred and thirty-five pounds. We need to start loading at eight in the morning.
+B That's fine.
+1 Surname: ____ = Hassan = H, A, S, S, A, N
+2 Moving from a ____ bedroom flat = 2/two = a two-bedroom flat
+3 Distance: ____ miles = 30/thirty = thirty miles
+4 Date: 18 ____ = October = the eighteenth of October
+5 Basic price: £____ = 320/three hundred and twenty = three hundred and twenty pounds
+6 Special cases for fragile items: £____ = 15/fifteen = fifteen pounds
+7 Loading starts at ____ = 8/eight = at eight in the morning
+
+# l76 | A Talk on Healthy Sleep · Bài nói về giấc ngủ lành mạnh
+TIP Lời khuyên thường được liệt kê theo thứ tự. Mỗi lời khuyên thường tương ứng một câu hỏi.
+V sleep || giấc ngủ
+V bedtime || giờ đi ngủ
+V caffeine || cafein
+V screen || màn hình
+G Câu 1–4: điền MỘT TỪ và/hoặc MỘT SỐ. Câu 5–7: chọn A, B hoặc C.
+A Good evening, everybody, and thank you for coming to my talk on healthy sleep. As a sleep specialist, I see many people who are exhausted but don't know why.
+A Adults need between seven and nine hours of sleep each night. Teenagers need even more, about nine hours.
+A My first tip is to keep regular times. Go to bed and get up at the same time every day, even at weekends.
+A Second, avoid caffeine after two o'clock in the afternoon, because it can stay in your body for up to eight hours.
+A Third, switch off screens at least one hour before bed. The blue light from phones tells the brain that it is still daytime.
+A Fourth, make your bedroom cool, dark and quiet. The ideal temperature is about eighteen degrees.
+A If you can't sleep, don't stay in bed worrying. Get up, do something quiet for twenty minutes, and then try again.
+A Finally, regular exercise improves sleep, but not too late in the evening, as it can make you feel more awake.
+1 Adults need ____ to nine hours = 7/seven = between seven and nine
+2 Avoid caffeine after ____ o'clock = 2/two = after two o'clock
+3 Switch off screens ____ hour before bed = 1/one = at least one hour
+4 The ideal bedroom temperature is ____ degrees = 18/eighteen = about eighteen degrees
+5 What does blue light do? = A = tells the brain it is daytime | A Wakes the brain | B Relaxes the body | C Warms the room
+6 What if you can't sleep? = C = get up and do something quiet | A Stay in bed | B Drink coffee | C Get up for a while
+7 When should exercise be avoided? = B = too late in the evening | A In the morning | B Late in the evening | C At weekends
+
+# l77 | Discussing a Film Review Assignment · Bàn về bài đánh giá phim
+TIP Trong thảo luận hai người, câu hỏi thường dựa vào điều họ cùng quyết định cuối cùng.
+V review || bài đánh giá
+V plot || cốt truyện
+V director || đạo diễn
+V critic || nhà phê bình
+G Chọn A, B hoặc C cho mỗi câu hỏi.
+A For our media class, we have to write a review of a recent film. Which one shall we choose, Anna?
+B I'd suggest the new historical drama, because there's a lot to discuss, such as the costumes.
+A Isn't it very long? It's almost three hours.
+B It is, but the critics say that the acting is wonderful.
+A True. And the director won a prize last year, so we could compare it with her earlier work.
+B Good point. How long should our review be?
+A Eight hundred words, and we have to include a short summary of the plot.
+B We shouldn't reveal the ending, though.
+A Of course not. I'd like to focus on the music, since the composer is quite famous.
+B Then I'll write about the costumes and the setting. Shall we go to see it together?
+A Yes, there's a showing on Thursday at seven. I'll book the tickets.
+B Thanks. I'll make notes while watching, using my phone in silent mode.
+1 Why does Anna suggest the film? = B = a lot to discuss | A It is short | B There is a lot to discuss | C It is funny
+2 How long is the film? = C = almost three hours | A One hour | B Two hours | C Almost three hours
+3 How long should the review be? = A = eight hundred words | A 800 words | B 500 words | C 1,000 words
+4 What will the woman write about? = B = the music | A Costumes | B The music | C The ending
+5 When will they see the film? = C = Thursday at seven | A Tuesday | B Friday | C Thursday
+
+# l78 | Lecture: The Impact of Tourism · Bài giảng: Tác động của du lịch
+TIP Những lợi ích và hại thường được tách rõ ràng. Ghi lại hai cột để dễ trả lời.
+V tourism || du lịch
+V economy || nền kinh tế
+V resident || cư dân
+V sustainable || bền vững
+G Hoàn thành ghi chú. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Tourism is one of the world's largest industries. Before the pandemic, there were about one point four billion international trips per year, and the industry accounted for around ten percent of global employment.
+A For many countries, the benefits are clear. Tourism brings foreign money, creates jobs for hotel workers, guides and drivers, and pays for services such as airports and roads.
+A However, there are serious problems. In popular places, residents often complain about crowds and noise. In Venice, for example, about thirty million visitors arrive each year, while only fifty thousand people live in the historic centre.
+A Rising prices are another effect. Landlords prefer to rent to tourists, so local people cannot afford to live there.
+A There is also environmental damage. Flights produce a lot of carbon dioxide, and walking on fragile trails destroys plants.
+A Some places have taken action. Bhutan charges visitors a daily fee, and Amsterdam has limited the number of new hotels.
+A The goal is sustainable tourism, which gives economic benefits without damaging the culture and nature that attract visitors.
+1 There were about ____ billion international trips = 1.4/one point four = one point four billion
+2 Tourism accounted for ____ percent of global employment = 10/ten = around ten percent
+3 Venice receives about ____ million visitors = 30/thirty = thirty million visitors
+4 Only ____ people live in the historic centre = 50,000/fifty thousand = only fifty thousand
+5 Landlords prefer to rent to ____ = tourists = rent to tourists
+6 ____ charges visitors a daily fee = Bhutan = Bhutan charges
+7 The aim is ____ tourism = sustainable = sustainable tourism
+
+# l79 | A Customer Service Call · Cuộc gọi chăm sóc khách hàng
+TIP Mã đơn hàng thường gồm chữ và số. Viết chính xác từng ký tự khi người nói đọc chậm.
+V order number || mã đơn hàng
+V refund || hoàn tiền
+V damaged || hư hỏng
+V courier || đơn vị chuyển phát
+G Hoàn thành mẫu ghi nhận. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Customer service, Brightline Electronics. My name is Dana. How can I help?
+B Hello, I received a coffee machine yesterday, but the box was damaged and the machine doesn't work.
+A I'm sorry about that. Could I have your order number?
+B It's B, K, four, seven, two, nine.
+A And your name?
+B Ingrid Larsen, L, A, R, S, E, N.
+A Thank you. When did you place the order?
+B On the third of March, and it was delivered on the ninth.
+A I can offer you either a replacement or a full refund of eighty-nine pounds.
+B I'd prefer a refund, please. I found the same machine cheaper elsewhere.
+A No problem. A courier will collect the item from your address on Friday between nine and one.
+B Do I need to repack it?
+A Please put it in the same box and attach the label that I'm emailing now. The refund will be paid to your card within five working days.
+B Thank you for your help.
+1 Order number: BK____ = 4729 = four seven two nine
+2 Surname: ____ = Larsen = L, A, R, S, E, N
+3 Delivered on 9 ____ = March = the ninth, the order was on the third of March
+4 Price of the machine: £____ = 89/eighty-nine = eighty-nine pounds
+5 Collection day: ____ = Friday = on Friday
+6 Collection time is between nine and ____ = 1/one = between nine and one
+7 Refund within ____ working days = 5/five = within five working days
+
+# l80 | Final Review: A Campus Talk on Study Abroad · Ôn tập: Buổi nói về du học
+TIP Bài tổng hợp. Đọc câu hỏi trước, đoán loại từ cần điền, rồi nghe theo thứ tự câu hỏi.
+V abroad || ở nước ngoài
+V scholarship || học bổng
+V application || hồ sơ
+V culture shock || sốc văn hóa
+G Câu 1–4: điền MỘT TỪ và/hoặc MỘT SỐ. Câu 5–8: chọn A, B hoặc C.
+A Good afternoon, everybody. I'm Professor Allen from the international office, and today I'll talk about studying abroad.
+A About one in ten of our students spend a semester at another university. The most popular destinations are Canada, Germany and Japan, and the programmes last either four or nine months.
+A To apply, you need an average grade of at least sixty-five percent and a letter of support from one of your lecturers. The deadline for next year's programme is the fifteenth of November.
+A The tuition fees stay the same as here, but you must pay for your flight and living costs. However, there are scholarships of up to three thousand pounds, which are awarded for academic results and personal motivation.
+A Students often experience culture shock in the first weeks. This is quite normal, and it usually passes. I recommend joining student clubs and learning some of the local language before departure.
+A Many graduates say that the experience improved their confidence and their job prospects, because employers like candidates who have lived in a different culture.
+A If you're interested, there'll be an information evening on Thursday at six in Room twelve, where former students will describe their experience.
+1 About ____ in ten students go abroad = 1/one = about one in ten
+2 Programmes last four or ____ months = 9/nine = four or nine months
+3 Minimum average grade: ____ percent = 65/sixty-five = at least sixty-five percent
+4 Scholarships are up to £____ = 3,000/three thousand = up to three thousand pounds
+5 What is the deadline? = B = fifteenth of November | A 1 November | B 15 November | C 30 November
+6 What must students pay for? = A = flight and living costs | A Flight and living | B Tuition | C Visas only
+7 What does the speaker recommend? = C = join clubs and learn local language | A Stay home | B Study less | C Join clubs
+8 When is the information evening? = A = Thursday at six | A Thursday | B Monday | C Friday

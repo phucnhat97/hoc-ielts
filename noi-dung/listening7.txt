@@ -1,0 +1,303 @@
+# l49 | Booking a Dentist Appointment · Hẹn nha sĩ
+TIP Họ tên được đánh vần nhanh. Hãy luyện nghe các chữ cái dễ nhầm như G/J, E/I, M/N.
+V appointment || cuộc hẹn
+V check-up || khám tổng quát
+V emergency || khẩn cấp
+V registration || đăng ký
+G Hoàn thành phiếu hẹn. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Maplewood Dental Practice. How can I help?
+B I'd like to make an appointment for a check-up, please.
+A Are you registered with us?
+B No, I'm a new patient. I've just moved to the area.
+A Then I'll take some details. What's your name?
+B Jonathan Gill, J, O, N, A, T, H, A, N, and Gill is G, I, L, L.
+A And your address?
+B Seventeen Orchard Lane, Westbury.
+A Date of birth?
+B The second of November, nineteen eighty-five.
+A The first appointment for a new patient lasts forty minutes. We have a space on Wednesday the twenty-sixth at ten past nine.
+B Could I have a later time, perhaps after lunch?
+A Then I can offer the same day at one thirty.
+B That's fine. How much does the check-up cost?
+A Forty-five pounds, and you'd pay on the day. Please bring your medical card.
+B Thanks. And if I have a problem before then?
+A For emergencies, phone this number and press two.
+1 First name: ____ = Jonathan = J, O, N, A, T, H, A, N
+2 Address: 17 ____ Lane = Orchard = Seventeen Orchard Lane
+3 Date of birth: 2 ____ 1985 = November = the second of November
+4 Appointment date: Wednesday the ____ = 26/twenty-sixth = Wednesday the twenty-sixth
+5 Appointment time: ____ = 1:30/one thirty = the same day at one thirty
+6 Cost: £____ = 45/forty-five = Forty-five pounds
+7 Bring your ____ card = medical = your medical card
+
+# l50 | The History of a Local Theatre · Lịch sử nhà hát địa phương
+TIP Năm và số lượng thường có trong cùng câu. Nghe từng con số riêng, đừng gộp lại.
+V stage || sân khấu
+V audience || khán giả
+V restore || phục chế
+V performance || buổi diễn
+G Câu 1–4: điền MỘT TỪ và/hoặc MỘT SỐ. Câu 5–7: chọn A, B hoặc C.
+A Good evening, and welcome to the Royal Theatre. Before the show starts, I'd like to tell you a little about our history.
+A The theatre was built in eighteen ninety-two by a local businessman, who wanted the town to have a place for music and drama. It had seats for eight hundred people.
+A During the war, the building was used as a store for food, and the stage was damaged by a fire. For many years, it remained closed, and in the nineteen sixties, there was even a plan to knock it down.
+A Fortunately, a group of citizens raised money to save it. The restoration took three years, and it reopened in nineteen eighty-one with a performance by the city orchestra.
+A Today, the theatre has about six hundred seats because we made the rows wider for comfort. The original ceiling painting, which shows a scene from a Greek myth, has been carefully cleaned.
+A We run around two hundred performances every year, from plays to concerts. Many are performed by local amateur groups, and we also have a programme for children during school holidays.
+A Please switch off your phones. We hope you enjoy tonight's performance.
+1 The theatre was built in ____ = 1892 = eighteen ninety-two
+2 It originally had ____ seats = 800/eight hundred = seats for eight hundred
+3 The restoration took ____ years = 3/three = took three years
+4 It reopened in ____ = 1981 = nineteen eighty-one
+5 What happened during the war? = B = used as a store for food | A It became a hospital | B It was a food store | C It was closed
+6 Why were the rows made wider? = A = for comfort | A For comfort | B For safety | C For more seats
+7 What does the ceiling painting show? = C = a scene from a Greek myth | A A battle | B A garden | C A Greek story
+
+# l51 | Preparing for an Exam · Chuẩn bị cho kỳ thi
+TIP Khi hai người khuyên nhau, đáp án thường là lời khuyên được đồng ý cuối cùng.
+V revision || ôn tập
+V past paper || đề thi cũ
+V timetable || lịch trình
+V stress || căng thẳng
+G Chọn A, B hoặc C cho mỗi câu hỏi.
+A The history exam is in two weeks, Ella. How are you planning to revise?
+B I've made a timetable. I'll study for two hours every evening and four hours at weekends.
+A That's a lot. Won't you get tired?
+B A bit, but I'll take a break every forty minutes, and I'll do some exercise.
+A I find it helps to do past papers. They show what kind of questions come up.
+B Good idea. Do you know where to find them?
+A The department has put them on the website, and there are also some in the library.
+B Perfect. What else do you do to prepare?
+A I make short summary cards for each topic, and I test myself on the bus.
+B I could try that. Do you study alone or with others?
+A Mostly alone, but once a week I meet two friends to compare answers.
+B Could I join you? I tend to learn better when I explain things.
+A Of course. We usually meet on Thursday after class, in the cafe.
+1 How long will Ella study at weekends? = C = four hours | A Two hours | B Three hours | C Four hours
+2 How often will she take a break? = A = every forty minutes | A Every forty minutes | B Every hour | C Every two hours
+3 Where can past papers be found? = B = on the website | A At the bookshop | B On the website | C At home
+4 What does the man use summary cards for? = A = test himself | A To test himself | B To give presents | C To write essays
+5 When do the friends meet? = C = Thursday after class | A Monday | B Wednesday | C Thursday
+
+# l52 | Lecture: The Great Barrier Reef · Bài giảng: Rạn san hô Great Barrier
+TIP Từ khoa học thường được đọc rõ, nhưng số liệu thì nhanh. Chuẩn bị bút và nghe số kỹ.
+V coral || san hô
+V bleaching || tẩy trắng
+V species || loài
+V tourism || du lịch
+G Hoàn thành ghi chú. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A The Great Barrier Reef, off the coast of Queensland in Australia, is the largest coral reef system in the world.
+A It stretches for about two thousand three hundred kilometres and is made up of nearly three thousand individual reefs. It's so large that it can be seen from space.
+A Corals are small animals which build hard skeletons of limestone. They live in partnership with tiny algae, which give them colour and food through photosynthesis.
+A The reef is home to an extraordinary variety of life, including about fifteen hundred species of fish and thirty species of whales and dolphins.
+A However, the reef is under threat. When the sea becomes too warm, corals push out their algae, and turn white. This is called bleaching. Serious bleaching events have occurred several times since nineteen ninety-eight.
+A Other dangers include pollution from farms, and a starfish that eats coral.
+A The reef is also important for the economy. Tourism brings in around four billion dollars a year, and supports about sixty-four thousand jobs.
+A To protect it, the government has banned fishing in large areas and is working with farmers to reduce chemicals.
+1 The reef is ____ kilometres long = 2,300/two thousand three hundred = two thousand three hundred kilometres
+2 It consists of nearly ____ reefs = 3,000/three thousand = nearly three thousand individual reefs
+3 Corals build skeletons of ____ = limestone = skeletons of limestone
+4 About ____ species of fish live there = 1,500/fifteen hundred = about fifteen hundred species of fish
+5 Warm water causes ____ = bleaching = This is called bleaching
+6 Tourism brings in about ____ billion dollars = 4/four = around four billion dollars
+7 Tourism supports ____ jobs = 64,000/sixty-four thousand = about sixty-four thousand jobs
+
+# l53 | Booking a Camping Trip · Đặt chuyến cắm trại
+TIP Bảng giá thường có hai cột: người lớn và trẻ em. Nghe để biết giá thuộc cột nào.
+V campsite || khu cắm trại
+V tent || lều
+V pitch || chỗ dựng lều
+V facilities || tiện nghi
+G Hoàn thành phiếu đặt chỗ. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Pinewood Campsite, good morning.
+B Hi, I'd like to book a pitch for the first week of August.
+A How many people will there be?
+B Two adults and three children, aged six, nine and eleven.
+A And will you have a tent or a caravan?
+B A large tent, about five metres by four.
+A We have a pitch near the lake. It costs eighteen pounds a night for the pitch, then six pounds per adult and three pounds per child.
+B Are there showers?
+A Yes, hot showers in the main building, and they're free. There's also a shop that opens at eight until six.
+B Can we have campfires?
+A Only in the fire pits next to the shop. You must buy wood from us, at four pounds a bag.
+B And what about dogs? We'd like to bring our dog.
+A Dogs are welcome, but they must be kept on a lead, and there's a charge of two pounds per night.
+B That's fine. My name is Olivia Hart, H, A, R, T.
+A Thank you. We need a deposit of sixty pounds.
+1 Number of children: ____ = 3/three = three children
+2 Tent size: ____ metres by four = 5/five = five metres by four
+3 Pitch cost: £____ a night = 18/eighteen = eighteen pounds a night
+4 Cost per child: £____ = 3/three = three pounds per child
+5 Showers are ____ = free = they're free
+6 A bag of wood costs £____ = 4/four = four pounds a bag
+7 Deposit: £____ = 60/sixty = sixty pounds
+
+# l54 | A Talk about a Wildlife Reserve · Bài nói về khu bảo tồn
+TIP Khi người nói đưa ra hai khả năng, đáp án thường là cái họ khuyên chọn.
+V reserve || khu bảo tồn
+V ranger || kiểm lâm
+V hide || chòi quan sát
+V migrate || di cư
+G Câu 1–4: điền MỘT TỪ và/hoặc MỘT SỐ. Câu 5–7: chọn A, B hoặc C.
+A Welcome to Marshland Wildlife Reserve. My name is Ben, and I'm one of the rangers. I'll explain what you can see and do here.
+A The reserve covers about four hundred hectares of reed beds and open water. It's home to more than two hundred species of birds, and in winter thousands of ducks arrive from northern Europe.
+A There are three paths. The red path is short, only one kilometre, and suitable for wheelchairs. The yellow path takes about an hour and leads to the main bird hide. The blue path is the longest, at five kilometres, and goes around the whole lake.
+A The best time to see birds is early in the morning or just before sunset. If you can come at dawn, you may see an otter, which is shy and rarely appears in the afternoon.
+A Please keep to the paths and don't feed the birds. Dogs are not allowed, except guide dogs.
+A The visitor centre has a small cafe, and we also sell binoculars, which you can rent for three pounds a day.
+A On the first Sunday of every month, we run a free guided walk, starting at nine o'clock from the car park.
+1 The reserve covers ____ hectares = 400/four hundred = four hundred hectares
+2 It is home to over ____ species of birds = 200/two hundred = more than two hundred
+3 The red path is ____ kilometre long = 1/one = only one kilometre
+4 Binoculars can be rented for £____ a day = 3/three = three pounds a day
+5 Which path goes around the lake? = C = The blue path | A The red path | B The yellow path | C The blue path
+6 When might visitors see an otter? = A = at dawn | A Early in the morning | B In the afternoon | C At night
+7 What is not allowed? = B = dogs | A Taking photographs | B Bringing dogs | C Using binoculars
+
+# l55 | Discussing a Science Experiment · Bàn về thí nghiệm khoa học
+TIP Khi giải thích kết quả, nghe từ "unexpectedly", "surprisingly": đó là chỗ đổi hướng.
+V experiment || thí nghiệm
+V variable || biến số
+V result || kết quả
+V conclusion || kết luận
+G Chọn A, B hoặc C cho mỗi câu hỏi.
+A So, Carla, we've finished the experiment on plant growth. Shall we look at the results?
+B Yes. We grew thirty bean plants, ten in sunlight, ten in shade and ten in the dark.
+A And what did we find?
+B As expected, the ones in sunlight grew tallest, with an average of twenty-two centimetres.
+A What about the shade group?
+B Surprisingly, they grew almost as tall, at nineteen centimetres, but the leaves were pale.
+A And the dark group?
+B They were the tallest of all, thirty-one centimetres, but thin and weak, because they were searching for light.
+A That's fascinating. What shall we say in the conclusion?
+B That height alone doesn't show good health, so we must also measure the leaves and the stems.
+A Right. We should also mention one problem, that the water supply wasn't exactly equal.
+B Yes, and recommend controlling it more carefully next time.
+1 How many plants were in the dark? = A = ten | A Ten | B Twenty | C Thirty
+2 Which group grew tallest? = C = the dark group | A Sunlight | B Shade | C Dark
+3 What was unusual about the shade plants? = B = leaves were pale | A They died | B They had pale leaves | C They were short
+4 What does the woman say about the dark plants? = A = thin and weak | A They were weak | B They were green | C They were wide
+5 What problem do they mention? = C = the water supply wasn't equal | A The light | B The soil | C The water
+
+# l56 | Lecture: The Impact of Roads on Cities · Bài giảng: Tác động của đường sá
+TIP Khi bài giảng so sánh hai giai đoạn, ghi riêng đáp án trước và sau.
+V infrastructure || cơ sở hạ tầng
+V congestion || ùn tắc
+V suburb || ngoại ô
+V pedestrian || người đi bộ
+G Hoàn thành ghi chú. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Today I'd like to look at how roads have shaped the way our cities look and function.
+A Before the car, most people lived within walking distance of their work, so cities were dense and compact. Streets were used by pedestrians, horses and trams.
+A In the early twentieth century, cars became cheaper. By nineteen twenty, there were around nine million cars in the United States, and by nineteen fifty, there were more than forty million.
+A Governments began to build wide roads and highways. This allowed people to live in the suburbs, so cities spread outwards. Some, such as Los Angeles, grew to be several times larger in area.
+A However, there were side effects. As more people drove, traffic jams became a daily problem. The more roads that were built, the more cars appeared to fill them, which is known as induced demand.
+A Another effect was on the city centres. Many shops left the centres for large malls near the highways.
+A Today, some cities are trying to reverse this trend. Seoul, for example, removed a six-kilometre highway in two thousand five and replaced it with a river park.
+A Studies show that pedestrians and public transport bring more customers to local businesses than cars do.
+1 Before cars, cities were dense and ____ = compact = dense and compact
+2 In 1920 there were about ____ million US cars = 9/nine = around nine million
+3 By 1950 there were more than ____ million = 40/forty = more than forty million
+4 Highways allowed people to live in the ____ = suburbs = to live in the suburbs
+5 More roads created more cars: ____ demand = induced = induced demand
+6 Seoul removed a ____ kilometre highway = 6/six = a six-kilometre highway
+7 It was replaced with a river ____ = park = a river park
+
+# l57 | Registering for a Cooking Class · Đăng ký lớp nấu ăn
+TIP Chi tiết như số tiền và nguyên liệu thường bị sửa lại. Chờ đến khi người nói xác nhận.
+V ingredient || nguyên liệu
+V apron || tạp dề
+V session || buổi học
+V beginner || người mới
+G Hoàn thành mẫu đăng ký. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Good afternoon, Taste of Italy Cooking School.
+B Hello, I saw your advert for Italian cooking classes, and I'd like to join.
+A Wonderful. We have a course for beginners that starts on Tuesday the third of May.
+B How many sessions are there?
+A Six, each lasting three hours, from six until nine in the evening.
+B What will we make?
+A The first week, fresh pasta. Then sauces, pizza, risotto, a main dish with fish, and finally desserts.
+B Do we eat what we cook?
+A Yes, you eat together at the end of every class, and you can take home any leftovers.
+B What does it cost?
+A The course costs two hundred and forty pounds, and that includes all ingredients. You just need to bring an apron.
+B Is there a discount?
+A If you book before the twentieth of April, you get fifteen percent off.
+B Excellent. My name is Giorgio Bianchi, B, I, A, N, C, H, I.
+A Thanks. Would you like to pay now?
+B Yes, by credit card, please.
+1 Start date: Tuesday 3 ____ = May = the third of May
+2 Number of sessions: ____ = 6/six = Six
+3 Classes finish at ____ = 9/nine = until nine
+4 First week: fresh ____ = pasta = fresh pasta
+5 Course cost: £____ = 240/two hundred and forty = two hundred and forty pounds
+6 Discount if booked before the ____ of April = 20th/twentieth = before the twentieth of April
+7 Surname: ____ = Bianchi = B, I, A, N, C, H, I
+
+# l58 | Talk on Starting a Small Business · Bài nói về khởi nghiệp nhỏ
+TIP Khi người nói đưa ra các bước, ghi số thứ tự. Thường mỗi bước tương ứng với một câu hỏi.
+V start-up || công ty khởi nghiệp
+V loan || khoản vay
+V customer || khách hàng
+V profit || lợi nhuận
+G Câu 1–4: điền MỘT TỪ và/hoặc MỘT SỐ. Câu 5–7: chọn A, B hoặc C.
+A Thank you for coming to this workshop on starting a small business. I've been running my own bakery for eight years, so I'll share what I've learned.
+A The first step is to test your idea. Before spending money, ask at least fifty potential customers whether they would buy your product, and how much they'd pay.
+A Second, write a simple business plan. It should include your costs, your prices and how many customers you need to make a profit. Banks will ask to see it if you want a loan.
+A Third, choose a location. When I started, I rented a small shop near the station, which cost eight hundred pounds a month. It was busy in the morning but quiet in the afternoon.
+A Fourth, keep your costs low in the first year. Buy second-hand equipment if you can.
+A Finally, be patient. Most new businesses don't make a profit in the first year, and about one in five closes within twelve months.
+A There's also a free government advice service, which can help you with taxes and legal questions. Details are on the handout.
+1 The speaker has run a bakery for ____ years = 8/eight = eight years
+2 Ask at least ____ potential customers = 50/fifty = at least fifty
+3 The shop rent was £____ a month = 800/eight hundred = eight hundred pounds
+4 About one in ____ new businesses closes within a year = 5/five = one in five
+5 What will banks ask to see? = B = a business plan | A A bank card | B A business plan | C A tax form
+6 What is the speaker's advice about equipment? = A = buy second-hand | A Buy it used | B Buy new | C Rent it
+7 Where are details of the advice service? = C = on the handout | A On the website | B In the shop | C On the handout
+
+# l59 | Planning a Cultural Exchange · Lên kế hoạch trao đổi văn hóa
+TIP Chú ý những đề xuất bị từ chối. Đáp án là đề xuất được cả hai chấp nhận.
+V exchange || trao đổi
+V host family || gia đình chủ nhà
+V workshop || buổi thực hành
+V accommodation || chỗ ở
+G Chọn A, B hoặc C cho mỗi câu hỏi.
+A Mei, the exchange students from Spain arrive in three weeks. Shall we plan the activities?
+B Yes, I've made a list. There are twelve students, so we need to divide them into groups.
+A How about three groups of four?
+B That could work, though some of the activities, like the cooking workshop, are better for smaller groups.
+A Then perhaps six groups of two for that one?
+B Fine. What do you think of a trip to the national park on the second day?
+A The students would love it, but it's quite far, so we'd need a coach, which costs more than our budget allows.
+B What about a visit to the old town instead? It's free, and a local guide could show us around.
+A I like it. And for the evening, a farewell party?
+B Good, but not on the last night. Their flight is early, so they'll need to sleep.
+A True. Let's hold it the night before, on Thursday.
+B And I'll ask the host families to bring some food.
+A Perfect. I'll send the programme to the teachers this afternoon.
+1 How many students are coming? = C = twelve | A Six | B Eight | C Twelve
+2 Why is the national park rejected? = A = a coach costs too much | A It is too expensive | B It is closed | C It is too small
+3 What do they choose instead? = B = a visit to the old town | A A museum | B The old town | C A concert
+4 When will the farewell party be held? = C = on Thursday | A The last night | B The first night | C Thursday night
+5 What will the woman do this afternoon? = A = send the programme to the teachers | A Send the programme | B Call host families | C Book a coach
+
+# l60 | Lecture: The Invention of the Printing Press · Bài giảng: Phát minh máy in
+TIP Trong bài giảng lịch sử, chú ý các từ chuyển tiếp thời gian: "later", "by", "until".
+V printing press || máy in
+V movable type || chữ rời
+V manuscript || bản chép tay
+V literacy || khả năng đọc viết
+G Hoàn thành ghi chú. Mỗi chỗ trống điền MỘT TỪ và/hoặc MỘT SỐ.
+A Today's lecture is about an invention that is often described as the most important of the last thousand years: the printing press.
+A Before it, every book was copied by hand, usually by monks. A single Bible could take a scribe more than a year to produce, so books were extremely expensive, and only the wealthy owned them.
+A Around fourteen forty, a German goldsmith, Johannes Gutenberg, developed a system with movable metal letters. He adapted a wine press to push the paper against the inked type.
+A His first major work was a Bible, printed in fourteen fifty-five. About a hundred and eighty copies were produced, a huge number for the time.
+A The new technology spread rapidly. By fourteen eighty, there were printing shops in more than a hundred European cities, and by the year fifteen hundred, around twenty million books had been printed.
+A The results were enormous. Prices fell, ideas moved more quickly, and literacy rates rose. The press also made it possible for scientists to share discoveries and for reformers to spread new beliefs.
+A Some historians compare its impact to that of the internet today.
+1 Books were copied by hand, usually by ____ = monks = usually by monks
+2 A single Bible could take over a ____ = year = more than a year
+3 Gutenberg was a German ____ = goldsmith = a German goldsmith
+4 He used movable ____ letters = metal = movable metal letters
+5 His Bible was printed in ____ = 1455 = fourteen fifty-five
+6 About ____ copies were produced = 180/one hundred and eighty = a hundred and eighty copies
+7 By 1500 about ____ million books had been printed = 20/twenty = around twenty million books

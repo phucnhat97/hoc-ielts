@@ -1,0 +1,463 @@
+# t277 | Bộ 77: Đào tạo nhân viên · Staff Training
+TIP Đào tạo: nghe ngày, phòng, người hướng dẫn. Câu hỏi "Who" thường được đáp bằng tên hoặc chức danh.
+V session || buổi học
+V attend || tham dự
+V handout || tài liệu phát tay
+V instructor || người hướng dẫn
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When does the training session start?
+B (A) At nine in the morning.
+B (B) In the training room.
+B (C) It's a long session.
+C Who is leading the workshop?
+D (A) A consultant from Denver.
+D (B) On safety rules.
+D (C) A work shop downtown.
+A Do I need to bring a laptop?
+B (A) No, computers are provided.
+B (B) On my lap.
+B (C) Room 12.
+C Where can I get the handouts?
+D (A) They're at the registration table.
+D (B) Yes, I handed it in.
+D (C) Forty pages.
+A How long will the session last?
+B (A) About three hours.
+B (B) Last Thursday.
+B (C) At the end of the hall.
+C Is attendance required for everyone?
+D (A) Only for new employees.
+D (B) A required book.
+D (C) He attends every week.
+A Why was the training postponed?
+B (A) The instructor is ill.
+B (B) At two thirty.
+B (C) Yes, it's a post.
+C Can I register for the afternoon group?
+D (A) It's full, but the morning has seats.
+D (B) A group of friends.
+D (C) After lunch, I guess.
+A What will we learn in the session?
+B (A) How to use the new software.
+B (B) Until five o'clock.
+B (C) A lesson from last year.
+C Would you like some coffee before we begin?
+D (A) That would be great.
+D (B) A coffee shop.
+D (C) Before the beginning.
+1 = A = 9 giờ sáng | A A | B B | C C
+2 = A = Một chuyên gia tư vấn từ Denver | A A | B B | C C
+3 = A = Không, máy tính có sẵn | A A | B B | C C
+4 = A = Ở bàn đăng ký | A A | B B | C C
+5 = A = Khoảng ba tiếng | A A | B B | C C
+6 = A = Chỉ với nhân viên mới | A A | B B | C C
+7 = A = Giảng viên bị ốm | A A | B B | C C
+8 = A = Nhóm chiều đã đầy, nhóm sáng còn chỗ | A A | B B | C C
+9 = A = Cách dùng phần mềm mới | A A | B B | C C
+10 = A = Tuyệt quá | A A | B B | C C
+
+# t278 | Bộ 78: Giao hàng · Deliveries
+TIP Giao hàng: nghe ngày giao, địa chỉ, người nhận. Chú ý lời hứa thời gian như "by Friday".
+V shipment || lô hàng
+V tracking number || mã theo dõi
+V signature || chữ ký
+V address || địa chỉ
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When will my package arrive?
+B (A) By Friday afternoon.
+B (B) To my home address.
+B (C) A heavy package.
+C Who should sign for the delivery?
+D (A) Anyone at the front desk.
+D (B) On the dotted line.
+D (C) Yes, it's delivered.
+A Where should I leave the boxes?
+B (A) By the loading dock.
+B (B) Yes, they're heavy.
+B (C) At five o'clock.
+C Can I track my order online?
+D (A) Use the number in your e-mail.
+D (B) A truck and a track.
+D (C) Two orders.
+A Why hasn't the shipment arrived yet?
+B (A) It was held up at customs.
+B (B) By ship, I believe.
+B (C) Yes, it arrived.
+C How much is express delivery?
+D (A) Twelve dollars extra.
+D (B) Within two days.
+D (C) A fast truck.
+A Did you receive the parts we sent?
+B (A) Yes, they came this morning.
+B (B) A party this evening.
+B (C) By the receiving door.
+C Is this the correct address?
+D (A) No, we moved to Oak Street.
+D (B) Yes, I'll address it.
+D (C) A speech to the group.
+A Could you deliver it after five?
+B (A) We only deliver until four thirty.
+B (B) It's a delicious meal.
+B (C) The river is nearby.
+C What's in the large box?
+D (A) New monitors for the sales team.
+D (B) It's in the corner.
+D (C) A box of fifty.
+1 = A = Trước chiều thứ Sáu | A A | B B | C C
+2 = A = Ai ở quầy lễ tân cũng được | A A | B B | C C
+3 = A = Cạnh khu bốc dỡ hàng | A A | B B | C C
+4 = A = Dùng mã trong e-mail | A A | B B | C C
+5 = A = Bị giữ ở hải quan | A A | B B | C C
+6 = A = Thêm 12 đô | A A | B B | C C
+7 = A = Có, sáng nay đã đến | A A | B B | C C
+8 = A = Không, chúng tôi chuyển sang đường Oak | A A | B B | C C
+9 = A = Chúng tôi chỉ giao đến 4 giờ 30 | A A | B B | C C
+10 = A = Màn hình mới cho nhóm kinh doanh | A A | B B | C C
+
+# t279 | Bộ 79: Sức khỏe và bảo hiểm · Health and Insurance
+TIP Sức khỏe: nghe lịch hẹn, triệu chứng, bảo hiểm. "Appointment" luôn đi cùng ngày giờ cụ thể.
+V appointment || cuộc hẹn khám
+V prescription || đơn thuốc
+V coverage || phạm vi bảo hiểm
+V checkup || khám tổng quát
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When is my next appointment?
+B (A) On the sixth at eleven.
+B (B) A dental plan.
+B (C) With Dr. Park.
+C Does the insurance cover this treatment?
+D (A) Only part of the cost.
+D (B) A very good treatment.
+D (C) At the insurance office.
+A Where do I pick up my prescription?
+B (A) At the pharmacy downstairs.
+B (B) Twice a day.
+B (C) It's a prescription lens.
+C How are you feeling today?
+D (A) Much better, thanks.
+D (B) At the clinic.
+D (C) A feeling of joy.
+A Should I fast before the checkup?
+B (A) Yes, for eight hours.
+B (B) It was quite fast.
+B (C) A weekly checkup.
+C Who is my doctor?
+D (A) Dr. Chen will see you.
+D (B) A doctor's note.
+D (C) In room 4.
+A Why do I need a referral?
+B (A) The specialist requires it.
+B (B) No, a reference.
+B (C) I referred to the list.
+C Could I reschedule for next week?
+D (A) We have an opening on Tuesday.
+D (B) A school schedule.
+D (C) Next to the clinic.
+A How often should I take this medicine?
+B (A) Once after each meal.
+B (B) For two weeks.
+B (C) It tastes bitter.
+C Is there a co-payment?
+D (A) Twenty dollars per visit.
+D (B) A copy of the form.
+D (C) Yes, it's a payment.
+1 = A = Ngày 6 lúc 11 giờ | A A | B B | C C
+2 = A = Chỉ một phần chi phí | A A | B B | C C
+3 = A = Ở hiệu thuốc dưới lầu | A A | B B | C C
+4 = A = Khá hơn nhiều, cảm ơn | A A | B B | C C
+5 = A = Có, nhịn tám tiếng | A A | B B | C C
+6 = A = Bác sĩ Chen sẽ khám cho bạn | A A | B B | C C
+7 = A = Bác sĩ chuyên khoa yêu cầu | A A | B B | C C
+8 = A = Có chỗ trống vào thứ Ba | A A | B B | C C
+9 = A = Mỗi lần một viên sau bữa ăn | A A | B B | C C
+10 = A = 20 đô mỗi lần khám | A A | B B | C C
+
+# t280 | Bộ 80: Nhà cho thuê · Real Estate and Rentals
+TIP Nhà ở: nghe giá thuê, tiền cọc, thời hạn hợp đồng. Chú ý các con số và ngày dọn vào.
+V landlord || chủ nhà
+V lease || hợp đồng thuê
+V deposit || tiền cọc
+V utilities || tiền điện nước
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A How much is the monthly rent?
+B (A) One thousand two hundred dollars.
+B (B) By the first of the month.
+B (C) A rented car.
+C When can I move in?
+D (A) As early as next Monday.
+D (B) To a bigger apartment.
+D (C) I moved the table.
+A Are utilities included?
+B (A) Water is, but not electricity.
+B (B) A useful tool.
+B (C) On the third floor.
+C Who is the landlord?
+D (A) Mr. Alvarez, in the first-floor office.
+D (B) A land of lakes.
+D (C) It's a long lease.
+A Is the apartment near public transportation?
+B (A) The subway is five minutes away.
+B (B) A transport truck.
+B (C) Yes, it's public.
+C Can I see the apartment tomorrow?
+D (A) I'm free after lunch.
+D (B) It's an apartment of two rooms.
+D (C) Yes, I saw it.
+A How long is the lease?
+B (A) One year, renewable.
+B (B) At the leasing office.
+B (C) A least expensive one.
+C Do you allow pets?
+D (A) Small ones, with a deposit.
+D (B) It's a pet shop.
+D (C) Yes, it's allowed.
+A Why is the rent so low?
+B (A) The building needs some repairs.
+B (B) Yes, I rent a room.
+B (C) By cash or check.
+C Which floor is the unit on?
+D (A) The fourth, with a balcony.
+D (B) Four rooms.
+D (C) Yes, a unit price.
+1 = A = 1.200 đô | A A | B B | C C
+2 = A = Sớm nhất là thứ Hai tới | A A | B B | C C
+3 = A = Nước có, điện thì không | A A | B B | C C
+4 = A = Ông Alvarez, văn phòng tầng một | A A | B B | C C
+5 = A = Tàu điện ngầm cách năm phút | A A | B B | C C
+6 = A = Tôi rảnh sau bữa trưa | A A | B B | C C
+7 = A = Một năm, có thể gia hạn | A A | B B | C C
+8 = A = Loại nhỏ, có đặt cọc | A A | B B | C C
+9 = A = Tòa nhà cần sửa chữa | A A | B B | C C
+10 = A = Tầng bốn, có ban công | A A | B B | C C
+
+# t281 | Bộ 81: Sân bay · At the Airport
+TIP Sân bay: nghe cổng, giờ bay, hành lý. Chú ý số cổng và giờ khởi hành.
+V boarding || lên máy bay
+V gate || cổng
+V baggage claim || nơi nhận hành lý
+V layover || quá cảnh
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Which gate does the flight to Boston leave from?
+B (A) Gate twelve.
+B (B) At eight forty.
+B (C) A late flight.
+C When does boarding begin?
+D (A) In about twenty minutes.
+D (B) A boarding school.
+D (C) Aisle seats only.
+A Where is the baggage claim?
+B (A) Downstairs, past security.
+B (B) A claim for damages.
+B (C) Three bags.
+C Do I have to check this bag?
+D (A) No, it fits in the overhead bin.
+D (B) The check is on the table.
+D (C) Yes, it's a black bag.
+A How long is the layover in Chicago?
+B (A) Just over two hours.
+B (B) A direct flight.
+B (C) In the terminal.
+C Has the flight been delayed?
+D (A) Yes, by about forty minutes.
+D (B) At the delay desk.
+D (C) A flight attendant.
+A Could I change to a window seat?
+B (A) Let me see if one is open.
+B (B) The window is open.
+B (C) A seat in the theater.
+C Who do I talk to about lost luggage?
+D (A) The service counter by the exit.
+D (B) A lot of luggage.
+D (C) Last night.
+A Is there a shuttle to the city center?
+B (A) Every fifteen minutes from door three.
+B (B) Yes, a shuttle bus.
+B (C) It's in the center of town.
+C Why was my flight canceled?
+D (A) Because of the storm.
+D (B) At gate five.
+D (C) I'll cancel the card.
+1 = A = Cổng 12 | A A | B B | C C
+2 = A = Khoảng 20 phút nữa | A A | B B | C C
+3 = A = Dưới lầu, sau khu an ninh | A A | B B | C C
+4 = A = Không, nó vừa ngăn trên đầu | A A | B B | C C
+5 = A = Hơn hai tiếng một chút | A A | B B | C C
+6 = A = Có, khoảng 40 phút | A A | B B | C C
+7 = A = Để tôi xem còn chỗ không | A A | B B | C C
+8 = A = Quầy dịch vụ cạnh lối ra | A A | B B | C C
+9 = A = Cứ 15 phút một chuyến từ cửa số 3 | A A | B B | C C
+10 = A = Vì có bão | A A | B B | C C
+
+# t282 | Bộ 82: Họp ngân sách · Budget Meetings
+TIP Ngân sách: nghe số liệu, tăng giảm, người phê duyệt. "Approve" luôn đi cùng người có thẩm quyền.
+V budget || ngân sách
+V approve || phê duyệt
+V expense || chi phí
+V quarter || quý
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When do we need the budget report?
+B (A) By the end of the quarter.
+B (B) In the finance office.
+B (C) A report card.
+C Who has to approve this expense?
+D (A) The director of finance.
+D (B) Yes, it's expensive.
+D (C) At the approval desk.
+A How much did we spend on advertising?
+B (A) Around fifty thousand.
+B (B) On the radio.
+B (C) Yes, it's an advertisement.
+C Why is the budget being reduced?
+D (A) Sales were lower than expected.
+D (B) By ten percent.
+D (C) To the budget meeting.
+A Could we move some funds to the training program?
+B (A) I'll talk to the committee.
+B (B) A fund-raising dinner.
+B (C) At the training center.
+C Where can I find last year's figures?
+D (A) In the shared folder.
+D (B) A figure of eight.
+D (C) Last year was good.
+A Is the new equipment included in this budget?
+B (A) No, it's under a separate request.
+B (B) A newly equal budget.
+B (C) The equipment room is locked.
+C Who prepared this spreadsheet?
+D (A) The accounting team.
+D (B) A very wide sheet.
+D (C) It's due Monday.
+A Should we cut travel costs?
+B (A) That's one option.
+B (B) A cut on my finger.
+B (C) To the airport.
+C What's the total for the second quarter?
+D (A) Two hundred and ten thousand dollars.
+D (B) It's the second floor.
+D (C) A quarter past two.
+1 = A = Trước cuối quý | A A | B B | C C
+2 = A = Giám đốc tài chính | A A | B B | C C
+3 = A = Khoảng 50.000 | A A | B B | C C
+4 = A = Doanh số thấp hơn dự kiến | A A | B B | C C
+5 = A = Tôi sẽ trao đổi với ủy ban | A A | B B | C C
+6 = A = Trong thư mục dùng chung | A A | B B | C C
+7 = A = Không, nó nằm trong đề nghị riêng | A A | B B | C C
+8 = A = Nhóm kế toán | A A | B B | C C
+9 = A = Đó là một lựa chọn | A A | B B | C C
+10 = A = 210.000 đô | A A | B B | C C
+
+# t283 | Bộ 83: Căng tin · Cafeteria
+TIP Căng tin: nghe món ăn, giá, giờ phục vụ. Câu hỏi lựa chọn "A or B" thường được đáp bằng một trong hai.
+V lunch special || suất ăn trưa đặc biệt
+V cashier || thu ngân
+V vegetarian || ăn chay
+V refill || châm thêm
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A What's today's lunch special?
+B (A) Grilled fish with rice.
+B (B) At twelve fifteen.
+B (C) It's very special.
+C Would you like soup or salad?
+D (A) The soup, please.
+D (B) Yes, I like it.
+D (C) A salad bowl.
+A How much is a sandwich?
+B (A) Five dollars and fifty cents.
+B (B) With cheese and tomato.
+B (C) A sand castle.
+C Where do I pay?
+D (A) At the cashier by the door.
+D (B) With a credit card.
+D (C) A day off.
+A Is this seat taken?
+B (A) No, please sit down.
+B (B) Yes, I'll take it.
+B (C) A seat on the train.
+C When does the cafeteria close?
+D (A) At two thirty.
+D (B) It's on the first floor.
+D (C) Close to the window.
+A Can I get a refill on my coffee?
+B (A) Sure, it's free.
+B (B) Yes, a full cup.
+B (C) A coffee break.
+C Which dishes are vegetarian?
+D (A) The ones marked with a green leaf.
+D (B) A very large dish.
+D (C) At the vegetable stand.
+A Why is the line so long today?
+B (A) Many people are attending the seminar.
+B (B) A long time ago.
+B (C) By the entrance.
+C Do you have any dessert left?
+D (A) Just apple pie.
+D (B) A deserted street.
+D (C) Left at the corner.
+1 = A = Cá nướng với cơm | A A | B B | C C
+2 = A = Cho tôi súp | A A | B B | C C
+3 = A = 5,5 đô | A A | B B | C C
+4 = A = Ở quầy thu ngân cạnh cửa | A A | B B | C C
+5 = A = Không, mời ngồi | A A | B B | C C
+6 = A = 2 giờ 30 | A A | B B | C C
+7 = A = Được, miễn phí | A A | B B | C C
+8 = A = Món có dấu lá xanh | A A | B B | C C
+9 = A = Nhiều người dự hội thảo | A A | B B | C C
+10 = A = Chỉ còn bánh táo | A A | B B | C C
+
+# t284 | Bộ 84: Hỗ trợ kỹ thuật · IT Support
+TIP IT: nghe sự cố, giải pháp, thời gian sửa. "Restart" và "update" là hai cách khắc phục hay gặp.
+V password || mật khẩu
+V reset || đặt lại
+V install || cài đặt
+V network || mạng
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A My computer won't turn on.
+B (A) Is it plugged in?
+B (B) On the second floor.
+B (C) A new computer.
+C How do I reset my password?
+D (A) Click the link on the login page.
+D (B) A set of passwords.
+D (C) At the help desk.
+A When will the network be back up?
+B (A) In about an hour.
+B (B) On the back shelf.
+B (C) Yes, it's a network.
+C Who can install the new software?
+D (A) The technician on duty.
+D (B) A soft chair.
+D (C) It was installed yesterday.
+A Why is the printer offline?
+B (A) The cable came loose.
+B (B) In the print room.
+B (C) A line of people.
+C Could you update my laptop today?
+D (A) I can come by after lunch.
+D (B) Up to date news.
+D (C) A lap top.
+A Is the Wi-Fi down on every floor?
+B (A) Only on the third.
+B (B) A fast signal.
+B (C) Down the stairs.
+C Have you backed up your files?
+D (A) Yes, to the cloud.
+D (B) A back door.
+D (C) A file cabinet.
+A How long will the repair take?
+B (A) Probably two days.
+B (B) Repair it with tape.
+B (C) At the repair shop.
+C Do I need a new account?
+D (A) No, your old one still works.
+D (B) A count of ten.
+D (C) Yes, it's new.
+1 = A = Bạn đã cắm điện chưa? | A A | B B | C C
+2 = A = Bấm vào liên kết ở trang đăng nhập | A A | B B | C C
+3 = A = Khoảng một tiếng nữa | A A | B B | C C
+4 = A = Kỹ thuật viên trực | A A | B B | C C
+5 = A = Dây cáp bị lỏng | A A | B B | C C
+6 = A = Tôi qua sau bữa trưa | A A | B B | C C
+7 = A = Chỉ tầng ba | A A | B B | C C
+8 = A = Có, lên đám mây | A A | B B | C C
+9 = A = Chắc hai ngày | A A | B B | C C
+10 = A = Không, tài khoản cũ vẫn dùng được | A A | B B | C C

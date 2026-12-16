@@ -1,0 +1,463 @@
+# t293 | Bộ 93: Phòng tập và sức khỏe · Gym and Wellness
+TIP Phòng tập: nghe giờ mở cửa, gói hội viên, lớp học. Câu hỏi giá thường được đáp bằng số tiền và đơn vị thời gian.
+V membership || hội viên
+V class || lớp học
+V trainer || huấn luyện viên
+V locker room || phòng thay đồ
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A How much is a monthly membership?
+B (A) Forty-five dollars.
+B (B) At the front desk.
+B (C) A member of the team.
+C What time does the yoga class start?
+D (A) At six thirty in the evening.
+D (B) On the second floor.
+D (C) Yes, I love yoga.
+A Can I bring a guest?
+B (A) Once a month, for free.
+B (B) A guest room.
+B (C) On the weekend.
+C Where are the lockers?
+D (A) Inside the locker room.
+D (B) A key to my house.
+D (C) At the main desk.
+A Who is the best trainer for beginners?
+B (A) Maria is great with new members.
+B (B) It's a train for beginners.
+B (C) A new begin.
+C Why is the pool closed?
+D (A) It's being cleaned today.
+D (B) A cool pool.
+D (C) At the end of the hall.
+A Do I need to book the class in advance?
+B (A) Yes, spaces fill up quickly.
+B (B) A book on fitness.
+B (C) Advance to the next level.
+C How often should I exercise?
+D (A) Three times a week is a good start.
+D (B) A strict exercise book.
+D (C) At the gym.
+A Can I freeze my membership?
+B (A) For up to three months.
+B (B) A frozen dinner.
+B (C) Yes, I member.
+C Is there a towel service?
+D (A) Yes, free with your membership.
+D (B) A tall tower.
+D (C) A service of tea.
+1 = A = 45 đô | A A | B B | C C
+2 = A = 6 giờ 30 chiều | A A | B B | C C
+3 = A = Mỗi tháng một lần, miễn phí | A A | B B | C C
+4 = A = Trong phòng thay đồ | A A | B B | C C
+5 = A = Maria rất giỏi với hội viên mới | A A | B B | C C
+6 = A = Hôm nay đang làm vệ sinh | A A | B B | C C
+7 = A = Có, chỗ hết nhanh | A A | B B | C C
+8 = A = Ba lần một tuần là khởi đầu tốt | A A | B B | C C
+9 = A = Tối đa ba tháng | A A | B B | C C
+10 = A = Có, miễn phí cho hội viên | A A | B B | C C
+
+# t294 | Bộ 94: Sự kiện từ thiện · Charity Events
+TIP Từ thiện: nghe ngày sự kiện, tình nguyện viên, số tiền quyên góp. "Donate" và "volunteer" rất hay gặp.
+V charity || từ thiện
+V donate || quyên góp
+V volunteer || tình nguyện viên
+V fundraiser || buổi gây quỹ
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When is the charity dinner?
+B (A) Saturday, the twelfth.
+B (B) At the city hall.
+B (C) For the hospital.
+C How much did we raise last year?
+D (A) Over eighty thousand dollars.
+D (B) At the fundraiser.
+D (C) Raised by the committee.
+A Who is organizing the event?
+B (A) The community center.
+B (B) An organ concert.
+B (C) By next week.
+C Can I volunteer on the day?
+D (A) We could use help at the entrance.
+D (B) Yes, a good day.
+D (C) A volume of books.
+A Where should we send the donations?
+B (A) To the address on the flyer.
+B (B) A donation of time.
+B (C) Yes, it was donated.
+C Why is the event being held outdoors?
+D (A) The hall is too small.
+D (B) Out the door.
+D (C) By the park.
+A How many tickets have been sold?
+B (A) About two hundred.
+B (B) At the ticket window.
+B (C) A tick on my arm.
+C Will there be a silent auction?
+D (A) Yes, in the lobby.
+D (B) A silent night.
+D (C) A tall auction.
+A Who will be the guest speaker?
+B (A) A local doctor.
+B (B) The speaker is loud.
+B (C) A speaking test.
+C Is the donation tax deductible?
+D (A) Yes, we'll send you a receipt.
+D (B) A tax on the deduction.
+D (C) A deduct of ten.
+1 = A = Thứ Bảy, ngày 12 | A A | B B | C C
+2 = A = Hơn 80.000 đô | A A | B B | C C
+3 = A = Trung tâm cộng đồng | A A | B B | C C
+4 = A = Chúng tôi cần người ở lối vào | A A | B B | C C
+5 = A = Gửi theo địa chỉ trên tờ rơi | A A | B B | C C
+6 = A = Hội trường quá nhỏ | A A | B B | C C
+7 = A = Khoảng 200 | A A | B B | C C
+8 = A = Có, ở sảnh | A A | B B | C C
+9 = A = Một bác sĩ địa phương | A A | B B | C C
+10 = A = Có, chúng tôi gửi biên nhận | A A | B B | C C
+
+# t295 | Bộ 95: In ấn · Printing and Copying
+TIP In ấn: nghe số bản, khổ giấy, hạn nhận. "Color", "double-sided" và "copies" thường xuất hiện.
+V copies || số bản
+V double-sided || in hai mặt
+V color || màu
+V jam || kẹt giấy
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A How many copies do you need?
+B (A) Fifty, please.
+B (B) In color.
+B (C) At the copy shop.
+C Can you print it double-sided?
+D (A) Sure, no problem.
+D (B) A double room.
+D (C) It's on the side.
+A When will the brochures be ready?
+B (A) Thursday afternoon.
+B (B) For the new product.
+B (C) A short brochure.
+C Why did the printer stop?
+D (A) The paper is jammed.
+D (B) At the printing office.
+D (C) A stop sign.
+A Where is the copier on this floor?
+B (A) In the room next to the kitchen.
+B (B) A copy of the contract.
+B (C) Twice a day.
+C How much does color printing cost?
+D (A) Fifty cents a page.
+D (B) A colorful poster.
+D (C) At the counter.
+A Could you scan these documents for me?
+B (A) I'll send them to your e-mail.
+B (B) A can of paint.
+B (C) In the document folder.
+C Who ordered the business cards?
+D (A) The sales department.
+D (B) By Friday.
+D (C) A card game.
+A What size paper should I use?
+B (A) Letter size is fine.
+B (B) A big size.
+B (C) Papers are on the desk.
+C Is the print shop open on weekends?
+D (A) Only on Saturday morning.
+D (B) A short week.
+D (C) Yes, it's printed.
+1 = A = Làm ơn 50 bản | A A | B B | C C
+2 = A = Được, không vấn đề | A A | B B | C C
+3 = A = Chiều thứ Năm | A A | B B | C C
+4 = A = Giấy bị kẹt | A A | B B | C C
+5 = A = Phòng cạnh bếp | A A | B B | C C
+6 = A = 50 xu một trang | A A | B B | C C
+7 = A = Tôi sẽ gửi qua e-mail cho bạn | A A | B B | C C
+8 = A = Phòng kinh doanh | A A | B B | C C
+9 = A = Khổ letter là được | A A | B B | C C
+10 = A = Chỉ sáng thứ Bảy | A A | B B | C C
+
+# t296 | Bộ 96: Đổi lịch · Schedule Changes
+TIP Đổi lịch: nghe giờ cũ và giờ mới. Chú ý "postponed" (hoãn), "moved up" (dời sớm), "canceled" (hủy).
+V reschedule || dời lịch
+V postpone || hoãn
+V available || rảnh, có sẵn
+V conflict || xung đột lịch
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Can we reschedule the meeting?
+B (A) How about Wednesday morning?
+B (B) A scheduled train.
+B (C) In the meeting room.
+C Why was the presentation postponed?
+D (A) The client can't attend.
+D (B) Until next week.
+D (C) A present for the client.
+A Are you available on Thursday?
+B (A) I have a conflict at three.
+B (B) Yes, it's available.
+B (C) A bill for the water.
+C When is the new deadline?
+D (A) The end of the month.
+D (B) A dead line.
+D (C) Yes, the line is long.
+A Who needs to be informed of the change?
+B (A) Everyone on the project team.
+B (B) A change of clothes.
+B (C) It's changed.
+C Has the interview been moved?
+D (A) Yes, to two o'clock.
+D (B) A moving van.
+D (C) The interview was easy.
+A What time does the session end now?
+B (A) At four instead of five.
+B (B) In the session room.
+B (C) Yes, it ended.
+C Should I cancel the lunch reservation?
+D (A) Not yet, let's wait for his reply.
+D (B) A cancel button.
+D (C) Lunch is at one.
+A Which day works best for you?
+B (A) Any day except Monday.
+B (B) A day at work.
+B (C) Works of art.
+C Is the training still on Friday?
+D (A) No, it's now next Tuesday.
+D (B) A still life painting.
+D (C) A train to Friday.
+1 = A = Thứ Tư buổi sáng được không? | A A | B B | C C
+2 = A = Khách hàng không dự được | A A | B B | C C
+3 = A = Tôi bị trùng lịch lúc 3 giờ | A A | B B | C C
+4 = A = Cuối tháng | A A | B B | C C
+5 = A = Mọi người trong nhóm dự án | A A | B B | C C
+6 = A = Có, dời sang 2 giờ | A A | B B | C C
+7 = A = 4 giờ thay vì 5 giờ | A A | B B | C C
+8 = A = Chưa, chờ anh ấy trả lời đã | A A | B B | C C
+9 = A = Ngày nào cũng được trừ thứ Hai | A A | B B | C C
+10 = A = Không, giờ là thứ Ba tuần sau | A A | B B | C C
+
+# t297 | Bộ 97: Hóa đơn · Invoices and Payments
+TIP Hóa đơn: nghe số tiền, hạn thanh toán, sai sót. "Due" là đến hạn, "overdue" là quá hạn.
+V invoice || hóa đơn
+V payment || thanh toán
+V due date || hạn thanh toán
+V charge || khoản phí
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When is this invoice due?
+B (A) By the fifteenth.
+B (B) In the accounting office.
+B (C) A voice message.
+C Who sends out the invoices?
+D (A) The billing department.
+D (B) By e-mail.
+D (C) A very small bill.
+A Why is the charge so high?
+B (A) It includes the delivery fee.
+B (B) At a high price.
+B (C) In charge of sales.
+C Can I pay in installments?
+D (A) Yes, over three months.
+D (B) A new stall.
+D (C) By credit card.
+A How much do we owe the supplier?
+B (A) About four thousand dollars.
+B (B) A supply closet.
+B (C) The owner is out.
+C Did you receive my payment?
+D (A) Yes, it posted yesterday.
+D (B) A pay raise.
+D (C) By receipt.
+A Where should I send the check?
+B (A) To the address at the top.
+B (B) A check mark.
+B (C) Yes, it's checked.
+C Could you correct the invoice?
+D (A) I'll issue a new one today.
+D (B) A correct answer.
+D (C) A voice in my head.
+A Is tax added to the total?
+B (A) It's listed at the bottom.
+B (B) A taxi ride.
+B (C) The total is high.
+C What's the late fee?
+D (A) Five percent of the balance.
+D (B) A late arrival.
+D (C) It's a fee for parking.
+1 = A = Trước ngày 15 | A A | B B | C C
+2 = A = Phòng thanh toán | A A | B B | C C
+3 = A = Vì đã gồm phí giao hàng | A A | B B | C C
+4 = A = Được, chia trong ba tháng | A A | B B | C C
+5 = A = Khoảng 4.000 đô | A A | B B | C C
+6 = A = Có, hôm qua đã ghi nhận | A A | B B | C C
+7 = A = Gửi theo địa chỉ ở trên cùng | A A | B B | C C
+8 = A = Hôm nay tôi lập hóa đơn mới | A A | B B | C C
+9 = A = Có ghi ở phía dưới | A A | B B | C C
+10 = A = 5% số dư | A A | B B | C C
+
+# t298 | Bộ 98: An toàn nơi làm việc · Workplace Safety
+TIP An toàn: nghe quy định, thiết bị, lối thoát. "Exit", "helmet" và "drill" xuất hiện nhiều.
+V safety || an toàn
+V helmet || mũ bảo hiểm
+V fire drill || diễn tập cứu hỏa
+V exit || lối thoát
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Where is the nearest emergency exit?
+B (A) At the end of this hallway.
+B (B) In case of emergency.
+B (C) Yes, it's near.
+C When is the fire drill?
+D (A) Tomorrow at ten.
+D (B) In the fire station.
+D (C) A drill for the wall.
+A Do I have to wear a helmet here?
+B (A) Yes, in the construction area.
+B (B) A hell of a day.
+B (C) On the shelf.
+C Who should I report an injury to?
+D (A) Your supervisor right away.
+D (B) A very bad injury.
+D (C) At the report center.
+A Where's the first aid kit?
+B (A) On the wall by the kitchen.
+B (B) A kit for kids.
+B (C) The first of June.
+C Why is this area closed?
+D (A) The floor is wet.
+D (B) At the closed door.
+D (C) By the area code.
+A Is safety training mandatory?
+B (A) For all new employees.
+B (B) A safe place.
+B (C) Training shoes.
+C How often are inspections held?
+D (A) Every six months.
+D (B) At the inspection desk.
+D (C) A held meeting.
+A Could you put the boxes away from the door?
+B (A) Sorry, I'll move them now.
+B (B) A box of door handles.
+B (C) Away on vacation.
+C Has the alarm been tested?
+D (A) Yes, it was checked on Monday.
+D (B) An alarm clock.
+D (C) At the tested site.
+1 = A = Ở cuối hành lang này | A A | B B | C C
+2 = A = Ngày mai lúc 10 giờ | A A | B B | C C
+3 = A = Có, trong khu xây dựng | A A | B B | C C
+4 = A = Báo ngay cho cấp trên | A A | B B | C C
+5 = A = Trên tường cạnh nhà bếp | A A | B B | C C
+6 = A = Sàn đang ướt | A A | B B | C C
+7 = A = Với mọi nhân viên mới | A A | B B | C C
+8 = A = Sáu tháng một lần | A A | B B | C C
+9 = A = Xin lỗi, tôi dời ngay | A A | B B | C C
+10 = A = Có, kiểm tra hôm thứ Hai | A A | B B | C C
+
+# t299 | Bộ 99: Chi phí công tác · Travel Expenses
+TIP Chi phí công tác: nghe hạn nộp, biên lai, mức hoàn. "Reimburse" là hoàn lại tiền đã chi.
+V reimburse || hoàn tiền
+V expense report || báo cáo chi phí
+V itinerary || lịch trình chuyến đi
+V per diem || phụ cấp hằng ngày
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When do I submit my expense report?
+B (A) Within two weeks of the trip.
+B (B) To the finance office.
+B (C) A report about trips.
+C Will the company reimburse my taxi fare?
+D (A) Yes, if you keep the receipt.
+D (B) A taxi stand.
+D (C) For the trip to Dallas.
+A Who approved my travel request?
+B (A) Your department head.
+B (B) By the end of the day.
+B (C) A request for help.
+C How much is the daily allowance?
+D (A) Seventy-five dollars.
+D (B) For meals and hotel.
+D (C) A daily newspaper.
+A Where is my flight itinerary?
+B (A) It was e-mailed this morning.
+B (B) A direct flight.
+B (C) In the travel agency.
+C Why was the hotel booking canceled?
+D (A) The meeting was moved.
+D (B) At the Grand Hotel.
+D (C) A book on hotels.
+A Are meals covered on the trip?
+B (A) Only dinner.
+B (B) A covered bridge.
+B (C) Yes, a meal plan.
+C Which airline should I book?
+D (A) Whichever is cheapest.
+D (B) A booked flight.
+D (C) At the airline counter.
+A Can I upgrade to business class?
+B (A) Only at your own cost.
+B (B) A grade of business.
+B (C) The class starts at ten.
+C How many nights will you stay?
+D (A) Three, returning on Friday.
+D (B) A night flight.
+D (C) Stay quiet.
+1 = A = Trong hai tuần sau chuyến đi | A A | B B | C C
+2 = A = Có, nếu bạn giữ biên lai | A A | B B | C C
+3 = A = Trưởng phòng của bạn | A A | B B | C C
+4 = A = 75 đô | A A | B B | C C
+5 = A = Đã gửi e-mail sáng nay | A A | B B | C C
+6 = A = Cuộc họp bị dời | A A | B B | C C
+7 = A = Chỉ bữa tối | A A | B B | C C
+8 = A = Hãng nào rẻ nhất | A A | B B | C C
+9 = A = Chỉ khi bạn tự trả | A A | B B | C C
+10 = A = Ba đêm, về thứ Sáu | A A | B B | C C
+
+# t300 | Bộ 100: Ôn tập tổng hợp · Mixed Review
+TIP Bộ ôn tập: trộn đủ các loại câu hỏi Who, When, Where, Why, How, Yes/No. Hãy nghe từ để hỏi trước, rồi mới nghe câu đáp.
+V review || ôn tập
+V confirm || xác nhận
+V deadline || hạn chót
+V arrange || sắp xếp
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Who's in charge of the new project?
+B (A) Ms. Lopez from engineering.
+B (B) By the end of the year.
+B (C) A large project.
+C When do you need the final report?
+D (A) By Friday noon.
+D (B) In the folder.
+D (C) A final exam.
+A Where did you put the contracts?
+B (A) They're in the top drawer.
+B (B) For two years.
+B (C) A contract worker.
+C Why did the client call this morning?
+D (A) To confirm the order.
+D (B) Around nine.
+D (C) A call from Paris.
+A How do I get to the main office?
+B (A) Take the number five bus.
+B (B) It's very big.
+B (C) At nine o'clock.
+C Would you like some help with those boxes?
+D (A) Thanks, they're heavy.
+D (B) Yes, a box of tea.
+D (C) At the post office.
+A Haven't you finished the slides yet?
+B (A) Almost, I just need the chart.
+B (B) Yes, a slide show.
+B (C) At my desk.
+C Let's arrange a lunch with the new team.
+D (A) Good idea, I'll book a table.
+D (B) It's arranged by size.
+D (C) A new team shirt.
+A Which candidate impressed you most?
+B (A) The one with the design experience.
+B (B) A candle on the table.
+B (C) In an impressive building.
+C Do you know when the store opens?
+D (A) I think at ten.
+D (B) A store of knowledge.
+D (C) It's open now.
+1 = A = Cô Lopez bên kỹ thuật | A A | B B | C C
+2 = A = Trước trưa thứ Sáu | A A | B B | C C
+3 = A = Ở ngăn kéo trên cùng | A A | B B | C C
+4 = A = Để xác nhận đơn hàng | A A | B B | C C
+5 = A = Đi xe buýt số 5 | A A | B B | C C
+6 = A = Cảm ơn, chúng nặng lắm | A A | B B | C C
+7 = A = Gần xong, chỉ cần biểu đồ | A A | B B | C C
+8 = A = Ý hay, tôi sẽ đặt bàn | A A | B B | C C
+9 = A = Người có kinh nghiệm thiết kế | A A | B B | C C
+10 = A = Tôi nghĩ 10 giờ | A A | B B | C C
