@@ -1,0 +1,173 @@
+# t213 | Bộ 13: Mua sắm và dịch vụ khách hàng · Shopping and Customer Service
+TIP Ở cửa hàng, câu đáp thường nêu giá, vị trí kệ, chính sách đổi trả. Câu hỏi "Do you have..." thường được đáp bằng "Let me check" hoặc chỉ vị trí.
+V refund || hoàn tiền
+V exchange || đổi hàng
+V in stock || còn hàng
+V receipt || biên lai
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Do you have this jacket in a larger size?
+B (A) Let me check in the back.
+B (B) It's a leather jacket.
+B (C) I like the large window.
+C How long is the return period?
+D (A) Thirty days with a receipt.
+D (B) The return flight was long.
+D (C) It's a period of time.
+A Where are the fitting rooms?
+B (A) They fit very well.
+B (B) Behind the shoe department.
+B (C) At the end of the month.
+C Can I pay with a credit card?
+D (A) Yes, we take all major cards.
+D (B) A credit was given.
+D (C) The card is in my pocket.
+A Why was my order canceled?
+B (A) I'll look into it right away.
+B (B) The cancellation was beautiful.
+B (C) Yes, I ordered it.
+C How much is this lamp on sale?
+D (A) It's twenty percent off today.
+D (B) The lamp is on the table.
+D (C) I'll sell it tomorrow.
+A Would you like a gift receipt?
+B (A) Yes, it's for my sister.
+B (B) I received a gift.
+B (C) The gift shop is closed.
+C When does the sale end?
+D (A) It was a great sale.
+D (B) This Sunday at closing time.
+D (C) Yes, the end is near.
+A Is this item still under warranty?
+B (A) It's a two-year warranty, so yes.
+B (B) The item is very heavy.
+B (C) I warned him.
+C Who can help me with this exchange?
+D (A) The change is in my wallet.
+D (B) Any of the cashiers can do that.
+D (C) An exchange student.
+1 = A = Let me check in the back | A A | B B | C C
+2 = A = Thirty days with a receipt | A A | B B | C C
+3 = B = Behind the shoe department | A A | B B | C C
+4 = A = Yes, we take all major cards | A A | B B | C C
+5 = A = I'll look into it right away | A A | B B | C C
+6 = A = Twenty percent off | A A | B B | C C
+7 = A = Yes, it's for my sister | A A | B B | C C
+8 = B = This Sunday at closing time | A A | B B | C C
+9 = A = A two-year warranty | A A | B B | C C
+10 = B = Any of the cashiers | A A | B B | C C
+
+# t214 | Bộ 14: Đi lại và du lịch · Travel and Transportation
+TIP Ở sân bay, ga tàu, khách sạn: nghe số hiệu, giờ, cổng. Câu hỏi hay xoay quanh "How do I get to...", "Is there a direct...", "What time...".
+V direct flight || chuyến bay thẳng
+V platform || sân ga
+V check in || làm thủ tục
+V luggage || hành lý
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A What time does the next train to Boston leave?
+B (A) At twenty past four from platform six.
+B (B) The train is blue.
+B (C) I leave tomorrow.
+C Is there a direct flight to Seoul?
+D (A) The seat is next to the window.
+D (B) Yes, it departs every morning at eight.
+D (C) Seoul is a nice city.
+A Where do I check in my luggage?
+B (A) At the counter on your left.
+B (B) It's a large bag.
+B (C) My check is in the mail.
+C How long is the layover in Dubai?
+D (A) A little over two hours.
+D (B) Dubai is a hot place.
+D (C) I'll lay it over there.
+A Could you call a taxi to the hotel?
+B (A) The hotel has a pool.
+B (B) Of course. It will be here in five minutes.
+B (C) I took the tax form.
+C Do I need a visa to enter the country?
+D (A) Only if you stay longer than ninety days.
+D (B) It's a very busy entrance.
+D (C) The country is large.
+A Which gate does the flight to Tokyo use?
+B (A) The flight took twelve hours.
+B (B) Gate fourteen, but check the screen for changes.
+B (C) Tokyo is next on my list.
+C When should I arrive at the airport?
+D (A) Two hours before departure is recommended.
+D (B) The airport is quite large.
+D (C) By taxi, I think.
+A Is breakfast included in the room price?
+B (A) The room is very expensive.
+B (B) Yes, it's served from six to ten.
+B (C) I broke my fast.
+C How can I get to the city center from here?
+D (A) The center is round.
+D (B) You can take the subway or a bus.
+D (C) I'm a visitor here too.
+1 = A = Giờ tàu và sân ga | A A | B B | C C
+2 = B = Có chuyến bay thẳng mỗi sáng | A A | B B | C C
+3 = A = Quầy bên trái | A A | B B | C C
+4 = A = Hơn hai tiếng | A A | B B | C C
+5 = B = Taxi tới sau 5 phút | A A | B B | C C
+6 = A = Chỉ khi ở quá 90 ngày | A A | B B | C C
+7 = B = Cổng 14, xem màn hình | A A | B B | C C
+8 = A = Hai tiếng trước giờ bay | A A | B B | C C
+9 = B = Có, phục vụ từ 6 đến 10 | A A | B B | C C
+10 = B = Đi tàu điện ngầm hoặc xe buýt | A A | B B | C C
+
+# t215 | Bộ 15: Họp hành và lịch làm việc · Meetings and Schedules
+TIP Với lịch hẹn, đáp án thường đề nghị giờ khác hoặc nhờ người khác. Chú ý các từ như "reschedule", "postpone", "available", "conflict".
+V agenda || chương trình họp
+V conflict || trùng lịch
+V postpone || hoãn
+V minutes || biên bản họp
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A Is the agenda ready for tomorrow's meeting?
+B (A) I'll send it out this afternoon.
+B (B) It's a long agenda.
+B (C) The meeting was tomorrow.
+C Can we move the call to Wednesday?
+D (A) Wednesday is fine, but not before ten.
+D (B) The wall is white.
+D (C) Yes, I called him.
+A Who will take the minutes?
+B (A) It lasts a few minutes.
+B (B) Ben offered to do it.
+B (C) The mints are on the desk.
+C Does Thursday at four work for everyone?
+D (A) I have a dentist appointment then.
+D (B) We worked until four.
+D (C) Four is an even number.
+A How long will the meeting take?
+B (A) About forty-five minutes.
+B (B) At the meeting room.
+B (C) I took a long walk.
+C Why was the staff meeting canceled?
+D (A) Because the director is out of town.
+D (B) It's a stuff meeting.
+D (C) At the cancel desk.
+A Where should I post the schedule?
+B (A) On the bulletin board in the break room.
+B (B) A scheduled flight.
+B (C) The post is expensive.
+C Haven't we met before?
+D (A) At last year's convention, I think.
+D (B) Yes, he's very meaty.
+D (C) The metal is heavy.
+A When is the deadline for the proposal?
+B (A) A proposal of marriage.
+B (B) The end of the month.
+B (C) Yes, it's a deadline.
+C Do you want to reschedule the interview?
+D (A) Not necessary. Ten o'clock is fine.
+D (B) The view is lovely.
+D (C) He was sick.
+1 = A = I'll send it out this afternoon | A A | B B | C C
+2 = A = Wednesday fine but not before ten | A A | B B | C C
+3 = B = Ben offered | A A | B B | C C
+4 = A = Có hẹn nha sĩ (từ chối) | A A | B B | C C
+5 = A = About 45 minutes | A A | B B | C C
+6 = A = Giám đốc đi vắng | A A | B B | C C
+7 = A = Bảng thông báo ở phòng nghỉ | A A | B B | C C
+8 = A = Hội nghị năm ngoái | A A | B B | C C
+9 = B = Cuối tháng | A A | B B | C C
+10 = A = Không cần, 10 giờ vẫn ổn | A A | B B | C C

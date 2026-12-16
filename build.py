@@ -24,7 +24,9 @@ VOICES = {"A": "bf_emma", "B": "bm_george"}
 TOEIC_VOICES = {"A": "af_heart", "B": "am_michael", "C": "bf_emma", "D": "bm_george", "E": "af_bella", "F": "am_adam"}
 TOEIC_PLAN = ("t201 t301 t401 t302 t402 t701|t202 t303 t403 t304 t404 t702|t203 t305 t405 t306 t406 t703|"
               "t204 t307 t407 t308 t408 t704|t205 t309 t409 t310 t410 t705|t206 t311 t411 t312 t412 t706|"
-              "t207 t313 t314|t208 t315 t316|t209 t317 t318|t210 t319 t320|t211 t321 t322|t212 t323 t324")
+              "t207 t313 t314|t208 t315 t316|t209 t317 t318|t210 t319 t320|t211 t321 t322|t212 t323 t324|"
+              "t213 t325 t413 t326 t414|t214 t327 t415 t328 t416|t215 t329 t417 t330 t418|"
+              "t216 t331 t419 t332 t420|t217 t333 t421 t334 t422|t218 t335 t423 t336 t424")
 LABEL = re.compile(r"^\([A-D]\)\s*")
 DAYS = ("s01 l01 r01 s02 l02|r02 s03 w01 l03 r03|s04 l04 s05 r04 w02|"
         "l05 r05 s06 s07 l06|r06 w03 s08 l07 r07|s09 l08 r08 s10 w04")
@@ -110,7 +112,8 @@ def shuffled(seed, script, questions):
         else:
             groups.append(((who, text), []))
     assert len(groups) == len(questions), (seed, len(groups), len(questions))
-    targets = [i % 3 for i in range(len(groups))]
+    shift = rng.randrange(3)
+    targets = [(i + shift) % 3 for i in range(len(groups))]
     rng.shuffle(targets)
     out = []
     for (question_line, replies), q, target in zip(groups, questions, targets):
@@ -122,6 +125,22 @@ def shuffled(seed, script, questions):
         out.append(question_line)
         out += [(who, f"({'ABC'[i]}) {text}") for i, (who, text) in enumerate(order)]
     return out
+
+
+def shuffle_options(seed, questions):
+    """Part 3, 4: xáo bốn lựa chọn của từng câu, đáp án đúng rải đều A–D."""
+    import random
+    rng = random.Random("opt" + seed)
+    shift = rng.randrange(4)
+    for i, q in enumerate(questions):
+        texts = [t for _, t in q["opts"]]
+        right = texts[ord(q["answer"]) - 65]
+        others = [t for t in texts if t != right]
+        rng.shuffle(others)
+        target = (i + shift) % 4
+        order = others[:target] + [right] + others[target:]
+        q["opts"] = [["ABCD"[n], t] for n, t in enumerate(order)]
+        q["answer"] = "ABCD"[target]
 
 
 def toeic():
@@ -138,6 +157,8 @@ def toeic():
             questions = [question(t, v) for t, v in item["rows"] if t.isdigit()]
             if key == "t2":
                 script = shuffled(item["id"], script, questions)
+            else:
+                shuffle_options(item["id"], questions)
             lesson = {"id": item["id"], "title": item["title"], "kind": "listening", "tip": tip, "vocab": pairs(item["rows"]),
                       "tracks": [], "questions": questions, "pages": None,
                       "answer_pages": None,

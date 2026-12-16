@@ -1,0 +1,94 @@
+# t325 | Parking Permits · Thẻ gửi xe
+TIP Nghe số tiền, ngày hiệu lực và giấy tờ cần mang. Câu hỏi hay hỏi "What does the woman need to bring?".
+V permit || giấy phép
+V monthly || hằng tháng
+V proof || bằng chứng
+V valid || có hiệu lực
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hello, I'd like to get a parking permit for the company garage.
+B Sure. Are you a new employee?
+A Yes, I started on Monday. How much is a monthly permit?
+B Thirty-five dollars, deducted from your paycheck. If you pay for the whole year, you get one month free.
+A I'll take the monthly one for now. What do I need to fill out?
+B Just this form. And please bring your vehicle registration so we can put the license plate number in the system.
+A I left it in my car. Can I bring it tomorrow?
+B Yes. The permit will be valid from the day we receive it.
+1 Who most likely is the woman? = C = Cô là nhân viên mới | A A A visitor | B B A security guard | C C A new employee | D D A parking attendant
+2 How will the woman pay for the permit? = B = Trừ vào lương | A A By credit card | B B Through her paycheck | C C In cash | D D By check
+3 What will the woman do tomorrow? = D = Mang giấy đăng ký xe | A A Buy a yearly permit | B B Meet her manager | C C Move her car | D D Bring a document
+
+# t326 | A Sofa Delivery · Giao ghế sofa
+TIP Khi hẹn giao hàng, nghe khung giờ và điều người nhận cần chuẩn bị. Chú ý nếu có đổi lịch.
+V delivery window || khung giờ giao hàng
+V assemble || lắp ráp
+V sign for || ký nhận
+V fee || phí
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Good afternoon. This is Comfort Furniture calling about the sofa you ordered.
+B Oh, hello. I hope it's coming soon.
+A Yes. We can deliver on Wednesday between one and four. Will someone be home?
+B I'm at work until five, but my neighbor can sign for it. Is that all right?
+A That's fine, as long as she has your ID number. There's also a twenty-dollar fee if you want us to assemble it.
+B Please do. And could you carry it to the third floor? There's no elevator.
+A We can, but there's an extra charge for stairs. I'll note that on your order.
+B Okay. Thank you for checking.
+1 Why is the woman calling? = A = Để hẹn giao ghế sofa | A A To schedule a delivery | B B To cancel an order | C C To ask for a refund | D D To change a color
+2 Who will receive the sofa? = D = Hàng xóm của người đàn ông | A A The man | B B The woman | C C A coworker | D D A neighbor
+3 What does the man ask about? = B = Khiêng lên tầng ba | A A A discount | B B Carrying it upstairs | C C Payment options | D D A warranty
+
+# t327 | Health Insurance · Bảo hiểm y tế
+TIP Câu hỏi thường hỏi: gói nào, lý do chọn, hạn đăng ký. Chú ý "deadline" và "enrollment".
+V enroll || đăng ký tham gia
+V coverage || phạm vi bảo hiểm
+V premium || phí bảo hiểm
+V dependent || người phụ thuộc
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hi, Kevin. I got the e-mail about open enrollment for health insurance. Do you know which plan to choose?
+B It depends on your needs, Lisa. The basic plan has lower premiums, but it doesn't cover dental care.
+A I have two children, so dental coverage is important to me.
+B Then the family plan would be better. It costs about sixty dollars more per month, but it includes dental and eye exams.
+A That seems worth it. When is the deadline?
+B It's the end of this month. You can enroll on the human resources website.
+A Great. I'll do it tonight. Thanks for your help.
+B Anytime. Make sure to add your children as dependents.
+1 What are the speakers discussing? = B = Chọn gói bảo hiểm y tế | A A A vacation plan | B B A health plan | C C A salary raise | D D A job transfer
+2 Why does the woman prefer the family plan? = C = Cô có hai con và cần bảo hiểm nha khoa | A A It is cheaper | B B It is faster | C C She needs dental coverage | D D Her manager chose it
+3 What does the man remind the woman to do? = A = Thêm con vào danh sách người phụ thuộc | A A Add her children | B B Pay a fee | C C Call her doctor | D D Visit the office
+
+# t328 | Apartment Viewing · Xem căn hộ
+TIP Khi xem nhà, người thuê hỏi giá, tiện ích, thời gian thuê. Nghe điều làm người thuê quan tâm nhất.
+V landlord || chủ nhà
+V utilities || điện nước
+V deposit || tiền đặt cọc
+V lease || hợp đồng thuê
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Thanks for showing me the apartment, Mr. Lee. I like the big windows.
+B It gets lots of sunshine. The rent is nine hundred dollars a month, and it includes water.
+A Is electricity extra? And is there a washing machine?
+B Electricity is extra, about forty dollars on average. There's a shared laundry room in the basement.
+A What's the lease length?
+B One year, but you can sign for six months with a small increase in rent.
+A I'd like a year. Is the deposit refundable?
+B Yes, completely, if there's no damage. I can send you the application by e-mail tonight.
+1 What does the woman like about the apartment? = D = Cửa sổ lớn | A A The location | B B The price | C C The kitchen | D D The windows
+2 What is included in the rent? = A = Tiền nước | A A Water | B B Electricity | C C Laundry | D D Parking
+3 What will the man do tonight? = C = Gửi đơn đăng ký qua email | A A Show another apartment | B B Collect a deposit | C C Send an application | D D Call the owner
+
+# t329 | Hotel Late Check-Out · Trả phòng muộn
+TIP Chú ý nếu khách xin yêu cầu đặc biệt: được chấp nhận hay từ chối, và có phí không.
+V check out || trả phòng
+V late fee || phụ phí trễ
+V luggage storage || gửi hành lý
+V flight || chuyến bay
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Front desk, how can I help you?
+B Hello, this is room 512. My flight isn't until eight tonight. Could I check out a bit later than noon?
+A Let me look. We have guests arriving in that room at two. I can give you until one thirty without a charge.
+B That would help, but I still have a few hours before the airport.
+A After one thirty, we charge half the daily rate. Or you can leave your bags with us for free and use the lobby lounge.
+B That's a good solution. Is there Wi-Fi in the lounge?
+A Yes, it's free, and there are coffee and snacks available all afternoon.
+B Perfect. I'll check out at one thirty and leave my luggage.
+1 Why is the man calling? = B = Anh muốn trả phòng muộn | A A To book a room | B B To ask about late check-out | C C To report a problem | D D To order food
+2 What does the woman offer? = A = Gửi hành lý miễn phí và dùng phòng chờ | A A Free luggage storage | B B A free night | C C A taxi | D D A discount
+3 What will the man do? = D = Trả phòng lúc 1 giờ 30 và gửi hành lý | A A Extend his stay | B B Pay a late fee | C C Go to the airport early | D D Store his bags

@@ -1,0 +1,71 @@
+# t419 | A Factory Tour Welcome · Chào mừng tham quan nhà máy
+TIP Ở bài giới thiệu tham quan có quy định an toàn và thứ tự các khu vực. Chú ý điều bị cấm.
+V assembly line || dây chuyền lắp ráp
+V visitor || khách tham quan
+V restricted area || khu vực hạn chế
+V helmet || mũ bảo hộ
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+C Welcome to the Orion Bicycle Factory. I'm Lena, and I'll show you how our bicycles are made. Before we begin, please put on a helmet and safety glasses, which you'll find on the table. We'll start at the assembly line, where you can see workers attach the wheels. Then we'll visit the painting area, which is a restricted area, so please stay behind the yellow line. Photography is allowed except in the painting area. The tour takes about an hour, and at the end you can buy bicycles at a special visitor price in our shop.
+1 Where is the tour taking place? = A = Tại một nhà máy xe đạp | A A At a bicycle factory | B B At a car dealership | C C At a museum | D D At a toy store
+2 What are listeners asked to do first? = D = Đội mũ và đeo kính bảo hộ | A A Sign a form | B B Buy a ticket | C C Join a group | D D Wear safety gear
+3 What is mentioned about the shop? = B = Bán xe đạp giá ưu đãi cho khách | A A It is closed | B B It offers special prices | C C It sells food | D D It opens at noon
+
+# t420 | A Software Update Notice · Thông báo cập nhật phần mềm
+TIP Thông báo kỹ thuật nêu thời gian hệ thống ngừng và việc người dùng cần làm. Nghe "before", "after", "by".
+V update || cập nhật
+V maintenance || bảo trì
+V unavailable || không dùng được
+V save || lưu
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+D Attention, all employees. The IT department will install a system update tonight between eleven p.m. and two a.m. During this time, e-mail and the shared drive will be unavailable. Please save your work and log out before you leave the office today. The update includes improved security and a faster file search. When you log in tomorrow morning, you may be asked to change your password. If you experience any problems, call the help desk at extension 100. We thank you for your cooperation.
+1 What will happen tonight? = C = Hệ thống được cập nhật | A A A meeting | B B A power outage | C C A system update | D D An inspection
+2 What are employees asked to do? = A = Lưu công việc và đăng xuất | A A Save their work | B B Stay late | C C Reset computers | D D Attend training
+3 What might employees need to do tomorrow? = B = Đổi mật khẩu | A A Call the help desk | B B Change a password | C C Install software | D D Back up files
+
+# t421 | A Bookstore Opening Announcement · Thông báo khai trương
+TIP Thông báo khai trương nêu ngày giờ, ưu đãi và hoạt động. Nghe "grand opening", "first customers", "free".
+V grand opening || khai trương
+V coupon || phiếu giảm giá
+V refreshments || đồ ăn nhẹ
+V local author || tác giả địa phương
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Book lovers, we have exciting news. Bay Books is opening its doors this Saturday at ten a.m. on Maple Street. To celebrate, the first one hundred customers will receive a coupon for twenty percent off any purchase. There will be free refreshments all day, and at two o'clock, local author Tom Reyes will read from his new novel. Children can join a story hour in the reading corner at eleven. We carry more than twenty thousand titles, including a wide choice of children's books. We hope to see you there.
+1 What is being announced? = A = Hiệu sách sắp khai trương | A A A store opening | B B A sale | C C A book fair | D D A school opening
+2 Who will receive a coupon? = D = 100 khách đầu tiên | A A All children | B B Members only | C C The author | D D The first hundred customers
+3 What will happen at two o'clock? = C = Tác giả đọc truyện mới | A A A story hour | B B A sale | C C A reading by an author | D D A lunch
+
+# t422 | An Award Ceremony Speech · Phát biểu trao giải
+TIP Bài phát biểu trao giải có lời cảm ơn và tên người nhận giải. Chú ý lý do được trao giải.
+V award || giải thưởng
+V outstanding || xuất sắc
+V recipient || người nhận
+V dedication || sự tận tụy
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+B Good evening, everyone. It's my pleasure to present this year's Employee of the Year award. This person joined our company ten years ago as a clerk and is now the head of our customer service team. Over the past year, she reduced customer complaints by thirty percent and trained more than fifty new staff members. Her dedication has been an example to all of us. Please join me in congratulating Ms. Anna Petrov. Anna, would you please come to the stage and say a few words?
+1 What is the occasion? = B = Lễ trao giải nhân viên của năm | A A A retirement party | B B An award ceremony | C C A product launch | D D A training day
+2 What did Ms. Petrov do this year? = D = Giảm 30% lời phàn nàn và đào tạo hơn 50 nhân viên | A A Opened an office | B B Wrote a book | C C Started a business | D D Reduced complaints
+3 What is Ms. Petrov asked to do? = A = Lên sân khấu phát biểu | A A Give a speech | B B Sign a contract | C C Meet a customer | D D Receive a call
+
+# t423 | A Cooking Show Introduction · Mở đầu chương trình nấu ăn
+TIP Mở đầu chương trình nêu chủ đề, khách mời và điều sắp làm. Nghe nguyên liệu và thời gian chương trình.
+V recipe || công thức
+V ingredient || nguyên liệu
+V guest chef || đầu bếp khách mời
+V episode || tập phim
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+C Welcome back to Kitchen Stories. I'm your host, Maria. Today's episode is all about quick dinners for busy people. Our guest chef, Marcus Lee, is here with a simple recipe for lemon chicken with rice that takes only twenty minutes. You'll need chicken, a lemon, rice, and just a few spices. After the break, Marcus will show us a trick for cooking perfect rice every time. Don't forget to visit our website, where you can find this and all our recipes, plus a shopping list you can print.
+1 What is the topic of today's episode? = C = Bữa tối nhanh cho người bận | A A Desserts | B B Breakfast | C C Quick dinners | D D Party food
+2 What will Marcus show after the break? = A = Cách nấu cơm ngon | A A How to cook rice | B B How to cut a lemon | C C A dessert | D D A kitchen tool
+3 What can listeners find on the website? = D = Công thức và danh sách mua sắm | A A A video game | B B Coupons | C C A map | D D Recipes
+
+# t424 | A Supplier Voicemail · Tin nhắn thoại của nhà cung cấp
+TIP Tin nhắn thoại công việc: ai gọi, nội dung, yêu cầu gọi lại. Chú ý thay đổi về hàng hoặc ngày giao.
+V supplier || nhà cung cấp
+V order || đơn hàng
+V backorder || hàng chờ về
+V call back || gọi lại
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+D Hello, Ms. Tanaka. This is Greg from Bright Paper Supplies, returning your call about order number seven eight two. I'm sorry to say that the large envelopes you asked for are out of stock. The next delivery from our factory arrives on the twentieth, so we can ship them on the twenty-first. In the meantime, I can send the small envelopes, which are available now, at a ten percent discount. Please call me back at five five five, zero one one three, before three o'clock today, so I can update your order. Thank you.
+1 Why is the speaker calling? = A = Báo phong bì lớn hết hàng | A A To report a stock problem | B B To ask for payment | C C To advertise a product | D D To cancel an order
+2 When can the large envelopes be shipped? = B = Ngày 21 | A A Today | B B On the twenty-first | C C Next week | D D On the twentieth by train
+3 What does the speaker ask the listener to do? = D = Gọi lại trước 3 giờ chiều | A A Send an e-mail | B B Make a payment | C C Visit the factory | D D Return the call

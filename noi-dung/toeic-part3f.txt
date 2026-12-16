@@ -1,0 +1,132 @@
+# t330 | A Product Demonstration · Trình diễn sản phẩm
+TIP Khách hàng thường hỏi giá, tính năng và thời gian giao. Câu hỏi cuối hay là bước tiếp theo.
+V demonstration || buổi trình diễn
+V feature || tính năng
+V quote || báo giá
+V trial || dùng thử
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Thank you for coming to see the new scheduling software. As you can see, it lets your staff book their own shifts.
+B That's impressive. Can it send reminders by text message?
+A Yes, and by e-mail too. We also offer a mobile app, so employees can swap shifts from their phones.
+B How many people can use it at one time?
+A There's no limit. The price depends on the number of employees. For a company of fifty, it's three hundred dollars per month.
+B Can we try it first?
+A Absolutely. We offer a thirty-day free trial. I'll send you a quote and a link to sign up.
+B Great. Please send them to my assistant as well.
+1 What is being demonstrated? = C = Phần mềm xếp lịch | A A A phone | B B A website | C C Scheduling software | D D A payroll service
+2 What does the man ask about? = A = Có gửi nhắc bằng tin nhắn không | A A Sending reminders | B B Training | C C Delivery time | D D Office space
+3 What will the woman send? = B = Báo giá và đường dẫn đăng ký | A A A contract | B B A quote | C C A brochure | D D A refund
+
+# t331 | Negotiating a Price · Thương lượng giá
+TIP Trong thương lượng, chú ý ai đưa con số, ai phản hồi, và điều kiện đi kèm. Đáp án thường nằm ở thoả thuận cuối.
+V quote || báo giá
+V discount || giảm giá
+V bulk order || đơn số lượng lớn
+V agree || đồng ý
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Mr. Silva, I got your quote for the office chairs. Fifty chairs at ninety dollars each is a bit above our budget.
+B I understand, Ms. Clark. How much were you hoping to spend?
+A We were thinking of eighty dollars per chair, since this is a bulk order.
+B I can't go that low, but I can offer eighty-five dollars if you pay within two weeks.
+A That's reasonable. Does that include delivery?
+B Delivery is free for orders over four thousand dollars, and this is above that, so yes.
+A Then we have a deal. Please send the invoice, and I'll arrange payment.
+B Wonderful. You'll have it this afternoon.
+1 What is the woman's concern? = D = Giá vượt ngân sách | A A The color | B B The delivery date | C C The warranty | D D The price
+2 What does the man offer? = A = Giá 85 đô nếu thanh toán trong hai tuần | A A A discount for fast payment | B B A longer warranty | C C Free chairs | D D A new design
+3 What will the man do this afternoon? = C = Gửi hoá đơn | A A Deliver the chairs | B B Call a supplier | C C Send an invoice | D D Sign a contract
+
+# t332 | A New Hire's Computer · Máy tính cho nhân viên mới
+TIP Trong bài có hướng dẫn nhiều bước: nghe thứ tự "first, then, after that". Câu hỏi thường hỏi việc đầu tiên hoặc kế tiếp.
+V set up || thiết lập
+V login || đăng nhập
+V temporary password || mật khẩu tạm
+V training video || video hướng dẫn
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hi, Priya, welcome to the team. I'm Chen from IT. I've come to set up your computer.
+B Thanks, Chen. It's my first day, so I'm still finding my way around.
+A No problem. First, here's your login name and a temporary password. You'll have to change it when you log in.
+B Okay. And what about e-mail?
+A It's already set up. After you log in, open the mail program and you'll see a welcome message from the manager.
+B Is there anything I should watch?
+A Yes, a ten-minute training video about network security. It's on the home page. Call me at extension 118 if you have any problems.
+B Thanks. I'll do that right away.
+1 Who is the man? = B = Nhân viên IT | A A A manager | B B An IT worker | C C A new employee | D D A receptionist
+2 What must the woman do when she logs in? = D = Đổi mật khẩu tạm | A A Call extension 118 | B B Meet her manager | C C Update her address | D D Change her password
+3 What does the man suggest the woman watch? = A = Video về an ninh mạng | A A A training video | B B A product demo | C C A safety movie | D D A news report
+
+# t333 | A Bookstore Event · Sự kiện ở hiệu sách
+TIP Với sự kiện, nghe: ai, khi nào, ở đâu, cần đăng ký không. Chú ý thay đổi giờ hoặc địa điểm.
+V author || tác giả
+V signing || buổi ký tặng
+V seat || chỗ ngồi
+V register || đăng ký
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hello, Pages Bookstore.
+B Hi, I saw a poster about an author event on Saturday. Is it free?
+A Yes, it's free, but seats are limited, so we recommend registering on our website.
+B What time does it start?
+A Originally it was at three, but it's been moved to four because the author's train is delayed.
+B Do I need to buy her book to attend?
+A No, but if you buy it, she'll sign it afterward. We'll have copies for fifteen dollars.
+B Great. I'll sign up online today. Thanks.
+1 What event is mentioned? = C = Buổi gặp tác giả | A A A sale | B B A class | C C An author event | D D A concert
+2 What has changed about the event? = A = Giờ bắt đầu | A A The start time | B B The place | C C The price | D D The author
+3 What does the woman say about the book? = D = Người mua sẽ được tác giả ký tặng | A A It is free | B B It is sold out | C C It is required | D D It will be signed
+
+# t334 | A Delayed Project · Dự án bị chậm
+TIP Khi dự án trễ, thường có nguyên nhân, hệ quả và giải pháp. Hãy phân biệt ba phần này.
+V behind schedule || chậm tiến độ
+V contractor || nhà thầu
+V materials || vật liệu
+V extra staff || thêm nhân sự
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Bill, the new office building is two weeks behind schedule. What happened?
+B The steel we ordered didn't arrive on time, so the contractor had to stop work for several days.
+A That's a problem. We promised the client we'd finish by December first.
+B I know. I've talked to the contractor, and he suggested adding extra workers for the next three weeks.
+A How much would that cost?
+B About ten thousand dollars. It's less than the penalty we'd pay if we finish late.
+A Then go ahead. Please keep me updated every Friday.
+B I will. I'll send a short report each week.
+1 What is the problem? = B = Dự án xây dựng bị chậm | A A A budget error | B B A construction delay | C C A staff shortage | D D A broken machine
+2 What caused the problem? = A = Thép đến muộn | A A Late materials | B B Bad weather | C C A strike | D D A design change
+3 What will the man send every Friday? = C = Báo cáo ngắn | A A An invoice | B B A contract | C C A report | D D A schedule
+
+# t335 | Training Session Feedback · Phản hồi buổi tập huấn
+TIP Chú ý lời khen và lời phàn nàn. Câu hỏi thường hỏi điều người nói thích và điều muốn thay đổi.
+V survey || khảo sát
+V trainer || người đào tạo
+V handout || tài liệu phát
+V improve || cải thiện
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Hi, Omar. How did you like the training session this morning?
+B The trainer was excellent, and the examples were useful. But the room was too small for thirty people.
+A I felt the same way. And there weren't enough handouts, so I had to share.
+B I wrote that in the feedback survey. Hopefully they'll improve it.
+A Did you fill in the part about the schedule?
+B Yes. I suggested two shorter sessions instead of one long one. Sitting four hours was tiring.
+A Good idea. I'll mention that too. When's the next session?
+B Next month. I'll let you know when they announce the date.
+1 What are the speakers discussing? = D = Buổi tập huấn buổi sáng | A A A job offer | B B A new policy | C C A trip | D D A training session
+2 What did the man like? = A = Người đào tạo và các ví dụ | A A The trainer | B B The room | C C The food | D D The schedule
+3 What does the man suggest? = B = Chia thành hai buổi ngắn | A A A bigger room | B B Shorter sessions | C C More handouts | D D A new trainer
+
+# t336 | Booking a Table · Đặt bàn nhà hàng
+TIP Đặt bàn: nghe số người, ngày giờ và yêu cầu đặc biệt. Số người thường đổi.
+V reservation || đặt chỗ
+V party || nhóm khách
+V window table || bàn cạnh cửa sổ
+V anniversary || kỷ niệm
+G Nghe cuộc hội thoại rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Riverside Grill. How may I help you?
+B I'd like to book a table for Friday evening, please. It's for my parents' anniversary.
+A How many people?
+B Six, but I may need to change it to eight. My brother might bring his family.
+A That's fine. Just let us know by Thursday. What time would you like?
+B Seven o'clock, if possible. And could we have a table by the window?
+A We'll do our best. The window tables are quite popular, but I'll note your request. May I have your name?
+B It's Fernandez. Thank you so much.
+1 What is the occasion? = C = Kỷ niệm ngày cưới của cha mẹ | A A A birthday | B B A business meeting | C C An anniversary | D D A graduation
+2 What does the man say about the number of guests? = A = Có thể tăng từ 6 lên 8 | A A It may increase | B B It is fixed | C C It may decrease | D D It is unknown
+3 What does the man request? = D = Bàn cạnh cửa sổ | A A A private room | B B A later time | C C A discount | D D A window table

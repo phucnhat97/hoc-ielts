@@ -1,0 +1,71 @@
+# t413 | A Train Station Announcement · Thông báo ở nhà ga
+TIP Thông báo nhà ga thường có thay đổi sân ga, giờ tàu hoặc tàu bị huỷ. Nghe kỹ số sân ga và giờ mới.
+V platform || sân ga
+V cancel || huỷ
+V replacement bus || xe buýt thay thế
+V announcement || thông báo
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Attention, passengers. The six fifteen express train to Greenwood has been canceled due to a signal problem. A replacement bus service will leave from the front of the station at six forty. Tickets for the train will be accepted on the bus. Passengers who wish to travel by train may take the slower local service, which departs from platform three at six thirty. We apologize for any inconvenience and thank you for your understanding. For more information, please visit the help desk near the main entrance.
+1 What has happened to the express train? = B = Chuyến tàu nhanh bị huỷ | A A It has been delayed | B B It has been canceled | C C It has changed platforms | D D It is full
+2 Where will the replacement bus leave from? = A = Phía trước nhà ga | A A The front of the station | B B Platform three | C C The help desk | D D The parking lot
+3 What can passengers do at the help desk? = D = Hỏi thêm thông tin | A A Buy tickets | B B Return tickets | C C Rent cars | D D Get information
+
+# t414 | A Weather Forecast · Dự báo thời tiết
+TIP Dự báo thời tiết nêu theo ngày: nghe ngày nào mưa, nhiệt độ bao nhiêu và lời khuyên. Chú ý "tomorrow", "weekend".
+V forecast || dự báo
+V temperature || nhiệt độ
+V shower || mưa rào
+V umbrella || ô
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+B Good morning, and here's your weather update. Today will be mostly sunny with a high of twenty-six degrees. This evening, clouds will move in from the west, and we expect light showers after nine o'clock. Tomorrow will be cooler, with temperatures around eighteen degrees and rain throughout the day, so take an umbrella if you're heading out. The weekend looks much better, with clear skies and warm temperatures. That's good news for the city's annual outdoor music festival on Saturday. Stay tuned for traffic news at the top of the hour.
+1 What will the weather be like tomorrow? = C = Mát hơn và có mưa cả ngày | A A Hot and dry | B B Sunny | C C Cool and rainy | D D Windy
+2 What is mentioned about the weekend? = A = Trời đẹp, hợp cho lễ hội nhạc | A A Good weather for a festival | B B Strong winds | C C A storm | D D Cold weather
+3 What will the listeners hear next? = D = Tin giao thông | A A Sports news | B B A song | C C A weather map | D D A traffic report
+
+# t415 | A Gym Advertisement · Quảng cáo phòng tập
+TIP Quảng cáo thường có ưu đãi giới hạn thời gian. Nghe điều kiện nhận ưu đãi: ai, bao giờ, bằng cách nào.
+V membership || tư cách hội viên
+V personal trainer || huấn luyện viên riêng
+V offer || ưu đãi
+V sign up || đăng ký
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+C Looking to get fit this year? Join Peak Fitness, the friendliest gym in town. Our new location on Ninth Avenue has modern equipment, a heated swimming pool, and more than forty classes every week. This month only, new members get their first month free when they sign up for a one-year membership. Bring a friend, and you'll both receive a free session with a personal trainer. Our doors are open from five a.m. to eleven p.m. every day. Visit our website or stop by the front desk today. Peak Fitness. Your best self starts here.
+1 What is being advertised? = A = Một phòng tập thể dục | A A A fitness center | B B A swimming school | C C A sports store | D D A health clinic
+2 What can new members get this month? = B = Tháng đầu miễn phí khi đăng ký một năm | A A A free bag | B B A free month | C C A free class | D D A discount on shoes
+3 What do members get if they bring a friend? = D = Cả hai được buổi tập miễn phí với huấn luyện viên | A A A free pool pass | B B A gift card | C C A new locker | D D A free training session
+
+# t416 | Library Opening Hours Recording · Giờ mở cửa thư viện
+TIP Tin nhắn ghi âm liệt kê giờ theo ngày. Chú ý ngày đặc biệt hoặc ngày nghỉ lễ.
+V holiday || ngày lễ
+V hours || giờ mở cửa
+V borrow || mượn
+V overdue || quá hạn
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+D You have reached the Westfield Public Library. Our regular opening hours are Monday to Thursday from nine a.m. to eight p.m., Friday from nine to five, and Saturday from ten to four. The library is closed on Sundays. Please note that next Monday is a public holiday, so we will be closed that day. To renew books, you can use our website or call the number on your library card. Overdue books may be returned to the box outside the front door at any time. To speak to a librarian, please stay on the line.
+1 When is the library open until eight p.m.? = C = Thứ Hai đến thứ Năm | A A On Fridays | B B On Saturdays | C C Monday to Thursday | D D On Sundays
+2 Why will the library be closed next Monday? = A = Vì là ngày lễ | A A It is a holiday | B B It is being cleaned | C C It is moving | D D Staff are in training
+3 How can listeners renew a book? = B = Qua website hoặc gọi điện | A A In person only | B B Online or by phone | C C By mail | D D By e-mail
+
+# t417 | A Tour Bus Guide · Hướng dẫn viên xe buýt tham quan
+TIP Hướng dẫn viên nêu lịch tham quan và các điểm dừng. Chú ý điểm dừng nào có thời gian tự do.
+V landmark || thắng cảnh
+V stop || điểm dừng
+V free time || thời gian tự do
+V return || quay lại
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+A Good morning, everyone, and welcome aboard the Harbor City bus tour. I'm Jenny, and I'll be your guide today. We'll start with the old lighthouse, then drive along the waterfront to the fish market. At the market, you'll have forty-five minutes of free time to buy lunch. After that, we'll visit the City Museum and finish at the central square at about three. Please be back at the bus on time at each stop. Water is available at the front, and photos are welcome. If you have any questions, don't hesitate to ask. Let's get started.
+1 Who is the speaker? = D = Hướng dẫn viên du lịch | A A A bus driver | B B A museum worker | C C A fisherman | D D A tour guide
+2 What will the listeners do at the fish market? = A = Có 45 phút tự do ăn trưa | A A Have free time | B B Take a boat | C C Meet a chef | D D Buy tickets
+3 What are the listeners reminded to do? = C = Quay lại xe đúng giờ | A A Buy souvenirs | B B Wear a hat | C C Return on time | D D Pay in advance
+
+# t418 | A Quarterly Results Speech · Phát biểu kết quả quý
+TIP Bài phát biểu kết quả kinh doanh: nghe con số tăng giảm, lý do và kế hoạch. Chú ý "compared with" và "next quarter".
+V revenue || doanh thu
+V growth || tăng trưởng
+V expand || mở rộng
+V compared with || so với
+G Nghe bài nói rồi chọn đáp án đúng cho mỗi câu hỏi.
+B Good afternoon, everyone, and thank you for attending the quarterly meeting. I'm pleased to report that our revenue grew by twelve percent compared with the same period last year. Much of this growth came from our online store, where sales almost doubled. However, our costs also increased, mainly because of higher shipping fees. Next quarter, we plan to open two new stores in the northern region and hire thirty more employees. I want to thank each of you for your hard work. Now I'd like to invite our finance director to explain the figures in more detail.
+1 What is the main topic of the talk? = B = Kết quả kinh doanh của quý | A A A new product | B B Company results | C C A staff change | D D A building project
+2 What increased because of higher shipping fees? = D = Chi phí | A A Prices | B B Sales | C C Profits | D D Costs
+3 What will happen next quarter? = A = Mở hai cửa hàng mới và tuyển thêm nhân viên | A A New stores will open | B B Prices will fall | C C Offices will close | D D Staff will be reduced

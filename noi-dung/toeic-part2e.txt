@@ -1,0 +1,173 @@
+# t216 | Bộ 16: Công nghệ và văn phòng · Technology and Office Equipment
+TIP Câu hỏi về máy móc thường được đáp bằng cách chỉ ra nguyên nhân, nhờ người sửa hoặc hướng dẫn thao tác. Nghe các từ: install, update, password, network.
+V password || mật khẩu
+V network || mạng
+V update || cập nhật
+V back up || sao lưu
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A How do I connect to the office Wi-Fi?
+B (A) Use the password on the notice board.
+B (B) The office is on the left.
+B (C) I'm fine, thanks.
+C When was the last time you backed up your files?
+D (A) The back door is open.
+D (B) On Friday, as usual.
+D (C) Yes, they're my files.
+A Why is my computer running so slowly?
+B (A) You may need to restart it.
+B (B) The run was very long.
+B (C) It's a slow day.
+C Who can install this program for me?
+D (A) The programmer is on leave.
+D (B) The IT department can do it.
+D (C) I installed a shower.
+A Has the software been updated?
+B (A) It's an update on the news.
+B (B) Not yet. It's scheduled for tonight.
+B (C) Yes, soft music.
+C Where is the scanner?
+D (A) Next to the copier on the second floor.
+D (B) I scanned the headline.
+D (C) The scandal was big.
+A Could you reset my password?
+B (A) Of course. What's your user name?
+B (B) The word was spelled wrong.
+B (C) I passed the test.
+C What kind of laptop did you order?
+D (A) A lightweight one with a long battery life.
+D (B) I ordered a salad.
+D (C) The lap was long.
+A Is the network down again?
+B (A) No, only the third floor has a problem.
+B (B) It's a good network of friends.
+B (C) Down the street, please.
+C How many people have access to this folder?
+D (A) Only the finance team.
+D (B) I folded it twice.
+D (C) Access is on the right.
+1 = A = Dùng mật khẩu trên bảng thông báo | A A | B B | C C
+2 = B = Thứ Sáu như thường lệ | A A | B B | C C
+3 = A = Có thể phải khởi động lại | A A | B B | C C
+4 = B = Phòng IT làm được | A A | B B | C C
+5 = B = Chưa, lên lịch tối nay | A A | B B | C C
+6 = A = Cạnh máy photocopy tầng hai | A A | B B | C C
+7 = A = Tất nhiên, tên đăng nhập là gì | A A | B B | C C
+8 = A = Loại nhẹ pin lâu | A A | B B | C C
+9 = A = Chỉ tầng ba có sự cố | A A | B B | C C
+10 = A = Chỉ nhóm tài chính | A A | B B | C C
+
+# t217 | Bộ 17: Nhân sự và tuyển dụng · Human Resources and Hiring
+TIP Nghe các từ hay gặp: apply, interview, position, salary, benefits, résumé. Câu đáp tốt thường cho thông tin hoặc hẹn bước kế tiếp.
+V apply || nộp đơn
+V position || vị trí
+V salary || lương
+V benefits || phúc lợi
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When is the deadline to apply for the position?
+B (A) By the end of next week.
+B (B) I applied some cream.
+B (C) The position is on the map.
+C How many people applied for the job?
+D (A) About sixty so far.
+D (B) It's a nice job.
+D (C) The apple is red.
+A Who will interview the candidates?
+B (A) A candy shop on the corner.
+B (B) Ms. Ruiz and the department head.
+B (C) In the afternoon.
+C Does the job include health insurance?
+D (A) Yes, after three months of employment.
+D (B) The insurance is red.
+D (C) The job is by the harbor.
+A What's the starting salary?
+B (A) It depends on your experience.
+B (B) A start at seven.
+B (C) Salt and pepper, please.
+C Why did Mr. Wong leave the company?
+D (A) He received a better offer.
+D (B) By the left door.
+D (C) Yes, the company is big.
+A Could you send me the job description?
+B (A) I'll e-mail it to you today.
+B (B) It's a nice description of the sea.
+B (C) The job is done.
+C Where will the new employees have lunch?
+D (A) In the cafeteria on the ground floor.
+D (B) The lunch was fresh.
+D (C) A new employee has a new idea.
+A Do I need to bring my résumé to the interview?
+B (A) You'll need two copies.
+B (B) The interview was fun.
+B (C) I resumed the work.
+C When does the training program begin?
+D (A) The trainer is tall.
+D (B) On the first Monday of next month.
+D (C) A program on the radio.
+1 = A = Cuối tuần sau | A A | B B | C C
+2 = A = Khoảng 60 người | A A | B B | C C
+3 = B = Bà Ruiz và trưởng phòng | A A | B B | C C
+4 = A = Có, sau ba tháng làm việc | A A | B B | C C
+5 = A = Tuỳ kinh nghiệm | A A | B B | C C
+6 = A = Nhận được lời mời tốt hơn | A A | B B | C C
+7 = A = Sẽ gửi email hôm nay | A A | B B | C C
+8 = A = Ở căng tin tầng trệt | A A | B B | C C
+9 = A = Cần hai bản | A A | B B | C C
+10 = B = Thứ Hai đầu tiên của tháng sau | A A | B B | C C
+
+# t218 | Bộ 18: Tài chính và hoá đơn · Finance and Billing
+TIP Các từ về tiền: charge, invoice, payment, balance, due. Câu đáp đúng thường cho con số, hạn hoặc cách thanh toán.
+V invoice || hoá đơn
+V payment || thanh toán
+V balance || số dư
+V overdue || quá hạn
+G Nghe câu hỏi rồi chọn câu đáp lại hợp nhất. Mỗi câu có ba lựa chọn A, B, C.
+A When is the payment due?
+B (A) On the fifteenth of each month.
+B (B) A due date for the baby.
+B (C) I paid yesterday.
+C What's the balance on my account?
+D (A) A balanced diet is healthy.
+D (B) About two hundred dollars.
+D (C) The account is closed.
+A Who approved this invoice?
+B (A) The invoice is in the folder.
+B (B) The finance manager signed it this morning.
+B (C) It was a wonderful voice.
+C Can I pay in installments?
+D (A) Yes, over six months with no interest.
+D (B) I'll install it next week.
+D (C) No, the stall is closed.
+A Why was I charged twice?
+B (A) It must have been a system error.
+B (B) The charge is hot.
+B (C) Yes, I carried it twice.
+C How much is the monthly fee?
+D (A) Twelve dollars, taxes included.
+D (B) A fee for the fish.
+D (C) It's every month.
+A Is this bill overdue?
+B (A) It was due last Friday, so yes.
+B (B) The bill of a duck.
+B (C) The bus is late.
+C Where do I send the payment?
+D (A) To the address at the top of the invoice.
+D (B) Pay the man in the hall.
+D (C) A pay raise is planned.
+A Did the bank approve the loan?
+B (A) The bank is on the river.
+B (B) Not yet. They need more documents.
+B (C) I lent him a book.
+C How can I check my payment status?
+D (A) On the website under My Account.
+D (B) It was a fair status.
+D (C) The check is in the mail.
+1 = A = Ngày 15 hàng tháng | A A | B B | C C
+2 = B = Khoảng 200 đô | A A | B B | C C
+3 = B = Giám đốc tài chính ký sáng nay | A A | B B | C C
+4 = A = Trả góp sáu tháng không lãi | A A | B B | C C
+5 = A = Có thể lỗi hệ thống | A A | B B | C C
+6 = A = 12 đô đã gồm thuế | A A | B B | C C
+7 = A = Hạn là thứ Sáu tuần trước, nên quá hạn | A A | B B | C C
+8 = A = Địa chỉ ở đầu hoá đơn | A A | B B | C C
+9 = B = Chưa, cần thêm giấy tờ | A A | B B | C C
+10 = A = Trên website mục My Account | A A | B B | C C
