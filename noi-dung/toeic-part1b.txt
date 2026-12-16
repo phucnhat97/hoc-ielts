@@ -1,0 +1,247 @@
+# t126 | Photo 26: A Glass Office Building · Tòa nhà văn phòng kính
+TIP Ảnh công trình: chú ý chất liệu và hình dáng (glass, tall, modern). Câu đúng không nhắc người.
+V glass || kính
+V office building || tòa nhà văn phòng
+V street light || đèn đường
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000109441.jpg
+A (A) A building with glass windows stands beside the road.
+A (B) Some workers are cleaning the windows.
+A (C) A crowd is entering the building.
+A (D) A new sign is being installed.
+1 = A = Đúng: tòa nhà nhiều cửa kính đứng cạnh đường. Sai: không có công nhân lau kính, không có đám đông vào tòa nhà, không ai lắp biển mới. | A A | B B | C C | D D
+
+# t127 | Photo 27: A Train at the Station · Tàu ở nhà ga
+TIP Nhà ga: nghe "platform", "waiting", "boarding". Phân biệt "waiting for" (đang chờ) và "getting off" (xuống tàu).
+V platform || sân ga
+V passenger || hành khách
+V wait || chờ
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000439593.jpg
+A (A) A train is stopped at a platform.
+A (B) Passengers are getting off a bus.
+A (C) A conductor is checking the tickets.
+A (D) The tracks are being repaired.
+1 = A = Đúng: tàu đang dừng ở sân ga. Sai: hành khách không xuống xe buýt, không thấy người soát vé, đường ray không đang sửa. | A A | B B | C C | D D
+
+# t128 | Photo 28: A Woman Eating Outdoors · Người phụ nữ ăn ngoài trời
+TIP Ảnh một người: chú ý tư thế (sitting) và đồ cầm trên tay. "On her lap" là cụm hay gặp.
+V lap || đùi
+V porch || hiên nhà
+V barefoot || chân trần
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000480936.jpg
+A (A) A woman is eating while seated in a chair.
+A (B) A woman is cooking at the stove.
+A (C) A waiter is bringing some food.
+A (D) A woman is setting the table.
+1 = A = Đúng: người phụ nữ vừa ăn vừa ngồi trên ghế. Sai: cô không nấu ăn, không có người phục vụ mang đồ ăn, cô không bày bàn. | A A | B B | C C | D D
+
+# t129 | Photo 29: A Woman with an Umbrella · Người phụ nữ cầm ô
+TIP Thời tiết: "holding an umbrella" thường đi cùng "in the rain". Chú ý đường ướt và tòa nhà phía sau.
+V umbrella || ô, dù
+V brick || gạch
+V rainy || có mưa
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000313588.jpg
+A (A) A woman is holding an umbrella.
+A (B) A woman is closing a window.
+A (C) A vehicle is being loaded with boxes.
+A (D) Some people are shopping at a market.
+1 = A = Đúng: người phụ nữ đang cầm ô. Sai: cô không đóng cửa sổ, xe không đang chất hàng, không có người mua sắm ở chợ. | A A | B B | C C | D D
+
+# t130 | Photo 30: A Passenger Boat · Tàu chở khách
+TIP Ảnh tàu thuyền: phân biệt "docked" (neo ở bến) và "sailing" (đang chạy). Nhìn xem tàu có đang di chuyển không.
+V boat || tàu thuyền
+V water || nước
+V waterfront || bờ sông, ven nước
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000543300.jpg
+A (A) A boat is floating near some buildings.
+A (B) A crew is unloading cargo.
+A (C) Some passengers are swimming.
+A (D) The deck is being painted.
+1 = A = Đúng: một chiếc tàu nổi gần các tòa nhà. Sai: không có thủy thủ dỡ hàng, không có hành khách bơi, boong tàu không đang được sơn. | A A | B B | C C | D D
+
+# t131 | Photo 31: A Laptop and Books · Máy tính và sách
+TIP Ảnh trên bàn: nghe các vật đặt cùng nhau (laptop, earphones, books). Câu sai nói có người đang dùng.
+V earphones || tai nghe nhét tai
+V bookshelf || giá sách
+V table || bàn
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000553664.jpg
+A (A) A laptop is open on a table.
+A (B) A student is reading a book.
+A (C) Some books are being shelved.
+A (D) A phone is being charged.
+1 = A = Đúng: một máy tính xách tay đang mở trên bàn. Sai: không có học sinh đang đọc sách, sách không đang được xếp lên giá, không thấy điện thoại đang sạc. | A A | B B | C C | D D
+
+# t132 | Photo 32: A Man by the Water · Người đàn ông bên sông
+TIP Người đứng ngoài trời: nghe quần áo và vật cầm. "In a red jacket" và "with an umbrella" thường là chi tiết chính.
+V jacket || áo khoác
+V river || sông
+V mountain || núi
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000213033.jpg
+A (A) A man is holding an umbrella by the water.
+A (B) A man is fishing from a boat.
+A (C) A woman is taking a photograph.
+A (D) Some tourists are boarding a ferry.
+1 = A = Đúng: người đàn ông cầm ô bên mặt nước. Sai: anh không câu cá trên thuyền, không có phụ nữ chụp ảnh, không có du khách lên phà. | A A | B B | C C | D D
+
+# t133 | Photo 33: A Large Kitchen · Căn bếp lớn
+TIP Ảnh bếp trống: chú ý "island" (bàn đảo) và "appliances". "Equipped with" là cụm hay gặp.
+V island || bàn đảo (bếp)
+V appliance || thiết bị gia dụng
+V cupboard || tủ chén
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000175364.jpg
+A (A) A kitchen is equipped with appliances.
+A (B) Some chefs are preparing a meal.
+A (C) A customer is ordering lunch.
+A (D) Some dishes are being washed.
+1 = A = Đúng: căn bếp có đủ thiết bị. Sai: không có đầu bếp nấu, không có khách gọi món, không có bát đĩa đang được rửa. | A A | B B | C C | D D
+
+# t136 | Photo 36: Taking Notes · Ghi chép bên máy tính
+TIP Người làm việc: chú ý hai hành động cùng lúc ("writing", "looking at a laptop"). Mô tả đúng cả hành động và vật.
+V notebook || sổ ghi chép
+V take notes || ghi chép
+V desk || bàn làm việc
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000147415.jpg
+A (A) A woman is writing in a notebook.
+A (B) A woman is answering the phone.
+A (C) A man is shutting down a computer.
+A (D) Some papers are being photocopied.
+1 = A = Đúng: người phụ nữ đang viết vào sổ. Sai: cô không nghe điện thoại, không có đàn ông tắt máy tính, giấy tờ không đang được photo. | A A | B B | C C | D D
+
+# t137 | Photo 37: Children with Laptops · Học sinh dùng máy tính
+TIP Ảnh nhóm: nghe "in a row" và "looking down at". Từ chỉ vị trí của nhóm là chìa khóa.
+V row || hàng
+V student || học sinh
+V screen || màn hình
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000433103.jpg
+A (A) Some children are seated in a row.
+A (B) A teacher is writing on the board.
+A (C) The students are leaving the classroom.
+A (D) Some people are standing in line outside.
+1 = A = Đúng: một số em nhỏ ngồi thành hàng. Sai: không có thầy cô viết bảng, học sinh không rời lớp, không ai xếp hàng bên ngoài. | A A | B B | C C | D D
+
+# t138 | Photo 38: A Traffic Sign · Biển báo
+TIP Biển báo: nghe "sign", "prohibit", "in front of a building". Chú ý từ khóa chỉ vị trí.
+V sign || biển báo
+V prohibit || cấm
+V storefront || mặt tiền cửa hàng
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000276707.jpg
+A (A) A sign is posted in front of some buildings.
+A (B) A cyclist is riding past a store.
+A (C) Some shoppers are crossing the road.
+A (D) A shop window is being cleaned.
+1 = A = Đúng: biển báo được đặt trước các tòa nhà. Sai: không có người đi xe đạp, không có người mua sắm qua đường, cửa kính không đang được lau. | A A | B B | C C | D D
+
+# t140 | Photo 40: Lunch with Students · Ăn trưa cùng học sinh
+TIP Ảnh nhiều người: nghe "seated at desks", "wearing suits". Chọn câu đúng với nhóm chung, không phải một cá nhân.
+V suit || bộ vest
+V desk || bàn học
+V classroom || lớp học
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000484351.jpg
+A (A) Some people are seated at desks.
+A (B) Everyone is facing the whiteboard.
+A (C) A man is distributing books.
+A (D) The classroom is empty.
+1 = A = Đúng: một số người ngồi ở bàn học. Sai: không phải ai cũng quay về bảng, không có người phát sách, lớp học không trống. | A A | B B | C C | D D
+
+# t142 | Photo 42: In the Lobby · Ở sảnh tòa nhà
+TIP Sảnh: nghe "gathered", "standing", "talking". Câu nhóm thường đúng khi nói chung chung.
+V lobby || sảnh
+V gather || tụ tập
+V formal || trang trọng
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000352684.jpg
+A (A) Some people are gathered in a hallway.
+A (B) A man is operating an elevator.
+A (C) A receptionist is answering a call.
+A (D) Everyone is seated at a table.
+1 = A = Đúng: vài người tụ tập trong hành lang. Sai: không có ai đang điều khiển thang máy, không có lễ tân nghe điện thoại, không ai ngồi ở bàn. | A A | B B | C C | D D
+
+# t143 | Photo 43: A Camera and a Phone · Máy ảnh và điện thoại
+TIP Hai vật đặt cạnh nhau: nghe "next to", "beside". Hai vật có thể được nhắc theo thứ tự khác trong câu sai.
+V camera || máy ảnh
+V lens || ống kính
+V screen || màn hình
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000446207.jpg
+A (A) A camera has been placed next to a phone.
+A (B) A photographer is adjusting the lens.
+A (C) Some pictures are being printed.
+A (D) A man is talking on a phone.
+1 = A = Đúng: máy ảnh đặt cạnh điện thoại. Sai: không có nhiếp ảnh gia chỉnh ống kính, ảnh không đang được in, không ai nói điện thoại. | A A | B B | C C | D D
+
+# t144 | Photo 44: A Computer Monitor · Màn hình máy tính
+TIP Bàn làm việc: nghe "turned on", "set up", "sitting on a desk". Chú ý trạng thái của thiết bị.
+V monitor || màn hình
+V speaker || loa
+V desk || bàn
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000301421.jpg
+A (A) A monitor is set up on a desk.
+A (B) An employee is shutting the door.
+A (C) Some chairs are being arranged.
+A (D) A technician is carrying a screen.
+1 = A = Đúng: màn hình được đặt sẵn trên bàn. Sai: không có nhân viên đóng cửa, ghế không đang được sắp, không có kỹ thuật viên bê màn hình. | A A | B B | C C | D D
+
+# t146 | Photo 46: Utility Trucks · Xe tải công trình
+TIP Xe công trình: nghe "parked next to each other", "on a dirt road". Số lượng và vị trí là chi tiết chính.
+V truck || xe tải
+V dirt || đất
+V parked || đỗ
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000147745.jpg
+A (A) Two trucks are parked side by side.
+A (B) Workers are loading a crane.
+A (C) A driver is washing a vehicle.
+A (D) A truck is being towed.
+1 = A = Đúng: hai chiếc xe tải đỗ cạnh nhau. Sai: không có công nhân chất lên cần cẩu, không ai rửa xe, xe không bị kéo đi. | A A | B B | C C | D D
+
+# t147 | Photo 47: A Bus on a Curve · Xe buýt ở khúc cua
+TIP Giao thông: nghe "following", "behind", "around a curve". Vị trí tương đối giữa các xe quan trọng.
+V curve || khúc cua
+V follow || theo sau
+V pedestrian || người đi bộ
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000303818.jpg
+A (A) A bus is behind a car on the road.
+A (B) A driver is stepping out of a vehicle.
+A (C) Some workers are digging a hole.
+A (D) The road has been closed.
+1 = A = Đúng: xe buýt đi sau một chiếc ô tô. Sai: không có tài xế bước ra khỏi xe, không có công nhân đào hố, đường không bị đóng. | A A | B B | C C | D D
+
+# t148 | Photo 48: A Hiker · Người đi bộ đường dài
+TIP Hoạt động ngoài trời: nghe "carrying a backpack", "holding a stick". Chú ý đồ vật hiện trên người.
+V hiker || người đi bộ đường dài
+V backpack || ba lô
+V stairs || bậc thang
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000032887.jpg
+A (A) A man is holding a walking stick.
+A (B) A man is climbing into a car.
+A (C) A woman is pushing a stroller.
+A (D) Some tourists are buying tickets.
+1 = A = Đúng: người đàn ông cầm gậy đi bộ. Sai: anh không leo lên ô tô, không có phụ nữ đẩy xe nôi, không có du khách mua vé. | A A | B B | C C | D D
+
+# t149 | Photo 49: Riding a Bicycle · Đi xe đạp
+TIP Thể thao: nghe "riding", "balancing". Câu sai thường đổi sang "pushing" hoặc "carrying" chiếc xe đạp.
+V bicycle || xe đạp
+V rock || đá
+V balance || giữ thăng bằng
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000472623.jpg
+A (A) A man is riding a bicycle over rocks.
+A (B) A man is carrying a bicycle on his back.
+A (C) Some riders are waiting for a race.
+A (D) A bicycle is leaning against a wall.
+1 = A = Đúng: người đàn ông đang đạp xe trên đá. Sai: anh không vác xe, không có tay đua chờ cuộc đua, xe không dựa tường. | A A | B B | C C | D D
+

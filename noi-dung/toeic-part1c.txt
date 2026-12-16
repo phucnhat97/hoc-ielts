@@ -1,0 +1,233 @@
+# t152 | Photo 52: Empty Park Benches · Ghế đá công viên
+TIP Công viên: nghe "benches", "arranged", "in a park". Ảnh không người nên nhóm từ "Some people are..." thường sai.
+V bench || ghế dài
+V pergola || giàn cây
+V park || công viên
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000327890.jpg
+A (A) Some benches are arranged in a park.
+A (B) A gardener is trimming a hedge.
+A (C) Some children are playing on the grass.
+A (D) A man is sitting under a tree.
+1 = A = Đúng: vài chiếc ghế được bố trí trong công viên. Sai: không có người làm vườn, không có trẻ chơi trên cỏ, không có ai ngồi dưới cây. | A A | B B | C C | D D
+
+# t154 | Photo 54: A Group Photo · Chụp ảnh nhóm
+TIP Ảnh chụp nhóm: nghe "posing", "holding drinks", "standing together". "Pose" nghĩa là tạo dáng chụp ảnh.
+V pose || tạo dáng
+V photograph || bức ảnh
+V drink || đồ uống
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000412362.jpg
+A (A) Some people are posing for a picture.
+A (B) A man is serving food to guests.
+A (C) The women are seated at a table.
+A (D) A photographer is changing a lens.
+1 = A = Đúng: vài người đang tạo dáng chụp ảnh. Sai: không có người phục vụ, các cô không ngồi ở bàn, không có nhiếp ảnh gia đổi ống kính. | A A | B B | C C | D D
+
+# t155 | Photo 55: Swans on the Water · Thiên nga trên mặt nước
+TIP Động vật: nghe "swimming", "floating". Chú ý số lượng ("a group of").
+V swan || thiên nga
+V bay || vịnh
+V swim || bơi
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000031322.jpg
+A (A) Some birds are swimming in the water.
+A (B) A man is feeding the ducks.
+A (C) A boat is leaving the harbor.
+A (D) The birds are flying over a bridge.
+1 = A = Đúng: vài con chim đang bơi trên nước. Sai: không có người cho vịt ăn, không có thuyền rời cảng, chim không bay trên cầu. | A A | B B | C C | D D
+
+# t156 | Photo 56: Dinner Together · Cùng ăn tối
+TIP Bữa ăn: nghe "seated around", "having a meal". Chọn câu nói chung về cả nhóm.
+V dining table || bàn ăn
+V meal || bữa ăn
+V around || xung quanh
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000085157.jpg
+A (A) Some people are seated around a table.
+A (B) A waiter is taking an order.
+A (C) Everyone is standing by the window.
+A (D) A chef is carrying a tray.
+1 = A = Đúng: vài người ngồi quanh bàn. Sai: không có người phục vụ ghi món, không ai đứng bên cửa sổ, không có đầu bếp bê khay. | A A | B B | C C | D D
+
+# t157 | Photo 57: A Hotel Lobby · Sảnh khách sạn
+TIP Sảnh sang trọng: nghe "furniture", "rug", "chandelier". Ảnh không người: loại câu nói về người.
+V lobby || sảnh
+V rug || tấm thảm
+V chandelier || đèn chùm
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000546964.jpg
+A (A) A room is furnished with sofas and chairs.
+A (B) A guest is registering at the front desk.
+A (C) The carpet is being vacuumed.
+A (D) A man is carrying luggage upstairs.
+1 = A = Đúng: căn phòng bày sofa và ghế. Sai: không có khách đăng ký ở quầy, thảm không đang được hút bụi, không ai xách hành lý lên lầu. | A A | B B | C C | D D
+
+# t159 | Photo 59: Plates of Food · Đĩa thức ăn
+TIP Bàn ăn: nghe "plates", "glasses", "set on a table". Ảnh không người thì chọn câu "Some food is..." hoặc "Plates are...".
+V plate || đĩa
+V fork || cái nĩa
+V glass || ly
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000092053.jpg
+A (A) Some plates of food are on a table.
+A (B) A waitress is pouring a drink.
+A (C) Some guests are leaving the restaurant.
+A (D) A man is washing the glasses.
+1 = A = Đúng: vài đĩa thức ăn đặt trên bàn. Sai: không có cô phục vụ rót đồ uống, không có khách rời nhà hàng, không ai rửa ly. | A A | B B | C C | D D
+
+# t160 | Photo 60: A Police Motorcycle · Cảnh sát đi xe máy
+TIP Nghề nghiệp: nghe "police officer", "wearing a helmet", "riding". Chú ý động từ chỉ chuyển động.
+V police officer || cảnh sát
+V helmet || mũ bảo hiểm
+V ride || lái (xe)
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000499622.jpg
+A (A) A police officer is riding a motorcycle.
+A (B) A man is repairing a motorcycle.
+A (C) Some officers are directing traffic.
+A (D) A motorcycle is parked beside a bus.
+1 = A = Đúng: một cảnh sát đang lái xe máy. Sai: không có người sửa xe máy, không có cảnh sát điều tiết giao thông, xe máy không đỗ cạnh xe buýt. | A A | B B | C C | D D
+
+# t161 | Photo 61: A Boy Doing Homework · Cậu bé làm bài tập
+TIP Một người một việc: nghe "sitting on a bench", "writing". Chú ý nơi ngồi: công viên hay lớp học.
+V bench || ghế dài
+V playground || sân chơi
+V homework || bài tập về nhà
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000341921.jpg
+A (A) A boy is sitting on a bench.
+A (B) A boy is sliding down a slide.
+A (C) Some children are climbing a tree.
+A (D) A teacher is walking across the yard.
+1 = A = Đúng: cậu bé đang ngồi trên ghế dài. Sai: cậu không trượt cầu trượt, không có trẻ leo cây, không có thầy cô đi ngang sân. | A A | B B | C C | D D
+
+# t163 | Photo 63: Computer Screens · Màn hình máy tính
+TIP Bàn làm việc: đếm số màn hình. "A couple of" nghĩa là hai.
+V screen || màn hình
+V wooden desk || bàn gỗ
+V code || mã lập trình
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000371677.jpg
+A (A) Two monitors are on a desk.
+A (B) A programmer is carrying a keyboard.
+A (C) Some workers are cleaning the floor.
+A (D) A computer is being unpacked.
+1 = A = Đúng: hai màn hình đặt trên bàn. Sai: không có lập trình viên mang bàn phím, không ai lau sàn, máy tính không đang được mở thùng. | A A | B B | C C | D D
+
+# t165 | Photo 65: A Home Office · Góc làm việc tại nhà
+TIP Góc làm việc: nghe "monitors", "laptop", "keyboard". Đếm các thiết bị trước khi chọn.
+V home office || góc làm việc ở nhà
+V monitor || màn hình
+V laptop || máy tính xách tay
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000465718.jpg
+A (A) Some computer equipment is on a desk.
+A (B) A man is dialing a phone number.
+A (C) An office is being repainted.
+A (D) A woman is filing some papers.
+1 = A = Đúng: thiết bị máy tính đặt trên bàn. Sai: không có người quay số điện thoại, văn phòng không đang sơn lại, không ai sắp xếp hồ sơ. | A A | B B | C C | D D
+
+# t166 | Photo 66: A Rainy Street · Đường phố ngày mưa
+TIP Đường phố ướt: nghe "wet", "signs", "along the street". Câu có người trượt té thường sai.
+V wet || ướt
+V sign || biển báo
+V bike lane || làn xe đạp
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000093154.jpg
+A (A) Some signs are posted along a street.
+A (B) A cyclist is riding in the lane.
+A (C) Some pedestrians are waiting to cross.
+A (D) A truck is unloading at a store.
+1 = A = Đúng: vài biển báo được đặt dọc con đường. Sai: không thấy người đi xe đạp, không có người đi bộ chờ qua đường, không có xe tải dỡ hàng. | A A | B B | C C | D D
+
+# t167 | Photo 67: A Phone Call · Cuộc gọi điện thoại
+TIP Người nghe điện thoại: nghe "talking on the phone", "holding a phone to her ear". Chú ý trang phục nghề nghiệp.
+V uniform || đồng phục
+V officer || nhân viên
+V smile || cười
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000346968.jpg
+A (A) A woman is talking on a phone.
+A (B) A woman is typing on a keyboard.
+A (C) A man is giving a speech.
+A (D) A woman is putting on glasses.
+1 = A = Đúng: người phụ nữ đang nói điện thoại. Sai: cô không gõ bàn phím, không có đàn ông phát biểu, cô không đang đeo kính (cô đã đeo sẵn). | A A | B B | C C | D D
+
+# t169 | Photo 69: A Ribbon-Cutting · Lễ cắt băng khánh thành
+TIP Sự kiện: nghe "ceremony", "cutting a ribbon", "crowd". Chú ý hành động trung tâm của ảnh.
+V ribbon || dải băng
+V ceremony || buổi lễ
+V crowd || đám đông
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000005001.jpg
+A (A) Some people are cutting a ribbon.
+A (B) A man is blowing out candles.
+A (C) Some workers are building a stage.
+A (D) A band is performing on a street.
+1 = A = Đúng: vài người đang cắt băng. Sai: không có người thổi nến, không có thợ dựng sân khấu, không có ban nhạc biểu diễn. | A A | B B | C C | D D
+
+# t170 | Photo 70: Boarding a Bus · Lên xe buýt
+TIP Bến xe: nghe "boarding", "waiting at a stop". "Board" là lên (xe, tàu, máy bay).
+V board || lên (xe)
+V stop || trạm dừng
+V passenger || hành khách
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000128372.jpg
+A (A) Some passengers are boarding a bus.
+A (B) A driver is closing the garage door.
+A (C) Some people are getting off a train.
+A (D) A bus is being washed.
+1 = A = Đúng: vài hành khách đang lên xe buýt. Sai: tài xế không đóng cửa ga ra, không ai xuống tàu, xe buýt không đang được rửa. | A A | B B | C C | D D
+
+# t171 | Photo 71: A Man with a Suitcase · Người đàn ông kéo va li
+TIP Hành lý: nghe "carrying", "pulling", "wheeling". Phân biệt "carrying" (xách) và "pulling" (kéo).
+V suitcase || va li
+V street lamp || cột đèn đường
+V cafe || quán cà phê
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000422836.jpg
+A (A) A man is walking with a suitcase.
+A (B) A man is sitting at a cafe table.
+A (C) A driver is loading the trunk.
+A (D) Some travelers are checking in.
+1 = A = Đúng: người đàn ông đang đi với chiếc va li. Sai: anh không ngồi ở quán, không có tài xế chất cốp xe, không có khách làm thủ tục. | A A | B B | C C | D D
+
+# t173 | Photo 73: Vintage Motorcycles · Xe máy cổ
+TIP Triển lãm xe: nghe "parked", "on display", "next to". Người xem thường đứng, không lái.
+V vintage || cổ điển
+V display || trưng bày
+V grass || bãi cỏ
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000338219.jpg
+A (A) Some motorcycles are parked on the grass.
+A (B) A man is riding through a tunnel.
+A (C) Some mechanics are repairing engines.
+A (D) The bikes are being loaded onto a truck.
+1 = A = Đúng: vài chiếc xe máy đỗ trên bãi cỏ. Sai: không ai chạy qua đường hầm, không có thợ sửa động cơ, xe không đang chất lên xe tải. | A A | B B | C C | D D
+
+# t174 | Photo 74: Carrying a Box · Mang hộp
+TIP Người đi làm: nghe "carrying a box", "walking past". Chú ý vật đang mang và nơi đi qua.
+V carry || mang, xách
+V box || cái hộp
+V terminal || bến xe
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000202339.jpg
+A (A) A man is carrying a box.
+A (B) A man is opening a door.
+A (C) A bus is being repaired.
+A (D) Some people are buying tickets.
+1 = A = Đúng: người đàn ông đang mang một cái hộp. Sai: anh không mở cửa, xe buýt không đang được sửa, không có ai mua vé. | A A | B B | C C | D D
+
+# t175 | Photo 75: A Train through the City · Tàu chạy qua thành phố
+TIP Đường sắt: nghe "tracks", "curve", "through the city". Chú ý hướng đi và vật xung quanh.
+V track || đường ray
+V curve || đường cong
+V railway || đường sắt
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000124277.jpg
+A (A) A train is traveling on tracks.
+A (B) Some passengers are buying tickets.
+A (C) A worker is painting a bridge.
+A (D) A station is being cleaned.
+1 = A = Đúng: tàu đang chạy trên đường ray. Sai: không có hành khách mua vé, không có công nhân sơn cầu, nhà ga không đang được dọn. | A A | B B | C C | D D

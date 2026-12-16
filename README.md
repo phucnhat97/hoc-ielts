@@ -19,3 +19,8 @@ sửa lỗi ký tự, tách câu. Bản đã thay đổi cũng theo giấy phép
 
 Các bài còn lại là bài tự soạn, không lấy từ đề thi hay sách luyện thi nào. IELTS là nhãn hiệu của các đơn vị sở hữu
 IELTS; trang này không liên kết với họ.
+
+## Ảnh TOEIC Part 1 (thư mục `photo/`)
+Ảnh lấy từ bộ dữ liệu COCO 2017 (ảnh Flickr), chỉ chọn ảnh giấy phép CC BY 2.0 / CC BY-SA 2.0, đã kiểm lại giấy phép
+trên Flickr. Tác giả, liên kết gốc và giấy phép từng ảnh nằm trong `photo/credits.json` và hiện dưới ảnh trong bài học.
+Ảnh đã được chuyển sang JPEG; không chỉnh sửa nội dung. Phần mô tả và câu hỏi do người soạn tự viết.

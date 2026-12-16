@@ -1,0 +1,233 @@
+# t101 | Photo 1: An Empty Kitchen · Căn bếp không người
+TIP Ảnh không có người: nghe các câu bắt đầu bằng "There is/are" hoặc mô tả đồ vật. Câu nhắc đến người đang làm gì thì thường sai.
+V counter || mặt bàn bếp
+V cabinet || tủ bếp
+V bowl || cái tô
+G Nhìn ảnh, nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000298396.jpg
+A (A) There is a bowl on the table.
+A (B) A woman is washing the dishes.
+A (C) The cabinets are being painted.
+A (D) Some people are cooking dinner.
+1 = A = Đúng: có một cái tô trên bàn. Sai: không có người rửa bát, nấu ăn hay sơn tủ. | A A | B B | C C | D D
+
+# t103 | Photo 3: A Gas Stove · Bếp ga
+TIP Với đồ vật, câu đúng thường nêu vị trí: "next to", "on", "beside". Chú ý giới từ.
+V stove || bếp
+V utensil || dụng cụ nấu ăn
+V refrigerator || tủ lạnh
+G Nhìn ảnh, nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000384661.jpg
+A (A) Some utensils are placed beside the stove.
+A (B) A chef is cooking at the stove.
+A (C) The refrigerator is being moved.
+A (D) The oven door has been removed.
+1 = A = Đúng: dụng cụ đặt cạnh bếp. Sai: không có đầu bếp, tủ lạnh không bị dời, cửa lò vẫn còn. | A A | B B | C C | D D
+
+# t104 | Photo 4: A Man with Suitcases · Người đàn ông và hành lý
+TIP Một người đứng cạnh vật: nghe "is standing next to" và tên vật. Câu sai thường đổi vật hoặc đổi hành động thành "carrying", "buying".
+V luggage || hành lý
+V suitcase || va li
+V stand || đứng
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000341469.jpg
+A (A) A man is standing next to some suitcases.
+A (B) A man is carrying a heavy box.
+A (C) Some travelers are boarding a bus.
+A (D) A woman is packing her bag.
+1 = A = Đúng: người đàn ông đứng cạnh các va li. Sai: anh ta không bê hộp, không có khách lên xe buýt, không có phụ nữ xếp đồ. | A A | B B | C C | D D
+
+# t105 | Photo 5: A Fire Hydrant · Trụ cứu hỏa
+TIP Ảnh một vật ngoài đường: câu đúng thường nói rõ chỗ vật đặt ("on the grass", "along the road"). Câu sai thêm người hoặc xe không có trong ảnh.
+V fire hydrant || trụ cứu hỏa
+V grass || cỏ
+V sidewalk || vỉa hè
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000343315.jpg
+A (A) A fire hydrant is on a patch of grass.
+A (B) A truck is parked near the corner.
+A (C) Some workers are painting a sign.
+A (D) A man is walking across the street.
+1 = A = Đúng: trụ cứu hỏa nằm trên mảng cỏ. Sai: không có xe tải, công nhân hay người đi bộ. | A A | B B | C C | D D
+
+# t106 | Photo 6: A Clock Tower · Tòa nhà có tháp đồng hồ
+TIP Ảnh tòa nhà: chú ý tính từ (tall, brick, large) và chi tiết như "clock", "tower". Đừng chọn câu có người trong ảnh không có người.
+V tower || tháp
+V brick || gạch
+V traffic || xe cộ
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000361142.jpg
+A (A) A building with a clock tower overlooks the street.
+A (B) Some tourists are taking pictures.
+A (C) A bridge is being built across the road.
+A (D) Passengers are waiting at a bus stop.
+1 = A = Đúng: tòa nhà có tháp đồng hồ nhìn ra đường. Sai: không thấy khách du lịch chụp ảnh, không có cầu đang xây, không có hành khách chờ xe. | A A | B B | C C | D D
+
+# t107 | Photo 7: A Keyboard on a Desk · Bàn phím trên bàn
+TIP Ảnh cận cảnh đồ vật: câu đúng nêu đúng các vật nhìn thấy (keyboard, mouse). Câu sai nhắc đến người làm việc.
+V keyboard || bàn phím
+V mouse || chuột máy tính
+V wire || dây điện
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000068765.jpg
+A (A) A keyboard and a mouse are on the desk.
+A (B) A man is typing a report.
+A (C) The computer is being repaired.
+A (D) Some wires have been cut.
+1 = A = Đúng: bàn phím và chuột nằm trên bàn. Sai: không có người đang gõ, máy không đang được sửa, không thấy dây bị cắt. | A A | B B | C C | D D
+
+# t108 | Photo 8: A Gathering in the Kitchen · Tụ tập trong bếp
+TIP Ảnh nhiều người: nghe "Some people are ..." và hành động chung. Câu sai thường nói về một người làm việc không có thật.
+V gather || tụ tập
+V hold || bế, cầm
+V baby || em bé
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000397354.jpg
+A (A) Some people are gathered in a kitchen.
+A (B) A waiter is serving customers.
+A (C) Everyone is sitting at a long table.
+A (D) A man is washing the floor.
+1 = A = Đúng: một nhóm người đang tụ tập trong bếp. Sai: không có người phục vụ, mọi người đang đứng chứ không ngồi bàn dài, không ai lau sàn. | A A | B B | C C | D D
+
+# t109 | Photo 9: Buses in the Rain · Xe buýt trong mưa
+TIP Ảnh đường phố: chú ý tên phương tiện (bus, taxi) và tình trạng đường ("wet", "busy"). Nghe cả hai chi tiết.
+V taxi || taxi
+V wet || ướt
+V traffic || giao thông
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000423617.jpg
+A (A) Some vehicles are driving on a wet road.
+A (B) A bus is parked in front of a hotel.
+A (C) Pedestrians are crossing the bridge.
+A (D) A taxi driver is washing his car.
+1 = A = Đúng: xe đang chạy trên đường ướt. Sai: xe buýt không đỗ trước khách sạn, không có người đi bộ qua cầu, không ai rửa xe. | A A | B B | C C | D D
+
+# t110 | Photo 10: Chefs at Work · Đầu bếp đang làm việc
+TIP Ảnh người làm việc: chú ý đồng phục và động từ như "preparing", "wearing". Mô tả đúng cả hai thường là đáp án.
+V chef || đầu bếp
+V uniform || đồng phục
+V prepare || chuẩn bị
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000199771.jpg
+A (A) Some people in uniforms are preparing food.
+A (B) A customer is paying at the register.
+A (C) A waiter is clearing the tables.
+A (D) Some chefs are leaving the building.
+1 = A = Đúng: những người mặc đồng phục đang chuẩn bị đồ ăn. Sai: không có khách trả tiền, không ai dọn bàn, đầu bếp không đang rời đi. | A A | B B | C C | D D
+
+# t111 | Photo 11: A Man and His Motorcycle · Người đàn ông và chiếc xe máy
+TIP Ảnh người và phương tiện: phân biệt "standing next to" và "riding". Người không ngồi trên xe thì "riding" là sai.
+V motorcycle || xe máy
+V stand || đứng
+V hill || đồi
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000571264.jpg
+A (A) A man is standing beside a motorcycle.
+A (B) A man is riding down the road.
+A (C) A mechanic is repairing a wheel.
+A (D) A motorcycle is being washed.
+1 = A = Đúng: người đàn ông đứng cạnh chiếc xe máy. Sai: anh ta không đang chạy xe, không có thợ sửa bánh, xe không đang được rửa. | A A | B B | C C | D D
+
+# t113 | Photo 13: A Toaster on the Counter · Máy nướng bánh mì
+TIP Đồ dùng nhà bếp: nghe vị trí ("on the counter", "in front of"). Câu sai thường đổi vị trí hoặc đổi tên đồ vật.
+V toaster || máy nướng bánh mì
+V blender || máy xay sinh tố
+V plug || cắm điện
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000232348.jpg
+A (A) A toaster is on the kitchen counter.
+A (B) A blender is being unplugged.
+A (C) Some bread is baking in the oven.
+A (D) A man is cleaning the tiles.
+1 = A = Đúng: máy nướng bánh mì đặt trên mặt bàn bếp. Sai: máy xay không đang bị rút điện, không có bánh mì trong lò, không ai lau gạch. | A A | B B | C C | D D
+
+# t118 | Photo 18: Boats at the Marina · Thuyền ở bến du thuyền
+TIP Bến thuyền: nghe "docked", "moored", "floating". "Sailing" nghĩa là đang chạy, không phải đang đậu.
+V marina || bến du thuyền
+V dock || bến, neo đậu
+V sailboat || thuyền buồm
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000531495.jpg
+A (A) Some boats are docked at the pier.
+A (B) A ship is leaving the harbor.
+A (C) People are swimming in the water.
+A (D) A fisherman is repairing a net.
+1 = A = Đúng: các thuyền đang neo ở bến. Sai: không có tàu rời cảng, không ai bơi, không ai vá lưới. | A A | B B | C C | D D
+
+# t119 | Photo 19: A Red Room · Căn phòng tường đỏ
+TIP Phòng không có người: nghe màu sắc và đồ vật chính. Cẩn thận câu nói người ngồi, đứng hoặc đang dọn dẹp.
+V wall || tường
+V couch || ghế dài
+V armchair || ghế bành
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000578500.jpg
+A (A) Some furniture has been arranged in a room.
+A (B) A man is painting the walls.
+A (C) Some guests are talking on the couch.
+A (D) A lamp is being turned off.
+1 = A = Đúng: đồ nội thất đã được bố trí trong phòng. Sai: không ai sơn tường, không có khách nói chuyện, đèn không đang được tắt. | A A | B B | C C | D D
+
+# t121 | Photo 21: A Street Clock · Đồng hồ đường phố
+TIP Ảnh ngoài trời: nghe vật nổi bật ("clock") và nơi nó đặt ("near the road", "on the corner").
+V clock || đồng hồ
+V corner || góc đường
+V tree || cây
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000175438.jpg
+A (A) A clock stands near an intersection.
+A (B) A man is repairing the traffic light.
+A (C) Some cars are being washed.
+A (D) A crowd is waiting to cross.
+1 = A = Đúng: một chiếc đồng hồ đứng gần ngã tư. Sai: không có người sửa đèn giao thông, xe không đang được rửa, không có đám đông chờ qua đường. | A A | B B | C C | D D
+
+# t122 | Photo 22: A Workstation · Bàn làm việc nhiều màn hình
+TIP Bàn làm việc: đếm thiết bị. "Two monitors and a laptop" là chi tiết cần nghe chính xác.
+V workstation || chỗ làm việc
+V headphones || tai nghe
+V screen || màn hình
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000555009.jpg
+A (A) Some computers are set up on a desk.
+A (B) A technician is installing a printer.
+A (C) The desk is being cleared off.
+A (D) A man is putting on a jacket.
+1 = A = Đúng: máy tính được bày trên bàn. Sai: không có kỹ thuật viên lắp máy in, bàn không được dọn, không ai mặc áo khoác. | A A | B B | C C | D D
+
+# t123 | Photo 23: A Bus on the Road · Xe buýt giữa hàng cây
+TIP Ảnh xe trên đường: chú ý vị trí của xe so với cây và nhà. "Surrounded by" và "alongside" hay gặp.
+V articulated || (xe) khớp nối
+V tree-lined || có hàng cây hai bên
+V road || đường
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000568290.jpg
+A (A) A bus is traveling along a road.
+A (B) Some trees are being cut down.
+A (C) A truck is blocking the entrance.
+A (D) Passengers are waiting outside a station.
+1 = A = Đúng: xe buýt đang chạy trên đường. Sai: cây không đang bị đốn, không có xe tải chắn lối vào, không có hành khách đứng chờ ở bến. | A A | B B | C C | D D
+
+# t124 | Photo 24: Selling Ties · Bán cà vạt ở chợ
+TIP Ảnh bán hàng: nghe "selling", "displaying", "browsing". Người bán và khách khác nhau về hành động.
+V vendor || người bán hàng
+V tie || cà vạt
+V market stall || quầy hàng
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000397303.jpg
+A (A) Some merchants are sitting at a table.
+A (B) A customer is trying on a jacket.
+A (C) A man is loading boxes onto a truck.
+A (D) Some people are eating at a restaurant.
+1 = A = Đúng: những người bán hàng đang ngồi ở bàn. Sai: không có khách thử áo, không ai chất hàng lên xe tải, không ai ăn ở nhà hàng. | A A | B B | C C | D D
+
+# t125 | Photo 25: Oranges in a Bowl · Cam trong tô
+TIP Ảnh thức ăn: nghe tên đồ ăn và vật chứa ("in a bowl", "on a plate"). Câu sai đổi sang món khác.
+V orange || quả cam
+V fruit bowl || tô trái cây
+V wooden || bằng gỗ
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000290081.jpg
+A (A) Some oranges are in a glass bowl.
+A (B) A woman is peeling an apple.
+A (C) A basket of bread is on the shelf.
+A (D) Some juice is being poured.
+1 = A = Đúng: những quả cam trong một cái tô thủy tinh. Sai: không có người gọt táo, không có giỏ bánh mì, nước ép không đang được rót. | A A | B B | C C | D D

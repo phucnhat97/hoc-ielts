@@ -1,0 +1,182 @@
+# t176 | Photo 76: A Guitarist on Stage · Nghệ sĩ guitar trên sân khấu
+TIP Biểu diễn: nghe "playing", "performing", "in front of a microphone". Phân biệt nhạc cụ.
+V guitar || đàn guitar
+V microphone || micro
+V stage || sân khấu
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000411953.jpg
+A (A) A man is playing a guitar.
+A (B) A man is tuning a piano.
+A (C) Some people are dancing on a stage.
+A (D) A singer is signing autographs.
+1 = A = Đúng: người đàn ông đang chơi guitar. Sai: không có người lên dây đàn piano, không có người nhảy trên sân khấu, không ai ký tặng. | A A | B B | C C | D D
+
+# t177 | Photo 77: Vases of Flowers · Bình hoa
+TIP Hoa và bàn: nghe "vases", "flowers", "on a table". Số lượng bình cần chính xác.
+V vase || bình hoa
+V flower || hoa
+V bouquet || bó hoa
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000213224.jpg
+A (A) Some flowers are in vases on a table.
+A (B) A woman is watering the plants.
+A (C) A florist is wrapping a bouquet.
+A (D) Some vases are being packed.
+1 = A = Đúng: hoa cắm trong bình trên bàn. Sai: không có người tưới cây, không có người gói hoa, bình không đang được đóng gói. | A A | B B | C C | D D
+
+# t179 | Photo 79: A Bus among Trees · Xe buýt giữa hàng cây
+TIP Phương tiện ngoài trời: nghe "surrounded by trees", "on a busy street". Nhìn thêm xe khác trong ảnh.
+V trolley || xe buýt điện
+V street || đường phố
+V surrounded || được bao quanh
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000124798.jpg
+A (A) A bus is traveling down a busy street.
+A (B) A bus is being loaded with cargo.
+A (C) Some cars are parked in a garage.
+A (D) A man is crossing the road with a cart.
+1 = A = Đúng: xe buýt đang chạy trên đường đông. Sai: xe buýt không đang chất hàng, ô tô không đỗ trong ga ra, không có người đẩy xe qua đường. | A A | B B | C C | D D
+
+# t180 | Photo 80: Sitting on a Bench · Ngồi trên ghế đá
+TIP Người nhìn từ phía sau: nghe "sitting on a bench", "looking at". Câu sai đổi hoạt động thành "walking", "standing".
+V bench || ghế dài
+V blossom || hoa nở
+V view || khung cảnh
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000349184.jpg
+A (A) A woman is sitting on a bench.
+A (B) A woman is walking along a path.
+A (C) Some workers are cutting the grass.
+A (D) A man is standing near a fountain.
+1 = A = Đúng: người phụ nữ đang ngồi trên ghế đá. Sai: cô không đi dọc lối, không có công nhân cắt cỏ, không có người đứng gần đài phun nước. | A A | B B | C C | D D
+
+# t181 | Photo 81: A Hotel Suite · Phòng suite khách sạn
+TIP Phòng khách sạn: nghe "bed", "desk", "sofa". Ảnh không người: loại câu về khách đang làm gì.
+V suite || phòng suite
+V dresser || tủ ngăn kéo
+V desk || bàn làm việc
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000218091.jpg
+A (A) A bed is next to a desk.
+A (B) A housekeeper is changing the sheets.
+A (C) A guest is unpacking a suitcase.
+A (D) A lamp is being turned on.
+1 = A = Đúng: giường nằm cạnh một cái bàn. Sai: không có người dọn phòng thay ga, không có khách mở va li, đèn không đang được bật. | A A | B B | C C | D D
+
+# t182 | Photo 82: A Wedding Walk · Đi bên cô dâu chú rể
+TIP Cặp đôi: nghe "bride and groom", "holding an umbrella over". Người thứ ba thường làm hành động khác.
+V bride || cô dâu
+V groom || chú rể
+V umbrella || ô, dù
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000496854.jpg
+A (A) A couple is walking down a street.
+A (B) A man is selling flowers.
+A (C) Some guests are entering a church.
+A (D) A car is being decorated.
+1 = A = Đúng: một cặp đôi đang đi trên đường. Sai: không có người bán hoa, khách không vào nhà thờ, xe không đang được trang trí. | A A | B B | C C | D D
+
+# t183 | Photo 83: A Statue on a Bench · Bức tượng trên ghế
+TIP Đồ vật bất ngờ: nghe "statue", "bench", "car". Câu đúng chỉ mô tả vật thật sự có.
+V statue || bức tượng
+V bench || ghế dài
+V plaza || quảng trường
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000181816.jpg
+A (A) A statue is seated on a bench.
+A (B) A man is repairing the bench.
+A (C) Some children are climbing a fountain.
+A (D) A tourist is taking a seat.
+1 = A = Đúng: một bức tượng đang ngồi trên ghế. Sai: không có người sửa ghế, không có trẻ leo đài phun nước, không có du khách ngồi xuống. | A A | B B | C C | D D
+
+# t184 | Photo 84: Stacked Luggage · Chồng hành lý
+TIP Hành lý: nghe "stacked", "piled up", "on the sidewalk". "Stack" nghĩa là xếp chồng.
+V trunk || rương
+V stack || xếp chồng
+V sidewalk || vỉa hè
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000179174.jpg
+A (A) Some suitcases are piled up on the ground.
+A (B) A porter is pushing a cart.
+A (C) A woman is packing a bag.
+A (D) Some travelers are checking in.
+1 = A = Đúng: vài chiếc va li xếp chồng trên mặt đất. Sai: không có người khuân vác đẩy xe, không có người xếp đồ, không có khách làm thủ tục. | A A | B B | C C | D D
+
+# t185 | Photo 85: A Tugboat on the River · Tàu kéo trên sông
+TIP Tàu thuyền: nghe "river", "skyline", "sailing". Chú ý nền phía sau tàu.
+V tugboat || tàu kéo
+V skyline || đường chân trời thành phố
+V river || sông
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000395633.jpg
+A (A) A boat is sailing on a river.
+A (B) Some passengers are boarding a ferry.
+A (C) Some workers are painting a ship.
+A (D) A bridge is being built.
+1 = A = Đúng: một chiếc tàu đang chạy trên sông. Sai: không có hành khách lên phà, không có công nhân sơn tàu, cầu không đang xây. | A A | B B | C C | D D
+
+# t186 | Photo 86: A Row of Chairs · Hàng ghế gỗ
+TIP Hàng ghế: nghe "line of chairs", "some women are sitting". Cẩn thận số người và vị trí.
+V chair || ghế
+V row || hàng
+V bicycle || xe đạp
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000351530.jpg
+A (A) Some chairs are lined up in a row.
+A (B) A man is repairing a bicycle.
+A (C) Some people are standing in a line.
+A (D) A woman is carrying chairs inside.
+1 = A = Đúng: vài chiếc ghế xếp thành hàng. Sai: không có người sửa xe đạp, không ai đứng xếp hàng, không có người mang ghế vào trong. | A A | B B | C C | D D
+
+# t187 | Photo 87: A Man Waving · Người đàn ông vẫy tay
+TIP Cử chỉ: nghe "waving", "raising his hand". Chú ý trang phục (raincoat, boots).
+V wave || vẫy tay
+V raincoat || áo mưa
+V boots || ủng
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000340451.jpg
+A (A) A man is waving from a bench.
+A (B) A man is putting on his boots.
+A (C) A woman is feeding the birds.
+A (D) Some people are jogging along the road.
+1 = A = Đúng: người đàn ông đang vẫy tay trên ghế. Sai: anh không đi ủng, không có người phụ nữ cho chim ăn, không có người chạy bộ. | A A | B B | C C | D D
+
+# t188 | Photo 88: Walking in the Rain · Đi bộ dưới mưa
+TIP Mưa: nghe "walking with an umbrella", "in the rain". Chú ý hướng đi: từ phía sau.
+V umbrella || ô, dù
+V rain || mưa
+V wall || bức tường
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000402774.jpg
+A (A) A woman is walking with an umbrella.
+A (B) A woman is closing her umbrella.
+A (C) Some people are waiting at a station.
+A (D) A man is pushing a stroller.
+1 = A = Đúng: người phụ nữ đang đi với chiếc ô. Sai: cô không gấp ô, không có người chờ ở ga, không có người đẩy xe nôi. | A A | B B | C C | D D
+
+# t189 | Photo 89: Checking Phones · Xem điện thoại
+TIP Nhiều người cùng xem điện thoại: nghe "looking at their phones", "seated at a table". Chú ý số người.
+V cell phone || điện thoại di động
+V notebook || sổ tay
+V table || bàn
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000537270.jpg
+A (A) Some people are looking at their phones.
+A (B) A teacher is handing out papers.
+A (C) Everyone is writing on a board.
+A (D) Two men are shaking hands.
+1 = A = Đúng: vài người đang nhìn điện thoại. Sai: không có thầy cô phát giấy, không ai viết bảng, không có hai người bắt tay. | A A | B B | C C | D D
+
+# t191 | Photo 91: People around a Boat · Mọi người quanh con thuyền
+TIP Bờ sông: nghe "standing around", "next to a boat", "riverbank". Phân biệt "on" và "next to" boat.
+V riverbank || bờ sông
+V boat || thuyền
+V group || nhóm
+G Nghe bốn câu mô tả rồi chọn câu mô tả đúng nhất.
+IMG 000000511599.jpg
+A (A) Some people are standing near a boat.
+A (B) A man is swimming across a river.
+A (C) Some children are fishing from a bridge.
+A (D) A ferry is leaving the dock.
+1 = A = Đúng: vài người đang đứng gần một chiếc thuyền. Sai: không có người bơi qua sông, không có trẻ câu cá từ cầu, phà không rời bến. | A A | B B | C C | D D
+

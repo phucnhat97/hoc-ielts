@@ -158,6 +158,22 @@ def shuffle_options(seed, questions):
         q["answer"] = "ABCD"[target]
 
 
+def shuffled_photo(seed, number, script, questions):
+    """Part 1: xáo bốn câu mô tả (đáp án đúng luôn viết đầu tiên), vị trí đúng rải đều A–D theo số bài."""
+    import random
+    rng = random.Random("p1" + seed)
+    who = "ABCDEF"[number % 6]          # đổi giọng Mỹ/Anh, nam/nữ theo bài
+    texts = [LABEL.sub("", t) for _, t in script]
+    assert len(texts) == 4 and len(questions) == 1 and questions[0]["answer"] == "A", seed
+    right, others = texts[0], texts[1:]
+    rng.shuffle(others)
+    target = (number + 1) % 4
+    order = others[:target] + [right] + others[target:]
+    questions[0]["answer"] = "ABCD"[target]
+    questions[0]["opts"] = [[x, x] for x in "ABCD"]
+    return [(who, f"({'ABCD'[i]}) {t}") for i, t in enumerate(order)]
+
+
 def chunks(items, kind):
     """Chia danh sách dài thành từng nhóm 10 bài để dễ tìm."""
     if len(items) <= 12:
@@ -168,16 +184,21 @@ def chunks(items, kind):
 def toeic():
     """TOEIC: nghe Part 2, 3, 4 (nhiều bài) và đọc Part 7."""
     courses, reads, tracks = [], {}, {}
-    names = {"t2": ("Part 2 · Hỏi và đáp", "Nghe câu hỏi rồi chọn câu đáp lại hợp nhất trong A, B, C. Mỗi bài 10 câu, đề không in chữ như đề thật."),
+    names = {"t1": ("Part 1 · Mô tả hình ảnh", "Nhìn ảnh, nghe bốn câu mô tả rồi chọn câu đúng nhất. Ảnh có giấy phép Creative Commons, mỗi ảnh ghi tên tác giả."),
+             "t2": ("Part 2 · Hỏi và đáp", "Nghe câu hỏi rồi chọn câu đáp lại hợp nhất trong A, B, C. Mỗi bài 10 câu, đề không in chữ như đề thật."),
              "t3": ("Part 3 · Hội thoại ngắn", "Nghe cuộc trò chuyện giữa 2 đến 3 người ở chỗ làm, mỗi bài 3 câu hỏi 4 lựa chọn."),
              "t4": ("Part 4 · Bài nói ngắn", "Thông báo, tin nhắn thoại, quảng cáo, buổi giới thiệu... mỗi bài 3 câu hỏi 4 lựa chọn.")}
-    for key, name in (("t2", "toeic-part2"), ("t3", "toeic-part3"), ("t4", "toeic-part4")):
+    credits = json.loads((HERE / "photo" / "credits.json").read_text(encoding="utf-8")) if (HERE / "photo" / "credits.json").exists() else {}
+    for key, name in (("t1", "toeic-part1"), ("t2", "toeic-part2"), ("t3", "toeic-part3"), ("t4", "toeic-part4")):
         items = []
         for item in lessons(name):
             tip = next((v for t, v in item["rows"] if t == "TIP"), None)
             script = [(t, v) for t, v in item["rows"] if t in ("A", "B", "C", "D", "E", "F")]
             questions = [question(t, v) for t, v in item["rows"] if t.isdigit()]
-            if key == "t2":
+            image = next((v for t, v in item["rows"] if t == "IMG"), None)
+            if key == "t1":
+                script = shuffled_photo(item["id"], int(item["id"][3:]), script, questions)
+            elif key == "t2":
                 script = shuffled(item["id"], script, questions)
             else:
                 shuffle_options(item["id"], questions)
@@ -185,7 +206,8 @@ def toeic():
                       "tracks": [], "questions": questions, "pages": None,
                       "answer_pages": None,
                       "doc": {"type": "listening", "guide": next(v for t, v in item["rows"] if t == "G"),
-                              "script": [[t, v] for t, v in script], "two": len({t for t, _ in script}) > 1}}
+                              "script": [[t, v] for t, v in script], "two": len({t for t, _ in script}) > 1,
+                              **({"img": "photo/" + image, "credit": credits[image]} if image else {})}}
             tracks[item["id"]] = [(t, s) for t, v in script for s in split(LABEL.sub("", v))]
             lesson["tracks"] = [{"id": item["id"], "label": item["title"].split(" · ")[0], "note": None, "page": None}]
             items.append(lesson)
@@ -202,6 +224,7 @@ def toeic():
     courses.append({"id": "p-t7", "title": "TOEIC Reading Part 7", "desc": "Email, thông báo, quảng cáo, bản ghi nhớ kèm câu hỏi dạng thi và chỗ chứng minh trong bài",
                     "sections": [{"title": f"{len(items)} bài đọc", "lessons": items}]})
     plan = []
+    photos = iter(l["id"] for sec in courses[0]["sections"] for l in sec["lessons"])
     for week in TOEIC_PLAN.split("|"):
         ids = ["p-" + x for x in week.replace("/", " ").split()]
         if "/" in week:
@@ -212,6 +235,7 @@ def toeic():
             groups = [[ids[0]], [ids[1], ids[2]], [ids[3]], [ids[4]], [ids[5]]] if len(ids) == 6 else [[x] for x in ids]
         known_now = {l["id"] for c in courses for sec in c["sections"] for l in sec["lessons"]}
         groups = [[x for x in g if x in known_now] for g in groups]
+        groups = [g + [p] if (p := next(photos, None)) else g for g in groups]
         days = [{"lessons": g, "note": ""} for g in groups if g]
         if days:
             plan.append({"days": days})
@@ -469,7 +493,7 @@ def record(tracks, vi):
         parts, out, at, last = [], [], 0.4, None
         parts.append(np.zeros(int(24000 * 0.4), np.float32))
         for who, text in rows:
-            gap = 0.0 if last is None else (0.75 if who != last else 0.35)
+            gap = 0.0 if last is None else (0.75 if who != last else (1.2 if re.match(r'p-t(1\d\d|200)$', tid) else 0.35))
             parts.append(np.zeros(int(24000 * gap), np.float32))
             at += gap
             wav = np.concatenate([np.asarray(a, np.float32) for _, _, a in pipes["a" if voices[who][0] == "a" else "b"](text, voice=voices[who], speed=0.95)])
