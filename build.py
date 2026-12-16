@@ -435,7 +435,36 @@ def library(corpus):
         odd = [w for w in set(re.findall(r"(?<![\w’'-])[a-z]{1,}(?![\w’'-])", everything)) if not fix.known(w)]
         if odd:
             print(name, "·", " ".join(sorted(odd)[:14]))
+    own_topics(topics, reads)
     return topics, reads
+
+
+def own_topics(topics, reads):
+    """Chủ đề bài đọc tự soạn: noi-dung/chude-*.txt. Mỗi bài một mức (e dễ, i vừa, a khó).
+    Dòng '# Tên chủ đề'; mỗi bài '@ mức | Tiêu đề | Nghĩa | từ=nghĩa; từ=nghĩa' rồi các đoạn văn, mỗi đoạn một dòng."""
+    seen = {}
+    for path in sorted(SRC.glob("chude-*.txt")):
+        for block in re.split(r"(?m)^(?=# )", path.read_text(encoding="utf-8")):
+            if not block.strip():
+                continue
+            head, *body = block.strip().split("\n@ ")
+            title_t = head[2:].strip()
+            if title_t not in seen:
+                seen[title_t] = {"title": title_t, "items": []}
+                topics.append(seen[title_t])
+            topic, n_topic = seen[title_t], list(seen).index(title_t) + 1
+            for piece in body:
+                n = len(topic["items"]) + 1
+                first, *paras = piece.strip().splitlines()
+                lv, title, vi, keys = [x.strip() for x in (first.split("|") + [""])[:4]]
+                assert lv in ("e", "i", "a") and title and vi, (path.name, first)
+                paras = [x.strip() for x in paras if x.strip()]
+                assert 2 <= len(paras) <= 4, (path.name, title)
+                code = f"rd-t{n_topic:02d}-{n:02d}"
+                kv = [k.split("=", 1) for k in keys.split(";") if "=" in k]
+                reads[code] = {"title": title, "vi": vi, "keys": [[a.strip(), b.strip()] for a, b in kv], lv: [split(x) for x in paras]}
+                words = len(re.findall(r"\w+", " ".join(paras)))
+                topic["items"].append([code, title, vi, *(words if k == lv else 0 for k in "eia")])
 
 
 # ---------- dịch, thu giọng ----------

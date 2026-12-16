@@ -1,0 +1,74 @@
+# Tội phạm và pháp luật
+@ e | Stolen Bicycle | Chiếc xe đạp bị mất | bicycle=xe đạp; lock=khoá; report=trình báo
+Someone stole my bicycle from outside the library. I had only used a thin lock. I was angry and sad because I loved that bike.
+I reported it to the police, but they could not find it. Now I buy a strong lock and park in a safe place.
+@ i | Pickpockets in Tourist Cities | Móc túi ở các thành phố du lịch | tourist=du khách; crowded=đông đúc; bag=túi xách
+Crowded places such as markets and metro stations are popular with pickpockets, who target tourists because they are busy looking at maps and sights. A thief can take a phone in a few seconds without being noticed.
+To stay safe, keep your bag closed and in front of you, and avoid carrying large amounts of cash. If someone bumps into you, check your pockets immediately.
+@ a | The Ethics of Plea Bargaining | Đạo đức của việc thương lượng nhận tội | plea bargain=thương lượng nhận tội; prosecutor=công tố viên; coerce=ép buộc
+In several countries, most criminal cases never reach a full trial. Instead, defendants agree to plead guilty in exchange for a lighter sentence, a practice known as plea bargaining.
+The system saves time and money, and it spares victims the ordeal of giving evidence. Yet critics argue that it places enormous pressure on defendants, who may admit to crimes they did not commit rather than risk a far harsher punishment.
+Some legal scholars therefore call for tighter oversight, such as judicial review of every agreement. Without such safeguards, they warn, justice may be decided in negotiating rooms rather than in open court.
+@ e | Fire Safety | An toàn cháy nổ | fire=lửa; alarm=chuông báo; exit=lối thoát
+At school, we had a fire drill. The alarm rang loudly, and we left the building quickly. We did not run or push.
+Outside, our teacher counted everyone. All the students were safe. We learned that knowing the exit is important.
+@ i | Drug Policy: Punishment or Treatment? | Chính sách ma tuý: trừng phạt hay điều trị? | addiction=nghiện; treatment=điều trị; illegal=bất hợp pháp
+Countries disagree about the best way to deal with illegal drugs. Some impose long prison sentences for possession, while others treat addiction as a health problem and offer medical help instead.
+Portugal, for example, stopped treating personal drug use as a crime in 2001. Deaths and infections fell, suggesting that treatment can be more effective than punishment, although the issue remains controversial.
+@ a | The Challenge of Policing Large Public Events | Thách thức khi giữ an ninh sự kiện lớn | crowd control=kiểm soát đám đông; proportionate=tương xứng; deploy=triển khai
+Concerts, football matches and political rallies bring together tens of thousands of people, and a small incident can quickly escalate. Police planners must therefore weigh the need for security against the right of citizens to gather peacefully.
+Modern strategies emphasise communication and prevention: liaison officers talk with organisers in advance, and visible but relaxed patrols are used to reassure rather than provoke. Heavy-handed tactics, experience shows, often create the very disorder they are designed to stop.
+Technology also plays a growing part, with drones and crowd-monitoring software helping commanders to spot dangerous crowding early. Civil-liberty groups, however, remind authorities that any measures should be proportionate and open to scrutiny.
+@ e | Lost Child | Em bé bị lạc | lost=bị lạc; search=tìm kiếm; stranger=người lạ
+At the market, a small boy was crying. He could not find his mother. I told a security guard, and he made an announcement.
+After five minutes, a woman ran to the boy and hugged him. Everyone was relieved. Remember never to go with a stranger.
+@ i | Identity Theft: How to Protect Yourself | Trộm danh tính: cách tự bảo vệ | identity=danh tính; personal data=dữ liệu cá nhân; shred=cắt nhỏ
+Identity theft happens when someone uses your personal details, such as your name or bank number, to borrow money or buy goods. Victims may spend months repairing the damage to their credit record.
+You can reduce the risk by destroying old bills, keeping your documents safe and checking your bank statements every month. Be careful about what you share on social media, as even small details may help a criminal.
+@ a | White-Collar Crime: Hidden but Harmful | Tội phạm cổ cồn trắng: kín đáo nhưng tai hại | fraud=gian lận; embezzlement=biển thủ; regulator=cơ quan quản lý
+When people think of crime, they usually picture burglars or street violence. Yet offences committed by professionals in the course of their work, such as fraud, embezzlement and insider trading, can cause enormous losses.
+Because these offences are complex and often involve respectable people, they are difficult to detect and prosecute. A single financial scandal can wipe out the savings of thousands of ordinary families, as the collapse of several large companies has shown.
+Regulators argue that stronger auditing and tougher penalties are essential. Others suggest that the culture of an organisation matters just as much, since staff are less likely to cheat in firms that reward honesty and protect those who speak up.
+@ e | My Neighbour's Alarm | Chuông báo động nhà hàng xóm | alarm=chuông báo động; noise=tiếng ồn; burglar=kẻ trộm
+At three o'clock in the morning, my neighbour's alarm began to ring. It was very loud, and the whole street woke up. We thought a burglar was inside.
+The police came quickly, but it was a mistake. The cat had knocked a vase over. Everyone laughed in the morning.
+@ i | Women and Safety in Public Spaces | Phụ nữ và sự an toàn nơi công cộng | harassment=quấy rối; public transport=giao thông công cộng; report=báo cáo
+Many women say they feel unsafe on public transport or in dark streets after work. Harassment is often ignored, and some victims do not report it because they fear that nobody will take them seriously.
+Some cities have introduced women-only carriages, better lighting and special phone apps. Campaigners add that changing attitudes is equally important, since safety depends on how people behave as well as on equipment.
+@ a | Wildlife Crime: A Global Threat | Tội phạm động vật hoang dã: mối đe doạ toàn cầu | poaching=săn trộm; endangered=có nguy cơ tuyệt chủng; trafficking=buôn lậu
+The illegal trade in wildlife is estimated to be worth billions of dollars a year, putting it among the most profitable forms of organised crime. Elephants are killed for their ivory, and rare birds and reptiles are smuggled for the pet market.
+The consequences go beyond individual animals. Poaching can push entire species to the brink of extinction and damage ecosystems that local communities depend on for their livelihoods.
+Conservationists believe that reducing demand is as important as arresting poachers. Public campaigns in consumer countries, together with stronger penalties for traffickers, have begun to produce results, although progress is slow.
+@ e | The Honest Shopkeeper | Người bán hàng trung thực | change=tiền thừa; mistake=nhầm lẫn; honest=trung thực
+I bought a pen at the shop, but the shopkeeper gave me too much change. I counted the money at home and saw the mistake.
+The next day I went back and returned the extra coins. He smiled and gave me a free sweet. Honesty is always the best choice.
+@ i | The Death Penalty Debate | Cuộc tranh luận về án tử hình | execution=sự hành quyết; innocent=vô tội; abolish=bãi bỏ
+Whether the state should have the power to execute criminals is one of the most disputed questions in law. Supporters say it gives justice to victims and prevents the worst offenders from ever harming anyone again.
+Opponents point out that mistakes happen and that an innocent person cannot be brought back to life. More than two-thirds of the world's countries have now abolished the death penalty in law or practice.
+@ a | Artificial Intelligence in the Justice System | Trí tuệ nhân tạo trong hệ thống tư pháp | algorithm=thuật toán; bias=thiên kiến; transparency=sự minh bạch
+Courts and police forces are beginning to use algorithms to predict where crimes may occur or to estimate whether a defendant is likely to reoffend. Proponents claim that such tools are more consistent than human judgement, which can be influenced by tiredness or prejudice.
+Yet algorithms learn from historical data, and if that data reflects past discrimination, the software may reproduce it. Several investigations have found that some systems assigned higher risk scores to members of minority groups with similar records.
+Lawyers also object that defendants cannot challenge a decision when the calculation is a trade secret. For these reasons, many experts argue that such tools should only advise judges, never replace them.
+@ e | Jury Duty | Nghĩa vụ bồi thẩm | duty=nghĩa vụ; serious=nghiêm túc; decide=quyết định
+My aunt received a letter asking her to be on a jury. She was nervous because it is an important job. She went to court for a week.
+She listened carefully to everybody and then talked with the other jurors. They decided together. She said it was a hard but valuable experience.
+@ i | Why Some People Do Not Report Crime | Vì sao có người không trình báo tội phạm | fear=nỗi sợ; embarrassed=xấu hổ; trust=niềm tin
+Official statistics show only part of the crime that really takes place, because many victims never contact the police. Some think that the offence was too small, while others fear revenge or feel embarrassed about what happened.
+A lack of trust in the authorities also plays a role. When people believe that nothing will be done, they stop reporting, and this makes it harder for the police to understand and prevent crime.
+@ a | Copyright and the Culture of Piracy | Bản quyền và văn hoá vi phạm bản quyền | intellectual property=sở hữu trí tuệ; infringement=sự vi phạm; royalty=tiền bản quyền
+The internet has made it effortless to copy music, films and software, and millions of people download them without paying. Creators argue that piracy threatens their livelihood, particularly independent artists who earn only small royalties.
+Defenders of free sharing reply that much piracy comes from high prices or restricted availability, and that it would fall if legal services were cheaper and more convenient. Evidence from streaming platforms seems to support this view, as illegal downloading dropped where affordable subscriptions arrived.
+Lawmakers face the difficult task of protecting intellectual property without limiting legitimate access to knowledge. Most agree that heavy penalties for individual users are less effective than offering attractive legal alternatives.
+@ e | Seat Belts | Dây an toàn | seat belt=dây an toàn; accident=tai nạn; law=luật
+In my country, it is the law to wear a seat belt. When I get into a car, I put it on immediately. My little sister has her own special seat.
+My father says seat belts save lives. After an accident last year, he was not hurt because he wore one.
+@ i | Community Service as Punishment | Lao động công ích như một hình phạt | community service=lao động công ích; offender=người phạm tội; useful=có ích
+Instead of sending minor offenders to prison, some courts order them to do unpaid work, such as cleaning parks or helping in charities. This allows them to repay the community and to keep their jobs and families.
+Studies suggest that people who complete community service are less likely to reoffend than those who spend a short time in prison. It is also much cheaper for the taxpayer.
+@ a | Human Rights and National Security | Nhân quyền và an ninh quốc gia | civil liberties=quyền tự do dân sự; counter-terrorism=chống khủng bố; balance=sự cân bằng
+After major terrorist attacks, governments often introduce new powers, such as extended detention or the monitoring of communications, in the name of national security. Many citizens accept these measures in the belief that they will be safer.
+However, human-rights organisations warn that emergency powers have a tendency to become permanent, and that innocent people may be affected by surveillance or wrongly accused. Once a freedom is surrendered, they argue, it is seldom restored.
+The challenge for democracies is to find a balance. Independent oversight, time limits on special powers and the right to challenge decisions in court are commonly proposed as safeguards that protect security without sacrificing principle.
+@ i | Becoming a Lawyer | Trở thành luật sư | qualify=đủ tư cách; client=thân chủ; argue=tranh luận
+Lawyers give advice to people and companies and speak for them in court. To qualify, students usually study law at university and then train for several years in a law firm.
+The work can be stressful, with long hours and heavy responsibility. Yet many lawyers find it rewarding to help clients solve difficult problems and to defend their rights.

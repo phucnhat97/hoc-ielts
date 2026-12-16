@@ -1,0 +1,71 @@
+# Tội phạm và pháp luật
+@ e | A Robbery in Our Street | Một vụ cướp trên phố chúng tôi | robbery=vụ cướp; police=cảnh sát; witness=nhân chứng
+Last night, there was a robbery at the corner shop. Two men came in and took money from the till. The shop owner was frightened, but nobody was hurt.
+The police arrived in ten minutes. They asked a woman who saw everything to tell them what happened. Now we lock our doors more carefully.
+@ i | Why Do People Commit Crime? | Vì sao người ta phạm tội? | poverty=sự nghèo đói; motive=động cơ; deter=ngăn chặn
+There is no single reason why people break the law. Some commit crimes because of poverty and a lack of opportunities, while others are influenced by friends or by the environment they grow up in.
+Experts also point to personal factors, such as anger or addiction. Because the causes are so varied, many criminologists argue that crime is best reduced by improving education and jobs, as well as by punishing offenders.
+@ a | Does Harsh Punishment Reduce Crime? | Hình phạt nặng có giảm tội phạm không? | deterrent=biện pháp răn đe; sentence=bản án; reoffend=tái phạm
+Politicians often claim that longer prison sentences are the surest way to cut crime. The logic seems straightforward: if the penalty is severe enough, potential offenders will think twice. Criminological research, however, suggests that the picture is more complicated.
+Studies in several countries find that the certainty of being caught matters far more than the severity of the sentence. Many offenders act impulsively and do not consider the consequences, so a harsher penalty has little effect on their decisions.
+Moreover, long sentences may even increase reoffending, because prisoners lose jobs and family ties and meet other criminals. Consequently, a growing number of experts support a balanced approach combining fair punishment with rehabilitation.
+@ e | The Lost Wallet | Chiếc ví bị mất | wallet=ví; honest=trung thực; return=trả lại
+Yesterday I found a wallet on the bus. There was some money and a card inside. I looked at the card and saw the owner's name.
+I took the wallet to the police station. The next day, the owner called to thank me. He was very happy. Being honest feels good.
+@ i | The Rise of Online Fraud | Sự gia tăng lừa đảo trực tuyến | scam=trò lừa đảo; victim=nạn nhân; password=mật khẩu
+Online fraud is one of the fastest-growing crimes in the world. Criminals send emails or messages that look genuine, hoping to persuade people to share their bank details or passwords.
+Anyone can become a victim, but a few simple habits give good protection. Never click links from unknown senders, use a different password for each account, and remember that an offer that seems too good to be true usually is.
+@ a | Cybercrime and the Limits of Policing | Tội phạm mạng và giới hạn của việc truy quét | jurisdiction=thẩm quyền pháp lý; anonymity=sự ẩn danh; encryption=mã hoá
+Cybercrime now costs the global economy hundreds of billions of dollars every year, and the figure is rising. Unlike traditional offences, online crimes can be committed from the other side of the world, which makes investigation and prosecution extremely difficult.
+Police forces face several obstacles. Offenders hide behind anonymity tools and encryption, while the legal systems of different countries do not always cooperate. A criminal group may operate legally in one state while targeting victims in another.
+International agreements and specialised units have improved matters, but experts agree that prevention remains essential. Companies that train employees and update their systems regularly can stop the majority of attacks before any damage is done.
+@ e | A Day in Court | Một ngày ở toà án | judge=thẩm phán; lawyer=luật sư; trial=phiên toà
+My uncle is a lawyer, and last week I visited his court. The room was large and quiet. The judge sat at the front and wore a black robe.
+My uncle spoke clearly and politely. Everyone listened. I learned that a trial must be fair for every person.
+@ i | How the Jury System Works | Chế độ bồi thẩm đoàn vận hành ra sao | jury=bồi thẩm đoàn; verdict=phán quyết; evidence=bằng chứng
+In some countries, ordinary citizens help to decide serious criminal cases. These people, called jurors, listen to the evidence and then discuss it in private before reaching a verdict.
+Supporters say the system is democratic, because the law is applied by the community. Critics, however, argue that jurors may lack legal knowledge and can be influenced by emotion rather than facts.
+@ a | Should Prisons Focus on Rehabilitation? | Nhà tù có nên tập trung vào cải tạo? | rehabilitation=sự cải tạo; inmate=phạm nhân; recidivism=tỷ lệ tái phạm
+Prisons around the world serve two competing purposes: punishing wrongdoing and preparing inmates to live lawfully after their release. The balance between the two is the subject of lively debate.
+Countries such as Norway, which emphasise education, vocational training and mental-health support, have some of the lowest reoffending rates in the world. Their prisons resemble small communities, where inmates take responsibility for cooking and cleaning.
+Sceptics doubt whether this model can be copied elsewhere, pointing to its high cost. Advocates reply that the expense is justified, since each person who avoids returning to crime saves society far more in the long run.
+@ e | Safe at Night | An toàn vào ban đêm | safe=an toàn; street light=đèn đường; alone=một mình
+I do not like walking alone at night. Some streets in my town have no lights, and they feel dangerous. I always go with a friend or take a taxi.
+The city has put new lights on the main road. Now I feel much safer when I come home.
+@ i | Neighbourhood Watch Schemes | Các chương trình giám sát khu phố | patrol=tuần tra; deter=ngăn chặn; community=cộng đồng
+In a neighbourhood watch scheme, local residents agree to look out for suspicious activity and to report it to the police. Members may share information through a messaging group or put up signs in the street.
+Research shows that these schemes can reduce burglary, mainly because they make criminals think that someone is watching. They also bring neighbours together, which in itself makes a district safer.
+@ a | CCTV: Protection or Invasion of Privacy? | Camera giám sát: bảo vệ hay xâm phạm quyền riêng tư? | surveillance=sự giám sát; privacy=quyền riêng tư; intrusive=xâm phạm
+Britain has one of the highest concentrations of surveillance cameras in the world, and many other cities are following its example. Supporters argue that cameras deter crime and provide valuable evidence when an offence takes place.
+Evidence of their effectiveness, however, is mixed. Cameras seem to reduce theft in car parks, yet have less effect on violent crime, which is often committed impulsively and out of sight.
+Privacy campaigners raise a further concern: the growing use of facial recognition could allow authorities to track citizens' movements. They insist that clear laws are needed to prevent a tool intended for safety from becoming a means of control.
+@ e | The Traffic Fine | Phạt giao thông | fine=tiền phạt; speed=tốc độ; limit=giới hạn
+My father drove too fast on the motorway last week. A police officer stopped him and gave him a fine. He had to pay fifty pounds.
+He was sorry and promised to follow the speed limit. Now he drives more slowly.
+@ i | Why Do We Need Laws? | Vì sao chúng ta cần luật pháp? | regulate=điều chỉnh; protect=bảo vệ; society=xã hội
+Laws are the rules that a society agrees to follow. They protect people from harm, settle disputes and set out what is allowed and what is not.
+Without laws, life would be unpredictable and unsafe. Yet laws must also be fair and clear, and they should change when society changes, for example to deal with new technology.
+@ a | Youth Crime: Punishment or Prevention? | Tội phạm vị thành niên: trừng phạt hay phòng ngừa? | juvenile=vị thành niên; intervention=sự can thiệp; delinquency=hành vi phạm pháp
+Public alarm about young offenders is a regular feature of newspaper headlines, and many people demand tough penalties for juveniles who break the law. Yet most researchers find that early intervention is far more effective than punishment.
+Programmes that offer mentoring, sport and help with schoolwork have been shown to reduce delinquency, especially among teenagers from disadvantaged areas. A young person who feels valued by a community is less likely to turn to a gang.
+Those who work with young offenders also emphasise the risk of criminalising adolescents too early. A formal record, they warn, can limit a young person's future prospects and push them further into crime.
+@ e | A Good Police Officer | Một cảnh sát tốt | brave=dũng cảm; protect=bảo vệ; help=giúp đỡ
+Mr Brown is a police officer in our town. He is brave, but he is also kind. He helps old people cross the road and visits our school to talk about safety.
+Children like him because he listens. I want to be a police officer when I grow up.
+@ i | The Role of the Police in Modern Society | Vai trò của cảnh sát trong xã hội hiện đại | enforce=thi hành; trust=lòng tin; accountable=chịu trách nhiệm
+The police do much more than catch criminals. They respond to accidents, help in emergencies and give advice about safety, and in many places they spend more time on social problems than on crime.
+To work well, the police need the trust of the people they serve. When officers are open, polite and accountable for their actions, citizens are more willing to report crimes and to help with investigations.
+@ a | Corruption and Its Hidden Costs | Tham nhũng và cái giá ẩn giấu | bribe=hối lộ; transparency=sự minh bạch; undermine=làm suy yếu
+Corruption, the abuse of public office for private gain, takes many forms, from small bribes paid to officials to the diversion of millions of pounds in public funds. Its effects are rarely confined to those directly involved.
+Economists estimate that corrupt countries grow more slowly, as investors avoid places where contracts cannot be enforced. The poor suffer most, since they cannot afford bribes for services such as healthcare or education.
+Anti-corruption campaigners call for greater transparency, including public registers of contracts and strong protection for whistle-blowers. Experience suggests, however, that reform succeeds only when citizens are prepared to demand it.
+@ e | Rules at School | Nội quy ở trường | rule=quy định; uniform=đồng phục; late=muộn
+My school has many rules. We must wear a uniform, and we must not be late. We cannot use our phones in class.
+Some students think the rules are too strict. But our teacher says rules keep everyone safe and help us learn.
+@ i | Is Shoplifting a Victimless Crime? | Ăn cắp vặt có phải tội phạm không có nạn nhân? | shoplifting=ăn cắp trong cửa hàng; loss=thiệt hại; prices=giá cả
+Some people think that taking small items from a large shop hurts nobody. In fact, shoplifting costs retailers billions each year, and these losses are passed on to honest customers through higher prices.
+Small shops suffer even more, and some are forced to close. For this reason, most countries treat shoplifting as a serious offence, even when the stolen goods are cheap.
+@ a | Restorative Justice: Meeting the Offender | Tư pháp phục hồi: gặp người phạm tội | restorative=phục hồi; apologise=xin lỗi; reparation=sự bồi thường
+In a traditional trial, the state prosecutes the offender, and the victim is largely a witness. Restorative justice offers a different model, in which victims and offenders meet, usually with a trained facilitator, to discuss what happened and how the harm might be repaired.
+Participants often describe the experience as powerful. Victims receive answers to questions that a court could never address, while offenders are confronted with the human consequences of their actions.
+Studies suggest that such meetings can reduce reoffending and increase victims' satisfaction. They are not suitable for every case, however, and participation must always be voluntary.

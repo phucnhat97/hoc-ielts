@@ -1,0 +1,71 @@
+# Giao thông và vận tải
+@ e | Learning to Drive | Học lái xe | learner=người mới học; instructor=giáo viên dạy lái; test=bài thi
+My brother is learning to drive. He takes lessons twice a week with an instructor. At first, he was nervous, but now he is more confident.
+Next month he will take his driving test. He is practising parking every day. I hope he passes.
+@ i | Should the Driving Age Be Raised? | Có nên nâng độ tuổi lái xe? | licence=bằng lái; inexperienced=thiếu kinh nghiệm; statistics=số liệu thống kê
+Young drivers are involved in a high proportion of serious accidents, mainly because they lack experience and may take risks. For this reason, some people suggest that the minimum driving age should be raised.
+Others prefer a gradual system, in which new drivers have limits on night driving or on carrying friends. Studies show that such systems reduce accidents without stopping young people from getting the freedom a licence provides.
+@ a | Mega-Projects: Bridges, Tunnels and Airports | Những dự án khổng lồ: cầu, hầm và sân bay | mega-project=dự án khổng lồ; overrun=vượt chi phí; feasibility=tính khả thi
+Governments love mega-projects, such as a tunnel under the sea or an airport on reclaimed land, because they promise jobs and national prestige. When they succeed, they can transform whole regions by shortening journeys and attracting investment.
+The record, though, is mixed. Studies of hundreds of large infrastructure schemes show that nearly nine out of ten cost more than planned, and many carry fewer passengers than forecast. Optimistic predictions are, critics say, built into the approval process.
+Planners therefore recommend independent cost reviews and smaller phased projects that can be adjusted as conditions change. A grand scheme, they remind us, is only successful if people actually use it.
+@ e | Waiting for the Bus | Đợi xe buýt | wait=chờ; rain=mưa; umbrella=ô
+It was raining, and I was waiting for the bus. I had no umbrella, so I stood under a small roof. The bus was late.
+At last it came, and I got on. I was wet but happy. Next time, I will take my umbrella.
+@ i | Why Do Cities Build Ring Roads? | Vì sao thành phố xây đường vành đai? | ring road=đường vành đai; bypass=đường tránh; through traffic=giao thông đi xuyên
+A ring road runs around a city and allows drivers to avoid the centre. Lorries and other through traffic can use it instead of crowded streets, which makes the town safer and quieter.
+Experience shows that new roads can attract more cars, though, and shops and offices may move to the edge of the city. Planners therefore combine ring roads with better public transport.
+@ a | Island Nations and Their Dependence on Ferries | Các đảo quốc và sự phụ thuộc vào phà | ferry=phà; remote=hẻo lánh; lifeline=huyết mạch
+For many island communities, ferries are not a convenience but a lifeline. They carry food, medicine and fuel, and they allow children to attend school and patients to reach hospitals on the mainland.
+When services are cut or delayed by storms, the effects can be dramatic. Shop shelves empty within days, and residents without access to alternative routes may be stranded for weeks.
+Governments often subsidise ferry routes that would never be profitable on their own. Remote residents argue that this is simply fair, since good transport is the foundation of every other public service.
+@ e | A Traffic Jam | Kẹt xe | jam=kẹt xe; horn=còi xe; late=trễ
+This morning, there was a big traffic jam. The cars did not move for half an hour. Drivers pressed their horns, but it did not help.
+I was late for school. My teacher understood, because many students were late too. Tomorrow, I will leave home earlier.
+@ i | The Pros and Cons of Motorways | Ưu và nhược điểm của đường cao tốc | motorway=đường cao tốc; noise=tiếng ồn; connect=kết nối
+Motorways allow people and goods to travel quickly between cities, which helps businesses and brings regions closer together. They are usually safer than ordinary roads, because traffic moves in one direction on separate lanes.
+However, motorways divide communities, produce noise and take up large areas of land. Some people living close to them also worry about the effect of exhaust fumes on their health.
+@ a | Tourism and the Problem of Overcrowded Destinations | Du lịch và vấn đề điểm đến quá tải | over-tourism=du lịch quá mức; sustainable=bền vững; capacity=sức chứa
+Cheap flights and social media have sent record numbers of visitors to a handful of famous places, from Venice to Machu Picchu. Residents complain that their streets are overrun, rents have risen and local shops have been replaced by souvenir stands.
+Authorities have responded with measures such as entry fees, limits on daily numbers and bans on large cruise ships. These policies aim to protect heritage while still allowing people to enjoy it.
+Some experts propose spreading visitors across a wider area, promoting lesser-known towns and visiting in off-peak months. In this way, they argue, tourism could benefit more communities with less damage to any single one.
+@ e | My Dream Car | Chiếc xe mơ ước | dream=mơ ước; engine=động cơ; colour=màu sắc
+My dream car is a small blue car. It has a quiet engine, and it uses electricity instead of petrol. It is clean and cheap to run.
+I want to drive it to the beach with my friends. I will save money and buy it when I am older.
+@ i | The Decline of the Bicycle in Some Asian Cities | Sự suy giảm của xe đạp ở một số thành phố châu Á | motorbike=xe máy; income=thu nhập; fashion=xu hướng
+Thirty years ago, bicycles filled the streets of many Asian cities. As incomes rose, people switched to motorbikes and cars, which they saw as modern and comfortable.
+Today, some cities are trying to bring bicycles back because traffic and air pollution have become serious. Bike-sharing schemes make cycling easy, and many young people see it as a healthy, fashionable choice.
+@ a | Why Rail Freight Deserves More Investment | Vì sao vận tải đường sắt đáng được đầu tư hơn | freight=hàng hoá; lorry=xe tải; modal shift=chuyển đổi phương thức
+A single freight train can carry as much cargo as dozens of lorries, while producing a fraction of the emissions per tonne. Moving goods by rail therefore reduces congestion, accidents and pollution at the same time.
+Despite these advantages, road transport dominates in most countries, largely because lorries offer door-to-door service and flexible timing. Railways often lack terminals and connections that make loading easy.
+A policy of modal shift, in which governments invest in rail terminals and tax road haulage more heavily, could change this balance. Supporters argue that it would be one of the most cost-effective ways of cutting emissions from the transport sector.
+@ e | A School Trip | Chuyến đi của trường | trip=chuyến đi; coach=xe khách; museum=bảo tàng
+Our class went on a school trip to the museum. We travelled by coach, and the journey took one hour. We sang songs on the way.
+At the museum, we saw old cars and trains. Our teacher took a photo of the class. It was a fun day.
+@ i | Commuting: The Daily Struggle | Đi làm hằng ngày: cuộc vật lộn thường nhật | long distance=quãng đường dài; stress=căng thẳng; flexible=linh hoạt
+Millions of workers spend more than an hour each day travelling to and from their jobs. Studies show that long commutes are linked to stress, poor sleep and lower happiness.
+Working from home for part of the week, or starting earlier or later to avoid the busiest times, can help. Many employers now agree that flexible hours make their staff healthier and more productive.
+@ a | Smart Cities and Intelligent Transport | Thành phố thông minh và giao thông thông minh | real-time=thời gian thực; data=dữ liệu; optimise=tối ưu hoá
+Smart-city planners use sensors, cameras and mobile data to understand how people move through a city. Traffic lights that adapt to real-time conditions can cut waiting times, and apps tell travellers exactly when the next bus will arrive.
+The benefits can be substantial: some trials have reduced journey times by around fifteen per cent. Yet the collection of so much personal data raises questions about who owns it and how it will be used.
+Citizens are more likely to support these projects when they are told clearly what is collected and why. Experts therefore recommend transparent rules, so that technology serves residents rather than simply observing them.
+@ e | Cycling in the Rain | Đạp xe dưới mưa | wet=ướt; coat=áo mưa; slippery=trơn
+Today I cycled to school in the rain. I wore my yellow coat, and my bag was covered. The road was slippery, so I rode slowly.
+When I arrived, my shoes were wet. My teacher gave me a towel. I was cold but proud.
+@ i | How Maps Apps Have Changed Travel | Ứng dụng bản đồ đã thay đổi việc đi lại ra sao | navigate=điều hướng; shortcut=lối tắt; rely on=dựa vào
+Digital maps tell us the fastest route and warn us about jams in real time. Travellers rarely get lost, and tourists can find restaurants and sights in a strange city with a single touch.
+There are drawbacks as well. People who rely on navigation apps often lose their sense of direction, and thousands of drivers sent down the same shortcut can create new traffic problems.
+@ a | Space Tourism and the Future of Travel | Du lịch vũ trụ và tương lai của việc đi lại | orbit=quỹ đạo; commercial=thương mại; elite=giới tinh hoa
+Within the past few years, private companies have begun to carry paying passengers to the edge of space. The flights last only minutes and cost hundreds of thousands of dollars, so for now they remain the preserve of the extremely wealthy.
+Advocates argue that, as with early aviation, costs will fall and technology will improve, eventually making space travel accessible to many more people. They also point to scientific benefits, such as advances in materials and engines.
+Critics respond that the environmental impact of rocket launches is considerable and that the money could be better used on problems on Earth. The debate shows that new forms of transport raise questions about fairness as well as engineering.
+@ e | The Night Bus | Xe buýt đêm | night=ban đêm; sleepy=buồn ngủ; late=muộn
+Last Friday, I came home late, and I took the night bus. It was almost empty. The driver turned on soft music.
+I felt sleepy and nearly missed my stop. Luckily, a woman woke me up. I thanked her and walked home.
+@ i | Is Walking to School Disappearing? | Đi bộ đến trường có đang biến mất? | independence=tính tự lập; school run=việc đưa đón con đi học; traffic=giao thông
+A few decades ago, most children walked or cycled to school. Now many are driven by their parents, mainly because of worries about traffic and safety.
+The school run itself, however, adds to congestion near school gates. Some schools have started "walking buses", in which adult volunteers lead groups of children along safe routes.
+@ a | Why Public Transport Is Free in Some Places | Vì sao có nơi giao thông công cộng miễn phí | fare-free=miễn vé; subsidy=trợ cấp; ridership=lượng hành khách
+A small number of cities, including Tallinn and several in France and Luxembourg, have made public transport free for residents. Supporters see it as a social benefit comparable to roads or parks, which are also paid for through taxes.
+After fares were removed, ridership generally increased, yet results varied. Some of the new passengers had previously walked or cycled rather than driven, so the effect on car use was smaller than hoped.
+Transport economists suggest that the money lost from ticket sales might be better used on more frequent and reliable services. Even so, free travel can bring clear benefits to people with low incomes, and it removes the cost of collecting fares.

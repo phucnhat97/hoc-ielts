@@ -1,0 +1,74 @@
+# Năng lượng và tài nguyên
+@ e | Turning Off the Lights | Tắt đèn | switch off=tắt; electricity=điện; save=tiết kiệm
+My mother always tells us to switch off the lights when we leave a room. She says that electricity is expensive, and we must not waste it.
+Now I check every room before I go to bed. My little brother helps me. We are saving energy and money.
+@ i | Where Does Our Electricity Come From? | Điện của chúng ta đến từ đâu? | power station=nhà máy điện; fossil fuel=nhiên liệu hoá thạch; renewable=tái tạo
+Most of the world's electricity is still produced by burning coal, oil and gas in power stations. These fossil fuels are cheap and reliable, but they release carbon dioxide and contribute to climate change.
+Renewable sources, such as wind, sun and water, are growing quickly. They do not run out and produce little pollution, although they sometimes depend on the weather.
+@ a | The Case for Nuclear Power | Lập luận ủng hộ điện hạt nhân | nuclear=hạt nhân; radioactive waste=chất thải phóng xạ; baseload=nguồn điện nền
+Nuclear power stations generate large amounts of electricity without emitting carbon dioxide during operation, which has led some environmentalists to reconsider their opposition. Because they work continuously, they can provide a stable "baseload" that wind and solar cannot yet guarantee.
+The drawbacks, however, are well known. Plants are expensive and slow to build, and the question of storing radioactive waste for thousands of years remains unresolved. Accidents such as Chernobyl and Fukushima, though rare, have shaped public fear.
+Supporters answer that modern reactors are far safer and that statistics show nuclear energy causes fewer deaths per unit of power than coal. The debate, therefore, is as much about risk perception as about technology.
+@ e | A Windy Day | Một ngày nhiều gió | wind=gió; turbine=tua-bin; blow=thổi
+Near our village, there is a hill with many wind turbines. On windy days, their white blades turn quickly. They make electricity for hundreds of houses.
+I like to watch them. My teacher says wind is a clean energy because it never runs out.
+@ i | Solar Panels at Home | Tấm pin mặt trời ở nhà | solar panel=tấm pin mặt trời; roof=mái nhà; bill=hoá đơn
+More families are putting solar panels on their roofs. The panels collect sunlight and turn it into electricity, which lowers the monthly bill.
+The initial cost is high, but panels last for twenty years or more. In sunny countries, owners often recover their money within a few years and can even sell extra electricity back to the grid.
+@ a | Energy Storage: The Missing Piece | Lưu trữ năng lượng: mảnh ghép còn thiếu | intermittent=không liên tục; grid=lưới điện; battery=pin
+Wind and solar farms are now among the cheapest sources of new electricity, yet they share a weakness: they produce power only when the wind blows or the sun shines. Without a way of storing surplus energy, grids must keep conventional power stations ready as back-up.
+Engineers are therefore developing a range of storage technologies. Large lithium batteries can supply a city for a few hours, while pumped-hydro schemes use surplus power to push water uphill and release it when needed.
+Experts say that storage will decide how quickly countries can move away from fossil fuels. Falling battery costs are encouraging, but making enough capacity for entire seasons remains a formidable challenge.
+@ e | Saving Water | Tiết kiệm nước | tap=vòi nước; waste=lãng phí; drop=giọt
+Water is precious. At home, we turn off the tap while we brush our teeth. We take short showers instead of baths.
+My father fixed a dripping tap in the garden. He says that even small drops can waste many litres in a week.
+@ i | Why Is Water Becoming Scarce? | Vì sao nước ngày càng khan hiếm? | drought=hạn hán; reservoir=hồ chứa; population=dân số
+Although water covers most of the planet, only a small fraction is fresh and available for people. Growing populations, farming and industry all use more each year, while droughts are becoming more frequent in many regions.
+Solutions include repairing leaking pipes, recycling wastewater and encouraging farmers to use less. Ordinary households can help by choosing efficient appliances and avoiding waste.
+@ a | Water Wars: Will Conflict Follow Scarcity? | Chiến tranh nước: xung đột có theo sau khan hiếm? | transboundary=xuyên biên giới; dispute=tranh chấp; cooperation=sự hợp tác
+Rivers such as the Nile, the Mekong and the Tigris flow through several countries, and decisions made upstream affect millions downstream. When dams are built or rainfall declines, tensions can rise, and some commentators predict future wars over water.
+Historical evidence, however, suggests a more hopeful picture. Over the past fifty years, far more agreements on shared water have been signed than armed conflicts have occurred, and many rivals have found it in their interest to cooperate.
+Specialists argue that the greater danger is internal: farmers, cities and industry competing within a single country for limited supplies. Fair rules for allocating water, they say, are the best protection against instability.
+@ e | Recycling at School | Tái chế ở trường | recycle=tái chế; paper=giấy; bin=thùng rác
+At my school, we have three bins: one for paper, one for plastic and one for other rubbish. Every Friday, students check the bins.
+Our class collected two hundred bottles last month. The headteacher gave us a prize, and we planted a tree with it.
+@ i | The Problem with Plastic | Vấn đề của nhựa | plastic=nhựa; ocean=đại dương; biodegradable=phân huỷ sinh học
+Plastic is cheap and useful, but it takes hundreds of years to break down. Every year, millions of tonnes end up in the ocean, where they harm fish, birds and turtles.
+Many countries are now banning single-use bags and straws. Scientists are also developing materials that decompose naturally, although using less plastic remains the simplest answer.
+@ a | The Circular Economy | Nền kinh tế tuần hoàn | circular=tuần hoàn; waste=chất thải; repair=sửa chữa
+The traditional economy follows a straight line: companies take resources, make products and dispose of them when they are no longer wanted. A circular economy aims instead to keep materials in use for as long as possible, through repair, reuse and recycling.
+Some manufacturers now design goods so that components can be replaced or recovered, and a few lease products rather than selling them. This gives firms a financial reason to build things that last.
+Studies suggest that circular practices could reduce waste and emissions substantially while creating jobs in repair and remanufacturing. Making the change, however, requires new laws, new habits and a different idea of what a "good product" means.
+@ e | Planting Trees | Trồng cây | tree=cây; soil=đất; grow=lớn lên
+Last Sunday, our neighbourhood planted fifty trees along the river. We dug holes, placed the small trees in the soil and gave them water.
+In a few years, they will be tall and give shade. I will bring my children to see them.
+@ i | Why Forests Are Important | Vì sao rừng quan trọng | forest=rừng; oxygen=oxy; habitat=môi trường sống
+Forests are often called the lungs of the planet. They absorb carbon dioxide, produce oxygen and protect the soil from erosion.
+They are also home to millions of animals and plants. When forests are cut down for farming or timber, many species lose their habitat, and the climate suffers.
+@ a | Deforestation: Who Pays and Who Profits? | Phá rừng: ai trả giá và ai hưởng lợi? | logging=khai thác gỗ; indigenous=bản địa; livelihood=sinh kế
+Every year, an area of forest larger than Portugal is cleared, mostly to create pastures for cattle and plantations for crops such as soy and palm oil. The products are sold across the globe, but the damage is concentrated in a few tropical regions.
+Indigenous communities often suffer first, as they lose their homes and traditional livelihoods. The climate suffers too, because trees store large amounts of carbon, which is released when they are burned or left to rot.
+Some companies now promise "deforestation-free" supply chains, and satellite monitoring has made illegal clearing harder to hide. Yet campaigners say that without legal penalties and real consumer pressure, promises will remain just that.
+@ e | A Cup of Tea | Một tách trà | kettle=ấm đun; boil=đun sôi; energy=năng lượng
+When I make a cup of tea, I only boil the water I need. My aunt used to fill the whole kettle. I told her it wastes energy.
+Now she does the same as me. A small change can save a lot of electricity every year.
+@ i | The Hidden Energy in Everyday Products | Năng lượng ẩn trong sản phẩm hằng ngày | manufacture=sản xuất; transport=vận chuyển; footprint=dấu chân
+Every object we buy has used energy to be made and transported. A cotton T-shirt, for example, needs large amounts of water and electricity before it reaches the shop.
+Buying fewer things, choosing durable goods and repairing items reduce this hidden energy. In other words, the greenest product is often the one you already own.
+@ a | Fracking: Energy Revolution or Environmental Risk? | Fracking: cuộc cách mạng năng lượng hay rủi ro môi trường? | shale gas=khí đá phiến; groundwater=nước ngầm; tremor=chấn động
+Hydraulic fracturing, or "fracking", injects water, sand and chemicals deep underground to release trapped gas. The technique has transformed the United States into one of the world's largest energy producers and lowered domestic fuel prices.
+Opponents, however, point to dangers. Chemicals may contaminate groundwater if wells are badly constructed, and the process has been linked to small earthquakes. Escaping methane, a potent greenhouse gas, may also reduce the climate advantage of gas over coal.
+Several European countries have restricted or banned the practice, while others see it as a way to reduce dependence on imports. The disagreement shows how energy policy involves a trade-off between security, cost and environmental protection.
+@ e | The Old Mill | Cối xay cũ | mill=cối xay; wheel=bánh xe; stream=dòng suối
+In my grandfather's village, there is an old mill. A stream turns a large wooden wheel, and the wheel moves the stones that grind rice.
+Long ago, people used water power for many jobs. Now small streams make electricity for the village too.
+@ i | How Hydroelectric Dams Work | Đập thuỷ điện hoạt động thế nào | dam=đập; flow=dòng chảy; generate=phát điện
+A hydroelectric dam holds back a river and makes a large lake. When water is released, it falls through pipes and turns turbines that generate electricity.
+Hydropower is clean and reliable, but dams can flood villages and change the life of fish. Careful planning is needed to balance energy with nature.
+@ a | Rare Earth Metals and the Technology Supply Chain | Kim loại đất hiếm và chuỗi cung ứng công nghệ | extraction=khai thác; strategic=mang tính chiến lược; dependence=sự phụ thuộc
+Smartphones, wind turbines and electric cars all rely on rare earth elements, a group of metals with unique magnetic and chemical properties. Despite their name, they are not particularly scarce in the Earth's crust, but they are difficult and polluting to refine.
+Today, a single country produces most of the world's supply, which has alarmed governments in other regions. A dispute over exports in 2010 pushed prices sharply upward and encouraged research into alternatives.
+Efforts to diversify include opening new mines, recycling old electronics and designing products that need fewer of these materials. Analysts caution that such projects take years, so dependence is likely to persist for some time.
+@ e | A Cold Winter | Mùa đông lạnh | heater=máy sưởi; blanket=chăn; warm=ấm
+This winter is very cold. We use an electric heater in the living room. At night, I sleep under two blankets.
+My mother says we should not leave the heater on all day. We close the windows and wear warm clothes instead.

@@ -1,0 +1,24 @@
+# Tội phạm và pháp luật
+@ e | The Security Guard | Bảo vệ toà nhà | guard=bảo vệ; night=ban đêm; watch=canh gác
+Mr Tan is a security guard in a big office building. He works at night, and he walks around the building every hour. He checks the doors and watches the cameras.
+He says the job is quiet but important. In the morning he goes home and sleeps all day.
+@ i | Graffiti: Art or Vandalism? | Graffiti: nghệ thuật hay phá hoại? | vandalism=phá hoại; wall=bức tường; permission=sự cho phép
+Some people see graffiti as a colourful form of street art, while others see it as damage to property. The difference often depends on permission: a mural painted with the owner's agreement can brighten a grey wall, but an unwanted tag is a crime.
+Many cities now set aside legal walls where artists can paint freely. This approach has reduced illegal graffiti and has given young people a creative outlet.
+@ a | Whistle-Blowers: Heroes or Traitors? | Người tố giác: anh hùng hay kẻ phản bội? | whistle-blower=người tố giác; disclose=tiết lộ; retaliation=sự trả thù
+Employees who expose wrongdoing inside their organisations, from unsafe products to financial fraud, are often called whistle-blowers. Their disclosures have uncovered scandals that might otherwise have stayed hidden, protecting the public from serious harm.
+Yet the personal cost can be severe. Many lose their jobs, face legal action or are shunned by former colleagues, even when their claims prove true. Surveys suggest that a large proportion of workers who witness misconduct stay silent for fear of retaliation.
+Several countries have introduced laws to shield those who speak out in good faith. Supporters say that such protection is a mark of a healthy society, since institutions that cannot be criticised have little incentive to improve.
+@ e | A Strange Phone Call | Cuộc gọi lạ | phone call=cuộc gọi; strange=lạ; hang up=cúp máy
+Yesterday, a stranger called my grandmother. He said he was from the bank and asked for her card number. She felt nervous and hung up.
+Then she called her real bank. They told her it was a trick. Now she never gives her details on the phone.
+@ i | Why Do Some Countries Have Less Crime? | Vì sao một số nước có ít tội phạm hơn? | inequality=bất bình đẳng; welfare=phúc lợi; social cohesion=sự gắn kết xã hội
+Crime rates differ greatly between countries, and the reasons are not simple. Nations with strong social welfare, good schools and smaller gaps between rich and poor tend to experience less violent crime.
+Culture also matters. In places where people trust one another and feel part of a community, they are more likely to cooperate with the police and to look out for neighbours.
+@ a | Drones, Privacy and the Law | Máy bay không người lái, quyền riêng tư và pháp luật | airspace=không phận; regulation=quy định; trespass=xâm phạm
+Cheap consumer drones have created legal puzzles that few lawmakers anticipated. A camera that can hover above a garden raises obvious questions about privacy, yet existing rules on trespass were written for people on foot, not for machines in the sky.
+Safety is a further concern. Near-misses between drones and passenger aircraft have prompted authorities in many countries to restrict flights near airports and to demand that operators register their devices.
+Technology, however, evolves faster than legislation. Experts suggest that flexible rules based on risk, rather than detailed prohibitions, may be better suited to a field that changes almost every year.
+@ e | A Fair Game | Một trò chơi công bằng | fair=công bằng; rule=luật chơi; cheat=gian lận
+In our football match, one player cheated. He pushed another boy and pretended it was an accident. The referee saw it and gave him a yellow card.
+After the game, he said sorry. We shook hands. In sport, as in life, rules must be fair for everybody.

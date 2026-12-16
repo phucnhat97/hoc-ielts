@@ -1,0 +1,74 @@
+# Giao thông và vận tải
+@ e | Going to School by Bus | Đi học bằng xe buýt | bus stop=trạm xe buýt; driver=tài xế; seat=chỗ ngồi
+Every morning I take the bus to school. The bus stop is near my house, and the bus comes at seven o'clock. The driver always says hello.
+The journey takes twenty minutes. I usually sit by the window and watch the street. Sometimes I read a book.
+@ i | Why Cities Need Public Transport | Vì sao thành phố cần giao thông công cộng | congestion=tắc nghẽn; commuter=người đi làm; efficient=hiệu quả
+A good public transport system carries many people using far less space than private cars. Buses, trams and underground trains reduce congestion and make cities cleaner and quieter.
+For commuters, the benefits are also personal. They can read or relax instead of driving in traffic, and they save money on fuel and parking.
+@ a | Can Congestion Charges Solve Traffic Jams? | Phí tắc nghẽn có giải quyết được kẹt xe? | congestion charge=phí vào vùng tắc nghẽn; revenue=nguồn thu; exemption=sự miễn trừ
+Several major cities, including London and Stockholm, have introduced charges for driving into their centres at busy times. The principle is simple: if road space is scarce, drivers should pay for using it.
+Results have been encouraging. Traffic in the charged zone fell by up to twenty per cent in some cities, and the money raised was invested in buses and cycling lanes, which gave drivers a real alternative.
+Critics, however, argue that the charge penalises lower-income workers who cannot afford to live near their jobs. Supporters answer that exemptions and discounts can address this, and that the alternative, endless congestion, harms everyone.
+@ e | My Bicycle | Chiếc xe đạp của tôi | ride=đạp xe; helmet=mũ bảo hiểm; exercise=tập thể dục
+I ride my bicycle to the market every Saturday. It is red and has a small basket. I always wear my helmet to be safe.
+Cycling is good exercise, and it is cheap. I also like the fresh air in the morning.
+@ i | The Benefits of Cycling to Work | Lợi ích của việc đạp xe đi làm | cycle lane=làn đường xe đạp; fitness=thể lực; pollution=ô nhiễm
+More workers are discovering that a bicycle can be the fastest way to travel in a busy city. Cyclists avoid traffic jams, do not need to pay for parking and arrive at the office feeling awake.
+Regular cycling improves fitness and reduces the risk of heart disease. Cities that build safe cycle lanes see the numbers rise, because many people would cycle if they felt protected from cars.
+@ a | Designing Cities for People, Not Cars | Thiết kế thành phố cho con người, không phải ô tô | pedestrian=người đi bộ; urban planning=quy hoạch đô thị; car-free=không ô tô
+For most of the twentieth century, urban planners built cities around the car, widening roads and creating vast car parks. The result was often noisy, polluted streets in which pedestrians were an afterthought.
+Today a different philosophy is gaining ground. Cities such as Copenhagen and Barcelona have closed streets to traffic, planted trees and built wide pavements, and they report that shops in pedestrian areas often do better than before.
+Residents also seem happier. Lower noise and cleaner air improve health, while neighbourhoods without through traffic provide safe places for children to play, proving that quality of life can be designed.
+@ e | At the Airport | Ở sân bay | flight=chuyến bay; passport=hộ chiếu; luggage=hành lý
+We went to the airport at six o'clock in the morning. First we checked in our luggage. Then we showed our passports to the officer.
+We waited at the gate for an hour. The plane was big and clean. I was excited because it was my first flight.
+@ i | Is Air Travel Becoming Too Cheap? | Đi máy bay có đang quá rẻ? | budget airline=hãng hàng không giá rẻ; emissions=khí thải; demand=nhu cầu
+Budget airlines have made it possible for millions of people to fly for the price of a meal. Families can visit relatives abroad, and tourists can discover new countries.
+Yet cheap tickets come with a cost to the environment, since aeroplanes produce large amounts of carbon dioxide. Some experts suggest higher taxes on flights, while others hope that new fuels will help.
+@ a | The Future of Electric Vehicles | Tương lai của xe điện | battery=pin; charging point=trạm sạc; infrastructure=cơ sở hạ tầng
+Sales of electric vehicles are growing rapidly as governments phase out petrol and diesel cars. Drivers appreciate their quiet engines and low running costs, and manufacturers have promised dozens of new models.
+Several obstacles remain, however. Charging points are still scarce in many regions, and long charging times discourage travellers who are used to filling a tank in minutes. The production of batteries also relies on minerals whose extraction raises environmental and ethical concerns.
+Nevertheless, most analysts expect electric vehicles to dominate the market within two decades. Whether the change lowers overall emissions will depend on how cleanly the electricity itself is generated.
+@ e | A Train Journey | Một chuyến tàu | ticket=vé; platform=sân ga; station=nhà ga
+I travelled by train to see my aunt. I bought a ticket at the station and waited on platform three. The train arrived on time.
+I sat next to a kind old man. We talked about the countryside. After three hours, I arrived, and my aunt was waiting for me.
+@ i | High-Speed Rail: Worth the Cost? | Đường sắt cao tốc: có đáng chi phí? | high-speed=cao tốc; investment=khoản đầu tư; compete=cạnh tranh
+High-speed trains connect cities at up to 300 kilometres an hour, often making them quicker than flying once airport waiting times are included. They also produce far less carbon dioxide per passenger.
+Building new lines is extremely expensive, though, and some routes carry too few passengers to justify the investment. Governments must therefore decide carefully where a fast railway will really change people's lives.
+@ a | Why Road Accidents Remain a Global Problem | Vì sao tai nạn giao thông vẫn là vấn đề toàn cầu | fatality=ca tử vong; reckless=liều lĩnh; enforcement=sự thực thi
+Road accidents kill more than a million people every year, and they are the leading cause of death among young people aged five to twenty-nine. The vast majority of fatalities occur in low- and middle-income countries, where roads are crowded and rules are poorly enforced.
+Speed, alcohol and failure to wear seat belts or helmets are the main factors. Evidence shows that modest reductions in average speed save many lives, because the force of a collision rises sharply with velocity.
+Safer vehicle design, better road layouts and strict enforcement of laws have cut deaths dramatically in some countries. The challenge is to extend these measures to the places where they are most needed.
+@ e | The Taxi Driver | Tài xế taxi | taxi=taxi; passenger=hành khách; route=tuyến đường
+My uncle is a taxi driver. He knows every street in the city. He drives passengers to the airport, the hospital and the station.
+He works long hours, but he likes talking to people. Last week, a tourist gave him a big tip.
+@ i | Ride-Sharing Apps and Traditional Taxis | Ứng dụng gọi xe và taxi truyền thống | app=ứng dụng; fare=giá cước; regulate=quản lý
+Ride-sharing apps let passengers order a car from their phone and see the price before the journey starts. This convenience has attracted millions of users and has forced traditional taxi companies to improve their service.
+Many taxi drivers, however, complain that the new firms avoid the rules and licence fees that they must follow. Governments in several cities are now trying to create fair regulations for both sides.
+@ a | Autonomous Vehicles: Promise and Peril | Xe tự lái: hứa hẹn và hiểm nguy | autonomous=tự động; liability=trách nhiệm pháp lý; sensor=cảm biến
+Self-driving cars have moved from science fiction to road tests in just a few years. Their advocates insist that machines, which never get tired or distracted, could eliminate most of the collisions caused by human error.
+Technical and ethical questions remain unresolved. Sensors may fail in heavy rain or fog, and programmers must decide how a vehicle should act in an unavoidable accident. When harm does occur, it is unclear whether the owner, the manufacturer or the software designer is liable.
+Public acceptance is another hurdle. Surveys suggest that many people would still prefer to keep control of the wheel, so the transition is likely to be gradual and to begin with freight and ride-hailing fleets.
+@ e | A Boat on the River | Con thuyền trên sông | boat=thuyền; river=sông; fisherman=ngư dân
+Near my grandmother's house, there is a wide river. Every morning, fishermen take their small boats and go to catch fish.
+Sometimes tourists take a boat trip along the river. They enjoy the quiet water and the green trees on both sides.
+@ i | Why Are Traffic Jams Getting Worse? | Vì sao kẹt xe ngày càng tệ? | vehicle=phương tiện; urban sprawl=sự mở rộng đô thị; rush hour=giờ cao điểm
+In most large cities, rush hour traffic is slower than it was a decade ago. The number of vehicles keeps rising, but the roads cannot grow at the same speed.
+Urban sprawl is another cause. As housing spreads outwards, people live further from their jobs and often have no choice but to drive. Better planning of homes, offices and public transport could ease the problem.
+@ a | Freight and the Hidden Cost of Online Shopping | Vận tải hàng hoá và cái giá ẩn của mua sắm trực tuyến | delivery=giao hàng; last mile=chặng cuối; logistics=hậu cần
+Online shopping has made life convenient, but the packages that arrive at our doors depend on a vast logistics network of aircraft, ships and vans. Deliveries in cities have increased so quickly that vans now account for a growing share of traffic and emissions.
+The last mile, the short journey from a depot to the customer, is particularly inefficient. Drivers often make several attempts when nobody is home, and individual orders travel in half-empty vehicles.
+Retailers are experimenting with solutions such as pick-up lockers, electric cargo bikes and delivery slots that group orders by neighbourhood. These measures show that convenience for the shopper need not always mean congestion for everyone else.
+@ e | Crossing the Road | Qua đường | traffic light=đèn giao thông; zebra crossing=vạch kẻ đường; careful=cẩn thận
+Before I cross the road, I stop and look both ways. I wait for the green light and use the zebra crossing.
+My teacher says we should never run across the road. Cars cannot always stop quickly, so we must be careful.
+@ i | Walking: The Forgotten Transport | Đi bộ: phương tiện bị lãng quên | pavement=vỉa hè; healthy=lành mạnh; short journey=quãng ngắn
+Walking is the oldest way of travelling, yet it is often forgotten in transport plans. Many short journeys, such as going to the shops or to school, could easily be made on foot.
+Safe pavements, pleasant parks and crossings that give pedestrians enough time encourage people to walk. The rewards are better health, cleaner air and livelier streets.
+@ a | The Environmental Cost of Shipping | Cái giá môi trường của vận tải biển | cargo=hàng hoá; sulphur=lưu huỳnh; regulation=quy định
+More than ninety per cent of global trade travels by sea, and giant container ships make the modern consumer economy possible. Yet shipping is also a significant source of pollution, accounting for around three per cent of carbon dioxide emissions worldwide.
+Ships burn heavy fuel that contains large amounts of sulphur, which causes acid rain and respiratory illness in port cities. International rules now limit sulphur content, and some operators are testing wind-assisted sails, hydrogen and ammonia as cleaner alternatives.
+Because ships cross many jurisdictions, regulation is complex. Environmental groups argue that progress has been too slow and that consumers should understand the true cost of cheap imported goods.
+@ e | The Underground | Tàu điện ngầm | underground=tàu điện ngầm; escalator=thang cuốn; crowded=đông đúc
+In big cities, many people travel by underground train. The stations are deep under the ground, and we go down on long escalators.
+In the morning, the trains are very crowded. But they are fast, and they never get stuck in traffic.

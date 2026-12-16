@@ -1,0 +1,68 @@
+# Năng lượng và tài nguyên
+@ i | Energy-Saving Light Bulbs | Bóng đèn tiết kiệm điện | LED=đèn LED; efficient=hiệu quả; replace=thay thế
+LED bulbs use up to eighty per cent less electricity than old bulbs, and they last many years. Although they cost more to buy, they quickly repay the difference through lower bills.
+Governments in many countries have banned old-fashioned bulbs. As a result, households have cut their lighting costs, and power stations have needed to burn less fuel.
+@ a | Geothermal Energy: Heat from Below | Địa nhiệt: nhiệt từ lòng đất | geothermal=địa nhiệt; volcanic=thuộc núi lửa; steady=ổn định
+Beneath our feet, the Earth holds an enormous reserve of heat. In regions with volcanic activity, such as Iceland, hot water and steam are piped to power stations and homes, providing electricity and heating almost around the clock.
+Unlike wind and sun, geothermal power does not depend on the weather, making it one of the steadiest renewable sources. Its footprint is also small, since a plant occupies little land compared with a solar or wind farm.
+The main limitation is geography: only certain places have hot rocks close to the surface. New drilling techniques may extend its reach, but for now geothermal energy remains a useful complement rather than a global answer.
+@ e | Fixing a Dripping Tap | Sửa vòi nước rỉ | repair=sửa; plumber=thợ sửa ống nước; leak=rò rỉ
+Our kitchen tap was leaking. Every night, I heard drip, drip, drip. My father called a plumber, and he fixed it in ten minutes.
+Now the kitchen is quiet, and we do not waste water. It was a small job with a big result.
+@ i | Why Oil Prices Change | Vì sao giá dầu thay đổi | supply=nguồn cung; demand=nhu cầu; barrel=thùng
+The price of oil depends on supply and demand. If producers pump less or if a war disturbs exports, prices rise. If the world economy slows down and people drive less, prices fall.
+Changes in oil prices affect almost everyone, because they influence the cost of fuel, transport and many goods. For this reason, governments watch the market closely.
+@ a | Biofuels: A Green Solution or a Food Problem? | Nhiên liệu sinh học: giải pháp xanh hay vấn đề lương thực? | crop=cây trồng; compete=cạnh tranh; ethanol=etanol
+Biofuels, made from crops such as maize, sugar cane and palm oil, were once hailed as a clean replacement for petrol. Because the plants absorb carbon dioxide as they grow, burning the fuel was thought to be nearly carbon-neutral.
+The reality proved more complicated. Growing fuel crops uses land and water that might otherwise produce food, and demand for biofuels has been blamed for raising food prices in some countries. In some cases, forests were cleared to plant them, which cancelled the climate benefit.
+Attention has therefore turned to "second-generation" fuels made from waste, such as straw or used cooking oil. These avoid competing with food, but producing them at an affordable price is still difficult.
+@ e | A Walk to the Shop | Đi bộ ra cửa hàng | walk=đi bộ; petrol=xăng; healthy=khoẻ mạnh
+The shop is only ten minutes from my house, so I walk there. I do not need the car. This saves petrol and keeps me healthy.
+On the way, I say hello to my neighbours. Walking is better than driving for short trips.
+@ i | Coal: The Fuel of the Past? | Than đá: nhiên liệu của quá khứ? | mine=mỏ; miner=thợ mỏ; phase out=loại bỏ dần
+Coal powered the industrial revolution and still provides about a third of the world's electricity. It is cheap and plentiful, but it is the most polluting fossil fuel.
+Many countries plan to close their coal plants over the next decades. This will affect mining towns, so governments are helping workers to find new jobs in cleaner industries.
+@ a | Energy Poverty: Living Without Power | Nghèo năng lượng: sống không có điện | access=sự tiếp cận; off-grid=ngoài lưới điện; kerosene=dầu hoả
+Hundreds of millions of people still have no access to electricity, and billions cook on open fires or simple stoves. The consequences are far-reaching: children cannot study after dark, clinics cannot store vaccines, and smoke from cooking causes millions of premature deaths each year.
+Extending national grids to remote villages is often prohibitively expensive. Small solar systems have therefore proved a practical alternative, supplying light, phone charging and sometimes enough power for a refrigerator.
+Development agencies argue that reliable energy is a precondition for progress in health, education and employment. Their challenge is to provide it in a way that is affordable for the poor and does not worsen climate change.
+@ e | The Solar Lamp | Đèn năng lượng mặt trời | lamp=đèn; sunlight=ánh nắng; homework=bài tập về nhà
+My cousin lives in a village with no electricity. He has a small solar lamp. During the day, it sits in the sun, and at night, it gives light.
+Now he can do his homework in the evening. He says the lamp is the best gift he has ever received.
+@ i | The Importance of Insulation | Tầm quan trọng của cách nhiệt | insulation=sự cách nhiệt; draught=gió lùa; heating=sưởi ấm
+A well-insulated house keeps warmth inside in winter and stays cooler in summer. Thick walls, double windows and a good roof reduce the need for heating and air conditioning.
+Insulating a home is one of the cheapest ways to cut energy use. Many governments offer grants to help families pay for it.
+@ a | The Ethics of Mining the Seabed | Đạo đức của việc khai thác đáy biển | deep-sea=biển sâu; ecosystem=hệ sinh thái; precaution=sự thận trọng
+As land-based deposits of cobalt, nickel and copper decline, companies are looking to the deep ocean floor, where metal-rich nodules lie scattered across vast plains. These minerals are needed for batteries and green technology, so supporters present seabed mining as part of the energy transition.
+Marine scientists warn that little is known about deep-sea ecosystems, which may take centuries to recover from disturbance. Sediment clouds from machines could spread over large distances, affecting species we have not yet described.
+Some governments have called for a moratorium until research is complete. Others argue that mining the seabed may do less harm than the pollution and human cost of existing mines on land.
+@ e | The Rubbish Truck | Xe rác | truck=xe tải; collect=thu gom; rubbish=rác
+Every Tuesday morning, the rubbish truck comes to our street. Two men empty the bins and put the rubbish in the truck.
+We separate our rubbish at home. Paper goes in one bin and plastic in another. The men say we are very organised.
+@ i | Is Bottled Water Necessary? | Nước đóng chai có cần thiết? | tap water=nước máy; bottle=chai; environment=môi trường
+Millions of plastic bottles are bought every day, even in places where tap water is safe to drink. Producing, transporting and throwing away these bottles causes pollution and uses a lot of oil.
+Carrying a reusable bottle is cheaper and kinder to the environment. Some cities have installed free public fountains to make this easier.
+@ a | Overfishing and the Collapse of Fish Stocks | Đánh bắt quá mức và sự sụp đổ đàn cá | stock=trữ lượng; quota=hạn ngạch; sustainable=bền vững
+Fish provide the main source of protein for around three billion people, yet a third of the world's fish stocks are now fished at unsustainable levels. Industrial trawlers with enormous nets can empty an area in days, and many catch unwanted species that are thrown back dead.
+The collapse of the Newfoundland cod fishery in the 1990s showed how quickly a seemingly endless resource could vanish. Tens of thousands of fishermen lost their jobs, and the stocks have still not fully recovered.
+Remedies include catch quotas, protected marine areas and certification schemes that help shoppers to choose sustainable seafood. Fisheries managers insist that long-term profit depends on leaving enough fish in the sea.
+@ e | A Bike Ride | Chuyến đạp xe | ride=đạp xe; park=công viên; fresh air=không khí trong lành
+On Sunday, my father and I rode our bikes to the park. It was sunny, and the air was fresh. We saw ducks on the lake.
+We did not use the car, so we produced no pollution. We came home happy and a little tired.
+@ i | The Future of Food: Eating Less Meat | Tương lai thực phẩm: ăn ít thịt hơn | livestock=gia súc; methane=khí mê-tan; plant-based=từ thực vật
+Raising animals for meat uses large amounts of land and water and produces a great deal of methane. Scientists say that if people ate less beef, greenhouse gas emissions would fall noticeably.
+Many shoppers are therefore choosing vegetarian meals a few days each week. Supermarkets now sell a wide range of plant-based products that taste similar to meat.
+@ a | Who Owns the Arctic? | Bắc Cực thuộc về ai? | territorial=thuộc lãnh thổ; shipping route=tuyến vận tải biển; resources=tài nguyên
+As Arctic ice melts, previously inaccessible oil, gas and minerals are becoming available, and new shipping routes are opening between Europe and Asia. Countries bordering the region, from Russia to Canada, are asserting their claims to the seabed.
+International law provides some guidance: each state controls waters up to 200 nautical miles from its coast, and further claims must be supported by scientific evidence submitted to the United Nations. Several disputes, nevertheless, remain unresolved.
+Environmental groups argue that the fragile Arctic should be protected rather than exploited, since an oil spill would be almost impossible to clean in freezing conditions. The region thus illustrates the clash between economic opportunity and ecological caution.
+@ e | A Candle at Night | Ngọn nến ban đêm | candle=nến; power cut=cúp điện; dark=tối
+Last night, there was a power cut in our town. Everything went dark. My mother found some candles, and we sat together in the living room.
+My father told us funny stories. We did not miss the television at all. After two hours, the lights came on again.
+@ i | Can Individuals Really Make a Difference? | Cá nhân có thật sự tạo khác biệt? | habit=thói quen; collective=tập thể; carbon footprint=lượng khí thải carbon
+Some people feel that their own actions, such as recycling or cycling to work, are too small to matter. After all, large companies and governments cause most pollution.
+Yet collective habits do change markets. When millions of shoppers choose greener products, companies respond, and politicians follow public opinion. Personal choices, in other words, can start a bigger change.
+@ a | Why Rare Resources Cause Conflict | Vì sao tài nguyên khan hiếm gây xung đột | resource curse=lời nguyền tài nguyên; revenue=doanh thu; stability=sự ổn định
+Countries rich in oil, diamonds or minerals might be expected to prosper, yet many suffer from poverty, corruption and violence, a phenomenon economists call the "resource curse". When wealth depends on a single commodity, those who control it can ignore other sources of income and shape politics for their own benefit.
+Armed groups have also financed wars through the sale of timber, gems and metals, giving rise to the term "conflict minerals". Consumers, unknowingly, may be linked to these conflicts through the electronics they buy.
+Transparency initiatives that require companies to publish payments to governments help citizens to see where the money goes. Many analysts believe that such openness, together with investment in education, can turn natural wealth into lasting progress.

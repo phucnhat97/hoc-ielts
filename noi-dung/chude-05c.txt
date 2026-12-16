@@ -1,0 +1,27 @@
+# Năng lượng và tài nguyên
+@ e | Hot Water | Nước nóng | shower=vòi sen; hot=nóng; solar=mặt trời
+On our roof, there is a big black tank. It heats water with the sun. In the afternoon, we have hot water for a shower.
+In winter, there is less sun, so we sometimes use the electric heater. But in summer, hot water is free.
+@ i | Why Do We Need to Conserve Energy? | Vì sao ta cần tiết kiệm năng lượng? | conserve=bảo tồn; limited=có hạn; generation=thế hệ
+Many sources of energy are limited, and burning them harms the environment. If we conserve energy today, future generations will have more resources.
+Saving energy also saves money. Simple steps, such as using public transport and turning off unused devices, can reduce both bills and pollution.
+@ a | Smart Grids and the Digital Power System | Lưới điện thông minh và hệ thống điện số | smart meter=công tơ thông minh; peak demand=nhu cầu cao điểm; decentralised=phi tập trung
+Traditional power grids were designed for a simple flow of electricity from large plants to consumers. Today, homes with solar panels also feed power back, and electric cars add new demands, which makes balancing supply and demand far more complex.
+Smart grids use sensors and software to track usage in real time. Smart meters allow households to see when electricity is cheap, and some utilities offer lower tariffs to those who run washing machines at off-peak hours.
+The result is a more flexible system able to absorb renewable energy. Critics, however, worry about cyber attacks and about the privacy of detailed consumption data, issues that planners must address alongside the engineering.
+@ e | Cooking with Gas | Nấu ăn bằng ga | gas=ga; stove=bếp; flame=ngọn lửa
+We cook with gas in our kitchen. When my mother turns the knob, a blue flame appears on the stove.
+She always checks that the gas is off before she goes out. Safety is very important in our house.
+@ i | Hydrogen: The Fuel of the Future? | Hydro: nhiên liệu của tương lai? | hydrogen=hydro; fuel cell=pin nhiên liệu; emission=khí thải
+Hydrogen can be burned or used in fuel cells to produce electricity, and the only by-product is water. This makes it attractive for trucks, ships and industries that are difficult to electrify.
+However, most hydrogen today is made from natural gas, which produces carbon dioxide. "Green" hydrogen, made using renewable electricity, is cleaner but still expensive.
+@ a | Mineral Wealth and the Rights of Local Communities | Của cải khoáng sản và quyền của cộng đồng địa phương | compensation=bồi thường; consent=sự đồng ý; displacement=sự di dời
+Large mining projects can bring roads, jobs and tax revenue to remote regions, but they also place heavy burdens on those who live nearby. Villages may be relocated, rivers polluted and traditional land lost, often with little say in the matter.
+International guidelines now emphasise the principle of "free, prior and informed consent", under which communities should be consulted before work begins. In practice, however, compliance varies, and disputes over compensation frequently end up in court.
+Some companies have found that sharing profits and employing local workers reduces conflict and improves their reputation. Advocates insist that respecting residents is not charity but good long-term business.
+@ e | The Lunchbox | Hộp cơm trưa | lunchbox=hộp cơm; plastic bag=túi nhựa; reuse=dùng lại
+I bring my lunch to school in a metal box. My mother does not use plastic bags. Every day, I wash the box and use it again.
+My friend uses a new plastic bag every day. I told him about my box, and now he has one too.
+@ i | Wasting Food Is Wasting Energy | Lãng phí thức ăn là lãng phí năng lượng | food waste=thức ăn bỏ đi; landfill=bãi rác; compost=ủ phân
+About a third of all food produced is wasted, and all the energy and water used to grow, transport and cook it is wasted as well. In landfills, rotting food also releases methane.
+Planning meals, storing leftovers and composting scraps are simple ways to reduce waste. Supermarkets can help too, by selling imperfect vegetables at lower prices.

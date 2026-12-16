@@ -1,0 +1,74 @@
+# Lịch sử và di sản
+@ e | The Old Temple | Ngôi đền cổ | temple=ngôi đền; ancient=cổ xưa; visit=tham quan
+There is an old temple in my town. It is more than five hundred years old. The roof is red, and the walls are made of stone.
+Many people visit it on holidays. They light incense and make wishes. I like the quiet garden behind the temple.
+@ i | Why Preserve Historic Buildings? | Vì sao nên bảo tồn công trình lịch sử? | preserve=bảo tồn; heritage=di sản; demolish=phá dỡ
+Historic buildings tell the story of a community. They show how people lived and worked, and they give a city its special character.
+Preserving them can be expensive, but old buildings attract tourists and can be reused as shops, museums or homes. Once a building is demolished, it can never be rebuilt in the same way.
+@ a | Restoring the Past: How Far Should We Go? | Phục dựng quá khứ: nên đi xa đến đâu? | restoration=sự trùng tu; authenticity=tính xác thực; reconstruct=tái dựng
+Conservators face a recurring dilemma: when a monument has been damaged by time or war, should it be repaired, rebuilt or left as a ruin? Those who favour reconstruction point out that the loss of a landmark can wound a community, and that a faithful copy allows people to experience its beauty.
+Purists argue the opposite. A rebuilt structure, however skilful, is a modern imitation, and it may erase evidence about the original. International charters therefore recommend minimal intervention, with any new material clearly distinguishable from the old.
+Decisions are rarely simple. Warsaw's historic centre, painstakingly rebuilt after the Second World War, is now listed as a World Heritage Site, which suggests that authenticity can sometimes lie in the act of remembering as well as in the stones themselves.
+@ e | A Visit to the Museum | Chuyến tham quan bảo tàng | museum=bảo tàng; guide=hướng dẫn viên; exhibit=hiện vật
+Last Saturday, I went to the history museum with my class. The guide showed us old tools, coins and clothes. Some exhibits were two thousand years old.
+My favourite was a golden mask. I took a photo and drew it in my notebook. I want to go again.
+@ i | The Silk Road: Trade and Ideas | Con đường tơ lụa: thương mại và ý tưởng | caravan=đoàn lữ hành; exchange=trao đổi; route=tuyến đường
+For over a thousand years, the Silk Road connected China with Europe. Merchants carried silk, spices and paper across deserts and mountains, often in long camel caravans.
+It was not only goods that travelled. Religions, languages, inventions and even diseases moved along the routes, so that the cultures of many countries were linked and changed.
+@ a | Who Should Own Cultural Treasures? | Ai nên sở hữu các báu vật văn hoá? | repatriation=sự hoàn trả; artefact=cổ vật; colonial=thuộc địa
+Major museums in Europe and North America hold thousands of objects taken from other countries, often during periods of colonial rule. Many nations now demand their return, arguing that the items are part of their identity and were removed without consent.
+Museums respond in different ways. Some say that they preserve and display objects for a global audience, while others have agreed to return specific pieces, such as bronzes looted from the Kingdom of Benin.
+The debate raises large questions about justice and memory. Increasingly, experts suggest compromises such as long-term loans, shared exhibitions and digital copies, which would let treasures be seen widely without settling ownership once and for all.
+@ e | My Grandfather's Stories | Những câu chuyện của ông tôi | war=chiến tranh; remember=nhớ lại; young=trẻ
+My grandfather is eighty years old. When he was young, there was a war in our country. He tells me about it in the evening.
+His stories are sometimes sad. But he says we must remember history so that it does not happen again.
+@ i | How Archaeologists Discover the Past | Các nhà khảo cổ khám phá quá khứ ra sao | excavate=khai quật; dig=cuộc đào; layer=lớp
+Archaeologists study the past by examining objects that people left behind, such as pots, tools and buildings. They dig carefully, layer by layer, and record exactly where each item is found.
+Scientific tests help them to work out how old things are. By putting the evidence together, they can describe what people ate, how they travelled and what they believed.
+@ a | Oral History: Preserving Voices | Lịch sử truyền miệng: lưu giữ tiếng nói | testimony=lời chứng; transcribe=ghi chép; marginalised=bị gạt ra lề
+Traditional history has often been written from the viewpoint of rulers and soldiers, leaving out the experiences of ordinary people. Oral historians try to fill the gap by recording interviews with those who lived through events, from wartime evacuees to factory workers.
+Such testimony can reveal details that documents never mention: the smell of a street, the fear of a neighbourhood, the humour that helped people to survive. It is particularly valuable for communities whose stories were rarely written down.
+Memory is not perfect, of course, and interviewees may recall events differently. Historians therefore compare spoken accounts with other sources, treating them not as a replacement for documents but as an essential complement.
+@ e | The Castle on the Hill | Lâu đài trên đồi | castle=lâu đài; king=nhà vua; tower=tháp
+On the hill near my town, there is a big castle. A king lived there six hundred years ago. It has tall towers and thick walls.
+Today, it is a museum. Children can dress like knights and walk around the rooms. It is a great place for a holiday.
+@ i | Why Do Ancient Civilisations Fascinate Us? | Vì sao các nền văn minh cổ làm ta say mê? | mystery=bí ẩn; pyramid=kim tự tháp; civilisation=nền văn minh
+People have always been curious about the Egyptians, the Romans and the Maya. Their great buildings and mysterious disappearances inspire books, films and games.
+Studying them also teaches us about ourselves. Ancient societies faced problems such as drought, war and disease, and their successes and failures offer lessons for the present.
+@ a | The Industrial Revolution and Its Legacy | Cách mạng công nghiệp và di sản của nó | mechanisation=cơ giới hoá; urbanisation=đô thị hoá; mill=nhà máy dệt
+Beginning in Britain in the eighteenth century, the Industrial Revolution transformed the way goods were produced. Machines replaced hand tools, factories replaced workshops, and millions of people moved from villages to rapidly growing towns.
+Living standards eventually rose, but at great human cost. Workers, including children, endured long hours in dangerous conditions, and cities were overcrowded and polluted. These abuses prompted reforms such as limits on working hours and public health laws.
+The legacy is still with us. The same technologies that created wealth also began the heavy use of coal, so today's climate problems can be traced back to the factories of the nineteenth century.
+@ e | An Old Photograph | Một tấm ảnh cũ | photograph=bức ảnh; black and white=trắng đen; album=album
+In my grandmother's album, there is a black-and-white photograph. It shows her wedding day. She is wearing a long white dress, and my grandfather is smiling.
+I like old photographs because they show how people lived long ago. I can almost imagine the day.
+@ i | Reading Old Maps | Đọc bản đồ cổ | map=bản đồ; explorer=nhà thám hiểm; border=biên giới
+Old maps are windows into the past. They show not only where places were but also what people believed about the world, with sea monsters in the oceans and blank spaces for unknown lands.
+Looking at how borders and city names change from one map to the next helps historians to understand how countries grew and how power shifted.
+@ a | The Printing Press: A Revolution in Knowledge | Máy in: cuộc cách mạng tri thức | literacy=sự biết chữ; reformation=cải cách; disseminate=truyền bá
+Before the mid-fifteenth century, books in Europe were copied by hand, which made them rare and costly. Johannes Gutenberg's printing press, with its movable metal type, allowed texts to be produced quickly and in large numbers.
+The consequences were profound. Ideas spread faster than ever before, literacy rose, and movements such as the Reformation and the Scientific Revolution gained a wide audience. Authorities that had controlled information found that they could no longer do so.
+Many historians compare it to the internet in our own time: a technology that lowered the cost of sharing knowledge, empowered ordinary people and unsettled established institutions.
+@ e | A Walk in the Old Town | Đi dạo phố cổ | street=con phố; lantern=đèn lồng; shop=cửa hàng
+In the evening, we walked in the old town. The streets were narrow, and the houses were made of wood. Colourful lanterns hung above the doors.
+We bought small gifts in a tiny shop. The shopkeeper told us that his family had worked there for a hundred years.
+@ i | Traditional Crafts at Risk | Nghề thủ công truyền thống đứng trước nguy cơ | craftsman=thợ thủ công; skill=kỹ năng; apprentice=người học việc
+Skilled craftsmen who weave silk, carve wood or make pottery are becoming rare. Young people often prefer jobs in cities, and cheap factory goods have reduced the demand for handmade items.
+Some villages are protecting their crafts by training apprentices and selling to tourists. Without such efforts, knowledge passed from generation to generation could be lost for ever.
+@ a | The Role of Women in History | Vai trò của phụ nữ trong lịch sử | overlooked=bị bỏ qua; suffrage=quyền bầu cử; contribution=sự đóng góp
+For centuries, history textbooks concentrated on kings, generals and politicians, most of them men. The contributions of women, from scientists to campaigners, were frequently ignored or attributed to others.
+In recent decades, historians have worked to correct this imbalance. They have rediscovered figures such as the mathematician Ada Lovelace and the suffragettes who fought for the vote, and they have shown how ordinary women shaped economies through unpaid labour.
+A fuller picture changes how we understand the past. It reminds us that history is not fixed but constantly rewritten as new evidence and new questions emerge.
+@ e | A Statue in the Park | Bức tượng trong công viên | statue=bức tượng; hero=anh hùng; flowers=hoa
+In the middle of our park, there is a statue of a famous poet. He is sitting on a bench and holding a book.
+On his birthday, people put flowers at his feet. Children read his poems aloud. He lived two hundred years ago, but we still love his words.
+@ i | The Pyramids: Wonders of Engineering | Kim tự tháp: kỳ quan kỹ thuật | pharaoh=pharaoh; tomb=lăng mộ; labour=lao động
+The Great Pyramid of Giza was built about 4,500 years ago as a tomb for a pharaoh. It contains over two million stone blocks, and it was the tallest structure in the world for almost four thousand years.
+New discoveries show that it was built by paid workers rather than slaves, who were fed and housed well. How they moved such heavy stones still fascinates engineers today.
+@ a | Why Do Some Societies Collapse? | Vì sao một số xã hội sụp đổ? | collapse=sụp đổ; resilience=khả năng chống chịu; adapt=thích nghi
+The ruins of Angkor, Easter Island and the Maya cities show that even powerful societies can decline suddenly. Scholars have proposed many explanations, including drought, war, disease and the exhaustion of natural resources.
+Most now agree that collapse results from a combination of pressures rather than a single cause. A society weakened by environmental stress may be unable to cope with an invasion, while political divisions can block a united response.
+These cases attract new interest because they seem to offer warnings for the modern world. Historians caution against simple parallels, though they accept that the ability to adapt to change has always been a key to survival.
+@ e | The Museum Shop | Cửa hàng bảo tàng | souvenir=quà lưu niệm; postcard=bưu thiếp; buy=mua
+After we visited the museum, we went to the shop. I bought a postcard with a picture of an old ship. My sister chose a small wooden horse.
+The shop assistant wrapped our souvenirs carefully. I will keep mine to remember the day.
