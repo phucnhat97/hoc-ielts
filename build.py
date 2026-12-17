@@ -525,18 +525,20 @@ def sentences_of(data, lv):
     return [data["title"]] + [x[1] for x in data["lv"][lv]]
 
 
-def record_sentences(scope):
+def record_sentences(scope, topics):
     """Thu từng câu của kho bài đọc (own = bài tự soạn, ose = OneStopEnglish mức vừa) thành audio/s/<mã>.mp3."""
     import numpy as np
     from kokoro import KPipeline
     (HERE / "audio" / "s").mkdir(exist_ok=True)
     todo = {}
+    levels = os.environ.get("LEVELS", "i").split(",")
+    only = {x[0] for x in topics[int(os.environ["TOPIC"])]["items"]} if os.environ.get("TOPIC") else None
     for f in sorted((HERE / "read").glob("rd-*.json")):
         d = json.loads(f.read_text(encoding="utf-8"))
-        if scope == "own" and d["ose"] or scope == "ose" and not d["ose"]:
+        if scope == "own" and d["ose"] or scope == "ose" and not d["ose"] or only is not None and d["id"] not in only:
             continue
         for lv in d["lv"]:
-            if scope == "ose" and lv != "i":
+            if scope == "ose" and lv not in levels:
                 continue
             for t in sentences_of(d, lv):
                 if not (HERE / "audio" / "s" / f"{sid(t)}.mp3").exists():
@@ -544,6 +546,8 @@ def record_sentences(scope):
     k, n = (int(x) for x in os.environ.get("SHARD", "0/1").split("/"))
     ids = sorted(todo)[k::n]
     print("câu cần thu", len(ids), "/", len(todo), flush=True)
+    if not ids:
+        return
     pipe = KPipeline(lang_code="a", repo_id="hexgrad/Kokoro-82M")
     for at, key in enumerate(ids, 1):
         wav = np.concatenate([np.asarray(a, np.float32) for _, _, a in pipe(todo[key], voice="af_heart", speed=0.95)])
@@ -624,7 +628,7 @@ def main():
     (HERE / "toeic.json").write_text(json.dumps({"courses": t_courses, "plan": t_plan}, ensure_ascii=False), encoding="utf-8")
     (HERE / "content.json").write_text(json.dumps({"courses": courses, "plan": plan, "library": topics}, ensure_ascii=False), encoding="utf-8")
     if "--cau" in sys.argv:
-        record_sentences(sys.argv[sys.argv.index("--cau") + 1])
+        record_sentences(sys.argv[sys.argv.index("--cau") + 1], topics)
     else:
         record(tracks, vi)
     print("xong", flush=True)
