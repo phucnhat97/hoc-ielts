@@ -501,6 +501,60 @@ def translate(texts):
     return done
 
 
+def sid(text):
+    """Mã câu (cyrb53, khớp với ielts.js) để đặt tên tệp audio từng câu của kho bài đọc."""
+    m32 = 0xFFFFFFFF
+    imul = lambda a, b: (a * b) & m32
+    h1, h2 = 0xdeadbeef, 0x41c6ce57
+    data = text.strip().encode("utf-16-le")
+    for i in range(0, len(data), 2):
+        ch = data[i] | data[i + 1] << 8
+        h1 = imul(h1 ^ ch, 2654435761)
+        h2 = imul(h2 ^ ch, 1597334677)
+    h1 = imul(h1 ^ (h1 >> 16), 2246822507) ^ imul(h2 ^ (h2 >> 13), 3266489909)
+    h2 = imul(h2 ^ (h2 >> 16), 2246822507) ^ imul(h1 ^ (h1 >> 13), 3266489909)
+    n = 4294967296 * (2097151 & h2) + (h1 & m32)
+    out = ""
+    while n:
+        n, r = divmod(n, 36)
+        out = "0123456789abcdefghijklmnopqrstuvwxyz"[r] + out
+    return out or "0"
+
+
+def sentences_of(data, lv):
+    return [data["title"]] + [x[1] for x in data["lv"][lv]]
+
+
+def record_sentences(scope):
+    """Thu từng câu của kho bài đọc (own = bài tự soạn, ose = OneStopEnglish mức vừa) thành audio/s/<mã>.mp3."""
+    import numpy as np
+    from kokoro import KPipeline
+    (HERE / "audio" / "s").mkdir(exist_ok=True)
+    todo = {}
+    for f in sorted((HERE / "read").glob("rd-*.json")):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        if scope == "own" and d["ose"] or scope == "ose" and not d["ose"]:
+            continue
+        for lv in d["lv"]:
+            if scope == "ose" and lv != "i":
+                continue
+            for t in sentences_of(d, lv):
+                if not (HERE / "audio" / "s" / f"{sid(t)}.mp3").exists():
+                    todo[sid(t)] = t.strip()
+    k, n = (int(x) for x in os.environ.get("SHARD", "0/1").split("/"))
+    ids = sorted(todo)[k::n]
+    print("câu cần thu", len(ids), "/", len(todo), flush=True)
+    pipe = KPipeline(lang_code="a", repo_id="hexgrad/Kokoro-82M")
+    for at, key in enumerate(ids, 1):
+        wav = np.concatenate([np.asarray(a, np.float32) for _, _, a in pipe(todo[key], voice="af_heart", speed=0.95)])
+        pcm = np.concatenate([np.zeros(2400, np.float32), wav, np.zeros(3600, np.float32)]).tobytes()
+        tmp = HERE / "audio" / "s" / f"{key}.tmp.mp3"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", "24000", "-ac", "1", "-i", "-", "-b:a", "64k", str(tmp)], input=pcm, check=True)
+        tmp.replace(HERE / "audio" / "s" / f"{key}.mp3")
+        if at % 50 == 0:
+            print("thu", at, "/", len(ids), flush=True)
+
+
 def record(tracks, vi):
     """Thu từng câu rồi ghép, nên biết chính xác câu nào nằm ở giây nào."""
     import numpy as np
@@ -565,10 +619,14 @@ def main():
     for code, r in reads.items():
         data = {"id": code, "title": r["title"], "vi": r.get("vi", ""), "keys": r.get("keys", []), "ose": bool(r.get("ose")),
                 "lv": {k: [[n, s] for n, p in enumerate(r[k], 1) for s in p] for k in "eia" if k in r}}
+        data["au"] = [k for k in data["lv"] if all((HERE / "audio" / "s" / f"{sid(t)}.mp3").exists() for t in sentences_of(data, k))]
         (HERE / "read" / f"{code}.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
     (HERE / "toeic.json").write_text(json.dumps({"courses": t_courses, "plan": t_plan}, ensure_ascii=False), encoding="utf-8")
     (HERE / "content.json").write_text(json.dumps({"courses": courses, "plan": plan, "library": topics}, ensure_ascii=False), encoding="utf-8")
-    record(tracks, vi)
+    if "--cau" in sys.argv:
+        record_sentences(sys.argv[sys.argv.index("--cau") + 1])
+    else:
+        record(tracks, vi)
     print("xong", flush=True)
 
 
