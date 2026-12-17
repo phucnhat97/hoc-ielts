@@ -17,6 +17,11 @@ sửa lỗi ký tự, tách câu. Bản đã thay đổi cũng theo giấy phép
 > Vajjala, S. and Lučić, I. (2018). OneStopEnglish corpus: A new corpus for automatic readability assessment and
 > text simplification. Proceedings of the 13th Workshop on Innovative Use of NLP for Building Educational Applications.
 
+Các bài Speaking s81–s165 dựa trên danh sách đề thi 9–12/2026 trong kho
+[tya123233/ielts-speaking-questions-2026-sep-dec](https://github.com/tya123233/ielts-speaking-questions-2026-sep-dec)
+(giấy phép [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), danh sách do Ashore duy trì). Chỉ lấy câu hỏi;
+đáp án mẫu, từ vựng và lời giải do người soạn tự viết. Đã thay đổi: ghép câu hỏi thành bài, thêm đáp án.
+
 Các bài còn lại là bài tự soạn, không lấy từ đề thi hay sách luyện thi nào. IELTS là nhãn hiệu của các đơn vị sở hữu
 IELTS; trang này không liên kết với họ.
 

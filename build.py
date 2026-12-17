@@ -436,6 +436,8 @@ def library(corpus):
         if odd:
             print(name, "·", " ".join(sorted(odd)[:14]))
     own_topics(topics, reads)
+    hoithoai_topics(topics, reads)
+    wordatlas_topics(topics, reads)
     return topics, reads
 
 
@@ -465,6 +467,80 @@ def own_topics(topics, reads):
                 reads[code] = {"title": title, "vi": vi, "keys": [[a.strip(), b.strip()] for a, b in kv], lv: [split(x) for x in paras]}
                 words = len(re.findall(r"\w+", " ".join(paras)))
                 topic["items"].append([code, title, vi, *(words if k == lv else 0 for k in "eia")])
+
+
+HT = HERE / "nguon" / "ngoai" / "hoithoai" / "src" / "data"
+HT_TOPICS = [("daily", "Hội thoại: Đời sống hằng ngày"), ("travel", "Hội thoại: Du lịch"), ("food", "Hội thoại: Ăn uống"),
+             ("work", "Hội thoại: Công việc"), ("social", "Hội thoại: Giao tiếp xã hội")]
+HT_LEVELS = {"beginner": "e", "intermediate": "i"}
+HT_MAX = 50  # số hội thoại mỗi chủ đề, mỗi mức
+
+
+def hoithoai_topics(topics, reads):
+    """Hội thoại đời thường (lin-says/everyday-english-conversations, CC BY 4.0): mỗi hội thoại thành một bài đọc, cứ 2 câu một đoạn."""
+    import csv
+    if not (HT / "scenes.jsonl").exists():
+        return
+    phrases = {}
+    for r in csv.DictReader(open(HT / "key_phrases.csv", encoding="utf-8", newline="")):
+        phrases.setdefault(r["scene_id"], []).append((r["en"].strip().rstrip(".?!"), r["meaning_vi"].strip()))
+    scenes = [json.loads(x) for x in open(HT / "scenes.jsonl", encoding="utf-8") if x.strip()]
+    for ti, (key, name) in enumerate(HT_TOPICS, 1):
+        topic = {"title": name, "items": []}
+        for lvname, lv in HT_LEVELS.items():
+            pick = [x for x in scenes if x["topic"] == key and x["level"] == lvname][:HT_MAX]
+            for sc in pick:
+                lines = [l["en"].strip() for l in sc["lines"] if l["en"].strip()]
+                if not 4 <= len(lines) <= 14:
+                    continue
+                paras = [" ".join(lines[i:i + 2]) for i in range(0, len(lines), 2)]
+                n = len(topic["items"]) + 1
+                code = f"rd-h{ti}-{n:03d}"
+                keys = [[a, b] for a, b in phrases.get(sc["id"], [])[:4] if a and b]
+                reads[code] = {"title": sc["title"]["en"], "vi": sc["title"].get("vi", ""), "keys": keys, lv: [split(x) for x in paras]}
+                words = len(re.findall(r"\w+", " ".join(paras)))
+                topic["items"].append([code, sc["title"]["en"], sc["title"].get("vi", ""), *(words if k == lv else 0 for k in "eia")])
+        topics.append(topic)
+
+
+WA = HERE / "nguon" / "ngoai" / "wordatlas" / "src" / "data" / "word-atlas.json"
+WA_TOPICS = [("education", "Từ vựng: Giáo dục"), ("society", "Từ vựng: Xã hội"), ("work", "Từ vựng: Công việc"),
+             ("environment", "Từ vựng: Môi trường"), ("technology", "Từ vựng: Công nghệ"), ("health", "Từ vựng: Sức khoẻ"),
+             ("economy", "Từ vựng: Kinh tế"), ("science", "Từ vựng: Khoa học"), ("media", "Từ vựng: Truyền thông"),
+             ("government", "Từ vựng: Chính phủ")]
+WA_PER_TOPIC = 60  # từ mỗi chủ đề (B1 → dễ, B2 → vừa, C1 → khó), 5 từ một bài
+
+
+def wordatlas_words():
+    d = json.loads(WA.read_text(encoding="utf-8")) if WA.exists() else []
+    out = []
+    for key, name in WA_TOPICS:
+        ws = [x for x in d if x["topic"] == key and x["cefr"] in ("B1", "B2", "C1") and " " not in x["w"] and x["senses"] and x["ex"]]
+        ws.sort(key=lambda x: (x["cefr"], x["w"]))
+        ws = [x for x in ws if x["cefr"] == "B1"][:15] + [x for x in ws if x["cefr"] == "B2"][:25] + [x for x in ws if x["cefr"] == "C1"][:20]
+        out.append((key, name, ws))
+    return out
+
+
+def wordatlas_topics(topics, reads):
+    """Từ vựng theo chủ đề (Word Atlas, CC BY 4.0): 5 từ một bài, đoạn văn là câu ví dụ, nghĩa tiếng Việt do máy dịch từ định nghĩa tiếng Anh."""
+    dich = json.loads((HERE / "dich.json").read_text(encoding="utf-8")) if (HERE / "dich.json").exists() else {}
+    for ti, (key, name, ws) in enumerate(wordatlas_words(), 1):
+        topic = {"title": name, "items": []}
+        for lv, grade in (("e", "B1"), ("i", "B2"), ("a", "C1")):
+            group = [x for x in ws if x["cefr"] == grade]
+            for at in range(0, len(group) - 4, 5):
+                part = group[at:at + 5]
+                n = len(topic["items"]) + 1
+                code = f"rd-w{ti}-{n:03d}"
+                paras = [x["ex"][0]["en"].strip() for x in part]
+                paras = [" ".join(paras[:2]), " ".join(paras[2:4]), paras[4]]
+                keys = [[x["w"], dich[x["senses"][0]["en"]].strip().rstrip(".")] for x in part if x["senses"][0]["en"] in dich]
+                title = ", ".join(x["w"] for x in part)
+                reads[code] = {"title": title, "vi": f"{name[10:]} ({grade})", "keys": keys, lv: [split(x) for x in paras]}
+                words = len(re.findall(r"\w+", " ".join(paras)))
+                topic["items"].append([code, title, f"{name[10:]} ({grade})", *(words if k == lv else 0 for k in "eia")])
+        topics.append(topic)
 
 
 # ---------- dịch, thu giọng ----------
