@@ -473,7 +473,7 @@ HT = HERE / "nguon" / "ngoai" / "hoithoai" / "src" / "data"
 HT_TOPICS = [("daily", "Hội thoại: Đời sống hằng ngày"), ("travel", "Hội thoại: Du lịch"), ("food", "Hội thoại: Ăn uống"),
              ("work", "Hội thoại: Công việc"), ("social", "Hội thoại: Giao tiếp xã hội")]
 HT_LEVELS = {"beginner": "e", "intermediate": "i"}
-HT_MAX = 50  # số hội thoại mỗi chủ đề, mỗi mức
+HT_MAX = 30  # số hội thoại mỗi chủ đề, mỗi mức
 
 
 def hoithoai_topics(topics, reads):
