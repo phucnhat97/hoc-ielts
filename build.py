@@ -521,6 +521,13 @@ def sid(text):
     return out or "0"
 
 
+AUDIO2 = HERE.parent / "hoc-ielts-am-thanh" / "audio" / "s"  # kho phụ: mức Khó của bài OneStopEnglish
+
+
+def folder_of(data, lv):
+    return AUDIO2 if data["ose"] and lv == "a" else HERE / "audio" / "s"
+
+
 def sentences_of(data, lv):
     return [data["title"]] + [x[1] for x in data["lv"][lv]]
 
@@ -541,20 +548,22 @@ def record_sentences(scope, topics):
             if scope == "ose" and lv not in levels:
                 continue
             for t in sentences_of(d, lv):
-                if not (HERE / "audio" / "s" / f"{sid(t)}.mp3").exists():
+                if not (folder_of(d, lv) / f"{sid(t)}.mp3").exists():
                     todo[sid(t)] = t.strip()
     k, n = (int(x) for x in os.environ.get("SHARD", "0/1").split("/"))
     ids = sorted(todo)[k::n]
     print("câu cần thu", len(ids), "/", len(todo), flush=True)
     if not ids:
         return
+    out_dir = AUDIO2 if scope == "ose" and levels == ["a"] else HERE / "audio" / "s"
+    out_dir.mkdir(parents=True, exist_ok=True)
     pipe = KPipeline(lang_code="a", repo_id="hexgrad/Kokoro-82M")
     for at, key in enumerate(ids, 1):
         wav = np.concatenate([np.asarray(a, np.float32) for _, _, a in pipe(todo[key], voice="af_heart", speed=0.95)])
         pcm = np.concatenate([np.zeros(2400, np.float32), wav, np.zeros(3600, np.float32)]).tobytes()
-        tmp = HERE / "audio" / "s" / f"{key}.tmp.mp3"
+        tmp = out_dir / f"{key}.tmp.mp3"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", "24000", "-ac", "1", "-i", "-", "-b:a", "64k", str(tmp)], input=pcm, check=True)
-        tmp.replace(HERE / "audio" / "s" / f"{key}.mp3")
+        tmp.replace(out_dir / f"{key}.mp3")
         if at % 50 == 0:
             print("thu", at, "/", len(ids), flush=True)
 
@@ -623,8 +632,17 @@ def main():
     for code, r in reads.items():
         data = {"id": code, "title": r["title"], "vi": r.get("vi", ""), "keys": r.get("keys", []), "ose": bool(r.get("ose")),
                 "lv": {k: [[n, s] for n, p in enumerate(r[k], 1) for s in p] for k in "eia" if k in r}}
-        data["au"] = [k for k in data["lv"] if all((HERE / "audio" / "s" / f"{sid(t)}.mp3").exists() for t in sentences_of(data, k))]
+        have = [k for k in data["lv"] if all((folder_of(data, k) / f"{sid(t)}.mp3").exists() for t in sentences_of(data, k))]
+        data["au"] = [k for k in have if folder_of(data, k) != AUDIO2]
+        data["au2"] = [k for k in have if folder_of(data, k) == AUDIO2]
         (HERE / "read" / f"{code}.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    audio = {}
+    for f in (HERE / "read").glob("rd-*.json"):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        audio[d["id"]] = "".join(k for k in "eia" if k in d["au"] + d["au2"])
+    for topic in topics:
+        for item in topic["items"]:
+            item[6:] = [audio.get(item[0], "")]
     (HERE / "toeic.json").write_text(json.dumps({"courses": t_courses, "plan": t_plan}, ensure_ascii=False), encoding="utf-8")
     (HERE / "content.json").write_text(json.dumps({"courses": courses, "plan": plan, "library": topics}, ensure_ascii=False), encoding="utf-8")
     if "--cau" in sys.argv:
