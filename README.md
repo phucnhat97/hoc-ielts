@@ -22,6 +22,14 @@ Các bài Speaking s81–s165 dựa trên danh sách đề thi 9–12/2026 trong
 (giấy phép [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), danh sách do Ashore duy trì). Chỉ lấy câu hỏi;
 đáp án mẫu, từ vựng và lời giải do người soạn tự viết. Đã thay đổi: ghép câu hỏi thành bài, thêm đáp án.
 
+Các chủ đề "Hội thoại: …" lấy từ [lin-says/everyday-english-conversations](https://github.com/lin-says/everyday-english-conversations)
+(giấy phép [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Đã thay đổi: chọn lọc hội thoại mức dễ và vừa,
+gộp mỗi 2 câu thành một đoạn, giữ lại cụm từ chính và nghĩa tiếng Việt, thu giọng đọc mới.
+
+Các chủ đề "Từ vựng: …" lấy từ [designfuchen/word-atlas](https://github.com/designfuchen/word-atlas)
+(dữ liệu theo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), tác giả: Word Atlas contributors). Đã thay đổi:
+chọn lọc từ, ghép 5 từ một bài, dùng câu ví dụ làm đoạn đọc, nghĩa tiếng Việt do máy dịch từ định nghĩa tiếng Anh, thu giọng đọc mới.
+
 Các bài còn lại là bài tự soạn, không lấy từ đề thi hay sách luyện thi nào. IELTS là nhãn hiệu của các đơn vị sở hữu
 IELTS; trang này không liên kết với họ.
 
