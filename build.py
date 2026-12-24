@@ -600,8 +600,11 @@ def sid(text):
 AUDIO2 = HERE.parent / "hoc-ielts-am-thanh" / "audio" / "s"  # kho phụ: mức Khó của bài OneStopEnglish
 
 
+MOVED = ("rd-h", "rd-w", "rd-t07-", "rd-t08-")  # chủ đề thêm sau 17/12/2026: audio ghi sang kho phụ
+
+
 def folder_of(data, lv):
-    return AUDIO2 if data["ose"] and lv == "a" else HERE / "audio" / "s"
+    return AUDIO2 if data["ose"] and lv == "a" or data["id"].startswith(MOVED) else HERE / "audio" / "s"
 
 
 def sentences_of(data, lv):
@@ -625,17 +628,17 @@ def record_sentences(scope, topics):
                 continue
             for t in sentences_of(d, lv):
                 if not (folder_of(d, lv) / f"{sid(t)}.mp3").exists():
-                    todo[sid(t)] = t.strip()
+                    todo[sid(t)] = (t.strip(), folder_of(d, lv))
     k, n = (int(x) for x in os.environ.get("SHARD", "0/1").split("/"))
     ids = sorted(todo)[k::n]
     print("câu cần thu", len(ids), "/", len(todo), flush=True)
     if not ids:
         return
-    out_dir = AUDIO2 if scope == "ose" and levels == ["a"] else HERE / "audio" / "s"
-    out_dir.mkdir(parents=True, exist_ok=True)
+    AUDIO2.mkdir(parents=True, exist_ok=True)
     pipe = KPipeline(lang_code="a", repo_id="hexgrad/Kokoro-82M")
     for at, key in enumerate(ids, 1):
-        wav = np.concatenate([np.asarray(a, np.float32) for _, _, a in pipe(todo[key], voice="af_heart", speed=0.95)])
+        text, out_dir = todo[key]
+        wav = np.concatenate([np.asarray(a, np.float32) for _, _, a in pipe(text, voice="af_heart", speed=0.95)])
         pcm = np.concatenate([np.zeros(2400, np.float32), wav, np.zeros(3600, np.float32)]).tobytes()
         tmp = out_dir / f"{key}.tmp.mp3"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", "24000", "-ac", "1", "-i", "-", "-b:a", "64k", str(tmp)], input=pcm, check=True)
