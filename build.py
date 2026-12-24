@@ -508,7 +508,7 @@ def own_topics(topics, reads):
 HT = HERE / "nguon" / "ngoai" / "hoithoai" / "src" / "data"
 HT_TOPICS = [("daily", "Hội thoại: Đời sống hằng ngày"), ("travel", "Hội thoại: Du lịch"), ("food", "Hội thoại: Ăn uống"),
              ("work", "Hội thoại: Công việc"), ("social", "Hội thoại: Giao tiếp xã hội")]
-HT_LEVELS = {"beginner": "e", "intermediate": "i"}
+HT_LEVELS = {"beginner": "e", "intermediate": "i", "advanced": "a"}
 HT_MAX = 30  # số hội thoại mỗi chủ đề, mỗi mức
 
 
@@ -547,38 +547,39 @@ WA_TOPICS = [("education", "Từ vựng: Giáo dục"), ("society", "Từ vựng
 WA_PER_TOPIC = 60  # từ mỗi chủ đề (B1 → dễ, B2 → vừa, C1 → khó), 5 từ một bài
 
 
+WA_EXTRA = {"environment": ["nature"], "media": ["arts", "technology"], "government": ["society"], "economy": ["work"],
+            "technology": ["science"], "science": ["nature"], "work": ["economy"], "health": ["emotion"], "education": ["thinking"]}
+
+
 def wordatlas_words():
+    """Mỗi chủ đề lấy tới 100 từ cho từng mức: dễ = B1, A2, A1; vừa = B2; khó = C1, C2. Thiếu thì bù từ chủ đề gần nghĩa (WA_EXTRA)."""
     d = json.loads(WA.read_text(encoding="utf-8")) if WA.exists() else []
     out = []
-    quota = {"B1": 25, "B2": 40, "C1": 35}
+    levels = {"e": ("B1", "A2", "A1"), "i": ("B2",), "a": ("C1", "C2")}
     for key, name in WA_TOPICS:
-        ws = [x for x in d if x["topic"] == key and x["cefr"] in quota and x["senses"] and x["ex"]]
-        ws.sort(key=lambda x: (x["cefr"], x["w"]))
-        pools = {g: [x for x in ws if x["cefr"] == g and " " not in x["w"]] for g in quota}
-        take = {g: min(quota[g], len(pools[g]) // 5 * 5) for g in quota}
-        for g in quota:  # thiếu thì lấy bù từ mức khác (còn dư thì lấy tiếp), rồi mới lấy cụm từ
-            while sum(take.values()) < 100:
-                spare = [h for h in quota if take[h] + 5 <= len(pools[h])]
-                if not spare:
-                    break
-                take[max(spare, key=lambda h: len(pools[h]) - take[h])] += 5
-        chosen = {g: pools[g][:take[g]] for g in quota}
-        for g in quota:
-            extra = [x for x in ws if x["cefr"] == g and " " in x["w"]]
-            while sum(len(v) for v in chosen.values()) < 100 and len(chosen[g]) % 5 == 0 and extra:
-                chosen[g] = chosen[g] + extra[:5]
-                extra = extra[5:]
-        out.append((key, name, [x for g in quota for x in chosen[g]]))
+        chosen = {lv: [] for lv in levels}
+        seen = set()
+        for topic in [key] + WA_EXTRA.get(key, []):
+            ws = [x for x in d if x["topic"] == topic and x["senses"] and x["ex"] and " " not in x["w"]]
+            ws.sort(key=lambda x: x["w"])
+            for lv, grades in levels.items():
+                for g in grades:
+                    for x in ws:
+                        if x["cefr"] == g and x["w"] not in seen and len(chosen[lv]) < 100:
+                            chosen[lv].append(x)
+                            seen.add(x["w"])
+        out.append((key, name, chosen))
     return out
 
 
 def wordatlas_topics(topics, reads):
     """Từ vựng theo chủ đề (Word Atlas, CC BY 4.0): 5 từ một bài, đoạn văn là câu ví dụ, nghĩa tiếng Việt do máy dịch từ định nghĩa tiếng Anh."""
     dich = json.loads((HERE / "dich.json").read_text(encoding="utf-8")) if (HERE / "dich.json").exists() else {}
-    for ti, (key, name, ws) in enumerate(wordatlas_words(), 1):
+    label = {"e": "B1", "i": "B2", "a": "C1"}
+    for ti, (key, name, chosen) in enumerate(wordatlas_words(), 1):
         topic = {"title": name, "items": []}
-        for lv, grade in (("e", "B1"), ("i", "B2"), ("a", "C1")):
-            group = [x for x in ws if x["cefr"] == grade]
+        for lv in "eia":
+            group = chosen[lv]
             for at in range(0, len(group) - 4, 5):
                 part = group[at:at + 5]
                 n = len(topic["items"]) + 1
@@ -587,6 +588,7 @@ def wordatlas_topics(topics, reads):
                 paras = [" ".join(paras[:2]), " ".join(paras[2:4]), paras[4]]
                 keys = [[x["w"], dich[x["senses"][0]["en"]].strip().rstrip(".")] for x in part if x["senses"][0]["en"] in dich]
                 title = ", ".join(x["w"] for x in part)
+                grade = label[lv]
                 reads[code] = {"title": title, "vi": f"{name[10:]} ({grade})", "keys": keys, lv: [split(x) for x in paras]}
                 words = len(re.findall(r"\w+", " ".join(paras)))
                 topic["items"].append([code, title, f"{name[10:]} ({grade})", *(words if k == lv else 0 for k in "eia")])
