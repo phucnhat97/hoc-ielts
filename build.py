@@ -408,6 +408,29 @@ class Repair:
 LOST = re.compile(r"\b(dont|isnt|doesnt|didnt|wasnt|arent|thats|youve|havent|wont|cant|Im|Ive|hes|shes|theyre|couldnt|Britains|worlds (?:best|most|largest|first))\b")
 
 
+# Thứ tự hiển thị chủ đề (mã bài không đổi). Chủ đề chưa soạn cứ để sẵn, chưa có thì bỏ qua.
+TOPIC_ORDER = [
+    # 1. Xã hội và con người
+    "Giáo dục", "Xã hội", "Gia đình và các mối quan hệ", "Tâm lý và hành vi", "Ngôn ngữ và giao tiếp",
+    "Tội phạm và pháp luật", "Lịch sử và di sản", "Nghệ thuật và văn hoá", "Truyền thông và quảng cáo",
+    # 2. Thiên nhiên và khoa học
+    "Môi trường", "Thiên tai và thời tiết", "Động vật và thiên nhiên", "Năng lượng và tài nguyên",
+    "Khoa học và vũ trụ", "Công nghệ", "Sức khoẻ", "Sức khoẻ tinh thần và cân bằng cuộc sống",
+    # 3. Đời sống đô thị và du lịch
+    "Thức ăn và nông nghiệp", "Thành phố và nhà ở", "Giao thông và vận tải", "Thể thao và du lịch", "Du lịch và khách sạn",
+    # 4. Kinh tế và công việc
+    "Việc làm và kinh doanh", "Mua sắm và tiêu dùng", "Tài chính cá nhân", "Bán hàng và kinh doanh nhỏ",
+    "Kinh doanh và giao tiếp công việc", "Giao tiếp công sở nâng cao",
+    # 5. Hội thoại thực tế
+    "Hội thoại mua bán thường ngày", "Hội thoại: Đời sống hằng ngày", "Hội thoại: Ăn uống", "Hội thoại: Du lịch",
+    "Hội thoại: Công việc", "Hội thoại: Giao tiếp xã hội", "Hội thoại: Sức khoẻ và y tế", "Hội thoại: Nhà ở",
+    "Hội thoại: Ngân hàng và dịch vụ", "Hội thoại: Học tập và trường lớp",
+    # 6. Từ vựng
+    "Từ vựng: Giáo dục", "Từ vựng: Xã hội", "Từ vựng: Công việc", "Từ vựng: Kinh tế", "Từ vựng: Chính phủ",
+    "Từ vựng: Môi trường", "Từ vựng: Khoa học", "Từ vựng: Công nghệ", "Từ vựng: Truyền thông", "Từ vựng: Sức khoẻ",
+]
+
+
 def library(corpus):
     folder = corpus / "Texts-Together-OneCSVperFile"
     tables = {p.stem: list(csv.reader(io.StringIO(decode(p.read_bytes())))) for p in folder.glob("*.csv")}
@@ -438,6 +461,7 @@ def library(corpus):
     own_topics(topics, reads)
     hoithoai_topics(topics, reads)
     wordatlas_topics(topics, reads)
+    topics.sort(key=lambda t: TOPIC_ORDER.index(t["title"]) if t["title"] in TOPIC_ORDER else len(TOPIC_ORDER))
     return topics, reads
 
 
@@ -600,7 +624,7 @@ def sid(text):
 AUDIO2 = HERE.parent / "hoc-ielts-am-thanh" / "audio" / "s"  # kho phụ: mức Khó của bài OneStopEnglish
 
 
-MOVED = ("rd-h", "rd-w", "rd-t07-", "rd-t08-")  # chủ đề thêm sau 17/12/2026: audio ghi sang kho phụ
+MOVED = ("rd-h", "rd-w") + tuple(f"rd-t{n:02d}-" for n in range(7, 40))  # chủ đề thêm sau 17/12/2026: audio ghi sang kho phụ
 
 
 def folder_of(data, lv):
