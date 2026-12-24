@@ -37,3 +37,6 @@ IELTS; trang này không liên kết với họ.
 Ảnh lấy từ bộ dữ liệu COCO 2017 (ảnh Flickr), chỉ chọn ảnh giấy phép CC BY 2.0 / CC BY-SA 2.0, đã kiểm lại giấy phép
 trên Flickr. Tác giả, liên kết gốc và giấy phép từng ảnh nằm trong `photo/credits.json` và hiện dưới ảnh trong bài học.
 Ảnh đã được chuyển sang JPEG; không chỉnh sửa nội dung. Phần mô tả và câu hỏi do người soạn tự viết.
+
+## Cập nhật 24/12/2026
+Thêm 12 chủ đề tự soạn (Tâm lý, Ngôn ngữ, Mua sắm, Thiên tai, 4 chủ đề Hội thoại đời sống, Giao tiếp công sở, Tài chính cá nhân, Du lịch và khách sạn, Sức khoẻ tinh thần). Chủ đề xếp theo nhóm bằng `TOPIC_ORDER` trong `build.py`; audio các chủ đề mới nằm ở kho `hoc-ielts-am-thanh`.
