@@ -461,6 +461,16 @@ def library(corpus):
     own_topics(topics, reads)
     hoithoai_topics(topics, reads)
     wordatlas_topics(topics, reads)
+    merged = []
+    for t in topics:  # cùng tên chủ đề (bài tự soạn nối thêm vào kho có sẵn) thì gộp, bài của kho có sẵn đứng trước
+        same = next((m for m in merged if m["title"] == t["title"]), None)
+        if same is None:
+            merged.append(t)
+        elif t["items"] and t["items"][0][0].startswith("rd-t"):
+            same["items"].extend(t["items"])
+        else:
+            same["items"] = t["items"] + same["items"]
+    topics[:] = merged
     topics.sort(key=lambda t: TOPIC_ORDER.index(t["title"]) if t["title"] in TOPIC_ORDER else len(TOPIC_ORDER))
     return topics, reads
 
@@ -476,8 +486,10 @@ def own_topics(topics, reads):
             head, *body = block.strip().split("\n@ ")
             title_t = head[2:].strip()
             if title_t not in seen:
-                seen[title_t] = {"title": title_t, "items": []}
-                topics.append(seen[title_t])
+                seen[title_t] = next((t for t in topics if t["title"] == title_t), None)
+                if seen[title_t] is None:
+                    seen[title_t] = {"title": title_t, "items": []}
+                    topics.append(seen[title_t])
             topic, n_topic = seen[title_t], list(seen).index(title_t) + 1
             for piece in body:
                 n = len(topic["items"]) + 1
@@ -538,11 +550,25 @@ WA_PER_TOPIC = 60  # từ mỗi chủ đề (B1 → dễ, B2 → vừa, C1 → k
 def wordatlas_words():
     d = json.loads(WA.read_text(encoding="utf-8")) if WA.exists() else []
     out = []
+    quota = {"B1": 25, "B2": 40, "C1": 35}
     for key, name in WA_TOPICS:
-        ws = [x for x in d if x["topic"] == key and x["cefr"] in ("B1", "B2", "C1") and " " not in x["w"] and x["senses"] and x["ex"]]
+        ws = [x for x in d if x["topic"] == key and x["cefr"] in quota and x["senses"] and x["ex"]]
         ws.sort(key=lambda x: (x["cefr"], x["w"]))
-        ws = [x for x in ws if x["cefr"] == "B1"][:15] + [x for x in ws if x["cefr"] == "B2"][:25] + [x for x in ws if x["cefr"] == "C1"][:20]
-        out.append((key, name, ws))
+        pools = {g: [x for x in ws if x["cefr"] == g and " " not in x["w"]] for g in quota}
+        take = {g: min(quota[g], len(pools[g]) // 5 * 5) for g in quota}
+        for g in quota:  # thiếu thì lấy bù từ mức khác (còn dư thì lấy tiếp), rồi mới lấy cụm từ
+            while sum(take.values()) < 100:
+                spare = [h for h in quota if take[h] + 5 <= len(pools[h])]
+                if not spare:
+                    break
+                take[max(spare, key=lambda h: len(pools[h]) - take[h])] += 5
+        chosen = {g: pools[g][:take[g]] for g in quota}
+        for g in quota:
+            extra = [x for x in ws if x["cefr"] == g and " " in x["w"]]
+            while sum(len(v) for v in chosen.values()) < 100 and len(chosen[g]) % 5 == 0 and extra:
+                chosen[g] = chosen[g] + extra[:5]
+                extra = extra[5:]
+        out.append((key, name, [x for g in quota for x in chosen[g]]))
     return out
 
 
