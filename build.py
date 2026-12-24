@@ -304,7 +304,7 @@ def own():
         lesson["reader"] = item["id"]
         reads[item["id"]] = {"title": item["title"].split(" · ")[0], "keys": lesson["vocab"], "i": [split(p) for p in paras]}
         items.append(lesson)
-    course("reading", "Reading có câu hỏi", "8 bài đọc kèm câu hỏi dạng thi, đáp án và chỗ chứng minh trong bài", "8 bài đọc", items)
+    course("reading", "Reading có câu hỏi", f"{len(items)} bài đọc kèm câu hỏi dạng thi, đáp án và chỗ chứng minh trong bài", f"{len(items)} bài đọc", items)
 
     items = []
     for item in lessons("writing"):
@@ -317,7 +317,7 @@ def own():
         lesson["reader"] = item["id"]
         reads[item["id"]] = {"title": item["title"].replace("Task", "Writing Task"), "keys": lesson["vocab"], "i": [split(p) for p in paras]}
         items.append(lesson)
-    course("writing", "Writing", "4 đề có dàn ý, bài mẫu và chỗ tự viết có đếm từ, bấm giờ", "4 đề", items)
+    course("writing", "Writing", f"{len(items)} đề có dàn ý, bài mẫu và chỗ tự viết có đếm từ, bấm giờ", f"{len(items)} đề", items)
     return courses, reads, tracks
 
 
@@ -721,6 +721,10 @@ def main():
     li = sorted(l["id"] for c in courses if c["id"] == "p-listening" for sec in c["sections"] for l in sec["lessons"])
     sp, li = [x for x in sp if int(x[3:]) > 10], [x for x in li if int(x[3:]) > 8]
     more_days = [[x for x in (sp[i:i + 1] + li[i:i + 1])] for i in range(max(len(sp), len(li)))]
+    rd = sorted((l["id"] for c in courses if c["id"] == "p-reading" for sec in c["sections"] for l in sec["lessons"]), key=lambda x: int(x[3:]))
+    wr = sorted((l["id"] for c in courses if c["id"] == "p-writing" for sec in c["sections"] for l in sec["lessons"]), key=lambda x: int(x[3:]))
+    rd, wr = [x for x in rd if int(x[3:]) > 8], [x for x in wr if int(x[3:]) > 4]
+    more_days += [[x for x in (rd[i:i + 1] + wr[i:i + 1])] for i in range(max(len(rd), len(wr)))]
     for i in range(0, len(more_days), 5):
         plan.append({"days": [{"lessons": d, "note": ""} for d in more_days[i:i + 5]]})
     known = {l["id"] for c in courses for s in c["sections"] for l in s["lessons"]}

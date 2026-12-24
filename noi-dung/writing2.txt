@@ -1,0 +1,127 @@
+# w05 | Task 2: Ưu và nhược điểm (Advantages and Disadvantages)
+TIP Đề hỏi "advantages and disadvantages" thì phải bàn cả hai mặt. Nếu đề hỏi "outweigh" thì cần nêu rõ mặt nào nặng hơn.
+V flexible || linh hoạt
+V drawback || điểm bất lợi
+V on balance || xét tổng thể
+V self-discipline || tính tự kỷ luật
+T More and more people choose to work from home instead of going to an office. Do the advantages of this development outweigh the disadvantages?
+O Mở bài: viết lại đề, nói trước ý kiến (lợi nhiều hơn hại, nhưng có điều kiện).
+O Thân bài 1: lợi ích (tiết kiệm thời gian đi lại, linh hoạt, ít gián đoạn).
+O Thân bài 2: bất lợi (cô đơn, khó tách việc và nghỉ ngơi) và vì sao chúng nhỏ hơn lợi ích.
+O Kết bài: nhắc lại ý kiến.
+P Working from home has become increasingly common, and it brings both benefits and drawbacks. In my opinion, the advantages are greater, although the arrangement works best when it is combined with some time in the office.
+P The most obvious benefit is the time and money saved. In a large city, a worker may spend two hours a day travelling, and this time can instead be used for sleep, exercise or family. Employees can also arrange their day in a flexible way, which is especially helpful for parents. Furthermore, many people say that they concentrate better at home, since there are fewer interruptions from colleagues, and this may raise the quality of their work.
+P On the other hand, there are real disadvantages. Some people feel lonely without daily contact with others, and junior staff may miss the chance to learn by watching experienced colleagues. In addition, when the office is the living room, it becomes difficult to switch off, and work may continue late into the evening. These problems are serious, but they can be reduced. Companies can organise regular meetings, and individuals can set fixed working hours and a separate workspace.
+P In conclusion, I believe that, on balance, the advantages of working from home outweigh the disadvantages, provided that employers keep some face-to-face contact and workers keep clear boundaries.
+
+# w06 | Task 2: Câu hỏi hai phần (Two-part Question)
+TIP Đề có hai câu hỏi thì mỗi câu hỏi cần ít nhất một đoạn thân bài riêng, trả lời thẳng vào câu hỏi.
+V sedentary || ít vận động
+V obesity || béo phì
+V incentive || động lực khuyến khích
+V in the long run || về lâu dài
+T In many countries, young people spend less and less time on physical activity. Why is this happening? What can be done to encourage them to exercise more?
+O Mở bài: nêu hiện tượng và báo trước hai phần trả lời.
+O Thân bài 1 (nguyên nhân): màn hình, học nhiều, thiếu không gian an toàn.
+O Thân bài 2 (giải pháp): thể dục hấp dẫn ở trường, công viên gần nhà, gia đình làm gương.
+O Kết bài: tóm tắt nguyên nhân và giải pháp.
+P Physical inactivity among the young is a growing concern, because it is linked to obesity and other health problems. This essay will explain the main causes and suggest some practical solutions.
+P There are several reasons why young people exercise less. The first is the amount of time they spend with screens. Games, videos and social media are available at any hour, and they are far more attractive than a walk in the park. Secondly, many students have heavy study loads, so after school and extra classes, they have little energy or time left. Finally, in crowded cities there are few safe places to play, and parents may prefer their children to stay indoors.
+P Fortunately, there are measures that could change this pattern. Schools should make physical education enjoyable, offering a wide choice of activities such as dance, climbing or team games, instead of forcing every child to run laps. Local authorities can build parks and cycle lanes near housing areas and keep them well lit. Parents also play a part, since children who see their families walking or cycling are more likely to copy them. Limiting screen time in the evening could give another small push.
+P In summary, a sedentary lifestyle results mainly from screens, study pressure and a lack of safe space. By making exercise attractive and easy to reach, schools, governments and families can help the next generation to become more active.
+
+# w07 | Task 2: Nêu ý kiến (Opinion) – Công nghệ và trẻ em
+TIP Nêu ý kiến ngay ở mở bài và giữ nhất quán đến hết. Mỗi đoạn thân bài chỉ nên có một ý chính, kèm ví dụ.
+V screen time || thời gian dùng màn hình
+V supervise || giám sát
+V age-appropriate || phù hợp lứa tuổi
+V face-to-face || trực tiếp
+T Some people think that young children should not be allowed to use tablets and smartphones. To what extent do you agree or disagree?
+O Mở bài: viết lại đề, nêu ý kiến (đồng ý một phần).
+O Thân bài 1: tác hại khi dùng quá nhiều (giấc ngủ, vận động, giao tiếp).
+O Thân bài 2: lợi ích khi dùng đúng cách (học, sáng tạo), vì thế không nên cấm hoàn toàn.
+O Kết bài: kết luận nên hạn chế và giám sát, không cấm.
+P Tablets and smartphones are now part of family life, and many parents wonder whether young children should use them at all. I agree that very small children should have strict limits, but I do not think that a complete ban is necessary or realistic.
+P The case for restriction is strong. Doctors report that children who spend long hours in front of screens sleep less well, move less and may have difficulty paying attention. Young children also learn language and emotions mainly through face-to-face contact, and a tablet cannot replace a parent who talks and plays with them. For these reasons, experts advise that toddlers should have very little screen time.
+P However, devices can also be useful when they are used wisely. Educational apps help children to practise letters and numbers, and video calls allow them to stay in touch with grandparents who live far away. Older children can use tablets to draw, make music or learn about the world. A total ban would take away these opportunities and might make the devices seem more exciting.
+P In conclusion, I believe that parents should not forbid tablets and smartphones, but they should choose age-appropriate content, set clear time limits and sit with their children whenever possible.
+
+# w08 | Task 2: Bàn hai quan điểm (Discussion) – Phạt hay giáo dục
+TIP Với bài Discussion, mỗi quan điểm một đoạn, trình bày công bằng. Ý kiến cá nhân chỉ cần rõ ràng ở mở bài và kết bài.
+V deter || ngăn chặn, làm nản chí
+V rehabilitation || sự cải tạo
+V reoffend || tái phạm
+V punitive || mang tính trừng phạt
+T Some people believe that the best way to reduce crime is to give longer prison sentences. Others think that better education and social support are more effective. Discuss both views and give your own opinion.
+O Mở bài: nêu hai quan điểm, báo trước ý kiến.
+O Thân bài 1: vì sao một số người ủng hộ án tù dài (ngăn chặn, bảo vệ xã hội).
+O Thân bài 2: vì sao giáo dục và hỗ trợ hiệu quả hơn (gốc rễ, tái hoà nhập).
+O Kết bài: nêu ý kiến, nghiêng về giáo dục kèm hình phạt hợp lý.
+P The question of how to reduce crime divides opinion. While some argue for longer prison terms, others believe that education and support deal better with the causes. Although both approaches have merit, I think that prevention is more effective in the long run.
+P Supporters of tougher punishment say that it deters people from committing crimes. If a potential offender knows that he will spend many years in prison, he may decide against breaking the law. In addition, serious criminals who are in prison cannot harm the public, so long sentences provide immediate safety. For many victims, strong punishment also gives a sense that justice has been done.
+P On the other hand, research suggests that the length of a sentence has only a limited effect on behaviour, because most offenders do not expect to be caught. Many crimes are connected with poverty, lack of education or addiction. Programmes that offer schooling, job training and treatment can address these roots. In several countries, prisoners who receive such training are much less likely to reoffend, which means fewer future victims and lower costs for society.
+P In my view, a purely punitive policy is not enough. Serious crimes deserve serious penalties, but governments should invest more in education and rehabilitation, because they reduce crime at its source.
+
+# w09 | Task 1: Mô tả bảng số liệu – Thời gian dùng internet
+TIP Task 1 cần ít nhất 150 từ. Đừng nêu ý kiến riêng và đừng giải thích nguyên nhân khi đề không hỏi. Hãy chọn số liệu nổi bật nhất.
+V on average || trung bình
+V the most substantial || đáng kể nhất
+V remain stable || giữ ổn định
+V in contrast || ngược lại
+T The table below shows the average number of hours per week that people in four age groups spent on the internet in 2010 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. || Aged 16–24: 14 – 31 || Aged 25–44: 12 – 24 || Aged 45–64: 6 – 15 || Aged 65 and over: 2 – 7
+O Câu mở: viết lại đề (bảng nói về gì, nhóm tuổi, hai năm).
+O Tổng quan: mọi nhóm tăng, nhóm trẻ nhất cao nhất cả hai năm.
+O Thân bài 1: nhóm 16–24 và 25–44, số liệu và mức tăng.
+O Thân bài 2: nhóm 45–64 và 65+, tăng tương đối nhiều dù thấp.
+P The table compares the average number of hours that people of four different ages spent online each week in 2010 and 2020.
+P Overall, internet use rose in every age group over the decade, and the youngest group spent the most time online in both years.
+P In 2010, those aged 16 to 24 used the internet for 14 hours a week on average, and this figure more than doubled to 31 hours in 2020. People aged 25 to 44 showed a similar pattern, as their weekly hours doubled from 12 to 24. These two groups were consistently the heaviest users.
+P The two older groups spent much less time online, but their usage increased considerably. The 45 to 64 age group went from 6 hours to 15 hours, while the oldest group, aged 65 and over, rose from only 2 hours to 7. Although the older people remained the lightest users, their usage more than tripled.
+
+# w10 | Task 2: Nguyên nhân và giải pháp (Problem and Solution) – Rác thải thực phẩm
+TIP Với Problem and Solution, nên có một đoạn nói về vấn đề và một đoạn nói về giải pháp, và giải pháp phải khớp với vấn đề đã nêu.
+V landfill || bãi chôn lấp rác
+V surplus || phần dư thừa
+V greenhouse gas || khí nhà kính
+V perishable || dễ hỏng
+T A large amount of food is wasted every day in many countries. What are the causes of this problem, and what measures could be taken to reduce it?
+O Mở bài: nêu vấn đề và báo trước.
+O Thân bài 1: nguyên nhân (mua quá nhiều, ngày hết hạn, ăn ngoài, bán hàng thừa).
+O Thân bài 2: giải pháp (lập kế hoạch, quyên tặng, luật, ủ phân).
+O Kết bài: tóm tắt.
+P Food waste is a serious problem, as it wastes money and resources and adds to greenhouse gases when rotting food in landfills releases methane. This essay will look at some causes and propose several solutions.
+P One major cause is that households buy more than they need. Special offers and large packages encourage people to fill their trolleys, and perishable food is often thrown away before it is eaten. Confusion about "best before" dates makes the problem worse, since many people discard food that is still safe. At the same time, restaurants and supermarkets produce a surplus, because they want shelves and plates to look full at all times.
+P There are practical ways to reduce this waste. Individuals can plan their meals, make a shopping list and use leftovers. Shops and restaurants could give unsold food to charities, as is already required by law in some countries, and food scraps could be collected and turned into compost or animal feed. Clearer labels would also help consumers to understand which dates really matter.
+P In conclusion, food waste results mainly from over-buying, confusion about dates and commercial surplus. If households, businesses and governments each take responsible steps, a large part of it could be avoided.
+
+# w11 | Task 2: Nêu ý kiến (Opinion) – Học ngoại ngữ ở trường
+TIP Hãy dùng ví dụ cụ thể, ngắn gọn, thay vì chỉ nói chung chung. Một ví dụ tốt giúp thuyết phục hơn ba câu khẳng định.
+V proficiency || trình độ thành thạo
+V immersion || sự hoà mình vào môi trường ngôn ngữ
+V curriculum || chương trình học
+V employability || khả năng được tuyển dụng
+T Some people think that all children should learn a foreign language from the first year of primary school. To what extent do you agree or disagree?
+O Mở bài: ý kiến (đồng ý).
+O Thân bài 1: trẻ nhỏ học ngôn ngữ dễ, phát âm tốt, có nhiều thời gian.
+O Thân bài 2: lợi ích lâu dài (hiểu văn hoá, cơ hội nghề), nêu điều kiện về chất lượng dạy.
+O Kết bài: nhắc lại.
+P Many parents and teachers debate when children should start to learn a foreign language. I strongly agree that it should be introduced in the first year of primary school, provided that the lessons are lively and well taught.
+P The main reason is that young children are naturally good at learning languages. They imitate sounds easily, so they often develop a more natural accent than teenagers do, and they are not afraid of making mistakes. Because they begin early, they also have many years to build their proficiency. A child who starts at six and studies steadily until eighteen will reach a far higher level than one who starts at twelve.
+P Moreover, knowing another language brings benefits far beyond the classroom. It helps children to understand other cultures and to become more open-minded, and later, it improves their employability in a global job market. Some studies even suggest that bilingual people are better at switching between tasks.
+P However, this only works if lessons use songs, games and stories, instead of long lists of words and grammar rules. Schools should also ensure that teachers are well trained. In conclusion, early language learning is valuable, and the curriculum should include it from the first year, as long as the quality of teaching is high.
+
+# w12 | Task 2: Bàn hai quan điểm (Discussion) – Du lịch và môi trường
+TIP Dùng các từ nối để chuyển ý giữa hai quan điểm: "Some people argue…", "However, others claim…", "In my view…".
+V mass tourism || du lịch đại trà
+V revenue || doanh thu
+V fragile || mong manh
+V sustainable || bền vững
+T Some people believe that tourism brings great benefits to a country's economy, while others think that it causes serious damage to the environment. Discuss both views and give your own opinion.
+O Mở bài: nêu hai quan điểm.
+O Thân bài 1: lợi ích kinh tế (việc làm, doanh thu, cơ sở hạ tầng).
+O Thân bài 2: tác hại môi trường (rác, ô nhiễm, quá tải).
+O Kết bài: ý kiến, cần du lịch bền vững.
+P Tourism is one of the world's largest industries, and opinions differ about its effects. Some see it mainly as a source of income, whereas others are concerned about environmental damage. I believe that both are true, and that careful management is the key.
+P Those who support tourism point to its economic benefits. Hotels, restaurants and transport companies employ millions of people, and visitors bring revenue that can pay for roads, airports and the protection of historic sites. In many small communities, tourism is the only alternative to poverty, since it creates jobs for guides, farmers who sell food and artists who sell crafts.
+P On the other hand, mass tourism can harm fragile places. Crowds leave rubbish on beaches and trails, aircraft and cruise ships produce large amounts of pollution, and new hotels may be built on land that was once forest or coastline. Some popular destinations have become so crowded that local residents can hardly live there.
+P In my opinion, the solution is not to stop tourism but to make it more sustainable. Governments can limit the number of visitors, charge entrance fees which pay for conservation and encourage tourists to use local services. In this way, a country can enjoy the income without destroying the attractions which draw people to it.

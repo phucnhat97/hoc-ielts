@@ -1,0 +1,146 @@
+# r09 | Farming in the City · Làm nông nghiệp giữa thành phố
+TIP Câu hỏi điền từ thường lấy đúng từ trong bài. Đếm xem đề cho phép mấy từ trước khi chép.
+V rooftop || mái nhà
+V crop || cây trồng
+V transport || vận chuyển
+V soil || đất
+P By the middle of this century, nearly seven out of ten people will live in cities. Feeding them will be a serious challenge, because most food is grown far away and must travel long distances by road, rail or ship. Some city planners believe that part of the answer is to grow food where people actually live.
+P Urban farming takes many forms. In some cities, families grow vegetables on balconies and rooftops. In others, empty car parks and old factories have been turned into gardens, and a few companies grow salad leaves inside tall buildings under electric lights, without any soil at all. In these indoor farms, plants sit in trays of water that contain the minerals they need, and sensors control the temperature and moisture.
+P The main advantage is freshness. Lettuce picked in the morning can be on a restaurant table by lunchtime, so it needs no long journey and little packaging. Indoor farms also use much less water than fields, because the water is used again and again. In addition, they can produce crops all year round, even in places with a cold winter.
+P Nevertheless, urban farms have limits. Electric lights use a great deal of energy, and unless that energy comes from renewable sources, the benefit for the environment is small. Space is also expensive in the centre of a city, so most urban farms grow only leafy vegetables and herbs. Staple foods such as wheat and rice still need large areas of open land.
+P For these reasons, most experts see urban farming as a supplement, not a replacement, for traditional agriculture. Even so, it brings a social benefit that is hard to measure. People who grow food together get to know their neighbours, and children who plant a seed often become more interested in what they eat.
+G Câu 1–5: TRUE, FALSE hay NOT GIVEN. Câu 6–8: điền MỘT TỪ lấy từ bài.
+1 Most food today is grown close to the people who eat it. = FALSE = most food is grown far away and must travel long distances
+2 Some indoor farms grow plants without any soil. = TRUE = grow salad leaves inside tall buildings under electric lights, without any soil at all
+3 Indoor farms use more water than fields. = FALSE = use much less water than fields
+4 Urban farming is cheaper than traditional farming. = NOT GIVEN = Bài không so sánh chi phí chung của hai cách
+5 Wheat and rice are mainly grown on large areas of open land. = TRUE = Staple foods such as wheat and rice still need large areas of open land
+6 Indoor farms can produce crops all year, even when winter is ____. = cold = even in places with a cold winter
+7 Indoor farms use a great deal of ____ for their lights. = energy = Electric lights use a great deal of energy
+8 Urban farming is a ____ for traditional agriculture, not a replacement. = supplement = a supplement, not a replacement
+
+# r10 | Why Habits Are Hard to Break · Vì sao thói quen khó bỏ
+TIP Từ như "always", "never", "all" trong câu hỏi thường làm câu sai. Hãy tìm xem bài có nói tuyệt đối như vậy không.
+V habit || thói quen
+V cue || tín hiệu kích hoạt
+V reward || phần thưởng
+V willpower || sức mạnh ý chí
+P Every morning, millions of people make coffee, check their phones and brush their teeth without thinking about it. These actions are habits, and they save the brain a great deal of effort. If we had to decide consciously how to tie our shoes each day, we would have little energy left for anything else.
+P Researchers describe a habit as a loop of three parts. First comes a cue, such as the sight of a phone or the feeling of boredom. Next is the routine, which is the action itself, for example opening a social media app. Finally there is a reward, a small feeling of pleasure or relief that tells the brain, "Do that again." After many repetitions, the cue alone is enough to start the whole loop.
+P This explains why bad habits are so difficult to remove. Relying on willpower alone usually fails, because willpower becomes weaker when we are tired or stressed, and these are exactly the moments when old habits return. A more successful approach is to keep the same cue and the same reward but to change the routine. A person who reaches for a cigarette when stressed might, for instance, go for a short walk instead.
+P Changing the environment also helps. People who want to eat less sugar are more successful if they do not keep sweets at home, because the cue never appears. Likewise, putting running shoes next to the bed makes a new good habit easier to start.
+P How long does it take? A popular claim says that twenty-one days is enough, but a study in London found that new habits needed on average more than two months, and the time ranged from eighteen to two hundred and fifty-four days. Missing a single day did not damage the process, which is encouraging for anyone who has tried and failed before.
+G Câu 1–5: TRUE, FALSE hay NOT GIVEN. Câu 6–8: điền MỘT TỪ lấy từ bài.
+1 Habits help the brain save effort. = TRUE = they save the brain a great deal of effort
+2 A habit loop has four parts. = FALSE = describe a habit as a loop of three parts
+3 Willpower is strongest when a person is tired. = FALSE = willpower becomes weaker when we are tired or stressed
+4 Most people who try to change a habit succeed within a month. = NOT GIVEN = Bài không nêu tỷ lệ thành công
+5 Missing one day does not ruin the process of forming a habit. = TRUE = Missing a single day did not damage the process
+6 The ____ is the action itself in a habit loop. = routine = Next is the routine, which is the action itself
+7 People who want to eat less sugar should not keep ____ at home. = sweets = if they do not keep sweets at home
+8 The study in London found that habits needed more than two ____ on average. = months = needed on average more than two months
+
+# r11 | Plastic in the Ocean · Rác nhựa dưới đại dương
+TIP Với câu NOT GIVEN, hãy chắc chắn rằng bạn đã đọc kỹ cả bài mà không thấy thông tin đó.
+V debris || mảnh vụn, rác
+V microplastic || vi nhựa
+V current || dòng chảy
+V ban || lệnh cấm
+P Each year, around eight million tonnes of plastic enter the oceans, which is roughly one rubbish truck every minute. Much of it begins on land. Bottles, bags and packaging are dropped in streets, carried by rivers to the sea and then moved around the world by ocean currents.
+P In several places, the currents bring the debris together in huge areas called garbage patches. The largest, in the North Pacific, covers an area several times the size of France. Despite its name, it is not a solid island that one could walk on. Most of the plastic there is in tiny pieces that float just below the surface, which makes it very hard to see and even harder to collect.
+P These small pieces, known as microplastics, create a particular problem. Sea animals mistake them for food, and the plastic has been found in fish, shellfish and even in sea salt. Scientists are still studying what this means for human health, but they have already shown that plastic can carry harmful chemicals into the bodies of animals.
+P Governments and companies are responding in different ways. Many countries have banned or taxed single-use plastic bags, and in some places the use of these bags fell by more than ninety per cent. Other projects place floating barriers in rivers to catch rubbish before it reaches the sea. Some inventors have even built machines that collect plastic from the water, although their effect is small compared with the size of the problem.
+P Most experts agree that cleaning the sea is less effective than preventing waste in the first place. Better recycling, reusable packaging and clear rules for factories would all reduce the amount of plastic that is lost. Without such steps, one estimate suggests, the weight of plastic in the ocean could exceed the weight of fish by 2050.
+G Câu 1–5: TRUE, FALSE hay NOT GIVEN. Câu 6–8: điền MỘT TỪ lấy từ bài.
+1 A lot of ocean plastic starts on land. = TRUE = Much of it begins on land
+2 The North Pacific garbage patch is a solid island. = FALSE = it is not a solid island that one could walk on
+3 Microplastics have been found in sea salt. = TRUE = the plastic has been found in fish, shellfish and even in sea salt
+4 Plastic bags are the most dangerous kind of ocean waste. = NOT GIVEN = Bài không xếp hạng mức nguy hiểm của các loại rác
+5 Machines that collect plastic have solved most of the problem. = FALSE = their effect is small compared with the size of the problem
+6 Plastic is carried to the sea by ____. = rivers = carried by rivers to the sea
+7 Most plastic in the garbage patch floats just below the ____. = surface = tiny pieces that float just below the surface
+8 Experts say that ____ waste is better than cleaning the sea. = preventing = cleaning the sea is less effective than preventing waste
+
+# r12 | The Story of the Bicycle · Câu chuyện chiếc xe đạp
+TIP Câu hỏi thường theo thứ tự của bài. Nếu tìm được câu 3 ở đoạn 2, câu 4 thường nằm sau đó.
+V pedal || bàn đạp
+V frame || khung xe
+V invention || phát minh
+V affordable || giá phải chăng
+P The first bicycle-like machine appeared in 1817, when a German baron named Karl von Drais built a wooden vehicle with two wheels. It had no pedals. The rider sat on it and pushed his feet along the ground, so it was called a "running machine". It was fun for a short time, but it was not practical on rough roads, and the fashion soon ended.
+P In the 1860s, French inventors added pedals to the front wheel. The new machine was heavy and uncomfortable, and people jokingly called it the "boneshaker" because of the way it shook the rider on stone streets. Later, to go faster, makers built the front wheel larger and larger. These "penny-farthings" were fast, but they were also dangerous, since a rider could fall a long way from the high seat.
+P The big step came in the 1880s, with the "safety bicycle". It had two wheels of equal size, a chain that connected the pedals to the back wheel and air-filled tyres, which gave a smooth ride. Almost anyone could ride it, and prices dropped quickly as factories made more of them.
+P The bicycle changed society in unexpected ways. For the first time, working people could travel to places that were too far to walk. Young couples met more easily without their families, and the bicycle became a symbol of freedom for women, many of whom began to wear more practical clothes in order to ride.
+P Today, the bicycle remains one of the most efficient machines ever made. It uses much less energy than a car for every kilometre, and it takes up little space. Many cities are now building cycle lanes, hoping that people will use cars less and enjoy better health.
+G Câu 1–5: TRUE, FALSE hay NOT GIVEN. Câu 6–8: điền MỘT TỪ lấy từ bài.
+1 The first bicycle-like machine had no pedals. = TRUE = It had no pedals
+2 The "boneshaker" was comfortable to ride. = FALSE = heavy and uncomfortable
+3 Penny-farthings were dangerous because the seat was high. = TRUE = a rider could fall a long way from the high seat
+4 The safety bicycle was invented in Britain. = NOT GIVEN = Bài không nói nơi phát minh xe đạp an toàn
+5 Prices of bicycles went down as factories made more. = TRUE = prices dropped quickly as factories made more of them
+6 The safety bicycle used a ____ to connect the pedals to the back wheel. = chain = a chain that connected the pedals to the back wheel
+7 The bicycle became a symbol of ____ for women. = freedom = a symbol of freedom for women
+8 Many cities are building cycle ____ today. = lanes = building cycle lanes
+
+# r13 | Why Do We Dream? · Vì sao chúng ta mơ?
+TIP Hãy chú ý các từ chỉ mức độ như "some", "most", "may". Chúng cho biết tác giả không chắc chắn hoàn toàn.
+V dream || giấc mơ
+V memory || trí nhớ
+V theory || giả thuyết
+V brain activity || hoạt động của não
+P Everyone dreams, though many people do not remember doing so. During a normal night, a person has four or five periods of dreaming, and the longest of them may last for nearly an hour. Most vivid dreams occur during a stage of sleep called REM, a name that comes from the rapid movements of the eyes under the lids.
+P For centuries, people have tried to explain dreams. In ancient Egypt and Greece, dreams were seen as messages from the gods. In the early twentieth century, the psychologist Sigmund Freud argued that dreams show hidden wishes that we do not admit to ourselves. This idea was very popular, but modern scientists have found little evidence for it.
+P Today, researchers offer several theories. One suggests that dreaming helps the brain sort memories. During sleep, the brain may decide which experiences to keep and which to forget, and dreams are a side effect of that process. Experiments support this idea: students who slept after learning a new task often performed better the next day than students who stayed awake.
+P Another theory is that dreams are a kind of practice for emotions. Many dreams are about danger, embarrassment or loss, and rehearsing these feelings in a safe setting might prepare us for real life. A third view is more modest: dreams may simply be the brain's attempt to make sense of random signals during sleep.
+P Whatever the answer, sleep scientists agree that good sleep is essential for health. People who sleep too little have difficulty concentrating and are more likely to become ill. The mystery of dreams remains unsolved, but the benefits of a full night of rest are clear.
+G Câu 1–5: TRUE, FALSE hay NOT GIVEN. Câu 6–8: điền MỘT TỪ lấy từ bài.
+1 Most vivid dreams occur during REM sleep. = TRUE = Most vivid dreams occur during a stage of sleep called REM
+2 Modern science has strongly confirmed Freud's idea about dreams. = FALSE = modern scientists have found little evidence for it
+3 Students who slept after learning often did better the next day. = TRUE = students who slept after learning a new task often performed better
+4 Animals also dream in the same way as humans. = NOT GIVEN = Bài không nói về giấc mơ của động vật
+5 One theory says dreams help us practise emotions. = TRUE = dreams are a kind of practice for emotions
+6 In ancient Egypt and Greece, dreams were seen as messages from the ____. = gods = seen as messages from the gods
+7 Dreams may help the brain sort ____. = memories = dreaming helps the brain sort memories
+8 People who sleep too little have difficulty ____. = concentrating = have difficulty concentrating
+
+# r14 | Working from Home · Làm việc tại nhà
+TIP Khi đề hỏi về ý kiến của tác giả, hãy tìm những từ như "however", "but", "although" vì ý chính thường nằm sau chúng.
+V remote || từ xa
+V commute || đi làm hằng ngày
+V isolation || sự cô lập
+V productivity || năng suất
+P Before 2020, only a small share of employees in most countries worked from home regularly. When offices closed during the pandemic, millions of people suddenly had to work at their kitchen tables. Surprisingly, many companies discovered that work continued well, and a large number of workers did not want to return to the office full-time.
+P The benefits are easy to see. Employees save the time and money that they spend on commuting, and in a big city this can mean two hours a day. They can organise their day more freely, for example by taking a break to collect a child from school. Several studies have found that people working at home were as productive as those in the office, and in some cases more so, because there were fewer interruptions.
+P However, remote work has costs. Some people feel lonely, because they miss the casual chat that happens at the office. New employees may find it hard to learn from more experienced colleagues, and managers often worry that team spirit will weaken. There is also a risk that work will spread into the evening, since the laptop is always within reach.
+P As a result, many organisations have chosen a compromise known as hybrid work. Employees spend two or three days in the office and the rest at home. The office becomes a place for meetings and teamwork, while quiet tasks are done at home.
+P The effect on cities may be significant. If fewer people travel to the centre each day, shops and cafés in business districts will lose customers, while suburbs and smaller towns may gain new life. Planners will need to decide how to use the empty office buildings.
+G Câu 1–5: TRUE, FALSE hay NOT GIVEN. Câu 6–8: điền MỘT TỪ lấy từ bài.
+1 Before 2020, most employees worked from home regularly. = FALSE = only a small share of employees in most countries worked from home regularly
+2 Some studies found home workers were as productive as office workers. = TRUE = people working at home were as productive as those in the office
+3 Remote work always makes people lonely. = FALSE = Some people feel lonely, không phải mọi người
+4 Hybrid work is more popular in Asia than in Europe. = NOT GIVEN = Bài không so sánh các khu vực
+5 Remote work may bring new life to smaller towns. = TRUE = suburbs and smaller towns may gain new life
+6 Employees save time and money on ____. = commuting = save the time and money that they spend on commuting
+7 New employees may find it hard to learn from more ____ colleagues. = experienced = learn from more experienced colleagues
+8 In hybrid work, people spend two or three days in the ____. = office = Employees spend two or three days in the office
+
+# r15 | Coral Reefs Under Threat · Rạn san hô bị đe doạ
+TIP Hãy gạch dưới số liệu và tên riêng trong bài. Đề hay hỏi về chúng.
+V coral || san hô
+V bleaching || sự tẩy trắng
+V algae || tảo
+V ecosystem || hệ sinh thái
+P Coral reefs cover less than one per cent of the ocean floor, yet about a quarter of all sea creatures spend part of their lives there. They are often called the "rainforests of the sea". Reefs also protect coasts from storms and provide food and jobs for hundreds of millions of people.
+P A reef is built by tiny animals called corals. Most corals live together with microscopic algae that grow inside their bodies. The algae give the coral its bright colours and provide food through photosynthesis, while the coral gives the algae a safe home. The partnership works only within a narrow range of temperatures.
+P When the sea becomes too warm, the algae are forced out, and the coral turns white. This is called bleaching. A bleached coral is not dead, but it is starving, and if the warm water continues for several weeks, it will die. The Great Barrier Reef in Australia suffered serious bleaching several times in recent years, and large areas were damaged.
+P Warm water is not the only danger. Chemicals from farms flow into the sea and encourage the growth of seaweed that covers the coral. Careless fishing, including the use of explosives, breaks the reef physically, and some boats drop their anchors on it. As the sea absorbs more carbon dioxide from the air, it also becomes more acidic, which makes it harder for corals to build their hard skeletons.
+P There is some hope. In some places, scientists grow young corals in nurseries and then attach them to damaged reefs. Others are looking for types of coral that can survive higher temperatures. Yet most researchers say that reducing greenhouse gases is the only way to protect reefs in the long term.
+G Câu 1–5: TRUE, FALSE hay NOT GIVEN. Câu 6–8: điền MỘT TỪ lấy từ bài.
+1 Reefs cover more than ten per cent of the ocean floor. = FALSE = Coral reefs cover less than one per cent of the ocean floor
+2 Algae give corals their colours. = TRUE = The algae give the coral its bright colours
+3 A bleached coral is dead immediately. = FALSE = A bleached coral is not dead, but it is starving
+4 The Great Barrier Reef is the largest reef in the world. = NOT GIVEN = Bài không nói về kích thước so với các rạn khác
+5 Scientists are growing young corals in nurseries. = TRUE = scientists grow young corals in nurseries
+6 Reefs are often called the rainforests of the ____. = sea = the "rainforests of the sea"
+7 Chemicals from ____ encourage the growth of seaweed. = farms = Chemicals from farms flow into the sea
+8 More carbon dioxide makes the sea more ____. = acidic = it also becomes more acidic

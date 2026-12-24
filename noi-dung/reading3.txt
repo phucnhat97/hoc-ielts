@@ -1,0 +1,104 @@
+# r16 | Roman Roads · Những con đường La Mã
+TIP Đọc câu hỏi trước, gạch từ khoá, rồi mới đọc bài để tìm đúng chỗ.
+V empire || đế chế
+V layer || lớp
+V army || quân đội
+V milestone || cột mốc
+P At its greatest size, around the year 117, the Roman Empire stretched from Britain to the Middle East. To control such a huge area, the Romans built about 80,000 kilometres of paved roads. Many of these roads were so well made that parts of them can still be seen today.
+P The first purpose of the roads was military. Soldiers could march up to thirty kilometres a day, and messages could be carried by riders in relays much faster than by a single traveller. When trouble began in a distant province, the army could arrive quickly. The Romans therefore made their roads as straight as possible, even if this meant cutting through hills or building bridges.
+P The construction method was careful. Workers dug a trench and filled it with several layers: large stones at the bottom, then smaller stones, then gravel and finally a surface of flat stone blocks. The middle of the road was slightly higher than the sides, so that rainwater ran away into ditches. This kept the road dry and prevented damage during winter.
+P Roads also helped trade. Merchants carried wine, oil, pottery and cloth from one end of the empire to the other. Along the way, stone markers showed the distance to the next town, and at regular intervals there were inns where travellers could rest and change horses. The saying "all roads lead to Rome" reflects the fact that the network centred on the capital.
+P After the empire collapsed, nobody had the money or the organisation to repair the roads, and many fell into ruin. Yet their routes were so sensible that later builders often followed them. Several modern highways in Europe lie almost exactly on top of the old Roman lines.
+G Câu 1–5: TRUE, FALSE hay NOT GIVEN. Câu 6–8: điền MỘT TỪ lấy từ bài.
+1 The Romans built roads mainly for military reasons at first. = TRUE = The first purpose of the roads was military
+2 Roman roads were designed with many curves. = FALSE = The Romans therefore made their roads as straight as possible
+3 The middle of a Roman road was higher than the sides. = TRUE = The middle of the road was slightly higher than the sides
+4 Roman roads were built mostly by slaves. = NOT GIVEN = Bài không nói ai là người xây
+5 Some modern highways follow Roman routes. = TRUE = Several modern highways in Europe lie almost exactly on top of the old Roman lines
+6 Messages were carried by riders in ____. = relays = carried by riders in relays
+7 Stone ____ showed the distance to the next town. = markers = stone markers showed the distance
+8 Water ran away into ____ beside the road. = ditches = rainwater ran away into ditches
+
+# r17 | The Journey of a Cup of Coffee · Hành trình của tách cà phê
+TIP Khi bài liệt kê các bước, đề thường hỏi thứ tự. Hãy chú ý những từ như "first", "then", "finally".
+V bean || hạt
+V harvest || thu hoạch
+V roast || rang
+V fair trade || thương mại công bằng
+P Coffee is one of the most traded goods in the world, and more than two billion cups are drunk every day. Yet few of the drinkers know how much work lies behind a single cup. The journey begins on a coffee farm, usually on a hillside in a warm country such as Brazil, Vietnam, Colombia or Ethiopia.
+P The coffee plant produces small red fruits called cherries, and each cherry contains two seeds, which are the beans. In many places the cherries are picked by hand, because they do not ripen at the same time, and a worker may need to return to the same tree several times. After picking, the beans are removed from the fruit, washed and dried in the sun for about two weeks.
+P Next, the green beans are packed in sacks and shipped, often across the whole planet. They reach a roasting factory, where heat turns them brown and creates the smell and flavour that we know. A short roast gives a light, slightly sour taste, while a long roast makes the coffee dark and bitter. Finally, the beans are ground, and hot water is passed through them.
+P The people at the beginning of this chain often receive very little of the money. A cup that costs several dollars in a city café may bring the farmer only a few cents. Because the price of coffee changes sharply on world markets, a bad year can push small farms into debt.
+P To address this problem, some companies buy their coffee under "fair trade" agreements, which guarantee farmers a minimum price. Customers who choose such products pay slightly more, but they know that more of the money reaches the people who grew the beans.
+G Câu 1–5: TRUE, FALSE hay NOT GIVEN. Câu 6–8: điền MỘT TỪ lấy từ bài.
+1 Each coffee cherry contains two beans. = TRUE = each cherry contains two seeds, which are the beans
+2 All coffee cherries ripen at the same time. = FALSE = they do not ripen at the same time
+3 A long roast makes the coffee dark and bitter. = TRUE = a long roast makes the coffee dark and bitter
+4 Ethiopia produces the best coffee in the world. = NOT GIVEN = Bài không đánh giá chất lượng theo nước
+5 Farmers receive most of the money from a cup of coffee. = FALSE = may bring the farmer only a few cents
+6 The beans are dried in the ____ for about two weeks. = sun = dried in the sun for about two weeks
+7 A light roast gives a slightly ____ taste. = sour = a light, slightly sour taste
+8 Fair trade agreements guarantee farmers a minimum ____. = price = guarantee farmers a minimum price
+
+# r18 | Solar Power for Remote Villages · Điện mặt trời cho làng xa
+TIP Với câu đề dùng số, hãy so khớp chính xác con số trong bài, và để ý đơn vị.
+V electricity || điện
+V grid || lưới điện
+V panel || tấm pin
+V kerosene || dầu hoả
+P Around 750 million people in the world still have no electricity at home. Most of them live in villages in Africa and Asia, far from the national power grid. Building power lines across mountains, forests or deserts is very expensive, and for the companies that own the grid, a few hundred customers do not bring enough profit.
+P Solar energy offers an alternative. A small panel on the roof can charge a battery during the day, and the stored power runs lights, a radio and a phone in the evening. For a family that used to buy kerosene for lamps, the change is large. Kerosene is costly, produces smoke that harms the lungs and sometimes causes fires.
+P In Bangladesh, more than five million homes now have solar systems, a result that few people expected twenty years ago. A key reason was the payment method. Customers did not have to buy the equipment at once but paid a small amount each month, in a way that was similar to their earlier spending on kerosene. Local technicians were trained to install and repair the panels, so a broken part did not mean months of waiting.
+P Electricity changes daily life in many ways. Children can study after dark, and clinics can keep vaccines cold in a refrigerator. Small shops stay open longer, and some women have started businesses such as sewing or phone charging. In this way, a few watts of power may produce a much larger increase in income.
+P There are still difficulties. Batteries wear out after a few years and must be replaced, and in some areas there is no safe place to throw them away. Governments also need to make sure that technology remains affordable for the poorest families. Even so, the experience of villages that have changed from darkness to light shows what is possible.
+G Câu 1–5: TRUE, FALSE hay NOT GIVEN. Câu 6–8: điền MỘT TỪ lấy từ bài.
+1 About 750 million people have no electricity at home. = TRUE = Around 750 million people in the world still have no electricity at home
+2 Power lines to remote villages are cheap to build. = FALSE = Building power lines across mountains, forests or deserts is very expensive
+3 In Bangladesh, customers paid a small amount each month. = TRUE = paid a small amount each month
+4 Solar panels last longer than ten years. = NOT GIVEN = Bài chỉ nói pin lưu điện hỏng sau vài năm, không nói tuổi thọ tấm pin
+5 Kerosene lamps can cause fires. = TRUE = sometimes causes fires
+6 Solar systems in villages power lights, a radio and a ____. = phone = runs lights, a radio and a phone
+7 Clinics can keep ____ cold in a refrigerator. = vaccines = keep vaccines cold in a refrigerator
+8 Local ____ were trained to install and repair the panels. = technicians = Local technicians were trained
+
+# r19 | How Memory Works · Trí nhớ hoạt động ra sao
+TIP Câu hỏi về nguyên nhân thường dùng những từ như "because", "as a result", "therefore". Hãy tìm chúng trong bài.
+V short-term || ngắn hạn
+V long-term || dài hạn
+V rehearse || nhắc lại, luyện
+V forgetting curve || đường cong lãng quên
+P Human memory is often described as having three stages. First, information enters through the senses and stays for only a moment, perhaps a second or two. Most of it disappears immediately. The small part that receives attention moves into short-term memory, which can hold about seven items, such as a telephone number, for around twenty seconds.
+P To remember something for longer, the brain must move it into long-term memory. This happens most reliably when we think about the meaning of the information and connect it with things we already know. A student who simply repeats a list of words usually forgets them quickly, while a student who makes a story using the same words remembers them far better.
+P In the 1880s, a German psychologist, Hermann Ebbinghaus, tested his own memory using lists of meaningless syllables. He found that forgetting is fastest soon after learning: within one day he had lost more than half of the material. After that, the loss became slower. His "forgetting curve" is still used today to explain why revision is necessary.
+P Fortunately, forgetting can be reduced. Reviewing the material shortly after the first lesson, and then again after several days and several weeks, makes each memory stronger. This method is called spaced repetition. Sleep also plays a role, since the brain appears to store new memories during the night.
+P Memory is not a perfect recording. Every time we recall an event, we rebuild it, and details can change without our noticing. For this reason, two honest witnesses of the same accident may remember it differently. Understanding this should make us a little more careful when we say, "I am sure that is what happened."
+G Câu 1–5: TRUE, FALSE hay NOT GIVEN. Câu 6–8: điền MỘT TỪ lấy từ bài.
+1 Information in the first stage of memory lasts only a moment. = TRUE = stays for only a moment, perhaps a second or two
+2 Short-term memory can hold about twenty items. = FALSE = can hold about seven items
+3 Making a story helps people remember a list of words. = TRUE = a student who makes a story using the same words remembers them far better
+4 Ebbinghaus tested his memory with real words only. = FALSE = lists of meaningless syllables
+5 Older people forget more slowly than young people. = NOT GIVEN = Bài không so sánh tốc độ quên theo tuổi
+6 Reviewing at increasing intervals is called spaced ____. = repetition = This method is called spaced repetition
+7 Every time we recall an event, we ____ it. = rebuild = we rebuild it
+8 Two honest ____ of the same accident may remember it differently. = witnesses = two honest witnesses
+
+# r20 | The Mystery of Bird Migration · Bí ẩn cuộc di cư của loài chim
+TIP Khi đề hỏi "mục đích", hãy tìm cụm như "in order to", "so that", "to".
+V migrate || di cư
+V compass || la bàn
+V magnetic || thuộc từ trường
+V navigate || định hướng
+P Every autumn, billions of birds leave the cold north and travel to warmer lands in the south. The Arctic tern makes the longest journey of all: it flies from the Arctic to Antarctica and back each year, a trip of about seventy thousand kilometres. Some smaller birds, which weigh less than a coin, cross entire oceans without stopping.
+P The main reason for migration is food. In winter, insects and fruit become scarce in northern regions, and birds that stay might starve. In spring, they return, because the long days of summer produce a large supply of insects, which is ideal for feeding young birds.
+P How do birds find their way? Scientists have discovered several methods. Many species use the position of the sun by day and the pattern of the stars at night. Others follow coasts, rivers or mountain ranges. Remarkably, birds also seem to sense the magnetic field of the Earth, which works somewhat like a built-in compass, though researchers are still debating exactly how it functions.
+P Young birds of some species travel alone on their first journey, without a parent to follow. Their direction is largely controlled by instinct. If scientists move a young bird hundreds of kilometres to the side, it continues in the original direction and arrives in the wrong place, while older birds correct their route.
+P Today, migration is threatened by human activity. Bright city lights confuse birds that fly at night, tall glass buildings cause collisions and the loss of wetlands removes the places where they rest. Many cities now switch off lights during the migration season, and conservation groups protect key resting sites along the routes.
+G Câu 1–5: TRUE, FALSE hay NOT GIVEN. Câu 6–8: điền MỘT TỪ lấy từ bài.
+1 The Arctic tern flies about seventy thousand kilometres a year. = TRUE = a trip of about seventy thousand kilometres
+2 Birds migrate mainly because of food. = TRUE = The main reason for migration is food
+3 All birds find their way using only the stars. = FALSE = Many species use the sun by day and the stars at night, others follow coasts, rivers or mountains
+4 Birds that migrate live longer than birds that stay. = NOT GIVEN = Bài không so sánh tuổi thọ
+5 Older birds can correct their route when moved sideways. = TRUE = older birds correct their route
+6 Birds seem to sense the magnetic field of the ____. = Earth = the magnetic field of the Earth
+7 City ____ confuse birds that fly at night. = lights = Bright city lights confuse birds
+8 Many cities switch off lights during the migration ____. = season = during the migration season
