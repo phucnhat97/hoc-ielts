@@ -40,3 +40,6 @@ trên Flickr. Tác giả, liên kết gốc và giấy phép từng ảnh nằm 
 
 ## Cập nhật 24/12/2026
 Thêm 12 chủ đề tự soạn (Tâm lý, Ngôn ngữ, Mua sắm, Thiên tai, 4 chủ đề Hội thoại đời sống, Giao tiếp công sở, Tài chính cá nhân, Du lịch và khách sạn, Sức khoẻ tinh thần). Chủ đề xếp theo nhóm bằng `TOPIC_ORDER` trong `build.py`; audio các chủ đề mới nằm ở kho `hoc-ielts-am-thanh`.
+
+## Quy tắc số bài (25/12/2026)
+Mỗi chủ đề của Kho bài đọc phải có ≥20 bài ở mỗi mức Dễ/Vừa/Khó, tối thiểu 200/250/300 từ. Kiểm bằng `nguon/dem2.py <tệp>`; thêm câu bằng `nguon/grow.py`; thu giọng và đẩy GitHub bằng `nguon/thu_chude.sh "<lời nhắn>"`.
