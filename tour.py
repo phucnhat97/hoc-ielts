@@ -14,10 +14,10 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-PLACES = [("dl", "da-lat", "Hướng dẫn viên Đà Lạt"), ("dn", "da-nang", "Hướng dẫn viên Đà Nẵng"), ("ha", "hoi-an", "Hướng dẫn viên Hội An"), ("hn", "ha-noi", "Hướng dẫn viên Hà Nội"), ("sg", "sai-gon", "Hướng dẫn viên TP.HCM"), ("hu", "hue", "Hướng dẫn viên Huế"), ("nt", "nha-trang", "Hướng dẫn viên Nha Trang"), ("pq", "phu-quoc", "Hướng dẫn viên Phú Quốc"), ("hl", "ha-long", "Hướng dẫn viên Hạ Long – Cát Bà"), ("sh", "sa-pa", "Hướng dẫn viên Sa Pa – Hà Giang"), ("nb", "ninh-binh", "Hướng dẫn viên Ninh Bình"), ("mt", "mien-tay", "Hướng dẫn viên miền Tây")]
+PLACES = [("dl", "da-lat", "Hướng dẫn viên Đà Lạt"), ("dn", "da-nang", "Hướng dẫn viên Đà Nẵng"), ("ha", "hoi-an", "Hướng dẫn viên Hội An"), ("hn", "ha-noi", "Hướng dẫn viên Hà Nội"), ("sg", "sai-gon", "Hướng dẫn viên TP.HCM"), ("hu", "hue", "Hướng dẫn viên Huế"), ("nt", "nha-trang", "Hướng dẫn viên Nha Trang"), ("pq", "phu-quoc", "Hướng dẫn viên Phú Quốc"), ("hl", "ha-long", "Hướng dẫn viên Hạ Long – Cát Bà"), ("sh", "sa-pa", "Hướng dẫn viên Sa Pa – Hà Giang"), ("nb", "ninh-binh", "Hướng dẫn viên Ninh Bình"), ("mt", "mien-tay", "Hướng dẫn viên miền Tây"), ("qb", "quang-binh", "Hướng dẫn viên Quảng Bình")]
 EN, VI = "en-US-AndrewNeural", "vi-VN-NamMinhNeural"
 WHO = {"Guide": EN, "Guest": "en-US-AvaNeural"}  # bài hội thoại: "Guide: …" / "Guest: …" mở đầu mỗi lượt; nhãn không đọc
-SWAP = ("rd-hu-", "rd-hl-", "rd-nb-")  # nơi có hướng dẫn viên nữ, khách nam: đổi hai giọng cho nhau
+SWAP = ("rd-hu-", "rd-hl-", "rd-nb-", "rd-qb-")  # nơi có hướng dẫn viên nữ, khách nam: đổi hai giọng cho nhau
 
 
 def sid(text):
@@ -301,7 +301,42 @@ SAY = {r"K'Ho": "Kuh Haw", "WiFi": "Wi-Fi", r"(?<!Da )\bLat\b": "Laht", r"\bSre\
        r"\bghe Ngo\b": "geh Ngoh",
        r"\banh Hai\b": "ahn High",
        r"\bDuong family\b": "Zoo-ong family",
-       r"\bTam\b": "Tahm"}  # chữ viết -> cách đọc
+       r"\bTam\b": "Tahm",
+       r"\bQuang Binh Quan\b": "Kwahng Bing Kwahn",
+       r"\bQuang Binh\b": "Kwahng Bing",
+       r"\bQuang Tri\b": "Kwahng Chee",
+       r"\bDong Hoi\b": "Dohng Hoy",
+       r"\bDong Ha\b": "Dohng Hah",
+       r"\bPhong Nha – Ke Bang\b": "Fong Nyah Keh Bahng",
+       r"\bPhong Nha\b": "Fong Nyah",
+       r"\bSon River\b": "Shawn River",
+       r"\bHo Khanh\b": "Hoh Kahn",
+       r"\bSon Doong\b": "Shawn Daw-ong",
+       r"\bcalled Doong\b": "called Daw-ong",
+       r"\bEn Cave\b": "Ehn Cave",
+       r"\bmy cousin Dung\b": "my cousin Zoong",
+       r"\bTan Hoa\b": "Tun Hwah",
+       r"\bTu Lan\b": "Too Lahn",
+       r"\bMooc Spring\b": "Mawk Spring",
+       r"\bHa Tinh\b": "Hah Ting",
+       r"\bQuang Phu\b": "Kwahng Foo",
+       r"\bNhat Le\b": "Nyut Lay",
+       r"\bDa Nhay\b": "Dah Nyigh",
+       r"\bBong Lai\b": "Bohng Lye",
+       r"\bGianh River\b": "Zahn River",
+       r"\bTrinh in\b": "Ching in",
+       r"\bDao Duy Tu\b": "Dow Zwee Too",
+       r"\bTam Toa\b": "Tahm Twah",
+       r"\bNwin Thi Suot\b": "Nwin Tee Swoot",
+       r"\bSuot\b": "Swoot",
+       r"\bVo Nwin Giap\b": "Vaw Nwin Zahp",
+       r"\bDien Bien Phu\b": "Dee-en Bee-en Foo",
+       r"\bRuc\b": "Rook",
+       r"\bQuang Hoa\b": "Kwahng Hwah",
+       r"\bLe Thuy\b": "Lay Twee",
+       r"\bTuan\b": "Too-un",
+       r"\bMai\b": "My",
+       r"\bkhoai deo\b": "kwai zeh-oh"}  # chữ viết -> cách đọc
 DIA = re.compile(r"[À-ÃÈ-ÊÌÍÒ-ÕÙÚÝà-ãè-êìíò-õùúýĂăĐđĨĩŨũƠơƯưẠ-ỹ]")
 VN_PLAIN = {"xin", "ngon", "kem", "ma", "nem", "trang", "gia", "hai", "ba", "bao", "tay", "nha", "không", "con", "minh", "chay", "phin"}
 # câu có từ tiếng Việt không dấu cần giọng Việt; từ có dấu thì tự nhận
