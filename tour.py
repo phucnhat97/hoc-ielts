@@ -14,10 +14,10 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-PLACES = [("dl", "da-lat", "Hướng dẫn viên Đà Lạt"), ("dn", "da-nang", "Hướng dẫn viên Đà Nẵng"), ("ha", "hoi-an", "Hướng dẫn viên Hội An"), ("hn", "ha-noi", "Hướng dẫn viên Hà Nội"), ("sg", "sai-gon", "Hướng dẫn viên TP.HCM"), ("hu", "hue", "Hướng dẫn viên Huế"), ("nt", "nha-trang", "Hướng dẫn viên Nha Trang"), ("pq", "phu-quoc", "Hướng dẫn viên Phú Quốc"), ("hl", "ha-long", "Hướng dẫn viên Hạ Long – Cát Bà"), ("sh", "sa-pa", "Hướng dẫn viên Sa Pa – Hà Giang")]
+PLACES = [("dl", "da-lat", "Hướng dẫn viên Đà Lạt"), ("dn", "da-nang", "Hướng dẫn viên Đà Nẵng"), ("ha", "hoi-an", "Hướng dẫn viên Hội An"), ("hn", "ha-noi", "Hướng dẫn viên Hà Nội"), ("sg", "sai-gon", "Hướng dẫn viên TP.HCM"), ("hu", "hue", "Hướng dẫn viên Huế"), ("nt", "nha-trang", "Hướng dẫn viên Nha Trang"), ("pq", "phu-quoc", "Hướng dẫn viên Phú Quốc"), ("hl", "ha-long", "Hướng dẫn viên Hạ Long – Cát Bà"), ("sh", "sa-pa", "Hướng dẫn viên Sa Pa – Hà Giang"), ("nb", "ninh-binh", "Hướng dẫn viên Ninh Bình")]
 EN, VI = "en-US-AndrewNeural", "vi-VN-NamMinhNeural"
 WHO = {"Guide": EN, "Guest": "en-US-AvaNeural"}  # bài hội thoại: "Guide: …" / "Guest: …" mở đầu mỗi lượt; nhãn không đọc
-SWAP = ("rd-hu-", "rd-hl-")  # nơi có hướng dẫn viên nữ, khách nam: đổi hai giọng cho nhau
+SWAP = ("rd-hu-", "rd-hl-", "rd-nb-")  # nơi có hướng dẫn viên nữ, khách nam: đổi hai giọng cho nhau
 
 
 def sid(text):
@@ -243,7 +243,30 @@ SAY = {r"K'Ho": "Kuh Haw", "WiFi": "Wi-Fi", r"(?<!Da )\bLat\b": "Laht", r"\bSre\
        r"\bHwahng A Tuong\b": "Hwahng Ah Too-ong",
        r"\bVuong Chinh Duc\b": "Voo-ong Ching Dook",
        r"\bVi Xuyen\b": "Vee Swee-en",
-       r"\bKhau Vai\b": "Kow Vye"}  # chữ viết -> cách đọc
+       r"\bKhau Vai\b": "Kow Vye",
+       r"\bNinh Binh\b": "Ning Bing",
+       r"\bTam Coc\b": "Tahm Kohk",
+       r"\bBich Dong\b": "Bick Dohng",
+       r"\bKim Son\b": "Kim Suhn",
+       r"\bDinh Bo Linh\b": "Ding Boh Ling",
+       r"\bKing Dinh\b": "King Ding",
+       r"\bLe Hoan\b": "Lay Hwahn",
+       r"\bKing Le\b": "King Lay",
+       r"\bBai Dinh\b": "Bye Ding",
+       r"\bVan Long\b": "Vahn Long",
+       r"\bVan Lam\b": "Vahn Lahm",
+       r"\bTran Luc\b": "Chun Look",
+       r"\bTran family\b": "Chun family",
+       r"\bPhat Diem\b": "Faht Zee-em",
+       r"\bNwin Cong Tru\b": "Nwin Kohng Choo",
+       r"\bNgo Dong\b": "Ngoh Dohng",
+       r"\bMa Yen\b": "Mah Ee-en",
+       r"\bDuong Van Nga\b": "Zoo-ong Vahn Ngah",
+       r"\bThang Long\b": "Tahng Long",
+       r"\bCuc Phuong\b": "Kook Foo-ong",
+       r"\bThung Nham\b": "Toong Nyahm",
+       r"\bNam Dinh\b": "Nahm Ding",
+       r"\bHa Nam\b": "Hah Nahm"}  # chữ viết -> cách đọc
 DIA = re.compile(r"[À-ÃÈ-ÊÌÍÒ-ÕÙÚÝà-ãè-êìíò-õùúýĂăĐđĨĩŨũƠơƯưẠ-ỹ]")
 VN_PLAIN = {"xin", "ngon", "kem", "ma", "nem", "trang", "gia", "hai", "ba", "bao", "tay", "nha", "không", "con", "minh", "chay", "phin"}
 # câu có từ tiếng Việt không dấu cần giọng Việt; từ có dấu thì tự nhận
