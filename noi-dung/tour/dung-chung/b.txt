@@ -1,0 +1,433 @@
+# Hướng dẫn viên Dùng chung 2: Hội thoại ăn uống, mua sắm
+@ Too Much Food for Four People | Gọi món cho cả bàn | share=/ʃer/ ăn chung; dish=/dɪʃ/ món ăn; order=/ˈɔːrdər/ gọi món; bowl=/boʊl/ cái chén; full=/fʊl/ no
+Guide: Is everybody hungry? | HDV: Mọi người đói chưa ạ?
+
+Guest: I could eat a buffalo, may I see the menu? | Khách: Tôi ăn được cả con trâu, cho tôi coi thực đơn nha?
+
+Guide: Of course, it has a hundred and forty dishes. | HDV: Dạ đây, có một trăm bốn mươi món.
+
+Guest: That's not a menu, that's a novel. | Khách: Đây đâu phải thực đơn, đây là tiểu thuyết.
+
+Guide: Shall I order for the table? | HDV: Hay để tôi gọi cho cả bàn nha?
+
+Guest: Yes please, how does it work here? | Khách: Vậy đi, ở đây ăn uống ra sao?
+
+Guide: We don't order one plate for each person, we share everything. | HDV: Chúng tôi không gọi mỗi người một dĩa, mà ăn chung hết.
+
+Guide: Usually one fish, one meat, one vegetable, a soup and rice. | HDV: Thường là một món cá, một món thịt, một món rau, canh và cơm.
+
+Guest: Who gets the soup? | Khách: Ai được ăn canh?
+
+Guide: Everybody, it stays in the middle, and you take some with the big spoon. | HDV: Ai cũng ăn, tô canh để giữa, chị lấy bằng muỗng lớn.
+
+Guest: And this small empty bowl is my plate? | Khách: Còn cái chén nhỏ không này là dĩa của tôi hả?
+
+Guide: Right, first a little rice, then one piece from each dish. | HDV: Đúng rồi, ít cơm trước, rồi mỗi món một miếng.
+
+Guest: Is there anything that I shouldn't do? | Khách: Có gì tôi không nên làm không?
+
+Guide: Don't leave your chopsticks standing in the rice. | HDV: Đừng cắm đũa đứng trong chén cơm.
+
+Guest: Why not? | Khách: Sao vậy?
+
+Guide: It looks like incense for the dead, and grandmothers get nervous. | HDV: Nhìn giống nhang cúng người mất, mấy bà ngoại thấy là lo.
+
+Guest: Understood, and why do you keep putting food into my bowl? | Khách: Hiểu rồi, mà sao anh cứ gắp đồ ăn vô chén tôi?
+
+Guide: That is how we say, I am glad that you are here. | HDV: Đó là cách chúng tôi nói, tôi vui vì có chị ở đây.
+
+Guest: That's lovely, but I am really full now. | Khách: Dễ thương quá, mà tôi no thật rồi.
+
+Guide: Then leave a little in your bowl. | HDV: Vậy chị chừa lại một chút trong chén.
+
+Guest: What happens if I finish it? | Khách: Nếu tôi ăn hết thì sao?
+
+Guide: Then we think that you are still hungry. | HDV: Thì chúng tôi nghĩ chị còn đói.
+
+Guest: Nam, I have finished it three times! | Khách: Nam ơi, tôi ăn hết ba lần rồi đó!
+@ One Peanut Can Send Me to the Hospital | Dị ứng đậu phộng | allergy=/ˈælərdʒi/ dị ứng; peanut=/ˈpiːnʌt/ đậu phộng; serious=/ˈsɪriəs/ nghiêm trọng; cook=/kʊk/ đầu bếp; medicine=/ˈmedɪsn/ thuốc
+Guest: Before we eat, there is something important. | Khách: Trước khi ăn, tôi có chuyện quan trọng.
+
+Guide: Please tell me. | HDV: Chị cứ nói ạ.
+
+Guest: I am allergic to peanuts, and it is serious. | Khách: Tôi dị ứng đậu phộng, và nặng lắm.
+
+Guide: Thank you for telling me, what happens if you eat some? | HDV: Cảm ơn chị đã nói, nếu lỡ ăn thì chị bị sao?
+
+Guest: My throat closes, and I can't breathe. | Khách: Cổ họng tôi sưng lên, và tôi không thở được.
+
+Guide: Do you carry any medicine with you? | HDV: Chị có mang thuốc theo không?
+
+Guest: Yes, two injection pens, here in the front pocket. | Khách: Có, hai cây bút tiêm, ở ngăn trước này.
+
+Guide: Can you show me how it works, just in case? | HDV: Chị chỉ tôi cách dùng nha, phòng khi cần?
+
+Guest: You push it hard into my leg and call a doctor. | Khách: Anh ấn mạnh vào đùi tôi rồi gọi bác sĩ.
+
+Guide: Good, leg first, and then the doctor. | HDV: Rồi, đùi trước, bác sĩ sau.
+
+Guide: Now, I have to say that peanuts are everywhere here. | HDV: Giờ tôi phải nói là ở đây đậu phộng có khắp nơi.
+
+Guide: They are on salads, in sauces and sometimes in the frying oil. | HDV: Nó ở trên gỏi, trong nước chấm, đôi khi trong dầu chiên.
+
+Guest: So what can I eat? | Khách: Vậy tôi ăn được gì?
+
+Guide: I will go into the kitchen and speak to the cook myself. | HDV: Tôi sẽ vào bếp nói thẳng với đầu bếp.
+
+Guide: I will also write a card for you in Vietnamese. | HDV: Tôi cũng viết cho chị một tấm thẻ bằng tiếng Việt.
+
+Guest: What does it say? | Khách: Thẻ ghi gì?
+
+Guide: No peanuts, no peanut oil, clean pan, or I can die. | HDV: Không đậu phộng, không dầu đậu phộng, chảo sạch, không thì tôi chết.
+
+Guest: That's very clear. | Khách: Rõ ràng dữ.
+
+Guide: If a cook is not sure, we leave and eat somewhere else. | HDV: Nếu đầu bếp không chắc, mình đi quán khác.
+
+Guest: Thank you, I feel much safer now. | Khách: Cảm ơn anh, tôi yên tâm hơn nhiều.
+
+Guide: The cook has read your card, and she has washed everything twice. | HDV: Cô bếp đọc thẻ rồi, và rửa mọi thứ hai lần.
+
+Guest: Why is she standing behind me? | Khách: Sao cô ấy đứng sau lưng tôi?
+
+Guide: She wants to watch every bite, and she has already called her cousin. | HDV: Cô muốn canh từng miếng chị ăn, và gọi sẵn cho người anh họ rồi.
+
+Guest: Is he a doctor? | Khách: Anh ấy là bác sĩ hả?
+
+Guide: No, but he has the fastest motorbike in the street! | HDV: Không, nhưng ảnh có chiếc xe máy nhanh nhất con đường này!
+@ Not Spicy, Please | Không cay | spicy=/ˈspaɪsi/ cay; chili=/ˈtʃɪli/ ớt; sweat=/swet/ đổ mồ hôi; mild=/maɪld/ dịu; sauce=/sɔːs/ nước chấm
+Guest: Nam, please ask for my noodles without chili. | Khách: Nam ơi, nhờ anh gọi mì của tôi không ớt nha.
+
+Guide: No chili at all, or only a little? | HDV: Không ớt luôn, hay chỉ một chút?
+
+Guest: None, my family thinks that black pepper is an adventure. | Khách: Không chút nào, nhà tôi coi tiêu đen đã là phiêu lưu rồi.
+
+Guide: Okay, I have told her, no chili for the lady. | HDV: Rồi, tôi đã dặn, tô của chị không ớt.
+
+Guest: Mmm, this smells great. | Khách: Ừm, thơm quá.
+
+Guide: Wait, let me taste the sauce first. | HDV: Khoan, để tôi nếm nước chấm trước.
+
+Guest: Too late, I have already put it in. | Khách: Trễ rồi, tôi đổ vô rồi.
+
+Guide: How much of it? | HDV: Đổ bao nhiêu?
+
+Guest: All of it, it looked like tomato. | Khách: Hết luôn, nhìn giống cà chua mà.
+
+Guide: That was not tomato. | HDV: Đó đâu phải cà chua.
+
+Guest: Oh, oh, my mouth is on fire! | Khách: Ôi, ôi, miệng tôi cháy rồi!
+
+Guide: Don't drink water, it only carries the fire around. | HDV: Đừng uống nước, nó chỉ đem lửa đi khắp nơi.
+
+Guide: Eat some plain rice or take this yogurt. | HDV: Chị ăn chút cơm trắng hoặc ăn hũ sữa chua này.
+
+Guest: I can't feel my lips anymore, are they still there? | Khách: Tôi không cảm thấy môi nữa, nó còn đó không?
+
+Guide: Yes, both of them, and they are very red. | HDV: Còn, đủ cả hai, và đỏ lắm.
+
+Guest: How long will this last? | Khách: Bao lâu mới hết?
+
+Guide: Ten minutes, and please don't touch your eyes. | HDV: Mười phút, và chị đừng dụi mắt nha.
+
+Guest: How can you eat this every day? | Khách: Sao anh ăn cái này mỗi ngày được?
+
+Guide: We start small, when we are about five years old. | HDV: Chúng tôi tập từ từ, từ hồi khoảng năm tuổi.
+
+Guide: Look, the lady has made a new bowl for you. | HDV: Chị nhìn kìa, cô chủ làm cho chị tô mới.
+
+Guest: She is so kind, how much is it? | Khách: Cô ấy tốt quá, bao nhiêu tiền vậy?
+
+Guide: Nothing, she says that your face was the best show of the week. | HDV: Không lấy tiền, cô nói gương mặt chị là màn diễn hay nhất tuần.
+
+Guest: And what is this small red bottle on my table? | Khách: Còn cái chai đỏ nhỏ trên bàn tôi là gì?
+
+Guide: A present, for your mother-in-law! | HDV: Quà tặng, cho mẹ chồng chị đó!
+@ Two Sticks and One Slippery Mushroom | Học cầm đũa | chopsticks=/ˈtʃɑːpstɪks/ đũa; thumb=/θʌm/ ngón cái; slippery=/ˈslɪpəri/ trơn; fork=/fɔːrk/ nĩa; practice=/ˈpræktɪs/ luyện tập
+Guest: Nam, my mushroom has just jumped into your tea. | Khách: Nam ơi, cây nấm của tôi vừa nhảy vô ly trà của anh.
+
+Guide: That's fine, I like mushroom tea. | HDV: Không sao, tôi thích trà nấm.
+
+Guest: I am hopeless with these things. | Khách: Tôi hết thuốc chữa với hai cây này rồi.
+
+Guide: Nobody is hopeless, let me show you slowly. | HDV: Không ai hết thuốc chữa hết, để tôi chỉ từ từ.
+
+Guide: The lower stick sleeps here, between your thumb and your finger. | HDV: Chiếc dưới nằm ngủ ở đây, giữa ngón cái và ngón trỏ.
+
+Guest: It sleeps, okay. | Khách: Nó ngủ, rồi.
+
+Guide: It never moves, only the upper one works. | HDV: Nó không bao giờ động đậy, chỉ chiếc trên làm việc.
+
+Guest: Like my two brothers. | Khách: Y như hai anh em trai của tôi.
+
+Guide: Hold the upper one like a pen, and move it up and down. | HDV: Chiếc trên cầm như cây viết, rồi nhịp lên xuống.
+
+Guest: Up, down, up, look, I am doing it! | Khách: Lên, xuống, lên, nhìn nè, tôi làm được rồi!
+
+Guide: Very good, now try to pick up something easy. | HDV: Giỏi lắm, giờ gắp thử món gì dễ thôi.
+
+Guest: This peanut? | Khách: Hột đậu phộng này hả?
+
+Guide: No, that is the final exam, take a piece of tofu. | HDV: Không, đó là thi cuối khóa, chị gắp miếng đậu hũ đi.
+
+Guest: It broke into two pieces. | Khách: Nó bể làm hai rồi.
+
+Guide: You are too strong, imagine that it is a sleeping bird. | HDV: Chị mạnh tay quá, tưởng tượng nó là con chim đang ngủ.
+
+Guest: I have it, I have the bird! | Khách: Được rồi, tôi gắp được con chim rồi!
+
+Guide: Bring your bowl closer, that is polite here. | HDV: Chị đưa chén lại gần, ở đây vậy là lịch sự.
+
+Guest: Really? My mother would kill me at home. | Khách: Thật hả? Ở nhà mẹ tôi mà thấy là tôi chết.
+
+Guide: Your mother would be right at home, and I am right here. | HDV: Ở nhà thì mẹ chị đúng, còn ở đây thì tôi đúng.
+
+Guest: Can I ask for a fork, if I get tired? | Khách: Mỏi tay thì tôi xin cái nĩa được không?
+
+Guide: Of course, nobody will laugh. | HDV: Dĩ nhiên, không ai cười đâu.
+
+Guest: No, wait, I want to try the peanut. | Khách: Không, khoan, tôi muốn thử hột đậu phộng.
+
+Guide: The whole restaurant is watching you now. | HDV: Cả quán đang nhìn chị đó.
+
+Guest: Slowly, slowly, and into the mouth, yes! | Khách: Từ từ, từ từ, vô miệng, được rồi!
+
+Guide: Listen, table seven is singing for you! | HDV: Nghe kìa, bàn số bảy đang hát mừng chị!
+@ Three Fish We Never Ate | Hóa đơn tính nhầm | mistake=/mɪˈsteɪk/ nhầm lẫn; total=/ˈtoʊtl/ tổng cộng; wet towel=/wet ˈtaʊəl/ khăn lạnh; polite=/pəˈlaɪt/ lịch sự; correct=/kəˈrekt/ đúng
+Guest: Nam, can you help me with this bill? | Khách: Nam ơi, anh coi giúp tôi hóa đơn này nha?
+
+Guide: Of course, what is wrong? | HDV: Dạ được, có gì sai hả chị?
+
+Guest: It says three grilled fish, and we had one. | Khách: Nó ghi ba con cá nướng, mà mình ăn có một con.
+
+Guide: Maybe the other two are still swimming. | HDV: Chắc hai con kia còn đang bơi.
+
+Guest: I don't want to be rude to them. | Khách: Tôi không muốn bất lịch sự với họ.
+
+Guide: It isn't rude to check, everybody does it here. | HDV: Kiểm tra đâu có bất lịch sự, ở đây ai cũng làm vậy.
+
+Guide: Let's read it line by line. | HDV: Mình đọc từng dòng nha.
+
+Guide: Rice for four, correct, and vegetables with garlic, correct. | HDV: Cơm bốn người, đúng, rau xào tỏi, đúng.
+
+Guest: What is this, four times five thousand? | Khách: Cái này là gì, bốn lần năm nghìn?
+
+Guide: Those are the wet towels in the small bags. | HDV: Đó là khăn lạnh trong bao nhỏ.
+
+Guest: They aren't free? | Khách: Không miễn phí hả?
+
+Guide: Only if you don't open them, the same with these peanuts. | HDV: Không mở thì không tính, đậu phộng này cũng vậy.
+
+Guest: Ah, so the peanuts were not a present. | Khách: À, vậy đậu phộng đâu phải quà tặng.
+
+Guide: It is cheap, but it is good to know. | HDV: Rẻ thôi, nhưng biết vẫn hơn.
+
+Guide: Now I will talk to the owner about the fish. | HDV: Giờ tôi nói với chủ quán chuyện con cá.
+
+Guest: Please stay friendly, the food was so good. | Khách: Anh nói nhẹ nhàng nha, đồ ăn ngon lắm mà.
+
+Guide: Always friendly, a smile brings the money back faster. | HDV: Lúc nào cũng nhẹ nhàng, nụ cười đem tiền về nhanh hơn.
+
+Guest: What did she say? | Khách: Cô ấy nói sao?
+
+Guide: She is very sorry, the fish were for the next table. | HDV: Cô xin lỗi lắm, hai con cá là của bàn kế bên.
+
+Guest: So that table paid for one fish only? | Khách: Vậy bàn đó chỉ trả tiền một con hả?
+
+Guide: Yes, they paid, and they left very quickly. | HDV: Dạ, họ trả tiền rồi đi nhanh lắm.
+
+Guest: Oh dear, is it a big loss for her? | Khách: Trời, cô ấy có lỗ nhiều không?
+
+Guide: No, don't worry. | HDV: Không, chị đừng lo.
+
+Guide: One of them was her husband, and he will pay tonight! | HDV: Trong bàn đó có chồng cô, và tối nay ổng sẽ trả đủ!
+@ The Boy Who Eats Only White Things | Trẻ em kén ăn | picky=/ˈpɪki/ kén ăn; plain=/pleɪn/ không gia vị; mix=/mɪks/ trộn; juice=/dʒuːs/ nước ép; trick=/trɪk/ mẹo
+Guest: Nam, my son has a small problem with food. | Khách: Nam ơi, con trai tôi có chút vấn đề ăn uống.
+
+Guide: Is he sick, or has he got an allergy? | HDV: Cháu bệnh hay bị dị ứng hả chị?
+
+Guest: Neither, he is six, and he eats only white things. | Khách: Không, cháu sáu tuổi, và chỉ ăn đồ màu trắng.
+
+Guide: Only white things, let me think. | HDV: Chỉ đồ trắng, để tôi nghĩ coi.
+
+Guide: Then he has come to the right country. | HDV: Vậy cháu đến đúng đất nước rồi.
+
+Guest: Really? | Khách: Thật hả anh?
+
+Guide: White rice, white noodles, steamed buns, tofu and coconut. | HDV: Cơm trắng, bún trắng, bánh bao, đậu hũ và dừa.
+
+Guest: He will want to move here. | Khách: Chắc nó đòi dọn qua đây ở luôn.
+
+Guide: How does he feel about chicken? | HDV: Còn thịt gà thì sao chị?
+
+Guest: Only if there is no skin, no green and no sauce. | Khách: Chỉ ăn khi không da, không có gì màu xanh, không nước sốt.
+
+Guide: I will order boiled chicken, and everything on a separate plate. | HDV: Tôi gọi gà luộc, và để mỗi thứ một dĩa riêng.
+
+Guest: Yes, please, nothing may touch anything. | Khách: Đúng rồi, không món nào được chạm món nào.
+
+Guide: I understand, my daughter was the same with yellow. | HDV: Tôi hiểu, con gái tôi hồi trước cũng vậy với màu vàng.
+
+Guest: And how did you change that? | Khách: Rồi anh làm sao cho cháu đổi?
+
+Guide: I let her help in the kitchen, and I didn't say a word. | HDV: Tôi cho cháu phụ bếp, và không nói một lời nào.
+
+Guest: He is looking at the lady who is rolling the spring rolls. | Khách: Nó đang nhìn cô cuốn gỏi cuốn kìa.
+
+Guide: Shall I ask her if he can make one? | HDV: Để tôi hỏi cô cho cháu làm thử một cái nha?
+
+Guest: Oh, he is putting in the noodles, and a shrimp, and a leaf. | Khách: Ồ, nó bỏ bún, bỏ tôm, bỏ cả lá rau nữa.
+
+Guide: Don't look at him, look at your soup. | HDV: Chị đừng nhìn cháu, nhìn tô canh của chị đi.
+
+Guest: Did he bite it? | Khách: Nó cắn chưa?
+
+Guide: He did, and he is chewing. | HDV: Cắn rồi, và đang nhai.
+
+Guest: I am going to cry, that was green, Nam! | Khách: Tôi khóc mất, cái đó màu xanh đó Nam!
+
+Guide: He says that he will eat it, because the outside is white. | HDV: Cháu nói cháu ăn được, vì bên ngoài màu trắng.
+
+Guest: Can you wrap a salad for me, about two hundred times? | Khách: Anh gói rau vậy giùm tôi được không, khoảng hai trăm cuốn?
+@ Is This Safe to Eat? | Ăn hàng rong có an toàn không | street food=/ˈstriːt fuːd/ món đường phố; fresh=/freʃ/ tươi; busy=/ˈbɪzi/ đông; ice=/aɪs/ nước đá; peel=/piːl/ gọt vỏ
+Guest: It smells amazing, but is street food safe? | Khách: Thơm quá, mà món đường phố có an toàn không?
+
+Guide: Good question, I have four small rules. | HDV: Câu hỏi hay, tôi có bốn luật nhỏ.
+
+Guest: I am listening. | Khách: Tôi đang nghe đây.
+
+Guide: Rule one, eat where many local people eat. | HDV: Luật một, ăn ở chỗ đông dân địa phương.
+
+Guest: Because they know the best places? | Khách: Vì họ biết chỗ ngon hả?
+
+Guide: Yes, and because the food doesn't have time to get old. | HDV: Dạ, và vì đồ ăn không kịp cũ.
+
+Guide: Rule two, it should be cooked in front of you, and it should be hot. | HDV: Luật hai, phải nấu trước mặt chị, và phải nóng.
+
+Guest: And rule three? | Khách: Còn luật ba?
+
+Guide: Look at the hands, the bowls and the water in the bucket. | HDV: Nhìn bàn tay, nhìn chén tô và nước trong xô.
+
+Guest: What about the ice? | Khách: Còn nước đá thì sao?
+
+Guide: The ice with a hole in the middle usually comes from a factory. | HDV: Đá viên có lỗ ở giữa thường là đá nhà máy.
+
+Guide: If you are not sure, take a bottle or a coconut. | HDV: Nếu không chắc, chị uống nước chai hoặc trái dừa.
+
+Guest: And raw vegetables? | Khách: Còn rau sống?
+
+Guide: On your first day, be careful, and let your stomach say hello slowly. | HDV: Ngày đầu nên cẩn thận, để cái bụng làm quen từ từ.
+
+Guest: That makes sense, and the last rule? | Khách: Hợp lý đó, còn luật cuối?
+
+Guide: Bring your own tissues and wash your hands. | HDV: Mang theo khăn giấy và rửa tay.
+
+Guest: What if I still get sick? | Khách: Lỡ tôi vẫn bị đau bụng thì sao?
+
+Guide: Drink a lot, eat rice soup, and tell me early, not on the bus. | HDV: Uống nhiều nước, ăn cháo, và nói tôi sớm, đừng đợi lên xe.
+
+Guest: All right, I trust you, which stall do you like? | Khách: Được, tôi tin anh, anh thích quầy nào?
+
+Guide: That one, there are fifteen people and two policemen in the line. | HDV: Quầy đó, có mười lăm người và hai anh công an đang xếp hàng.
+
+Guest: Is the lady famous? | Khách: Cô bán hàng nổi tiếng hả?
+
+Guide: Very famous, and she is very strict. | HDV: Nổi tiếng lắm, và cô khó tính lắm.
+
+Guest: Strict about what? | Khách: Khó tính chuyện gì?
+
+Guide: She looks at the customers and decides if they are clean enough! | HDV: Cô nhìn khách rồi quyết định xem khách có đủ sạch không!
+@ Chef for One Morning | Lớp học nấu ăn | knife=/naɪf/ dao; chop=/tʃɑːp/ băm; fish sauce=/ˈfɪʃ sɔːs/ nước mắm; recipe=/ˈresəpi/ công thức; burn=/bɜːrn/ cháy
+Guide: Welcome to the cooking class, here is your apron. | HDV: Chào mừng tới lớp nấu ăn, tạp dề của chị đây.
+
+Guest: I must warn you, I once burned a salad. | Khách: Tôi phải báo trước, tôi từng làm cháy món rau trộn.
+
+Guide: Burned a salad, how did you do that? | HDV: Làm cháy rau trộn, sao chị làm được hay vậy?
+
+Guest: I put it next to the candle. | Khách: Tôi để nó cạnh cây nến.
+
+Guide: No candles today, only garlic, onions and a sharp knife. | HDV: Hôm nay không có nến, chỉ có tỏi, hành và con dao bén.
+
+Guide: Keep your fingers bent, like a cat's paw. | HDV: Chị cong mấy ngón tay lại, như chân mèo.
+
+Guest: Like this, meow? | Khách: Vầy hả, meo?
+
+Guide: Perfect, the meow is not necessary, but it helps. | HDV: Chuẩn, không cần kêu meo, nhưng kêu cũng tốt.
+
+Guest: What are we making? | Khách: Mình nấu món gì?
+
+Guide: A dipping sauce first, because it is the heart of the meal. | HDV: Nước chấm trước, vì nó là trái tim của bữa ăn.
+
+Guide: One spoon of fish sauce, one of sugar, one of lime and five of water. | HDV: Một muỗng nước mắm, một đường, một chanh và năm nước.
+
+Guest: This fish sauce smells like my old gym bag. | Khách: Nước mắm này mùi như túi tập gym cũ của tôi.
+
+Guide: Wait until it meets the lime. | HDV: Chờ nó gặp chanh đã.
+
+Guest: Oh, that is a miracle, it is sweet and sour now. | Khách: Ồ, đúng là phép màu, giờ nó chua chua ngọt ngọt.
+
+Guide: Now chop the garlic and the chili, and let them swim on top. | HDV: Giờ băm tỏi ớt, rồi cho nó bơi trên mặt.
+
+Guest: How do I know if it's right? | Khách: Làm sao biết vừa rồi?
+
+Guide: Taste it, and if you smile, stop. | HDV: Chị nếm, và nếu chị cười thì dừng.
+
+Guest: Can I get the recipe on paper? | Khách: Cho tôi xin công thức trên giấy nha?
+
+Guide: Yes, with pictures, and I will send it to your phone. | HDV: Dạ, có cả hình, và tôi gửi vào điện thoại cho chị.
+
+Guest: My husband won't believe this. | Khách: Chồng tôi sẽ không tin nổi.
+
+Guide: Take a photo of your table, you made four dishes. | HDV: Chị chụp cái bàn đi, chị nấu bốn món lận.
+
+Guest: He has answered already. | Khách: Ảnh trả lời rồi nè.
+
+Guide: What does your husband write? | HDV: Chồng chị nhắn gì vậy?
+
+Guest: Looks great, honey, which restaurant is it? | Khách: Nhìn ngon quá em, nhà hàng nào vậy?
+@ Extra Large in a Small Country | Mua đồ, đổi size | size=/saɪz/ cỡ; try on=/traɪ ɑːn/ mặc thử; tight=/taɪt/ chật; exchange=/ɪksˈtʃeɪndʒ/ đổi; zipper=/ˈzɪpər/ dây kéo
+Guest: Excuse me, Nam, does this shop have my size? | Khách: Nam ơi, tiệm này có cỡ của tôi không?
+
+Guide: What size do you wear at home? | HDV: Ở nhà chị mặc cỡ nào?
+
+Guest: Medium. | Khách: Cỡ vừa.
+
+Guide: Then here you are a double extra large. | HDV: Vậy ở đây chị là cỡ hai chữ X.
+
+Guest: I ate only one bowl of noodles! | Khách: Tôi mới ăn có một tô bún mà!
+
+Guide: It isn't the noodles, our sizes were made for my grandmother. | HDV: Không phải tại tô bún, cỡ ở đây may cho bà ngoại tôi.
+
+Guest: Is there a room where I can try it on? | Khách: Có phòng thay đồ không?
+
+Guide: Yes, behind that flower curtain, and I will hold your bag. | HDV: Có, sau tấm màn bông kia, để tôi giữ túi cho chị.
+
+Guest: Nam, I have a problem. | Khách: Nam ơi, tôi gặp chuyện rồi.
+
+Guide: Is it too tight? | HDV: Chật quá hả chị?
+
+Guest: I am inside it, and I can't get out. | Khách: Tôi chui vô rồi mà không chui ra được.
+
+Guide: Don't move, I will send the lady in. | HDV: Chị đứng yên, tôi nhờ cô bán hàng vô giúp.
+
+Guest: She is pulling, I am pulling, oh, now it is off. | Khách: Cô ấy kéo, tôi kéo, à, ra rồi.
+
+Guide: Is the zipper okay? | HDV: Dây kéo còn nguyên không chị?
+
+Guest: Yes, and so am I, do they have a bigger one? | Khách: Còn, tôi cũng còn nguyên, có cái nào lớn hơn không?
+
+Guide: Not here, but they can make one for you by tomorrow. | HDV: Không có sẵn, nhưng họ may cho chị kịp ngày mai.
+
+Guest: What if it doesn't fit? | Khách: Lỡ mặc không vừa thì sao?
+
+Guide: You try it again, and they change it for free. | HDV: Chị thử lại, và họ sửa miễn phí.
+
+Guide: But for ready-made clothes, ask about exchanging before you pay. | HDV: Còn đồ may sẵn, chị hỏi trước khi trả tiền xem có đổi được không.
+
+Guest: Good, she is measuring me now, what did she say to her sister? | Khách: Được, cô ấy đang đo tôi, cô nói gì với chị cô ấy vậy?
+
+Guide: Do you really want to know? | HDV: Chị thật sự muốn biết hả?
+
+Guest: Yes, I am strong. | Khách: Muốn chứ, tôi mạnh mẽ mà.
+
+Guide: She said, bring the other tape, this one is finished! | HDV: Cô nói, lấy cây thước khác, cây này hết rồi!

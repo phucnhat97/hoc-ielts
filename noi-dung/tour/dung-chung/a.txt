@@ -1,0 +1,457 @@
+# Hướng dẫn viên Dùng chung 1: Hội thoại đón khách, khách sạn
+@ The Sign with the Wrong Name | Đón khách ở sân bay | sign=/saɪn/ bảng tên; arrivals=/əˈraɪvlz/ khu đến; luggage=/ˈlʌɡɪdʒ/ hành lý; spell=/spel/ đánh vần; trolley=/ˈtrɑːli/ xe đẩy
+Guide: Excuse me, are you Mrs. Baker? | HDV: Xin lỗi, chị có phải là chị Baker không ạ?
+
+Guest: I am, but your sign says Mrs. Bacon. | Khách: Phải, mà bảng của anh ghi là chị Bacon, thịt xông khói.
+
+Guide: Oh no, my office was hungry when they typed it. | HDV: Thôi chết, chắc văn phòng tôi đói bụng lúc gõ tên.
+
+Guest: I almost walked past you. | Khách: Tôi suýt đi ngang qua anh luôn.
+
+Guide: I am Nam, your guide, and welcome to Vietnam. | HDV: Tôi là Nam, hướng dẫn viên của chị, chào mừng chị đến Việt Nam.
+
+Guest: Nice to meet you, Nam, how did you know it was me? | Khách: Rất vui được gặp anh Nam, sao anh biết là tôi?
+
+Guide: You looked at my sign, and you started to laugh. | HDV: Chị nhìn bảng của tôi rồi bật cười.
+
+Guide: How was your flight? | HDV: Chuyến bay của chị thế nào?
+
+Guest: Long, and the man next to me slept on my shoulder. | Khách: Dài lắm, mà ông ngồi kế ngủ trên vai tôi.
+
+Guide: Then your shoulder has already had a guest today. | HDV: Vậy vai chị hôm nay đã đón khách trước tôi rồi.
+
+Guide: Do you have all your luggage? | HDV: Chị lấy đủ hành lý chưa?
+
+Guest: Two suitcases and one backpack, that's everything. | Khách: Hai va-li và một ba lô, đủ rồi.
+
+Guide: Let me push the trolley, please. | HDV: Để tôi đẩy xe cho.
+
+Guest: Thank you, is it far to the car? | Khách: Cảm ơn anh, ra xe có xa không?
+
+Guide: Five minutes, but it is hot outside, so here is some cold water. | HDV: Năm phút thôi, mà ngoài trời nóng, nên chị uống nước lạnh nè.
+
+Guest: You are an angel. | Khách: Anh đúng là thiên thần.
+
+Guide: The toilet is on the left, if you need it before we go. | HDV: Nhà vệ sinh bên trái, nếu chị cần trước khi đi.
+
+Guest: Good idea, give me two minutes. | Khách: Ý hay, cho tôi hai phút.
+
+Guide: Take your time, the driver is parking the car. | HDV: Chị cứ thong thả, bác tài đang đậu xe.
+
+Guest: All right, I am ready, which car is ours? | Khách: Rồi, tôi xong rồi, xe mình là chiếc nào?
+
+Guide: The white one, with another sign in the window. | HDV: Chiếc trắng, có thêm một tấm bảng trên kính.
+
+Guest: And what does that one say? | Khách: Bảng đó ghi gì vậy?
+
+Guide: Welcome, Mr. Bacon! | HDV: Chào mừng ông Bacon!
+@ The First Ride into Town | Trên xe về khách sạn | seat belt=/ˈsiːt belt/ dây an toàn; traffic=/ˈtræfɪk/ giao thông; schedule=/ˈskedʒuːl/ lịch trình; rest=/rest/ nghỉ ngơi; horn=/hɔːrn/ còi xe
+Guide: Please fasten your seat belt, and make yourself comfortable. | HDV: Mời chị thắt dây an toàn và ngồi thoải mái ạ.
+
+Guest: Thanks, how long is the drive? | Khách: Cảm ơn, đi xe bao lâu vậy?
+
+Guide: About forty minutes, if the traffic likes us today. | HDV: Khoảng bốn mươi phút, nếu hôm nay giao thông thương mình.
+
+Guest: Why is everybody using the horn, are they angry? | Khách: Sao ai cũng bóp còi vậy, họ giận hả?
+
+Guide: No, here the horn means, hello, I am next to you. | HDV: Không, ở đây còi nghĩa là, chào nha, tôi ở kế bên nè.
+
+Guest: Then this street is very friendly. | Khách: Vậy con đường này thân thiện ghê.
+
+Guide: Extremely friendly, especially at five o'clock. | HDV: Cực kỳ thân thiện, nhất là lúc năm giờ chiều.
+
+Guide: May I tell you the plan for today? | HDV: Tôi nói qua kế hoạch hôm nay nha?
+
+Guest: Please do. | Khách: Anh nói đi.
+
+Guide: First we go to the hotel, and you can rest and take a shower. | HDV: Đầu tiên mình về khách sạn, chị nghỉ ngơi và tắm rửa.
+
+Guide: At six, I will pick you up for dinner. | HDV: Sáu giờ tôi đón chị đi ăn tối.
+
+Guest: Is it far from the hotel? | Khách: Có xa khách sạn không?
+
+Guide: Ten minutes on foot, and we go slowly. | HDV: Đi bộ mười phút, mình đi từ từ.
+
+Guest: Perfect, my legs are still on the plane. | Khách: Tuyệt, chân tôi còn đang trên máy bay.
+
+Guide: This is my phone number, and you can call me at any time. | HDV: Đây là số điện thoại của tôi, chị gọi lúc nào cũng được.
+
+Guest: Even at three in the morning? | Khách: Ba giờ sáng cũng được hả?
+
+Guide: If it is serious, yes, and if it is a lizard, no. | HDV: Nếu chuyện nghiêm trọng thì được, còn nếu là con thằn lằn thì thôi.
+
+Guest: Oh, look, a family of five on one motorbike! | Khách: Ồ, nhìn kìa, cả nhà năm người trên một xe máy!
+
+Guide: Yes, but please don't try that with your suitcases. | HDV: Dạ, mà chị đừng thử làm vậy với hai cái va-li nha.
+
+Guest: And that man has a fridge on his back seat. | Khách: Còn ông kia chở cái tủ lạnh phía sau.
+
+Guide: He is probably moving house. | HDV: Chắc ông ấy đang dọn nhà.
+
+Guest: Where is the rest of his furniture? | Khách: Vậy đồ đạc còn lại đâu?
+
+Guide: On his wife's motorbike, right behind us! | HDV: Trên xe của vợ ông ấy, ngay sau lưng mình!
+@ Your Room Is Taking a Bath | Phòng chưa sẵn sàng | reception=/rɪˈsepʃn/ quầy lễ tân; passport=/ˈpæspɔːrt/ hộ chiếu; available=/əˈveɪləbl/ còn trống; storage=/ˈstɔːrɪdʒ/ chỗ gửi đồ; lobby=/ˈlɑːbi/ sảnh
+Guide: Here we are, may I have your passport for the reception? | HDV: Tới nơi rồi, chị cho tôi mượn hộ chiếu để làm thủ tục nha?
+
+Guest: Sure, will I get it back? | Khách: Được, họ có trả lại không?
+
+Guide: In a few minutes, they only need to register you. | HDV: Vài phút là trả, họ chỉ cần đăng ký lưu trú thôi.
+
+Guest: Good, I can't wait to lie down. | Khách: Tốt quá, tôi chỉ mong được nằm xuống.
+
+Guide: There is a small problem, your room is not ready yet. | HDV: Có chút trục trặc, phòng của chị chưa xong.
+
+Guest: But it is already one o'clock. | Khách: Nhưng một giờ rồi mà.
+
+Guide: Check-in is at two, and the last guest left late. | HDV: Hai giờ mới nhận phòng, mà khách trước trả phòng trễ.
+
+Guide: They are cleaning it now, the room is taking a bath. | HDV: Họ đang dọn, cái phòng đang tắm đó chị.
+
+Guest: I would like to take a bath too. | Khách: Tôi cũng muốn được tắm đây.
+
+Guide: I understand, so I have asked for something. | HDV: Tôi hiểu, nên tôi đã hỏi giúp chị.
+
+Guide: You can use the shower next to the pool, with clean towels. | HDV: Chị có thể dùng phòng tắm cạnh hồ bơi, có khăn sạch.
+
+Guest: Really? That would be wonderful. | Khách: Thật hả? Vậy thì tuyệt quá.
+
+Guide: And they will keep your suitcases in the storage room. | HDV: Còn va-li thì họ giữ trong phòng gửi đồ.
+
+Guest: Will they be safe in there? | Khách: Để trong đó có an toàn không?
+
+Guide: Yes, it is locked, and you get a number for each bag. | HDV: Dạ, có khóa, và mỗi túi được phát một con số.
+
+Guide: But please keep your money and your camera with you. | HDV: Nhưng tiền và máy ảnh thì chị giữ bên mình nha.
+
+Guest: And after the shower? | Khách: Tắm xong rồi sao?
+
+Guide: A free drink in the lobby, and by then the room will be ready. | HDV: Có nước uống miễn phí ở sảnh, và lúc đó phòng cũng xong.
+
+Guest: You really think of everything. | Khách: Anh nghĩ chu đáo thật.
+
+Guide: Your key, madam, the room is ready, and it is on the ninth floor with a view. | HDV: Chìa khóa đây thưa chị, phòng xong rồi, tầng chín, nhìn ra cảnh đẹp.
+
+Guest: Nam, may I tell you a secret? | Khách: Anh Nam, tôi nói anh nghe bí mật nha?
+
+Guide: Of course. | HDV: Dạ, chị nói đi.
+
+Guest: This chair is so soft that I don't need the room anymore! | Khách: Cái ghế này êm tới mức tôi hết cần phòng rồi!
+@ The Air Conditioner Is Singing | Phòng có vấn đề | noisy=/ˈnɔɪzi/ ồn; hot water=/hɑːt ˈwɔːtər/ nước nóng; remote=/rɪˈmoʊt/ điều khiển; technician=/tekˈnɪʃn/ thợ kỹ thuật; upgrade=/ˈʌpɡreɪd/ nâng hạng
+Guest: Hello Nam, I am sorry to call you so late. | Khách: Chào Nam, xin lỗi gọi anh trễ vậy.
+
+Guide: No problem, is everything all right with the room? | HDV: Không sao đâu chị, phòng ốc ổn không ạ?
+
+Guest: Not really, the air conditioner is singing. | Khách: Không ổn lắm, cái máy lạnh đang hát.
+
+Guide: Singing? What kind of song? | HDV: Hát hả? Hát bài gì vậy chị?
+
+Guest: It sounds like an old tractor in love. | Khách: Nghe như chiếc máy cày già đang yêu.
+
+Guide: I see, and is the room cold at least? | HDV: Tôi hiểu rồi, vậy ít ra phòng có mát không?
+
+Guest: No, it only sings, and there is no hot water. | Khách: Không, nó chỉ hát thôi, mà nước nóng cũng không có.
+
+Guide: For the hot water, there is a red switch outside the bathroom. | HDV: Nước nóng thì có công tắc đỏ bên ngoài phòng tắm.
+
+Guide: Please turn it on and wait for fifteen minutes. | HDV: Chị bật lên rồi chờ mười lăm phút.
+
+Guest: Ah, I thought that it was an alarm. | Khách: À, tôi tưởng đó là nút báo động.
+
+Guide: Many guests think that, and they shower very bravely. | HDV: Nhiều khách tưởng vậy, và họ tắm nước lạnh rất dũng cảm.
+
+Guide: For the air conditioner, I will call the reception right now. | HDV: Còn máy lạnh, tôi gọi lễ tân ngay.
+
+Guest: Can they repair it tonight? | Khách: Tối nay họ sửa được không?
+
+Guide: They can send somebody in ten minutes, or they can change your room. | HDV: Mười phút nữa có người lên, hoặc họ đổi phòng cho chị.
+
+Guest: I would like to change, please, I am very tired. | Khách: Cho tôi đổi phòng đi, tôi mệt lắm rồi.
+
+Guide: Of course, a man will come and carry your bags. | HDV: Dạ được, sẽ có người lên xách đồ giúp chị.
+
+Guest: Do I have to pay more? | Khách: Tôi có phải trả thêm không?
+
+Guide: No, it is their mistake, so the better room is free. | HDV: Không, lỗi của khách sạn, nên phòng tốt hơn này miễn phí.
+
+Guest: Oh, it has a balcony and a big bath! | Khách: Ồ, có ban công và bồn tắm lớn nữa!
+
+Guide: And how is the air conditioner in there? | HDV: Còn máy lạnh phòng đó sao chị?
+
+Guest: Very quiet, I almost miss the tractor. | Khách: Êm ru, tôi gần như nhớ chiếc máy cày.
+
+Guide: Shall I ask them to bring it back? | HDV: Vậy tôi nhờ họ đem nó qua lại nha?
+
+Guest: Good night, Nam! | Khách: Chúc ngủ ngon, anh Nam!
+@ Eight Means Eight | Hẹn giờ cho ngày mai | punctual=/ˈpʌŋktʃuəl/ đúng giờ; alarm=/əˈlɑːrm/ báo thức; comfortable=/ˈkʌmftəbl/ thoải mái; pack=/pæk/ chuẩn bị đồ; umbrella=/ʌmˈbrelə/ cái dù
+Guide: Before you go up, let me tell you about tomorrow. | HDV: Trước khi chị lên phòng, tôi nói qua về ngày mai nha.
+
+Guest: Good, what time do we start? | Khách: Hay quá, mấy giờ mình bắt đầu?
+
+Guide: We meet here in the lobby at eight. | HDV: Mình gặp nhau ở sảnh này lúc tám giờ.
+
+Guest: Eight o'clock Vietnamese time, or really eight? | Khách: Tám giờ kiểu Việt Nam, hay tám giờ thật?
+
+Guide: With me, eight means eight, because the driver is my mother-in-law's brother. | HDV: Với tôi, tám là tám, vì bác tài là em trai của mẹ vợ tôi.
+
+Guest: Then I will be very punctual. | Khách: Vậy tôi sẽ rất đúng giờ.
+
+Guide: Breakfast opens at six thirty, on the second floor. | HDV: Bữa sáng mở lúc sáu giờ rưỡi, ở lầu hai.
+
+Guest: What should I wear? | Khách: Tôi nên mặc gì?
+
+Guide: Light clothes and comfortable shoes, because we walk a lot. | HDV: Đồ nhẹ và giày thoải mái, vì mình đi bộ nhiều.
+
+Guide: For the temple, please bring something for your shoulders. | HDV: Vào đền chùa thì chị mang theo khăn che vai nha.
+
+Guest: And what do I put in my bag? | Khách: Còn trong túi tôi nên để gì?
+
+Guide: A hat, sunscreen, a small umbrella and some cash. | HDV: Nón, kem chống nắng, cây dù nhỏ và ít tiền mặt.
+
+Guest: Do I need my passport? | Khách: Có cần mang hộ chiếu không?
+
+Guide: No, leave it in the safe, and take a photo of it on your phone. | HDV: Không, để trong két sắt, và chụp lại một tấm trong điện thoại.
+
+Guest: How much water should I carry? | Khách: Tôi nên mang bao nhiêu nước?
+
+Guide: Only your bottle, we have a big cooler in the car. | HDV: Chỉ cần bình của chị thôi, trên xe có thùng nước lạnh lớn.
+
+Guest: When will we be back? | Khách: Chừng nào mình về?
+
+Guide: Around five, and the evening is free. | HDV: Khoảng năm giờ, buổi tối chị tự do.
+
+Guest: Wonderful, then I will set three alarms. | Khách: Tuyệt, vậy tôi đặt ba cái báo thức.
+
+Guide: Good morning, it is five to eight, and you are the first! | HDV: Chào buổi sáng, tám giờ kém năm, và chị là người đầu tiên!
+
+Guest: Of course, eight means eight, and where is the driver? | Khách: Dĩ nhiên, tám là tám mà, còn bác tài đâu?
+
+Guide: He just called, and he will be here at eight, Vietnamese time! | HDV: Bác vừa gọi, tám giờ bác tới, tám giờ kiểu Việt Nam!
+@ The Guest Who Didn't Wake Up | Khách ngủ quên | knock=/nɑːk/ gõ cửa; sorry=/ˈsɑːri/ xin lỗi; jet lag=/ˈdʒet læɡ/ lệch múi giờ; sandwich=/ˈsænwɪtʃ/ bánh mì kẹp; hurry=/ˈhɜːri/ vội
+Guide: Good morning, this is Nam, are you awake? | HDV: Chào buổi sáng, tôi là Nam, chị dậy chưa ạ?
+
+Guest: Mmm, who, what, is there a fire? | Khách: Ừm, ai, gì, có cháy hả?
+
+Guide: No fire, only a bus with twelve people in it. | HDV: Không cháy, chỉ có chiếc xe với mười hai người trên đó thôi.
+
+Guest: Oh no, what time is it now? | Khách: Trời ơi, giờ là mấy giờ rồi?
+
+Guide: It is ten past eight, and please don't run in the shower. | HDV: Tám giờ mười, và chị đừng chạy trong phòng tắm nha.
+
+Guest: I am so sorry, I slept at four, it is the jet lag. | Khách: Tôi xin lỗi quá, bốn giờ sáng tôi mới ngủ, tại lệch múi giờ.
+
+Guide: It happens to everybody, how many minutes do you need? | HDV: Ai cũng bị vậy mà, chị cần mấy phút?
+
+Guest: Fifteen, or ten without breakfast. | Khách: Mười lăm, hoặc mười phút nếu khỏi ăn sáng.
+
+Guide: Take fifteen, and I will ask the kitchen for a sandwich. | HDV: Chị cứ mười lăm phút, tôi nhờ bếp làm bánh mì mang theo.
+
+Guest: Are the others angry with me? | Khách: Mọi người có giận tôi không?
+
+Guide: I told them that we have a surprise coffee stop first. | HDV: Tôi nói với họ là mình có màn uống cà phê bất ngờ trước.
+
+Guest: You didn't tell them about me? | Khách: Anh không nói là do tôi hả?
+
+Guide: I said that somebody important is coming. | HDV: Tôi nói có nhân vật quan trọng sắp tới.
+
+Guest: Nam, that makes it worse. | Khách: Anh Nam, vậy còn tệ hơn.
+
+Guide: Here is your sandwich, and the seat in front is free. | HDV: Bánh mì của chị đây, và ghế trước còn trống.
+
+Guest: Good morning everybody, I am really sorry. | Khách: Chào mọi người, tôi thật sự xin lỗi.
+
+Guide: You see, they are all smiling. | HDV: Chị thấy chưa, ai cũng cười kìa.
+
+Guest: Why is that man taking a picture of me? | Khách: Sao ông kia lại chụp hình tôi?
+
+Guide: He thinks that you are a famous singer. | HDV: Ông ấy nghĩ chị là ca sĩ nổi tiếng.
+
+Guest: What did you say to him? | Khách: Anh nói gì với ông ấy vậy?
+
+Guide: Nothing, but your sweater is on backwards, and he says that it is art. | HDV: Đâu có gì, tại chị mặc áo len ngược, và ông ấy nói đó là nghệ thuật.
+
+Guest: Drive, please, just drive! | Khách: Làm ơn chạy đi, chạy đi!
+@ I Am a Millionaire | Đổi tiền, rút tiền | exchange=/ɪksˈtʃeɪndʒ/ đổi tiền; rate=/reɪt/ tỷ giá; zero=/ˈzɪroʊ/ số không; fee=/fiː/ phí; note=/noʊt/ tờ tiền
+Guest: Nam, I need some Vietnamese money. | Khách: Nam ơi, tôi cần ít tiền Việt.
+
+Guide: Sure, do you want to exchange cash or use a machine? | HDV: Dạ, chị muốn đổi tiền mặt hay rút ở máy?
+
+Guest: What is better? | Khách: Cách nào tốt hơn?
+
+Guide: A bank or a gold shop with a license gives a fair rate. | HDV: Ngân hàng hoặc tiệm vàng có giấy phép thì tỷ giá ổn.
+
+Guide: The machine is easy, but your bank may take a fee. | HDV: Máy rút thì tiện, nhưng ngân hàng của chị có thể thu phí.
+
+Guest: Let's go to the bank, I have two hundred dollars. | Khách: Vậy ra ngân hàng đi, tôi có hai trăm đô.
+
+Guide: Are the notes clean and new? | HDV: Tờ tiền có sạch và mới không chị?
+
+Guest: One of them is a little torn, does it matter? | Khách: Có một tờ hơi rách, có sao không?
+
+Guide: They may refuse it, so keep that one for home. | HDV: Họ có thể không nhận, nên tờ đó chị để dành đem về.
+
+Guest: Oh my, look at all these zeros! | Khách: Trời ơi, nhìn mấy số không này!
+
+Guide: Congratulations, you are a millionaire now. | HDV: Chúc mừng, giờ chị là triệu phú rồi.
+
+Guest: Five million, I must call my mother. | Khách: Năm triệu, tôi phải gọi cho mẹ mới được.
+
+Guide: Count it here, please, before we leave the counter. | HDV: Chị đếm tại đây đi, trước khi rời quầy.
+
+Guest: It is correct, but two notes look the same to me. | Khách: Đủ rồi, mà có hai tờ nhìn giống nhau quá.
+
+Guide: Be careful, twenty thousand and five hundred thousand are both blue. | HDV: Coi chừng, tờ hai mươi nghìn và năm trăm nghìn đều màu xanh.
+
+Guide: Look at the number, not at the color. | HDV: Chị nhìn con số, đừng nhìn màu.
+
+Guest: How do I remember that? | Khách: Làm sao tôi nhớ được?
+
+Guide: Put the big ones in the back of your wallet, and the small ones in front. | HDV: Tờ lớn để ngăn sau, tờ nhỏ để ngăn trước.
+
+Guest: That's smart, now I want to buy you a coffee. | Khách: Thông minh ghê, giờ tôi muốn mời anh ly cà phê.
+
+Guide: Thank you, that is very kind. | HDV: Cảm ơn chị, chị tốt quá.
+
+Guest: Here you are, sir, and keep the change. | Khách: Gửi anh nha, khỏi thối.
+
+Guide: Wait, you have just paid five hundred thousand for two coffees! | HDV: Khoan, chị vừa trả năm trăm nghìn cho hai ly cà phê!
+
+Guest: Well, that was a short life as a millionaire! | Khách: Ôi, đời triệu phú của tôi ngắn quá!
+@ No Internet, No Husband | Mua SIM, dùng wifi | SIM card=/ˈsɪm kɑːrd/ thẻ SIM; data=/ˈdeɪtə/ dữ liệu; password=/ˈpæswɜːrd/ mật khẩu; signal=/ˈsɪɡnəl/ sóng; register=/ˈredʒɪstər/ đăng ký
+Guest: Nam, my phone has died, there is no internet. | Khách: Nam ơi, điện thoại tôi chết rồi, không có mạng.
+
+Guide: Your phone is alive, it only needs a local card. | HDV: Nó còn sống mà, chỉ cần SIM trong nước thôi.
+
+Guest: Where can I get one? | Khách: Mua ở đâu được?
+
+Guide: At the phone shop on the corner, and please bring your passport. | HDV: Ở cửa hàng điện thoại đầu đường, chị nhớ mang hộ chiếu.
+
+Guest: Why the passport? | Khách: Sao phải có hộ chiếu?
+
+Guide: They have to register the number in your name. | HDV: Họ phải đăng ký số theo tên của chị.
+
+Guest: Can I use an electronic SIM instead? | Khách: Tôi dùng SIM điện tử được không?
+
+Guide: Yes, if your phone can do it, and then you keep your old number too. | HDV: Được, nếu máy chị hỗ trợ, và chị vẫn giữ được số cũ.
+
+Guest: How much data do I need for ten days? | Khách: Mười ngày thì tôi cần bao nhiêu dung lượng?
+
+Guide: Do you watch films or only send pictures of food? | HDV: Chị coi phim hay chỉ gửi hình đồ ăn?
+
+Guest: Only food, but a lot of food. | Khách: Chỉ đồ ăn thôi, mà nhiều đồ ăn lắm.
+
+Guide: Then the small package is enough. | HDV: Vậy gói nhỏ là đủ rồi.
+
+Guest: Is there free wifi in the hotel? | Khách: Khách sạn có wifi miễn phí không?
+
+Guide: Yes, almost everywhere, even in small noodle shops. | HDV: Dạ có, gần như chỗ nào cũng có, tới quán bún nhỏ cũng có.
+
+Guide: Only don't open your bank account on a public network. | HDV: Chỉ đừng mở tài khoản ngân hàng bằng mạng công cộng nha.
+
+Guest: Good point, what is the password in this shop? | Khách: Đúng đó, mật khẩu quán này là gì vậy?
+
+Guide: It is usually on the wall, and very often it is twelve three four five six seven eight. | HDV: Thường dán trên tường, và rất hay là một hai ba bốn năm sáu bảy tám.
+
+Guest: That's the same as my suitcase! | Khách: Giống mật khẩu va-li của tôi!
+
+Guide: Please don't say that so loudly. | HDV: Chị đừng nói lớn vậy chứ.
+
+Guest: It works, I have fifty-three new messages. | Khách: Có mạng rồi, tôi có năm mươi ba tin nhắn mới.
+
+Guide: From work? | HDV: Tin công việc hả chị?
+
+Guest: No, from my husband, and he can't find the washing machine. | Khách: Không, của chồng tôi, ảnh tìm không ra cái máy giặt.
+
+Guide: Shall we ask the shop for a card without a signal? | HDV: Hay mình hỏi tiệm có SIM nào không có sóng không?
+@ My White Shirt Is Pink | Giặt đồ | laundry=/ˈlɔːndri/ giặt ủi; stain=/steɪn/ vết bẩn; per kilo=/pər ˈkiːloʊ/ tính theo ký; shrink=/ʃrɪŋk/ co rút; label=/ˈleɪbl/ nhãn
+Guest: Nam, my suitcase smells like a football team. | Khách: Nam ơi, va-li tôi có mùi như cả đội bóng đá.
+
+Guide: Then it is time for the laundry. | HDV: Vậy là tới lúc đi giặt đồ rồi.
+
+Guest: The hotel wants two dollars for one sock. | Khách: Khách sạn tính hai đô một chiếc vớ.
+
+Guide: There is a family shop across the street, and they wash by the kilo. | HDV: Bên kia đường có tiệm gia đình, giặt tính theo ký.
+
+Guest: By the kilo, like potatoes? | Khách: Tính theo ký, như khoai tây hả?
+
+Guide: Exactly, and today you have about four kilos of potatoes. | HDV: Đúng rồi, và hôm nay chị có khoảng bốn ký khoai tây.
+
+Guest: When will it be ready? | Khách: Chừng nào xong?
+
+Guide: Tomorrow afternoon, or tonight for a little more. | HDV: Chiều mai, hoặc tối nay nếu trả thêm chút.
+
+Guest: Tomorrow is fine, what do I tell them? | Khách: Mai được rồi, tôi cần dặn họ gì?
+
+Guide: Tell me, and I will write a note for them. | HDV: Chị nói tôi, tôi viết giấy dặn cho.
+
+Guest: White things separately, please, and no hot water for the wool. | Khách: Đồ trắng giặt riêng, và đồ len đừng giặt nước nóng.
+
+Guide: Do you have anything that can shrink? | HDV: Có món nào dễ bị rút không chị?
+
+Guest: Yes, this silk dress, I would rather wash it by hand. | Khách: Có, cái đầm lụa này, chắc tôi giặt tay.
+
+Guide: Good idea, and please check all the pockets. | HDV: Hay đó, và chị kiểm tra hết các túi nha.
+
+Guest: Oh, my room key and a piece of candy! | Khách: Ồ, chìa khóa phòng với cục kẹo!
+
+Guide: Take a photo of everything, then we can count it tomorrow. | HDV: Chị chụp hình lại hết, để mai mình đếm.
+
+Guest: Hello again, is my laundry here? | Khách: Chào lần nữa nha, đồ giặt của tôi đây hả?
+
+Guide: Yes, folded beautifully, twenty-two pieces. | HDV: Dạ, xếp đẹp lắm, hai mươi hai món.
+
+Guest: But I gave them twenty-one. | Khách: Mà tôi đưa có hai mươi mốt món.
+
+Guide: What is the extra one? | HDV: Món dư là gì vậy chị?
+
+Guest: A very big pair of men's underpants. | Khách: Một cái quần lót đàn ông rất to.
+
+Guide: Somewhere in this street, a man is looking for that. | HDV: Đâu đó trên đường này, có ông đang đi tìm nó.
+
+Guest: And I hope that he isn't wearing my pajamas! | Khách: Và tôi mong ổng không mặc bộ đồ ngủ của tôi!
+@ Who Ate the Little Chocolate? | Trả phòng, minibar | check out=/tʃek aʊt/ trả phòng; bill=/bɪl/ hóa đơn; minibar=/ˈmɪnibɑːr/ tủ lạnh nhỏ; charge=/tʃɑːrdʒ/ tính tiền; receipt=/rɪˈsiːt/ biên lai
+Guide: Good morning, are you ready to check out? | HDV: Chào buổi sáng, chị sẵn sàng trả phòng chưa ạ?
+
+Guest: Almost, but this bill is longer than my arm. | Khách: Gần xong, mà cái hóa đơn này dài hơn cánh tay tôi.
+
+Guide: Let's look at it together. | HDV: Mình cùng coi nha.
+
+Guest: Here, minibar, six chocolates and four beers. | Khách: Đây, tủ lạnh nhỏ, sáu thanh sô-cô-la với bốn lon bia.
+
+Guide: Did you take anything from the minibar? | HDV: Chị có lấy gì trong tủ lạnh không?
+
+Guest: One water, I don't even drink beer. | Khách: Một chai nước, tôi còn không uống bia nữa mà.
+
+Guide: Maybe they mixed up the room numbers, one moment. | HDV: Có khi họ lộn số phòng, chị chờ chút.
+
+Guide: Yes, you are in four one two, and this is the bill for four two one. | HDV: Đúng rồi, chị ở phòng bốn một hai, còn đây là hóa đơn phòng bốn hai một.
+
+Guest: So somebody up there had a great party. | Khách: Vậy có người trên đó ăn tiệc vui dữ.
+
+Guide: Now they will bring you the right one. | HDV: Giờ họ đem đúng hóa đơn cho chị.
+
+Guest: May I pay this by card? | Khách: Tôi trả bằng thẻ được không?
+
+Guide: Yes, but ask if there is an extra charge for it. | HDV: Dạ được, nhưng chị hỏi xem có tính thêm phí không.
+
+Guest: Two dollars for the water and the laundry, that's better. | Khách: Hai đô cho nước và giặt đồ, vậy nghe được hơn.
+
+Guide: Please keep the receipt, just in case. | HDV: Chị giữ biên lai nha, phòng khi cần.
+
+Guide: Did you empty the safe? | HDV: Chị lấy hết đồ trong két chưa?
+
+Guest: Yes, passport, money and my grandmother's ring. | Khách: Rồi, hộ chiếu, tiền và chiếc nhẫn của bà tôi.
+
+Guide: And the charger behind the bed? | HDV: Còn cục sạc sau giường?
+
+Guest: Oh, how did you know? | Khách: Ồ, sao anh biết?
+
+Guide: I have been a guide for nine years, and there is always a charger. | HDV: Tôi làm nghề chín năm rồi, lúc nào cũng có một cục sạc.
+
+Guest: I'm back, and I found my left shoe too. | Khách: Tôi quay lại rồi, và còn tìm thấy chiếc giày trái.
+
+Guide: Wonderful, look, the guest from four two one is coming. | HDV: Tuyệt, nhìn kìa, khách phòng bốn hai một đang tới.
+
+Guest: That sweet old lady with the walking stick? | Khách: Bà cụ dễ thương chống gậy đó hả?
+
+Guide: Yes, and she is asking for more chocolate! | HDV: Dạ, và bà đang hỏi còn sô-cô-la không!

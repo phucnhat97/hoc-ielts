@@ -14,10 +14,10 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-PLACES = [("dl", "da-lat", "Hướng dẫn viên Đà Lạt"), ("dn", "da-nang", "Hướng dẫn viên Đà Nẵng"), ("ha", "hoi-an", "Hướng dẫn viên Hội An"), ("hn", "ha-noi", "Hướng dẫn viên Hà Nội"), ("sg", "sai-gon", "Hướng dẫn viên TP.HCM"), ("hu", "hue", "Hướng dẫn viên Huế"), ("nt", "nha-trang", "Hướng dẫn viên Nha Trang"), ("pq", "phu-quoc", "Hướng dẫn viên Phú Quốc"), ("hl", "ha-long", "Hướng dẫn viên Hạ Long – Cát Bà"), ("sh", "sa-pa", "Hướng dẫn viên Sa Pa – Hà Giang"), ("nb", "ninh-binh", "Hướng dẫn viên Ninh Bình"), ("mt", "mien-tay", "Hướng dẫn viên miền Tây"), ("qb", "quang-binh", "Hướng dẫn viên Quảng Bình"), ("mn", "mui-ne", "Hướng dẫn viên Mũi Né"), ("qn", "quy-nhon", "Hướng dẫn viên Quy Nhơn – Phú Yên"), ("bm", "buon-ma-thuot", "Hướng dẫn viên Buôn Ma Thuột"), ("cd", "con-dao", "Hướng dẫn viên Côn Đảo")]
+PLACES = [("dl", "da-lat", "Hướng dẫn viên Đà Lạt"), ("dn", "da-nang", "Hướng dẫn viên Đà Nẵng"), ("ha", "hoi-an", "Hướng dẫn viên Hội An"), ("hn", "ha-noi", "Hướng dẫn viên Hà Nội"), ("sg", "sai-gon", "Hướng dẫn viên TP.HCM"), ("hu", "hue", "Hướng dẫn viên Huế"), ("nt", "nha-trang", "Hướng dẫn viên Nha Trang"), ("pq", "phu-quoc", "Hướng dẫn viên Phú Quốc"), ("hl", "ha-long", "Hướng dẫn viên Hạ Long – Cát Bà"), ("sh", "sa-pa", "Hướng dẫn viên Sa Pa – Hà Giang"), ("nb", "ninh-binh", "Hướng dẫn viên Ninh Bình"), ("mt", "mien-tay", "Hướng dẫn viên miền Tây"), ("qb", "quang-binh", "Hướng dẫn viên Quảng Bình"), ("mn", "mui-ne", "Hướng dẫn viên Mũi Né"), ("qn", "quy-nhon", "Hướng dẫn viên Quy Nhơn – Phú Yên"), ("bm", "buon-ma-thuot", "Hướng dẫn viên Buôn Ma Thuột"), ("cd", "con-dao", "Hướng dẫn viên Côn Đảo"), ("dc", "dung-chung", "Hướng dẫn viên Dùng chung")]
 EN, VI = "en-US-AndrewNeural", "vi-VN-NamMinhNeural"
 WHO = {"Guide": EN, "Guest": "en-US-AvaNeural"}  # bài hội thoại: "Guide: …" / "Guest: …" mở đầu mỗi lượt; nhãn không đọc
-SWAP = ("rd-hu-", "rd-hl-", "rd-nb-", "rd-qb-", "rd-qn-")  # nơi có hướng dẫn viên nữ, khách nam: đổi hai giọng cho nhau
+SWAP = ("rd-hu-", "rd-hl-", "rd-nb-", "rd-qb-", "rd-qn-", "rd-dc-02", "rd-dc-03", "rd-dc-040")  # nơi có hướng dẫn viên nữ, khách nam: đổi hai giọng cho nhau
 
 
 def sid(text):
