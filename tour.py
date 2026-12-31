@@ -4,6 +4,7 @@ python tour.py                        dựng bài đọc, cập nhật content.j
 python tour.py --thu <kho am-thanh>   thu giọng còn thiếu vào <kho>/audio/s/<mã câu>.mp3 (cần edge-tts và ffmpeg)
 
 Mỗi tệp: '# Tên chủ đề'; mỗi bài '@ Title | Nghĩa | từ=/phiên âm/ nghĩa; …', rồi mỗi dòng một câu 'English | Tiếng Việt', dòng trống = sang đoạn.
+Bài hội thoại: mỗi lượt là một đoạn, mở đầu bằng "Guide: " hoặc "Guest: ", thu hai giọng khác nhau.
 """
 import asyncio
 import json
@@ -15,6 +16,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 PLACES = [("dl", "da-lat", "Hướng dẫn viên Đà Lạt"), ("dn", "da-nang", "Hướng dẫn viên Đà Nẵng"), ("ha", "hoi-an", "Hướng dẫn viên Hội An")]
 EN, VI = "en-US-AndrewNeural", "vi-VN-NamMinhNeural"
+WHO = {"Guide": EN, "Guest": "en-US-AvaNeural"}  # bài hội thoại: "Guide: …" / "Guest: …" mở đầu mỗi lượt; nhãn không đọc
 
 
 def sid(text):
@@ -79,14 +81,31 @@ def main():
 
 SAY = {r"K'Ho": "Kuh Haw", "WiFi": "Wi-Fi", r"(?<!Da )\bLat\b": "Laht", r"\bSre\b": "Sray",
        r"(?<!written )\bMy Son\b": "Mee Sun", r"\bMy Khe\b": "Mee Kheh", r"\bHue\b": "Hweh", r"\bHoi An\b": "Hoy Ahn", r"\bCham\b": "Chahm", r"\bTra Que\b": "Trah Kweh",
-       r"\bCo Tu\b": "Kuh Too", r"\bXo Dang\b": "Soh Dahng", r"\bThu Bon\b": "Too Bone", r"\bNam O\b": "Nahm Oh", r"\bLy Son\b": "Lee Sun"}  # chữ viết -> cách đọc
+       r"\bCo Tu\b": "Kuh Too", r"\bXo Dang\b": "Soh Dahng", r"\bThu Bon\b": "Too Bone", r"\bNam O\b": "Nahm Oh", r"\bLy Son\b": "Lee Sun", r"\bCam Kim\b": "Kahm Keem", r"\bKim Bong\b": "Keem Bohng", r"\bCam Nam\b": "Kahm Nahm", r"\bCam Ha\b": "Kahm Hah",
+       r"(?i)\bcao lau\b": "cow lao"}  # chữ viết -> cách đọc
 DIA = re.compile(r"[À-ÃÈ-ÊÌÍÒ-ÕÙÚÝà-ãè-êìíò-õùúýĂăĐđĨĩŨũƠơƯưẠ-ỹ]")
 VN_PLAIN = {"xin", "ngon", "kem", "ma", "nem", "trang", "gia", "hai", "ba", "bao", "tay", "nha", "không", "con", "minh", "chay", "phin"}
 # câu có từ tiếng Việt không dấu cần giọng Việt; từ có dấu thì tự nhận
 FORCE = {"chi", "chay", "ngon", "ma", "phin", "kem", "ngon quá"}
 
 
-def parts(text):
+def lines(reads):
+    """{câu hiển thị: (giọng, lời đọc)}; trong bài hội thoại, người nói giữ nguyên tới nhãn kế tiếp."""
+    out = {}
+    for r in reads:
+        voice = EN
+        out.setdefault(r["title"], (EN, r["title"]))
+        for _, t, _ in r["lv"]["e"]:
+            m = re.match(r"(%s): " % "|".join(WHO), t)
+            if m:
+                voice = WHO[m[1]]
+            new = (voice, t[m.end():] if m else t)
+            if out.setdefault(t, new) != new:
+                raise SystemExit(f"một câu hai giọng, hãy viết khác đi: {t}")
+    return out
+
+
+def parts(text, en=EN):
     """Chia câu thành [(giọng, đoạn)]: phần tiếng Việt (có dấu, hoặc trong ngoặc kép và thuộc FORCE) đọc bằng giọng Việt."""
     out = []
     for i, seg in enumerate(re.split(r'"', text)):
@@ -103,7 +122,7 @@ def parts(text):
             near = [j for j in (k - 1, k + 1) if 0 <= j < len(words)]
             return w in VN_PLAIN and any(DIA.search(words[j]) for j in near)
         for k, w in enumerate(words):
-            v = VI if is_vi(k) else EN
+            v = VI if is_vi(k) else en
             if run and run[-1][0] == v:
                 run[-1][1] += " " + w
             else:
@@ -127,7 +146,7 @@ def record(root):
     out = Path(root) / "audio" / "s"
     out.mkdir(parents=True, exist_ok=True)
     _, reads = load()
-    texts = list(dict.fromkeys(t for r in reads for t in [r["title"]] + [x[1] for x in r["lv"]["e"]]))
+    texts = lines(reads)
     todo = [t for t in texts if not (out / f"{sid(t)}.mp3").exists()]
     print("câu", len(texts), "· cần thu", len(todo), flush=True)
     sem, bad, done = asyncio.Semaphore(8), [], [0]
@@ -165,7 +184,7 @@ def record(root):
     async def one(t):
         async with sem:
             try:
-                ps = parts(t)
+                ps = parts(texts[t][1], texts[t][0])
                 bufs = [await tts(v, x) for v, x in ps]
                 tmp = out / f"{sid(t)}.tmp.mp3"
                 if len(bufs) == 1:

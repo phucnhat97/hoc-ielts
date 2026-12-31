@@ -45,7 +45,7 @@ Thêm 12 chủ đề tự soạn (Tâm lý, Ngôn ngữ, Mua sắm, Thiên tai, 
 Mỗi chủ đề của Kho bài đọc phải có ≥20 bài ở mỗi mức Dễ/Vừa/Khó, tối thiểu 200/250/300 từ. Kiểm bằng `nguon/dem2.py <tệp>`; thêm câu bằng `nguon/grow.py`; thu giọng và đẩy GitHub bằng `nguon/thu_chude.sh "<lời nhắn>"`.
 
 ## Bài nói cho hướng dẫn viên du lịch (31/12/2026)
-200 bài tự soạn, chia 16 chủ đề đứng đầu Kho bài đọc, có sẵn nghĩa tiếng Việt từng câu: Đà Lạt `rd-dl-001`–`100` (8 chủ đề), Đà Nẵng `rd-dn-001`–`084` (7), Hội An `rd-ha-001`–`016` (1).
+230 bài tự soạn, chia 20 chủ đề đứng đầu Kho bài đọc, có sẵn nghĩa tiếng Việt từng câu: Đà Lạt `rd-dl-001`–`100` (8 chủ đề), Đà Nẵng `rd-dn-001`–`084` (7), Hội An `rd-ha-001`–`046` (5; 041–046 là hội thoại hai giọng Guide/Guest).
 Sửa lời ở `noi-dung/tour/<nơi>/`, rồi chạy `python tour.py` và `python tour.py --thu <kho hoc-ielts-am-thanh>`. Giọng đọc: Andrew (tiếng Anh),
 Nam Minh (từ tiếng Việt), tạo bằng edge-tts. Nơi mới: thêm một dòng vào `PLACES` trong `tour.py` và mã `rd-<mã>-` vào `MOVED` trong `build.py`. Tên riêng máy đọc sai thì thêm cách đọc vào `SAY`. Các bài này viết đơn giản có chủ đích, chỉ có mức Dễ,
 nên không theo quy tắc 20 bài mỗi mức.
