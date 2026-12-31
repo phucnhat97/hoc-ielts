@@ -589,9 +589,9 @@ def wordatlas_topics(topics, reads):
                 keys = [[x["w"], dich[x["senses"][0]["en"]].strip().rstrip(".")] for x in part if x["senses"][0]["en"] in dich]
                 title = ", ".join(x["w"] for x in part)
                 grade = label[lv]
-                reads[code] = {"title": title, "vi": f"{name[10:]} ({grade})", "keys": keys, lv: [split(x) for x in paras]}
+                reads[code] = {"title": title, "vi": f"{name[9:]} ({grade})", "keys": keys, lv: [split(x) for x in paras]}
                 words = len(re.findall(r"\w+", " ".join(paras)))
-                topic["items"].append([code, title, f"{name[10:]} ({grade})", *(words if k == lv else 0 for k in "eia")])
+                topic["items"].append([code, title, f"{name[9:]} ({grade})", *(words if k == lv else 0 for k in "eia")])
         topics.append(topic)
 
 
@@ -652,7 +652,7 @@ def sid(text):
 AUDIO2 = HERE.parent / "hoc-ielts-am-thanh" / "audio" / "s"  # kho phụ: mức Khó của bài OneStopEnglish
 
 
-MOVED = ("rd-h", "rd-w", "rd-dl-", "rd-dn-", "rd-ha-", "rd-hn-", "rd-sg-", "rd-hu-") + tuple(f"rd-t{n:02d}-" for n in range(7, 40))  # chủ đề thêm sau 17/12/2026: audio ghi sang kho phụ
+MOVED = ("rd-h", "rd-w", "rd-dl-", "rd-dn-", "rd-ha-", "rd-hn-", "rd-sg-", "rd-hu-", "rd-nt-") + tuple(f"rd-t{n:02d}-" for n in range(7, 40))  # chủ đề thêm sau 17/12/2026: audio ghi sang kho phụ
 
 
 def folder_of(data, lv):
