@@ -14,9 +14,10 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-PLACES = [("dl", "da-lat", "Hướng dẫn viên Đà Lạt"), ("dn", "da-nang", "Hướng dẫn viên Đà Nẵng"), ("ha", "hoi-an", "Hướng dẫn viên Hội An"), ("hn", "ha-noi", "Hướng dẫn viên Hà Nội"), ("sg", "sai-gon", "Hướng dẫn viên TP.HCM")]
+PLACES = [("dl", "da-lat", "Hướng dẫn viên Đà Lạt"), ("dn", "da-nang", "Hướng dẫn viên Đà Nẵng"), ("ha", "hoi-an", "Hướng dẫn viên Hội An"), ("hn", "ha-noi", "Hướng dẫn viên Hà Nội"), ("sg", "sai-gon", "Hướng dẫn viên TP.HCM"), ("hu", "hue", "Hướng dẫn viên Huế")]
 EN, VI = "en-US-AndrewNeural", "vi-VN-NamMinhNeural"
 WHO = {"Guide": EN, "Guest": "en-US-AvaNeural"}  # bài hội thoại: "Guide: …" / "Guest: …" mở đầu mỗi lượt; nhãn không đọc
+SWAP = ("rd-hu-",)  # nơi có hướng dẫn viên nữ, khách nam: đổi hai giọng cho nhau
 
 
 def sid(text):
@@ -102,7 +103,15 @@ SAY = {r"K'Ho": "Kuh Haw", "WiFi": "Wi-Fi", r"(?<!Da )\bLat\b": "Laht", r"\bSre\
        r"\bBa Son\b": "Bah Sun", r"\bHo Thi Ky\b": "Hoh Tee Kee", r"\bVo Thi Sau\b": "Vaw Tee Sow", r"\bCan Gio\b": "Kun Zaw", r"\bCan Tho\b": "Kun Tuh",
        r"\bCai Rang\b": "Kye Rahng", r"\bMy Tho\b": "Mee Taw", r"\bTay Ninh\b": "Tay Ning", r"\bCao Dai\b": "Cow Dye", r"\bTuong Binh Hiep\b": "Too-ong Bing Hee-ep",
        r"\bLai Thieu\b": "Lye Tee-oo", r"\bCat Tien\b": "Cat Tee-en", r"\bDong Nai\b": "Dohng Nye", r"\bLong Hai\b": "Long High", r"\bPhuoc Hai\b": "Foo-uk High",
-       r"\bHo Tram\b": "Hoh Chahm", r"\bQuang Ngai\b": "Kwahng Nigh", r"\bNghe An\b": "Ngeh Ahn", r"\bmy friend Tai\b": "my friend Tie", r"\bmonth, Tai\b": "month, Tie", r"\bNgo Viet Thu\b": "Ngoh Vee-et Too", r"\bHuu Canh\b": "Hoo Kang", r"\bTran Van Lai\b": "Chun Vahn Lie", r"\bUncle Hoa\b": "Uncle Hwah"}  # chữ viết -> cách đọc
+       r"\bHo Tram\b": "Hoh Chahm", r"\bQuang Ngai\b": "Kwahng Nigh", r"\bNghe An\b": "Ngeh Ahn", r"\bmy friend Tai\b": "my friend Tie", r"\bmonth, Tai\b": "month, Tie", r"\bNgo Viet Thu\b": "Ngoh Vee-et Too", r"\bHuu Canh\b": "Hoo Kang", r"\bTran Van Lai\b": "Chun Vahn Lie", r"\bUncle Hoa\b": "Uncle Hwah",
+       r"\bTruong Tien\b": "Choong Tee-en", r"\bNgu Binh\b": "Noo Bing", r"\bMister Tam\b": "Mister Tahm", r"\bGia Long\b": "Zah Long", r"\bMinh Mang\b": "Ming Mahng",
+       r"\bBao Dai\b": "Bow Dye", r"\bKhai Dinh\b": "Kye Ding", r"\bKien Trung\b": "Kee-en Choong", r"\bDien Tho\b": "Zee-en Taw", r"\bTu Duc\b": "Too Dook",
+       r"\bHoang\b": "Hwahng", r"\bThien Mu\b": "Tee-en Moo", r"\bThieu Tri\b": "Tee-oo Chee", r"\bHo Quyen\b": "Hoh Kwin", r"\bVoi Re\b": "Voy Reh",
+       r"\bDuy Tan\b": "Zwee Tan", r"\bNam Phuong\b": "Nahm Foo-ong", r"\bAn Dinh\b": "Ahn Ding", r"\bTu Hieu\b": "Too Hee-oo", r"\bThich Nhat Hanh\b": "Tick Nyut Hahn",
+       r"\bDong Ba\b": "Dong Bah", r"\bThuan An\b": "Twahn Ahn", r"\bThuy Bieu\b": "Twee Bee-oo", r"\bThuy Xuan\b": "Twee Swun", r"\bThanh Tien\b": "Tang Tee-en",
+       r"\bcalled Sinh\b": "called Sing", r"\bHam Nghi\b": "Hahm Ngee", r"\bQuoc Hoc\b": "Kwok Hawp", r"\bGeneral Giap\b": "General Zahp", r"\bDong Khanh\b": "Dong Kang",
+       r"\bTam Giang\b": "Tahm Zahng", r"\bThanh Toan\b": "Tang Twahn", r"\bThi Dao\b": "Tee Dow", r"\bBach Ma\b": "Back Mah", r"\bLap An\b": "Lup Ahn",
+       r"\bLang Co\b": "Lahng Koh", r"\bHai Van\b": "High Vahn", r"\bBen Hai\b": "Ben High", r"\bHien Luong\b": "Hee-en Loo-ong", r"\bVinh Moc\b": "Ving Mohk"}  # chữ viết -> cách đọc
 DIA = re.compile(r"[À-ÃÈ-ÊÌÍÒ-ÕÙÚÝà-ãè-êìíò-õùúýĂăĐđĨĩŨũƠơƯưẠ-ỹ]")
 VN_PLAIN = {"xin", "ngon", "kem", "ma", "nem", "trang", "gia", "hai", "ba", "bao", "tay", "nha", "không", "con", "minh", "chay", "phin"}
 # câu có từ tiếng Việt không dấu cần giọng Việt; từ có dấu thì tự nhận
@@ -114,11 +123,12 @@ def lines(reads):
     out = {}
     for r in reads:
         voice = EN
+        who = dict(zip(WHO, reversed(WHO.values()))) if r["id"].startswith(SWAP) else WHO
         out.setdefault(r["title"], (EN, r["title"]))
         for _, t, _ in r["lv"]["e"]:
             m = re.match(r"(%s): " % "|".join(WHO), t)
             if m:
-                voice = WHO[m[1]]
+                voice = who[m[1]]
             new = (voice, t[m.end():] if m else t)
             if out.setdefault(t, new) != new:
                 raise SystemExit(f"một câu hai giọng, hãy viết khác đi: {t}")

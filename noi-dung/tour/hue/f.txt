@@ -1,0 +1,284 @@
+# Hướng dẫn viên Huế 6: Hội thoại tình huống
+@ Meeting at Hue Station | Đón khách ở ga Huế | station=/ˈsteɪʃən/ nhà ga; platform=/ˈplætfɔːrm/ sân ga; carry=/ˈkæri/ mang, xách; rest=/rest/ nghỉ ngơi; dizzy=/ˈdɪzi/ chóng mặt
+Guide: Welcome to Hue, are you Mister David with the red backpack? | HDV: Chào mừng đến Huế, anh có phải là anh David với ba lô đỏ không?
+
+Guest: Yes, I am, and you must be Lan. | Khách: Đúng rồi, và chắc chị là chị Lan.
+
+Guide: That is right, and how was the night train? | HDV: Vâng ạ, chuyến tàu đêm thế nào anh?
+
+Guest: It danced from Hanoi to here, and my legs are still dancing. | Khách: Nó nhảy múa từ Hà Nội tới đây, và chân tôi vẫn còn nhảy.
+
+Guide: That is normal, and it stops after the first cup of coffee. | HDV: Bình thường thôi, uống xong ly cà phê đầu tiên là hết.
+
+Guest: I shared the room with a grandfather and two ducks. | Khách: Tôi ở chung phòng với một ông cụ và hai con vịt.
+
+Guide: Were the ducks quiet? | HDV: Mấy con vịt có yên không anh?
+
+Guest: They were perfect, but the grandfather snored like a truck. | Khách: Chúng ngoan lắm, còn ông cụ ngáy như xe tải.
+
+Guide: Let me carry one of your bags. | HDV: Để tôi xách giúp anh một túi nhé.
+
+Guest: Thank you, but be careful, because it is full of books. | Khách: Cảm ơn chị, nhưng cẩn thận nhé, trong đó toàn sách.
+
+Guide: Oh, now I am dancing too. | HDV: Ôi, giờ đến lượt tôi nhảy múa.
+
+Guest: This station is so pretty, and it is all pink. | Khách: Nhà ga này đẹp quá, toàn màu hồng.
+
+Guide: The French built it more than one hundred years ago. | HDV: Người Pháp xây nó hơn một trăm năm trước.
+
+Guest: What is our plan for this morning? | Khách: Kế hoạch sáng nay của ta là gì?
+
+Guide: First we eat noodles, then you take a shower, and then you sleep a little. | HDV: Đầu tiên ta ăn bún, rồi anh tắm, rồi ngủ một chút.
+
+Guest: No palace and no museum? | Khách: Không cung điện, không bảo tàng à?
+
+Guide: They have waited for two hundred years, so they can wait until three o'clock. | HDV: Chúng đã đợi hai trăm năm rồi, nên đợi thêm tới ba giờ được mà.
+
+Guest: I like the way you think, Lan. | Khách: Tôi thích cách nghĩ của chị đấy, chị Lan.
+
+Guide: Is there anything that you can't eat? | HDV: Có món gì anh không ăn được không?
+
+Guest: I can eat everything, but not too spicy, please. | Khách: Tôi ăn được hết, nhưng xin đừng cay quá.
+
+Guide: In Hue, we have three levels, which are hot, very hot and grandmother. | HDV: Ở Huế có ba mức, là cay, rất cay và cỡ bà ngoại.
+
+Guest: Is there a level before hot? | Khách: Có mức nào trước mức cay không?
+
+Guide: Yes, it is called a glass of water, and I will order one for you! | HDV: Có, gọi là ly nước lọc, để tôi gọi cho anh một ly!
+
+@ Buying Palace Tickets | Mua vé vào Đại Nội | ticket=/ˈtɪkɪt/ vé; combo=/ˈkɑːmboʊ/ vé gộp; entrance=/ˈentrəns/ lối vào; knee=/niː/ đầu gối; map=/mæp/ bản đồ
+Guest: Good morning, Lan, there is already a line at the gate. | Khách: Chào buổi sáng chị Lan, ở cổng đã có người xếp hàng rồi.
+
+Guide: Don't worry, it moves faster than the emperor did. | HDV: Đừng lo, hàng này đi nhanh hơn vua ngày xưa.
+
+Guest: Do I buy one ticket for everything? | Khách: Tôi mua một vé cho tất cả à?
+
+Guide: You can buy a ticket for the palace only, or a combo with some tombs. | HDV: Anh có thể mua vé riêng Đại Nội, hoặc vé gộp với vài lăng.
+
+Guest: Which one is better for me? | Khách: Loại nào hợp với tôi hơn?
+
+Guide: We are visiting two tombs tomorrow, so the combo saves money. | HDV: Mai ta thăm hai lăng, nên vé gộp tiết kiệm hơn.
+
+Guest: How long can I use it? | Khách: Vé dùng được bao lâu?
+
+Guide: The rules change sometimes, so let me ask at the counter. | HDV: Quy định thỉnh thoảng thay đổi, để tôi hỏi lại ở quầy.
+
+Guest: Can I wear these shorts inside? | Khách: Tôi mặc quần đùi này vào trong được không?
+
+Guide: For the gardens, yes, but some temples want your knees to be covered. | HDV: Ngoài vườn thì được, nhưng vài miếu thờ muốn anh che đầu gối.
+
+Guest: My knees are not very royal, that is true. | Khách: Đầu gối tôi không được vương giả lắm, đúng vậy.
+
+Guide: I have a long scarf in my bag, and it has saved many knees. | HDV: Trong túi tôi có chiếc khăn dài, nó đã cứu nhiều đầu gối rồi.
+
+Guest: Is it far to walk? | Khách: Đi bộ có xa không?
+
+Guide: About three kilometers in total, and there are electric cars if you are tired. | HDV: Tổng cộng khoảng ba cây số, và có xe điện nếu anh mệt.
+
+Guest: I will walk, because I had two bowls of noodles. | Khách: Tôi sẽ đi bộ, vì tôi đã ăn hai tô bún.
+
+Guide: I counted three, but I am only the guide. | HDV: Tôi đếm được ba, nhưng tôi chỉ là hướng dẫn viên thôi.
+
+Guest: Can I take photos everywhere? | Khách: Tôi chụp ảnh chỗ nào cũng được chứ?
+
+Guide: Outside, yes, but in front of the throne you must follow the signs. | HDV: Bên ngoài thì được, nhưng trước ngai vàng anh phải theo bảng chỉ dẫn.
+
+Guest: What if I get lost in there? | Khách: Nếu tôi bị lạc trong đó thì sao?
+
+Guide: Go back to the big gate with the yellow roof, and wait in the shade. | HDV: Anh quay lại cổng lớn mái vàng, và đợi trong bóng râm.
+
+Guest: And if you get lost? | Khách: Còn nếu chị bị lạc?
+
+Guide: Then please look for me at the ice cream shop! | HDV: Thì anh tìm tôi ở quầy kem nhé!
+
+@ Too Hot to Walk | Khách say nắng ở lăng vua | heatstroke=/ˈhiːtstroʊk/ say nắng; pale=/peɪl/ tái nhợt; shade=/ʃeɪd/ bóng râm; towel=/ˈtaʊəl/ khăn; doctor=/ˈdɑːktər/ bác sĩ
+Guide: David, you are very quiet, and that is not like you. | HDV: Anh David, anh im lặng quá, không giống anh chút nào.
+
+Guest: I am fine, but the trees are moving a little. | Khách: Tôi ổn, chỉ là mấy cái cây hơi chuyển động.
+
+Guide: There is no wind, so let's sit down in the shade right now. | HDV: Không có gió đâu, ta ngồi vào bóng râm ngay nhé.
+
+Guest: Maybe I drank too much coffee. | Khách: Chắc tôi uống nhiều cà phê quá.
+
+Guide: Your face is pale, and I think that the sun is too strong for you. | HDV: Mặt anh tái rồi, tôi nghĩ nắng quá gắt với anh.
+
+Guest: I have a headache too. | Khách: Tôi còn bị nhức đầu nữa.
+
+Guide: Take off your backpack, and open the top button of your shirt. | HDV: Anh bỏ ba lô ra, và mở nút áo trên cùng đi.
+
+Guest: That feels better already. | Khách: Thấy dễ chịu hơn rồi.
+
+Guide: Here is some water, but drink it slowly, in small sips. | HDV: Nước đây anh, nhưng uống chậm, từng ngụm nhỏ thôi.
+
+Guest: It tastes a bit salty. | Khách: Nó hơi mặn mặn.
+
+Guide: I put a rehydration powder in it, because you lost a lot of salt. | HDV: Tôi pha bột bù nước vào đó, vì anh mất nhiều muối rồi.
+
+Guest: You are ready for everything, Lan. | Khách: Chị chuẩn bị đủ thứ luôn, chị Lan.
+
+Guide: Put this wet towel on your neck, and I will use my hat as a fan. | HDV: Anh đắp khăn ướt này lên cổ, tôi lấy nón quạt cho.
+
+Guest: Now I feel like the emperor. | Khách: Giờ tôi thấy mình như vua.
+
+Guide: Good, the emperor is making jokes again. | HDV: Tốt rồi, nhà vua lại biết nói đùa.
+
+Guest: Should I see a doctor? | Khách: Tôi có cần gặp bác sĩ không?
+
+Guide: If you feel sick, get very hot or can't think clearly, we go at once. | HDV: Nếu anh buồn nôn, nóng ran hoặc không tỉnh táo, ta đi ngay.
+
+Guest: No, I can think, and I am thinking about lunch. | Khách: Không, tôi tỉnh táo, và tôi đang nghĩ tới bữa trưa.
+
+Guide: Then we rest here for thirty minutes, and the car will come to the gate. | HDV: Vậy ta nghỉ ở đây ba mươi phút, rồi xe sẽ tới tận cổng.
+
+Guest: But we haven't seen the last tomb. | Khách: Nhưng ta chưa xem lăng cuối cùng.
+
+Guide: The king is not going anywhere, and I want you to stay with us longer than he did. | HDV: Vua không đi đâu cả, và tôi muốn anh ở lại với chúng tôi lâu hơn ngài.
+
+Guest: Can I at least buy you a cold drink? | Khách: Ít ra tôi mời chị ly nước mát được không?
+
+Guide: Yes, please, because this hat is getting heavy! | HDV: Được chứ, vì cái nón này bắt đầu nặng rồi!
+
+@ The Tailor and the Purple Dress | May áo dài tím | tailor=/ˈteɪlər/ thợ may; measure=/ˈmeʒər/ đo; tight=/taɪt/ chật; fabric=/ˈfæbrɪk/ vải; collar=/ˈkɑːlər/ cổ áo
+Guest: Lan, I want to buy a long dress for my wife. | Khách: Chị Lan, tôi muốn mua áo dài cho vợ.
+
+Guide: That is so sweet, and do you know her size? | HDV: Dễ thương quá, anh có biết số đo của chị ấy không?
+
+Guest: She is about this tall, and she is beautiful. | Khách: Cô ấy cao chừng này, và rất đẹp.
+
+Guide: The tailor needs numbers, David, not poetry. | HDV: Thợ may cần con số, anh David, chứ không cần thơ.
+
+Guest: Can I call her on video? | Khách: Tôi gọi video cho cô ấy được không?
+
+Guide: What time is it in your country? | HDV: Bên nước anh giờ là mấy giờ?
+
+Guest: It is four in the morning, so maybe not. | Khách: Bốn giờ sáng, nên chắc thôi.
+
+Guide: Do you have a dress of hers in your suitcase? | HDV: Trong va li anh có chiếc váy nào của chị ấy không?
+
+Guest: No, but I have a photo of her next to our fridge. | Khách: Không, nhưng tôi có ảnh cô ấy đứng cạnh cái tủ lạnh.
+
+Guide: Very good, because we can measure the fridge. | HDV: Hay đấy, vì ta đo được cái tủ lạnh.
+
+Guest: Are you serious? | Khách: Chị nói thật à?
+
+Guide: No, please ask her to send her measurements tonight. | HDV: Không, anh nhờ chị ấy gửi số đo tối nay nhé.
+
+Guest: Which color should I choose? | Khách: Tôi nên chọn màu gì?
+
+Guide: Here everybody will say purple, and they will be right. | HDV: Ở đây ai cũng sẽ nói màu tím, và họ đúng.
+
+Guest: This silk is very soft, and how much is it? | Khách: Lụa này mềm quá, bao nhiêu tiền vậy?
+
+Guide: Let's ask for the price of the fabric and the sewing together. | HDV: Ta hỏi giá vải và tiền công chung một lần nhé.
+
+Guest: How long will it take? | Khách: Mất bao lâu?
+
+Guide: Two or three days is best, because fast sewing makes sad collars. | HDV: Hai, ba ngày là tốt nhất, vì may vội thì cổ áo buồn lắm.
+
+Guest: What if it is too tight for her? | Khách: Nếu cô ấy mặc chật thì sao?
+
+Guide: Ask the tailor to leave extra cloth inside, so she can open it later. | HDV: Anh nhờ thợ chừa thêm vải bên trong, để sau này nới ra.
+
+Guest: And what do I say to my wife if it is too tight? | Khách: Còn tôi nói gì với vợ nếu nó chật?
+
+Guide: Say that the tailor made a mistake. | HDV: Anh nói là thợ may nhầm.
+
+Guest: You are a wise woman. | Khách: Chị thật khôn ngoan.
+
+Guide: I have been married for twelve years, and my husband says it every Tet! | HDV: Tôi lấy chồng mười hai năm rồi, và Tết nào chồng tôi cũng nói câu đó!
+
+@ Our Boat Is Late | Đổi lịch vì mưa lụt | cancel=/ˈkænsəl/ hủy; flood=/flʌd/ lụt; refund=/ˈriːfʌnd/ hoàn tiền; safe=/seɪf/ an toàn; plan=/plæn/ kế hoạch
+Guide: David, I have some news, and it is a little wet. | HDV: Anh David, tôi có tin này, và nó hơi ướt.
+
+Guest: I heard the rain all night, and is the boat trip still on? | Khách: Tôi nghe mưa cả đêm, chuyến thuyền còn đi được không?
+
+Guide: No, the river is high, and all the boats have to stay home today. | HDV: Không anh ạ, nước sông lên cao, hôm nay mọi thuyền phải nằm bến.
+
+Guest: That is a pity, because I dreamed about it. | Khách: Tiếc quá, tôi đã mơ về nó đấy.
+
+Guide: I know, but I would like to bring you home to your wife dry. | HDV: Tôi biết, nhưng tôi muốn đưa anh về với vợ trong tình trạng khô ráo.
+
+Guest: Will I get my money back? | Khách: Tôi có được hoàn tiền không?
+
+Guide: Yes, you will get a full refund, or we can move it to Friday. | HDV: Có, anh được hoàn đủ, hoặc ta dời sang thứ Sáu.
+
+Guest: Let's try Friday, if the river agrees. | Khách: Vậy thử thứ Sáu, nếu dòng sông đồng ý.
+
+Guide: I will write that down and send it to you as a message. | HDV: Tôi sẽ ghi lại và nhắn tin cho anh.
+
+Guest: Is our hotel safe? | Khách: Khách sạn của ta có an toàn không?
+
+Guide: Yes, it is on a high street, and your room is on the third floor. | HDV: Có, nó ở con đường cao, và phòng anh ở tầng ba.
+
+Guest: What should I do if the water comes up? | Khách: Nếu nước dâng lên thì tôi nên làm gì?
+
+Guide: Charge your phone now, keep some water in your room, and don't walk in the flood. | HDV: Anh sạc điện thoại ngay, để sẵn nước uống trong phòng, và đừng lội nước lụt.
+
+Guest: So what can we do today? | Khách: Vậy hôm nay ta làm gì được?
+
+Guide: I have a rainy plan, and honestly I like it more. | HDV: Tôi có kế hoạch ngày mưa, và nói thật tôi thích nó hơn.
+
+Guest: Tell me, please. | Khách: Chị kể đi.
+
+Guide: We cook lunch with my mother, and she lives just two streets away. | HDV: Ta nấu bữa trưa cùng mẹ tôi, nhà bà chỉ cách đây hai con phố.
+
+Guest: Will she let me cut the vegetables? | Khách: Bà có cho tôi thái rau không?
+
+Guide: She will let you try, and then she will do it again. | HDV: Bà sẽ cho anh thử, rồi bà làm lại.
+
+Guest: And after lunch? | Khách: Còn sau bữa trưa?
+
+Guide: We drink tea, listen to the rain, and learn five sad songs. | HDV: Ta uống trà, nghe mưa, và học năm bài hát buồn.
+
+Guest: This sounds better than the boat. | Khách: Nghe còn hay hơn đi thuyền.
+
+Guide: Don't tell the boat, because it is very sensitive! | HDV: Đừng nói với con thuyền nhé, nó nhạy cảm lắm!
+
+@ Goodbye, Slow City | Tạm biệt Huế | goodbye=/ˌɡʊdˈbaɪ/ lời tạm biệt; candy=/ˈkændi/ kẹo; miss=/mɪs/ nhớ; quiet=/ˈkwaɪət/ yên tĩnh; return=/rɪˈtɜːrn/ trở lại
+Guest: Lan, my bag is ten kilos heavier than last week. | Khách: Chị Lan, túi của tôi nặng hơn tuần trước mười ký.
+
+Guide: That is the sesame candy, or it is your love for Hue. | HDV: Đó là mè xửng, hoặc là tình yêu của anh dành cho Huế.
+
+Guest: It is mostly candy. | Khách: Chủ yếu là kẹo thôi.
+
+Guide: Did your wife like the photo of the purple dress? | HDV: Vợ anh có thích ảnh chiếc áo dài tím không?
+
+Guest: She cried, and then she asked why I look so fat. | Khách: Cô ấy khóc, rồi hỏi sao tôi mập thế.
+
+Guide: Tell her that the camera was Vietnamese. | HDV: Anh nói với chị ấy là tại máy ảnh Việt Nam.
+
+Guest: When I came here, I wanted to see everything in two days. | Khách: Lúc mới tới, tôi muốn xem hết mọi thứ trong hai ngày.
+
+Guide: I remember, and you had a list with thirty-one places. | HDV: Tôi nhớ, anh có danh sách ba mươi mốt điểm.
+
+Guest: How many did we visit? | Khách: Ta đã thăm được mấy điểm?
+
+Guide: We visited nine, and at three of them we were asleep. | HDV: Chín điểm, và ở ba điểm trong đó ta ngủ quên.
+
+Guest: Those were my favorite ones. | Khách: Đó lại là những nơi tôi thích nhất.
+
+Guide: Then the city has done its job. | HDV: Vậy là thành phố đã làm xong việc của nó.
+
+Guest: My doctor told me to relax, and it never worked at home. | Khách: Bác sĩ bảo tôi thư giãn, mà ở nhà chẳng bao giờ được.
+
+Guide: You should send your doctor a box of candy. | HDV: Anh nên gửi bác sĩ một hộp mè xửng.
+
+Guest: What is the word for thank you, but the soft one from here? | Khách: Từ cảm ơn nói thế nào nhỉ, kiểu nhẹ nhàng của xứ này ấy?
+
+Guide: You can say "dạ, cảm ơn chị", and make it long and gentle. | HDV: Anh nói "dạ, cảm ơn chị", kéo dài và thật dịu dàng.
+
+Guest: I will practice it on the plane. | Khách: Tôi sẽ tập trên máy bay.
+
+Guide: The person next to you will be surprised or in love. | HDV: Người ngồi cạnh anh sẽ ngạc nhiên hoặc phải lòng anh.
+
+Guest: Next time I will bring my wife, and we will stay for two weeks. | Khách: Lần sau tôi sẽ đưa vợ theo, và ở lại hai tuần.
+
+Guide: Wonderful, then we may finish the list. | HDV: Tuyệt quá, vậy có khi ta đi hết danh sách.
+
+Guest: No, please, throw away the list. | Khách: Thôi, chị vứt cái danh sách đi.
+
+Guide: David, now you are really a man of Hue. | HDV: Anh David, giờ anh đúng là người Huế rồi.
+
+Guest: My taxi is here, so I should run. | Khách: Taxi tới rồi, tôi phải chạy đây.
+
+Guide: Walk, David, please walk, because here even the taxi will wait! | HDV: Đi bộ thôi anh David, đi bộ thôi, vì ở đây đến taxi cũng đợi mà!
