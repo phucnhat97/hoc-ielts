@@ -1,0 +1,190 @@
+"""Bài nói cho hướng dẫn viên du lịch: noi-dung/tour/<nơi>/*.txt -> read/rd-<mã>-NNN.json + các chủ đề đầu kho trong content.json.
+
+python tour.py                        dựng bài đọc, cập nhật content.json (chạy lại bao nhiêu lần cũng được; build.py tự gọi)
+python tour.py --thu <kho am-thanh>   thu giọng còn thiếu vào <kho>/audio/s/<mã câu>.mp3 (cần edge-tts và ffmpeg)
+
+Mỗi tệp: '# Tên chủ đề'; mỗi bài '@ Title | Nghĩa | từ=/phiên âm/ nghĩa; …', rồi mỗi dòng một câu 'English | Tiếng Việt', dòng trống = sang đoạn.
+"""
+import asyncio
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+PLACES = [("dl", "da-lat", "Hướng dẫn viên Đà Lạt")]
+EN, VI = "en-US-AndrewNeural", "vi-VN-NamMinhNeural"
+
+
+def sid(text):
+    """Mã băm cyrb53, khớp sentId() trong theme."""
+    m = 0xFFFFFFFF
+    a, b = 0xDEADBEEF, 0x41C6CE57
+    raw = text.strip().encode("utf-16-le")
+    for i in range(0, len(raw), 2):
+        c = raw[i] | raw[i + 1] << 8
+        a, b = (a ^ c) * 2654435761 & m, (b ^ c) * 1597334677 & m
+    a = (a ^ a >> 16) * 2246822507 & m
+    a ^= (b ^ b >> 13) * 3266489909 & m
+    b = (b ^ b >> 16) * 2246822507 & m
+    b ^= (a ^ a >> 13) * 3266489909 & m
+    n, s = 4294967296 * (2097151 & b) + a, ""
+    while n:
+        n, r = divmod(n, 36)
+        s = "0123456789abcdefghijklmnopqrstuvwxyz"[r] + s
+    return s or "0"
+
+
+def load():
+    topics, reads = [], []
+    for code, folder, src in PLACES:
+        n = 0
+        for f in sorted((HERE / "noi-dung" / "tour" / folder).glob("*.txt")):
+            head, *lessons = f.read_text(encoding="utf-8").strip().split("\n@ ")
+            topic = {"title": head[2:].strip(), "items": []}
+            topics.append(topic)
+            for piece in lessons:
+                n += 1
+                first, *lines = piece.split("\n")
+                title, vi, keys = first.split(" | ")
+                rows, para = [], 1
+                for x in lines:
+                    if x.strip():
+                        en, nghia = x.split(" | ")
+                        rows.append([para, en.strip(), nghia.strip()])
+                    elif rows and rows[-1][0] == para:
+                        para += 1
+                rid = f"rd-{code}-{n:03d}"
+                reads.append({"id": rid, "title": title, "vi": vi, "src": "Bài tự soạn · " + src,
+                              "keys": [[p.strip() for p in k.split("=", 1)] for k in keys.split(";")], "ose": False,
+                              "lv": {"e": rows}, "au": [], "au2": ["e"]})
+                w = len(re.findall(r"\w+", " ".join(r[1] for r in rows)))
+                # bài chỉ có một mức; ghi số từ ở cả ba cột để chọn mức đọc nào cũng thấy bài
+                topic["items"].append([rid, title, vi, w, w, w, "eia"])
+    return topics, reads
+
+
+def main():
+    topics, reads = load()
+    for r in reads:
+        (HERE / "read" / f"{r['id']}.json").write_text(json.dumps(r, ensure_ascii=False), encoding="utf-8")
+    p = HERE / "content.json"
+    d = json.loads(p.read_text(encoding="utf-8"))
+    ours = tuple(f"rd-{c}-" for c, _, _ in PLACES)
+    d["library"] = topics + [t for t in d["library"] if not t["items"][0][0].startswith(ours)]
+    p.write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+    print("tour:", len(topics), "chủ đề,", len(reads), "bài", flush=True)
+
+
+SAY = {r"K'Ho": "Kuh Haw", "WiFi": "Wi-Fi", r"(?<!Da )\bLat\b": "Laht", r"\bSre\b": "Sray"}  # chữ viết -> cách đọc
+DIA = re.compile(r"[À-ÃÈ-ÊÌÍÒ-ÕÙÚÝà-ãè-êìíò-õùúýĂăĐđĨĩŨũƠơƯưẠ-ỹ]")
+VN_PLAIN = {"xin", "ngon", "kem", "ma", "nem", "trang", "gia", "hai", "ba", "bao", "tay", "nha", "không", "con", "minh", "chay", "phin"}
+# câu có từ tiếng Việt không dấu cần giọng Việt; từ có dấu thì tự nhận
+FORCE = {"ngon", "ma", "phin", "kem", "ngon quá"}
+
+
+def parts(text):
+    """Chia câu thành [(giọng, đoạn)]: phần tiếng Việt (có dấu, hoặc trong ngoặc kép và thuộc FORCE) đọc bằng giọng Việt."""
+    out = []
+    for i, seg in enumerate(re.split(r'"', text)):
+        if not re.search(r"\w", seg):
+            continue
+        if i % 2 and (DIA.search(seg) or seg.strip(" ,.!?").lower() in FORCE):
+            out.append([VI, seg.strip(" ,")])
+            continue
+        words, run = seg.split(), []
+        def is_vi(k):
+            w = words[k].strip(",.!?:;()").lower()
+            if DIA.search(w) and w not in ("lycée",):
+                return True
+            near = [j for j in (k - 1, k + 1) if 0 <= j < len(words)]
+            return w in VN_PLAIN and any(DIA.search(words[j]) for j in near)
+        for k, w in enumerate(words):
+            v = VI if is_vi(k) else EN
+            if run and run[-1][0] == v:
+                run[-1][1] += " " + w
+            else:
+                run.append([v, w])
+        out += run
+    merged = []
+    for v, x in out:
+        if not re.search(r"\w", x):
+            continue
+        for a, b in SAY.items():
+            x = re.sub(a, b, x)
+        if merged and merged[-1][0] == v:
+            merged[-1][1] += " " + x
+        else:
+            merged.append([v, x])
+    return merged
+
+
+def record(root):
+    import edge_tts
+    out = Path(root) / "audio" / "s"
+    out.mkdir(parents=True, exist_ok=True)
+    _, reads = load()
+    texts = list(dict.fromkeys(t for r in reads for t in [r["title"]] + [x[1] for x in r["lv"]["e"]]))
+    todo = [t for t in texts if not (out / f"{sid(t)}.mp3").exists()]
+    print("câu", len(texts), "· cần thu", len(todo), flush=True)
+    sem, bad, done = asyncio.Semaphore(8), [], [0]
+
+    async def tts(voice, text):
+        for k in range(7):
+            try:
+                async def grab():
+                    return b"".join([m["data"] async for m in edge_tts.Communicate(text, voice).stream() if m["type"] == "audio"])
+                b = await asyncio.wait_for(grab(), 45)
+                if b:
+                    return b
+            except Exception as e:
+                if k == 6:
+                    print("lỗi", type(e).__name__, text[:60], flush=True)
+            await asyncio.sleep(2 + 2 * k)
+        raise RuntimeError(text)
+
+    def join(bufs, target):
+        """Nối các đoạn khác giọng: cắt khoảng lặng hai đầu từng đoạn rồi chèn nghỉ 0,09 giây."""
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            args, chain = [], ""
+            for i, b in enumerate(bufs):
+                f = Path(tmp) / f"{i}.mp3"
+                f.write_bytes(b)
+                args += ["-i", str(f)]
+                cut = "silenceremove=start_periods=1:start_threshold=-45dB"
+                pad = "0.09" if i < len(bufs) - 1 else "0.35"
+                chain += f"[{i}:a]{cut},areverse,{cut},areverse,loudnorm=I=-20:TP=-2,aresample=24000,apad=pad_dur={pad}[a{i}];"
+            chain += "".join(f"[a{i}]" for i in range(len(bufs))) + f"concat=n={len(bufs)}:v=0:a=1[o]"
+            subprocess.run(["ffmpeg", "-v", "error", "-y", *args, "-filter_complex", chain, "-map", "[o]", "-ac", "1", "-ar", "24000",
+                            "-b:a", "48k", "-map_metadata", "-1", str(target)], check=True)
+
+    async def one(t):
+        async with sem:
+            try:
+                ps = parts(t)
+                bufs = [await tts(v, x) for v, x in ps]
+                tmp = out / f"{sid(t)}.tmp.mp3"
+                if len(bufs) == 1:
+                    tmp.write_bytes(bufs[0])
+                else:
+                    await asyncio.to_thread(join, bufs, tmp)
+                tmp.replace(out / f"{sid(t)}.mp3")
+                done[0] += 1
+                if done[0] % 300 == 0:
+                    print("đã thu", done[0], flush=True)
+            except Exception as e:
+                bad.append((t, repr(e)[:120]))
+
+    async def run():
+        await asyncio.gather(*(one(t) for t in todo))
+    asyncio.run(run())
+    print("xong", done[0], "· lỗi", len(bad), *bad[:10], sep="\n", flush=True)
+
+
+if __name__ == "__main__":
+    if "--thu" in sys.argv:
+        record(sys.argv[sys.argv.index("--thu") + 1])
+    else:
+        main()

@@ -652,7 +652,7 @@ def sid(text):
 AUDIO2 = HERE.parent / "hoc-ielts-am-thanh" / "audio" / "s"  # kho phụ: mức Khó của bài OneStopEnglish
 
 
-MOVED = ("rd-h", "rd-w") + tuple(f"rd-t{n:02d}-" for n in range(7, 40))  # chủ đề thêm sau 17/12/2026: audio ghi sang kho phụ
+MOVED = ("rd-h", "rd-w", "rd-dl-") + tuple(f"rd-t{n:02d}-" for n in range(7, 40))  # chủ đề thêm sau 17/12/2026: audio ghi sang kho phụ
 
 
 def folder_of(data, lv):
@@ -780,6 +780,8 @@ def main():
             item[6:] = [audio.get(item[0], "")]
     (HERE / "toeic.json").write_text(json.dumps({"courses": t_courses, "plan": t_plan}, ensure_ascii=False), encoding="utf-8")
     (HERE / "content.json").write_text(json.dumps({"courses": courses, "plan": plan, "library": topics}, ensure_ascii=False), encoding="utf-8")
+    import tour  # bài nói hướng dẫn viên (noi-dung/tour/): thêm lại vào đầu kho bài đọc
+    tour.main()
     if "--cau" in sys.argv:
         record_sentences(sys.argv[sys.argv.index("--cau") + 1], topics)
     else:
