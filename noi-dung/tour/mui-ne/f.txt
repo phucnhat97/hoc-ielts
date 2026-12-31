@@ -1,0 +1,180 @@
+# Hướng dẫn viên Mũi Né 6: Hội thoại tình huống
+@ The Jeep Has Two Prices | Thỏa thuận giá xe jeep | jeep=/dʒiːp/ xe jeep; include=/ɪnˈkluːd/ bao gồm; extra=/ˈekstrə/ thêm; agree=/əˈɡriː/ thỏa thuận; receipt=/rɪˈsiːt/ biên lai
+Guest: Bao, the driver says that I must pay again for the sand bike. | Khách: Anh Bảo, bác tài nói tôi phải trả thêm tiền xe chạy cát.
+
+Guide: Wait, Emily, let me hear the whole story first. | HDV: Khoan Emily, để tôi nghe hết chuyện đã.
+
+Guest: I paid for the jeep at the hotel yesterday. | Khách: Hôm qua tôi trả tiền xe jeep ở khách sạn rồi.
+
+Guide: Do you have the paper? | HDV: Cô có giữ giấy không?
+
+Guest: Yes, here, it has sand on it. | Khách: Có, đây, dính cát hết rồi.
+
+Guide: It says jeep, driver and four places. | HDV: Giấy ghi xe jeep, tài xế và bốn điểm.
+
+Guest: So the bike is not included? | Khách: Vậy xe chạy cát không bao gồm hả?
+
+Guide: No, the bike belongs to the people at the dunes, not to the jeep. | HDV: Không, xe đó của người ở đồi cát, không phải của xe jeep.
+
+Guest: Oh, then I was angry at the wrong man. | Khách: Ôi, vậy tôi giận nhầm người rồi.
+
+Guide: He is still smiling, he has three daughters. | HDV: Ổng vẫn cười mà, ổng có ba cô con gái.
+
+Guest: Do I really need the bike? | Khách: Tôi có thật sự cần chiếc xe đó không?
+
+Guide: No, you can walk up in twenty minutes, and the sunrise is free. | HDV: Không, đi bộ hai mươi phút là tới, còn bình minh thì miễn phí.
+
+Guest: And if I want it, how do I do it right? | Khách: Còn nếu muốn đi thì làm sao cho đúng?
+
+Guide: Ask three things, how much, how many minutes, and who drives. | HDV: Hỏi ba chuyện: bao nhiêu tiền, mấy phút, và ai lái.
+
+Guest: Per person or for the bike? | Khách: Tính theo người hay theo xe?
+
+Guide: Very good, that is the fourth question, and you should teach my course. | HDV: Hay lắm, đó là câu thứ tư, cô nên dạy thay tôi.
+
+Guest: Can I take a photo of the price list? | Khách: Tôi chụp bảng giá được không?
+
+Guide: Please do, a photo has a better memory than a driver. | HDV: Chụp đi, tấm hình nhớ dai hơn tài xế.
+
+Guest: I think that I will walk today. | Khách: Chắc hôm nay tôi đi bộ.
+
+Guide: Then let us go now, because the sun has not read our contract. | HDV: Vậy mình đi liền, vì mặt trời chưa đọc hợp đồng của mình.
+
+Guest: Tell the driver that I am sorry. | Khách: Nói bác tài là tôi xin lỗi nha.
+
+Guide: He says that it is fine, and that you walk like his second daughter, very fast and very angry! | HDV: Ổng nói không sao, và cô đi y như đứa con gái thứ hai của ổng, rất nhanh và rất giận!
+
+@ The Police Want to See Something | Khách đi xe máy bị kiểm tra giấy tờ | license=/ˈlaɪsns/ bằng lái; police=/pəˈliːs/ công an; fine=/faɪn/ tiền phạt; helmet=/ˈhelmɪt/ nón bảo hiểm; permit=/ˈpɜːrmɪt/ giấy phép
+Guest: Bao, I am on the road, and two policemen have stopped me. | Khách: Anh Bảo, tôi đang trên đường, có hai công an chặn lại.
+
+Guide: Stay calm, Emily, were you driving fast? | HDV: Bình tĩnh Emily, cô có chạy nhanh không?
+
+Guest: No, a dog overtook me. | Khách: Không, có con chó còn vượt tôi.
+
+Guide: Are you wearing a helmet? | HDV: Cô có đội nón bảo hiểm không?
+
+Guest: Yes, the pink one with ears. | Khách: Có, cái màu hồng có hai lỗ tai.
+
+Guide: Good, then they probably want to see your license. | HDV: Tốt, vậy chắc họ muốn coi bằng lái.
+
+Guest: I have my car license from home. | Khách: Tôi có bằng lái xe hơi ở nước tôi.
+
+Guide: That is not enough for a motorbike here, I am afraid. | HDV: E là ở đây vậy chưa đủ để chạy xe máy.
+
+Guest: The man at the shop said that it was no problem. | Khách: Anh ở tiệm nói không sao mà.
+
+Guide: It is no problem for him, he is in his shop. | HDV: Không sao với ảnh thôi, ảnh ngồi trong tiệm mà.
+
+Guest: What should I do now? | Khách: Giờ tôi phải làm gì?
+
+Guide: Switch off the engine, be polite, and show your passport copy. | HDV: Tắt máy, lịch sự, và đưa bản sao hộ chiếu.
+
+Guest: They say that there is a fine, and that they will keep the bike. | Khách: Họ nói phải đóng phạt, và họ giữ xe.
+
+Guide: Then that is the law, please ask for the official paper. | HDV: Luật là vậy, cô xin họ biên bản chính thức.
+
+Guest: Should I just give them some money? | Khách: Hay tôi đưa họ ít tiền cho xong?
+
+Guide: No, never do that, pay only with a paper and in the right place. | HDV: Không, đừng bao giờ làm vậy, chỉ đóng phạt khi có giấy và đúng chỗ.
+
+Guest: Can you come here? | Khách: Anh tới đây được không?
+
+Guide: I am already putting on my shoes, send me your location. | HDV: Tôi đang mang giày đây, gửi vị trí cho tôi.
+
+Guest: Thank you, I feel so stupid. | Khách: Cảm ơn anh, tôi thấy mình ngốc quá.
+
+Guide: You are safe, and nobody is hurt, so this is only a boring story. | HDV: Cô an toàn, không ai bị gì, nên đây chỉ là chuyện chán thôi.
+
+Guest: How will I get around tomorrow? | Khách: Mai tôi đi lại bằng gì?
+
+Guide: On a bicycle, and nobody has ever asked a bicycle for its papers! | HDV: Bằng xe đạp, chưa ai từng hỏi giấy tờ của chiếc xe đạp hết!
+
+@ The Hotel in the Dark | Cúp điện ở khách sạn | power cut=/ˈpaʊər kʌt/ cúp điện; candle=/ˈkændl/ đèn cầy; generator=/ˈdʒenəreɪtər/ máy phát điện; fan=/fæn/ quạt; elevator=/ˈelɪveɪtər/ thang máy
+Guest: Bao, I was in the shower, and the world went black. | Khách: Anh Bảo, tôi đang tắm thì trời đất tối thui.
+
+Guide: It is a power cut, Emily, the whole street is dark. | HDV: Cúp điện đó Emily, cả con đường đều tối.
+
+Guest: I have shampoo in my hair. | Khách: Tôi còn dầu gội trên đầu.
+
+Guide: Does the water still run? | HDV: Nước còn chảy không?
+
+Guest: Yes, but it is getting weaker, like me. | Khách: Còn, mà yếu dần, như tôi vậy.
+
+Guide: Wash your hair now, and quickly, the pump needs power too. | HDV: Xả tóc liền đi, nhanh lên, máy bơm cũng cần điện.
+
+Guest: Done, now I am clean, wet and blind. | Khách: Xong, giờ tôi sạch, ướt và mù.
+
+Guide: Use the light of your phone, and don't take the elevator. | HDV: Cô bật đèn điện thoại lên, và đừng đi thang máy.
+
+Guest: How long will this last? | Khách: Chừng nào có điện lại?
+
+Guide: The hotel says that the generator will start in five minutes. | HDV: Khách sạn nói năm phút nữa máy phát chạy.
+
+Guest: And the air conditioner? | Khách: Còn máy lạnh?
+
+Guide: Maybe not at first, so open the balcony door and enjoy the wind. | HDV: Chắc lúc đầu chưa có, cô mở cửa ban công cho gió vô.
+
+Guest: Won't the mosquitoes come in? | Khách: Muỗi không bay vô sao?
+
+Guide: On this beach, the wind is too strong for them. | HDV: Bãi này gió mạnh quá, muỗi bay không nổi.
+
+Guest: Oh, Bao, I am on the balcony now, look at the sky! | Khách: Ôi anh Bảo, tôi đang ở ban công, nhìn trời kìa!
+
+Guide: Yes, when the street is dark, the stars come to work. | HDV: Đúng rồi, đường tối thì mấy ngôi sao mới đi làm.
+
+Guest: I can hear the sea, and somebody is playing the guitar. | Khách: Tôi nghe tiếng biển, và có ai đang đàn ghi ta.
+
+Guide: That is the security guard, he knows two songs. | HDV: Đó là anh bảo vệ, ảnh biết hai bài.
+
+Guest: The staff has put candles on the stairs, it is beautiful. | Khách: Nhân viên đặt đèn cầy trên cầu thang, đẹp quá.
+
+Guide: Shall I ask them to repair everything quickly? | HDV: Tôi có cần hối họ sửa nhanh không?
+
+Guest: No, please tell them to take their time. | Khách: Không, làm ơn nói họ cứ từ từ.
+
+Guide: Too late, here is the light, and here is your television! | HDV: Trễ rồi, đèn sáng, và cái ti vi của cô cũng bật lên luôn!
+
+@ Sand in Every Pocket | Chia tay Mũi Né | pocket=/ˈpɑːkɪt/ túi; checkout=/ˈtʃekaʊt/ trả phòng; bottle=/ˈbɑːtl/ chai; airport=/ˈerpɔːrt/ sân bay; breeze=/briːz/ gió nhẹ
+Guide: Emily, the car is here, do you have everything? | HDV: Emily, xe tới rồi, cô lấy đủ đồ chưa?
+
+Guest: I have my bag, my hat and about two kilos of your beach. | Khách: Tôi có túi, có nón, và khoảng hai ký bãi biển của anh.
+
+Guide: Did you shake your shoes? | HDV: Cô giũ giày chưa?
+
+Guest: Three times, and it is still raining sand. | Khách: Ba lần, mà cát vẫn rơi như mưa.
+
+Guide: You will find it in your pockets at Christmas. | HDV: Tới Giáng sinh cô vẫn còn thấy trong túi cho coi.
+
+Guest: Good, then I will think of you with every sock. | Khách: Hay, vậy mỗi lần mang vớ tôi sẽ nhớ anh.
+
+Guide: Your passport, your charger and your sun cream? | HDV: Hộ chiếu, đồ sạc, kem chống nắng?
+
+Guest: Yes, yes, and the cream is empty. | Khách: Có, có, còn kem thì hết sạch.
+
+Guide: That makes me happy, it means that you listened. | HDV: Vậy tôi mừng, nghĩa là cô có nghe lời.
+
+Guest: What is in this box, it is heavy? | Khách: Hộp này là gì mà nặng vậy?
+
+Guide: A small bottle of fish sauce, wrapped five times, from my mother. | HDV: Chai nước mắm nhỏ, gói năm lớp, của má tôi gửi.
+
+Guest: Can I take it on the plane? | Khách: Tôi mang lên máy bay được không?
+
+Guide: Not in the cabin, and some airlines say no, so ask at the counter first. | HDV: Không được xách tay, và có hãng không cho, nên cô hỏi quầy trước.
+
+Guest: And if they say no? | Khách: Nếu họ không cho thì sao?
+
+Guide: Then give it to the driver, he will cry with joy. | HDV: Thì cô cho bác tài, ổng sẽ khóc vì mừng.
+
+Guest: I will miss the wind most of all. | Khách: Tôi sẽ nhớ gió nhất.
+
+Guide: It has already stolen two of your hats. | HDV: Nó giật của cô hai cái nón rồi đó.
+
+Guest: They were a gift, tell the wind to wear them. | Khách: Tôi tặng nó đó, nói gió cứ đội đi.
+
+Guide: Three hours to Saigon, and there is a good toilet after one hour. | HDV: Ba tiếng là tới Sài Gòn, và một tiếng nữa có nhà vệ sinh sạch.
+
+Guest: You always tell me the most romantic things. | Khách: Anh toàn nói mấy câu lãng mạn nhất thôi.
+
+Guide: That is my job, beauty in the morning and toilets in between. | HDV: Nghề của tôi mà, buổi sáng cảnh đẹp, ở giữa nhà vệ sinh.
+
+Guest: Goodbye, Bao, and please say sorry to the hotel about the bathtub, it is now a dune! | Khách: Tạm biệt anh Bảo, và xin lỗi khách sạn giùm tôi về cái bồn tắm, giờ nó thành đồi cát rồi!
