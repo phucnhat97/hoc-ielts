@@ -161,7 +161,27 @@ SAY = {r"K'Ho": "Kuh Haw", "WiFi": "Wi-Fi", r"(?<!Da )\bLat\b": "Laht", r"\bSre\
        r"\bGanh Dau\b": "Gahn Yow",
        r"\bDinh Cau\b": "Yin Kow",
        r"\bCua Can\b": "Koo-uh Kahn",
-       r"\bAn Giang\b": "Ahn Yahng"}  # chữ viết -> cách đọc
+       r"\bAn Giang\b": "Ahn Yahng",
+       r"\bKauthara\b": "Kow-tah-rah",
+       r"\bVo Canh\b": "Vaw Kahn",
+       r"\bHung Loc\b": "Hoong Lohk",
+       r"\bVauban\b": "Voh-bahn",
+       r"\bTrinh Phong\b": "Ching Fong",
+       r"\bCan Vuong\b": "Kun Voo-ong",
+       r"\bKhanh Son\b": "Kahn Suhn",
+       r"\bRaglai\b": "Rahg-lye",
+       r"\bHon Heo\b": "Hawn Heh-oh",
+       r"\bC235\b": "C two three five",
+       r"\bNwin Phan Vinh\b": "Nwin Fahn Ving",
+       r"\bNinh Van\b": "Ning Vun",
+       r"\bCau Da\b": "Kow Dah",
+       r"\bOng Doi\b": "Ohng Doy",
+       r"\bBa Lon Tuong\b": "Bah Lun Too-ong",
+       r"\bSung Hung\b": "Soong Hoong",
+       r"\bHon Dam\b": "Hawn Zum",
+       r"\bTho Chu\b": "Toh Choo",
+       r"\bCoi Nguon\b": "Koy Ngoo-un",
+       r"\bBanh Uot\b": "Bahn Oo-ut"}  # chữ viết -> cách đọc
 DIA = re.compile(r"[À-ÃÈ-ÊÌÍÒ-ÕÙÚÝà-ãè-êìíò-õùúýĂăĐđĨĩŨũƠơƯưẠ-ỹ]")
 VN_PLAIN = {"xin", "ngon", "kem", "ma", "nem", "trang", "gia", "hai", "ba", "bao", "tay", "nha", "không", "con", "minh", "chay", "phin"}
 # câu có từ tiếng Việt không dấu cần giọng Việt; từ có dấu thì tự nhận
