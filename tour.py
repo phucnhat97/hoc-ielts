@@ -14,7 +14,7 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-PLACES = [("dl", "da-lat", "Hướng dẫn viên Đà Lạt"), ("dn", "da-nang", "Hướng dẫn viên Đà Nẵng"), ("ha", "hoi-an", "Hướng dẫn viên Hội An"), ("hn", "ha-noi", "Hướng dẫn viên Hà Nội")]
+PLACES = [("dl", "da-lat", "Hướng dẫn viên Đà Lạt"), ("dn", "da-nang", "Hướng dẫn viên Đà Nẵng"), ("ha", "hoi-an", "Hướng dẫn viên Hội An"), ("hn", "ha-noi", "Hướng dẫn viên Hà Nội"), ("sg", "sai-gon", "Hướng dẫn viên TP.HCM")]
 EN, VI = "en-US-AndrewNeural", "vi-VN-NamMinhNeural"
 WHO = {"Guide": EN, "Guest": "en-US-AvaNeural"}  # bài hội thoại: "Guide: …" / "Guest: …" mở đầu mỗi lượt; nhãn không đọc
 
@@ -94,11 +94,19 @@ SAY = {r"K'Ho": "Kuh Haw", "WiFi": "Wi-Fi", r"(?<!Da )\bLat\b": "Laht", r"\bSre\
        r"\bQuang Phu Cau\b": "Kwahng Foo Koh", r"\bChuong village\b": "Choo-ong village", r"\bChuong Village\b": "Choo-ong Village", r"\bNgo Quyen\b": "Ngoh Kwin", r"\bSon Tinh\b": "Sun Ting",
        r"\bTrang An\b": "Chahng Ahn", r"\bHoa Lu\b": "Hwah Loo", r"\bMua Cave\b": "Moo-ah Cave", r"\bBa Vi\b": "Baa Vee", r"\bHmong and Dao\b": "Hmong and Zow",
        r"\bLe Loi\b": "Lay Loy", r"\bof Giong\b": "of Zohng", r"\bnamed Giang\b": "named Zahng", r"\bVong village\b": "Vawng village", r"\bEde\b": "Eh-deh",
-       r"\bCat Linh\b": "Cat Ling", r"\bNoi Bai\b": "Noy By", r"\bBowl of Pho\b": "Bowl of Fuh", r"\bMa May\b": "Mah May"}  # chữ viết -> cách đọc
+       r"\bCat Linh\b": "Cat Ling", r"\bNoi Bai\b": "Noy By", r"\bBowl of Pho\b": "Bowl of Fuh", r"\bMa May\b": "Mah May",
+       r"\bBen Thanh\b": "Ben Tang", r"\bBen Tre\b": "Ben Cheh", r"\bBui Vien\b": "Boo-ee Vee-en", r"\bCu Chi\b": "Koo Chee", r"\bCho Lon\b": "Chuh Lun",
+       r"\bThien Hau\b": "Tee-en How", r"\bBach Dang\b": "Back Dahng", r"\bThu Thiem\b": "Too Tee-em", r"\bTan Dinh\b": "Tun Ding", r"\bThich Quang Duc\b": "Tick Kwahng Dook",
+       r"\bQuach Dam\b": "Kwack Dahm", r"\bNha Rong\b": "Nyah Rohng", r"\bBinh Duong\b": "Bing Zoong", r"\bBinh Dong\b": "Bing Dohng", r"\bBinh Tay\b": "Bing Tay",
+       r"\bBinh Chau\b": "Bing Chow", r"\bBa Ria\b": "Bah Ree-ah", r"\bVung Tau\b": "Voong Tao", r"\bCon Dao\b": "Cone Dow", r"\bSuoi Tien\b": "Soo-oy Tee-en",
+       r"\bBa Son\b": "Bah Sun", r"\bHo Thi Ky\b": "Hoh Tee Kee", r"\bVo Thi Sau\b": "Vaw Tee Sow", r"\bCan Gio\b": "Kun Zaw", r"\bCan Tho\b": "Kun Tuh",
+       r"\bCai Rang\b": "Kye Rahng", r"\bMy Tho\b": "Mee Taw", r"\bTay Ninh\b": "Tay Ning", r"\bCao Dai\b": "Cow Dye", r"\bTuong Binh Hiep\b": "Too-ong Bing Hee-ep",
+       r"\bLai Thieu\b": "Lye Tee-oo", r"\bCat Tien\b": "Cat Tee-en", r"\bDong Nai\b": "Dohng Nye", r"\bLong Hai\b": "Long High", r"\bPhuoc Hai\b": "Foo-uk High",
+       r"\bHo Tram\b": "Hoh Chahm", r"\bQuang Ngai\b": "Kwahng Nigh", r"\bNghe An\b": "Ngeh Ahn", r"\bmy friend Tai\b": "my friend Tie", r"\bmonth, Tai\b": "month, Tie", r"\bNgo Viet Thu\b": "Ngoh Vee-et Too", r"\bHuu Canh\b": "Hoo Kang", r"\bTran Van Lai\b": "Chun Vahn Lie", r"\bUncle Hoa\b": "Uncle Hwah"}  # chữ viết -> cách đọc
 DIA = re.compile(r"[À-ÃÈ-ÊÌÍÒ-ÕÙÚÝà-ãè-êìíò-õùúýĂăĐđĨĩŨũƠơƯưẠ-ỹ]")
 VN_PLAIN = {"xin", "ngon", "kem", "ma", "nem", "trang", "gia", "hai", "ba", "bao", "tay", "nha", "không", "con", "minh", "chay", "phin"}
 # câu có từ tiếng Việt không dấu cần giọng Việt; từ có dấu thì tự nhận
-FORCE = {"chi", "chay", "ngon", "ma", "phin", "kem", "ngon quá", "anh", "em", "xe"}
+FORCE = {"chi", "chay", "ngon", "ma", "phin", "kem", "ngon quá", "anh", "em", "xe", "mai"}
 
 
 def lines(reads):
