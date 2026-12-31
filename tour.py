@@ -13,7 +13,7 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-PLACES = [("dl", "da-lat", "Hướng dẫn viên Đà Lạt")]
+PLACES = [("dl", "da-lat", "Hướng dẫn viên Đà Lạt"), ("dn", "da-nang", "Hướng dẫn viên Đà Nẵng"), ("ha", "hoi-an", "Hướng dẫn viên Hội An")]
 EN, VI = "en-US-AndrewNeural", "vi-VN-NamMinhNeural"
 
 
@@ -77,11 +77,13 @@ def main():
     print("tour:", len(topics), "chủ đề,", len(reads), "bài", flush=True)
 
 
-SAY = {r"K'Ho": "Kuh Haw", "WiFi": "Wi-Fi", r"(?<!Da )\bLat\b": "Laht", r"\bSre\b": "Sray"}  # chữ viết -> cách đọc
+SAY = {r"K'Ho": "Kuh Haw", "WiFi": "Wi-Fi", r"(?<!Da )\bLat\b": "Laht", r"\bSre\b": "Sray",
+       r"(?<!written )\bMy Son\b": "Mee Sun", r"\bMy Khe\b": "Mee Kheh", r"\bHue\b": "Hweh", r"\bHoi An\b": "Hoy Ahn", r"\bCham\b": "Chahm", r"\bTra Que\b": "Trah Kweh",
+       r"\bCo Tu\b": "Kuh Too", r"\bXo Dang\b": "Soh Dahng", r"\bThu Bon\b": "Too Bone", r"\bNam O\b": "Nahm Oh", r"\bLy Son\b": "Lee Sun"}  # chữ viết -> cách đọc
 DIA = re.compile(r"[À-ÃÈ-ÊÌÍÒ-ÕÙÚÝà-ãè-êìíò-õùúýĂăĐđĨĩŨũƠơƯưẠ-ỹ]")
 VN_PLAIN = {"xin", "ngon", "kem", "ma", "nem", "trang", "gia", "hai", "ba", "bao", "tay", "nha", "không", "con", "minh", "chay", "phin"}
 # câu có từ tiếng Việt không dấu cần giọng Việt; từ có dấu thì tự nhận
-FORCE = {"ngon", "ma", "phin", "kem", "ngon quá"}
+FORCE = {"chi", "chay", "ngon", "ma", "phin", "kem", "ngon quá"}
 
 
 def parts(text):
@@ -96,7 +98,7 @@ def parts(text):
         words, run = seg.split(), []
         def is_vi(k):
             w = words[k].strip(",.!?:;()").lower()
-            if DIA.search(w) and w not in ("lycée",):
+            if DIA.search(w) and w not in ("lycée", "pâté"):
                 return True
             near = [j for j in (k - 1, k + 1) if 0 <= j < len(words)]
             return w in VN_PLAIN and any(DIA.search(words[j]) for j in near)
