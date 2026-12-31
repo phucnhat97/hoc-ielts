@@ -652,7 +652,7 @@ def sid(text):
 AUDIO2 = HERE.parent / "hoc-ielts-am-thanh" / "audio" / "s"  # kho phụ: mức Khó của bài OneStopEnglish
 
 
-MOVED = ("rd-h", "rd-w", "rd-dl-", "rd-dn-", "rd-ha-", "rd-hn-", "rd-sg-", "rd-hu-", "rd-nt-") + tuple(f"rd-t{n:02d}-" for n in range(7, 40))  # chủ đề thêm sau 17/12/2026: audio ghi sang kho phụ
+MOVED = ("rd-h", "rd-w", "rd-dl-", "rd-dn-", "rd-ha-", "rd-hn-", "rd-sg-", "rd-hu-", "rd-nt-", "rd-pq-") + tuple(f"rd-t{n:02d}-" for n in range(7, 40))  # chủ đề thêm sau 17/12/2026: audio ghi sang kho phụ
 
 
 def folder_of(data, lv):

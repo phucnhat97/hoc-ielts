@@ -1,0 +1,296 @@
+# Hướng dẫn viên Phú Quốc 6: Hội thoại tình huống
+@ Which One Is Your Suitcase | Đón khách ở sân bay Phú Quốc | arrive=/əˈraɪv/ tới nơi; suitcase=/ˈsuːtkeɪs/ va li; black=/blæk/ màu đen; hungry=/ˈhʌŋɡri/ đói; hotel=/hoʊˈtel/ khách sạn
+Guide: Hello, are you Sophie, the lady with the yellow hat? | HDV: Xin chào, chị có phải Sophie, người đội mũ vàng không?
+
+Guest: Yes, and you must be Tin, the man with my name on a paper. | Khách: Vâng, còn anh chắc là Tín, người cầm tờ giấy có tên tôi.
+
+Guide: That is me, so welcome to Phu Quoc! | HDV: Đúng rồi, chào mừng chị đến Phú Quốc!
+
+Guest: Thank you, it is so warm that my sweater is crying. | Khách: Cảm ơn anh, ấm quá, cái áo len của tôi đang khóc.
+
+Guide: You will not need it again until you go home. | HDV: Chị sẽ không cần tới nó cho tới lúc về nhà đâu.
+
+Guest: My suitcase is black, and it should come out soon. | Khách: Va li tôi màu đen, chắc sắp ra rồi.
+
+Guide: Look, there are twenty black suitcases on that belt. | HDV: Chị nhìn kìa, trên băng chuyền có hai mươi cái va li đen.
+
+Guest: Mine is the one with a sock on the handle. | Khách: Của tôi là cái có chiếc vớ buộc ở tay cầm.
+
+Guide: A sock, that is a very smart idea. | HDV: Chiếc vớ à, ý hay thật đấy.
+
+Guest: It was an accident, but now I say it was a plan. | Khách: Là tai nạn thôi, nhưng giờ tôi bảo là có kế hoạch.
+
+Guide: Here it comes, and I will carry it for you. | HDV: Nó ra rồi, để tôi xách cho chị.
+
+Guest: Be careful, because it is full of books and shoes. | Khách: Cẩn thận nhé, trong đó đầy sách với giày.
+
+Guide: Did you bring a library to the beach? | HDV: Chị mang cả thư viện ra biển à?
+
+Guest: I always bring five books, and I read four pages. | Khách: Lần nào tôi cũng mang năm quyển, và đọc bốn trang.
+
+Guide: The car is outside, and there is cold water for you. | HDV: Xe ở ngoài kia, có nước lạnh cho chị.
+
+Guest: How far is the hotel? | Khách: Khách sạn cách đây bao xa?
+
+Guide: About twenty minutes, if the cows are not crossing. | HDV: Khoảng hai mươi phút, nếu bò không băng qua đường.
+
+Guest: Are you joking? | Khách: Anh đùa hả?
+
+Guide: Only a little, because yesterday there were six of them. | HDV: Đùa chút thôi, vì hôm qua có sáu con.
+
+Guest: The room is not ready until two, so what can I do now? | Khách: Hai giờ mới có phòng, vậy giờ tôi làm gì được?
+
+Guide: We can leave your bags there and go for a bowl of stirring noodles. | HDV: Ta gửi hành lý ở đó rồi đi ăn tô bún quậy.
+
+Guest: Stirring noodles, do I need to be strong? | Khách: Bún quậy à, có cần khỏe không?
+
+Guide: You need one good arm and an empty stomach. | HDV: Chị cần một cánh tay khỏe và cái bụng rỗng.
+
+Guest: I have both, so please drive, and say hello to the cows! | Khách: Tôi có cả hai, anh lái đi, và chào mấy con bò giúp tôi!
+
+@ A Concert behind My Wall | Phòng ồn vì karaoke, máy lạnh nhỏ nước | noise=/nɔɪz/ tiếng ồn; wall=/wɔːl/ bức tường; drip=/drɪp/ nhỏ giọt; reception=/rɪˈsepʃn/ lễ tân; earplug=/ˈɪrplʌɡ/ nút bịt tai
+Guest: Tin, I am sorry to call you, but somebody is singing in my wall. | Khách: Anh Tín, xin lỗi vì gọi anh, nhưng có ai đang hát trong tường phòng tôi.
+
+Guide: In your wall, or in the room next to you? | HDV: Trong tường, hay ở phòng bên cạnh chị?
+
+Guest: I hope it is the room, because he is very loud. | Khách: Tôi mong là phòng bên, vì ông ấy hát to lắm.
+
+Guide: Is it one song or many songs? | HDV: Một bài hay nhiều bài?
+
+Guest: It is one song, and he has tried it eleven times. | Khách: Một bài thôi, mà ông ấy thử mười một lần rồi.
+
+Guide: That is karaoke, the second religion of this country. | HDV: Đó là karaoke, tôn giáo thứ hai của đất nước này.
+
+Guest: He is happy, but he is never on the right note. | Khách: Ông ấy vui, nhưng chẳng khi nào đúng nốt.
+
+Guide: The hotel has a quiet time after ten, so I will call reception. | HDV: Khách sạn có giờ yên tĩnh sau mười giờ, để tôi gọi lễ tân.
+
+Guest: Please be nice, because I think it is his birthday. | Khách: Anh nói nhẹ nhàng nhé, hình như sinh nhật ông ấy.
+
+Guide: Don't worry, they will ask him very politely. | HDV: Chị yên tâm, họ sẽ nhắc rất lịch sự.
+
+Guest: There is a second problem, and this one is wet. | Khách: Còn chuyện thứ hai, và chuyện này thì ướt.
+
+Guide: Is the shower broken? | HDV: Vòi sen hư à?
+
+Guest: No, the air conditioner is dripping on my pillow. | Khách: Không, máy lạnh nhỏ nước xuống gối tôi.
+
+Guide: That is not okay, so please turn it off and move your phone away. | HDV: Vậy thì không được rồi, chị tắt máy và để điện thoại ra xa giúp tôi.
+
+Guest: I put my coffee cup under it, and now the cup is full. | Khách: Tôi hứng bằng ly cà phê, và giờ ly đầy rồi.
+
+Guide: You have a waterfall, and other guests pay extra for that. | HDV: Chị có cả thác nước, khách khác phải trả thêm tiền mới có đấy.
+
+Guest: Very funny, but can I have a dry room? | Khách: Vui đấy, nhưng cho tôi phòng khô được không?
+
+Guide: Of course, they have one on the third floor, far from the singer. | HDV: Tất nhiên, họ có một phòng ở tầng ba, xa ông ca sĩ.
+
+Guest: Do I have to pay more? | Khách: Tôi có phải trả thêm không?
+
+Guide: No, it is their mistake, and they will also carry your bags. | HDV: Không, đó là lỗi của họ, và họ sẽ chuyển hành lý giúp chị.
+
+Guest: Listen, it is quiet now, and I almost miss him. | Khách: Nghe này, giờ yên rồi, mà tôi gần như thấy nhớ ông ấy.
+
+Guide: He asked reception to say sorry and to send you some cake. | HDV: Ông ấy nhờ lễ tân xin lỗi và gửi chị miếng bánh.
+
+Guest: Cake, that changes everything, so tell him that he sings like a star. | Khách: Có bánh à, vậy khác rồi, nhắn ông ấy là ông hát như ngôi sao.
+
+Guide: Be careful, Sophie, or he will sing it for the twelfth time! | HDV: Cẩn thận chị Sophie, không thì ông ấy hát lần thứ mười hai đấy!
+
+@ My Stomach Is Having a Party | Khách đau bụng | stomach=/ˈstʌmək/ bụng, dạ dày; fever=/ˈfiːvər/ sốt; medicine=/ˈmedɪsn/ thuốc; insurance=/ɪnˈʃʊrəns/ bảo hiểm; porridge=/ˈpɔːrɪdʒ/ cháo
+Guide: Good morning, Sophie, you look a little green today. | HDV: Chào chị Sophie, hôm nay trông chị hơi xanh.
+
+Guest: My stomach had a party last night, and I was not invited. | Khách: Đêm qua bụng tôi mở tiệc, mà không mời tôi.
+
+Guide: Oh no, how many times did you go to the bathroom? | HDV: Ôi, chị đi vệ sinh mấy lần rồi?
+
+Guest: I stopped counting after eight. | Khách: Sau lần thứ tám tôi thôi đếm.
+
+Guide: Do you have a fever, or did you see any blood? | HDV: Chị có sốt, hay có thấy máu không?
+
+Guest: No blood, but I feel hot and very weak. | Khách: Không có máu, nhưng tôi thấy nóng và rất mệt.
+
+Guide: Then we will not wait, and I will take you to the hospital. | HDV: Vậy ta không chờ nữa, tôi đưa chị đi bệnh viện.
+
+Guest: Is it far, because I am afraid of long car rides now? | Khách: Có xa không, giờ tôi sợ đi xe đường dài lắm?
+
+Guide: It is not far, and we can stop whenever you need. | HDV: Không xa, và chị cần thì ta dừng bất cứ lúc nào.
+
+Guest: What should I bring? | Khách: Tôi cần mang gì theo?
+
+Guide: Bring your passport, your insurance paper and a phone charger. | HDV: Chị mang hộ chiếu, giấy bảo hiểm và sạc điện thoại.
+
+Guest: Do the doctors speak English there? | Khách: Bác sĩ ở đó có nói tiếng Anh không?
+
+Guide: Some of them do, and I will stay and translate for you. | HDV: Có người nói được, và tôi sẽ ở lại dịch cho chị.
+
+Guest: You will have to translate very embarrassing things. | Khách: Anh sẽ phải dịch mấy chuyện rất ngượng đó.
+
+Guide: I am a guide, so I have heard everything. | HDV: Tôi là hướng dẫn viên mà, chuyện gì tôi cũng nghe rồi.
+
+Guest: Can I drink water now? | Khách: Giờ tôi uống nước được không?
+
+Guide: Yes, small sips, and here is a salt and sugar drink from the pharmacy. | HDV: Được, từng ngụm nhỏ, và đây là nước bù muối đường mua ở nhà thuốc.
+
+Guest: It tastes like the sea with a birthday cake. | Khách: Vị như nước biển trộn bánh sinh nhật.
+
+Guide: Do you have any allergies to medicine? | HDV: Chị có dị ứng thuốc nào không?
+
+Guest: Only penicillin, and I wrote it on this card. | Khách: Chỉ penicillin thôi, tôi ghi trên thẻ này.
+
+Guide: Very good, please show that card to the doctor first. | HDV: Tốt lắm, chị đưa thẻ đó cho bác sĩ xem trước nhé.
+
+Guest: I am sorry that I am ruining your plan for today. | Khách: Xin lỗi vì tôi làm hỏng kế hoạch hôm nay của anh.
+
+Guide: The plan today is rice porridge, a clean bed and no jokes about crabs. | HDV: Kế hoạch hôm nay là cháo trắng, giường sạch, và không đùa về ghẹ.
+
+Guest: Please, don't say that word. | Khách: Làm ơn, đừng nhắc chữ đó.
+
+Guide: You are right, so let us go, slowly and without any crabs! | HDV: Chị nói đúng, vậy ta đi thôi, từ từ và không có con ghẹ nào hết!
+
+@ The Bottle That Can't Fly | Mua nước mắm và quà mang về | souvenir=/ˌsuːvəˈnɪr/ quà lưu niệm; airline=/ˈerlaɪn/ hãng bay; pack=/pæk/ đóng gói; send=/send/ gửi; pepper=/ˈpepər/ hạt tiêu
+Guest: Tin, I want to buy ten bottles of fish sauce. | Khách: Anh Tín, tôi muốn mua mười chai nước mắm.
+
+Guide: Ten bottles, are you opening a restaurant? | HDV: Mười chai, chị mở nhà hàng à?
+
+Guest: No, I have a big family, and they need to suffer with me. | Khách: Không, nhà tôi đông, và họ cần chịu đựng cùng tôi.
+
+Guide: There is one small problem, because the plane doesn't like fish sauce. | HDV: Có một vấn đề nhỏ, vì máy bay không thích nước mắm.
+
+Guest: Not even in the big suitcase? | Khách: Để trong va li lớn cũng không được sao?
+
+Guide: Many airlines say no, because one broken bottle can perfume the whole plane. | HDV: Nhiều hãng không cho, vì một chai vỡ là thơm cả máy bay.
+
+Guest: That would be a flight to remember. | Khách: Chuyến bay đó chắc nhớ đời.
+
+Guide: The shop can send a box to your hotel in Saigon. | HDV: Tiệm có thể gửi một thùng tới khách sạn của chị ở Sài Gòn.
+
+Guest: But then I still have to fly home from Saigon. | Khách: Nhưng rồi tôi vẫn phải bay từ Sài Gòn về nước.
+
+Guide: You are right, so ask your airline before you buy anything. | HDV: Chị nói đúng, vậy hãy hỏi hãng bay trước khi mua.
+
+Guest: What can I buy that is easier? | Khách: Có gì dễ mang hơn không?
+
+Guide: Pepper is light, it smells great, and nobody at the airport cries. | HDV: Tiêu thì nhẹ, thơm, và không ai ở sân bay phải khóc.
+
+Guest: How much is one bag? | Khách: Một gói bao nhiêu?
+
+Guide: Let me ask, and she says that four bags are cheaper than three. | HDV: Để tôi hỏi, chị ấy nói mua bốn gói rẻ hơn mua ba.
+
+Guest: How is that possible? | Khách: Sao lại thế được?
+
+Guide: It is not mathematics, it is friendship. | HDV: Đó không phải toán học, đó là tình bạn.
+
+Guest: Then give me four, please, and one bag of dried squid. | Khách: Vậy cho tôi bốn gói, và một gói mực khô.
+
+Guide: Pack the squid in three plastic bags, and don't open it in the office. | HDV: Mực khô chị bọc ba lớp túi, và đừng mở ra ở văn phòng.
+
+Guest: Why not? | Khách: Sao vậy?
+
+Guide: One guest did, and they called the fire department. | HDV: Có vị khách mở ra, và người ta gọi cứu hỏa.
+
+Guest: And what about pearls for my mother? | Khách: Còn ngọc trai cho mẹ tôi thì sao?
+
+Guide: We will go to a real pearl farm, and they will give you a paper with it. | HDV: Ta sẽ tới trại ngọc thật, và họ sẽ đưa kèm giấy chứng nhận.
+
+Guest: You are spending my money very well. | Khách: Anh tiêu tiền của tôi giỏi thật.
+
+Guide: Thank you, my wife trained me for ten years! | HDV: Cảm ơn chị, vợ tôi huấn luyện tôi mười năm rồi đấy!
+
+@ The Motorbike and the Coconut Tree | Khách ngã xe máy | scratch=/skrætʃ/ vết trầy; knee=/niː/ đầu gối; bandage=/ˈbændɪdʒ/ băng gạc; helmet=/ˈhelmɪt/ mũ bảo hiểm; brake=/breɪk/ phanh, thắng
+Guest: Tin, don't be angry, I had a small accident. | Khách: Anh Tín đừng giận nhé, tôi bị tai nạn nhỏ.
+
+Guide: I am not angry, just tell me where you are and if you are hurt. | HDV: Tôi không giận, chị chỉ cần nói chị ở đâu và có bị thương không.
+
+Guest: I am on the beach road, and my knee is bleeding a little. | Khách: Tôi ở đường ven biển, đầu gối chảy máu một chút.
+
+Guide: Did you hit your head? | HDV: Chị có bị đập đầu không?
+
+Guest: No, I was wearing the helmet, but I hit a coconut tree. | Khách: Không, tôi có đội mũ bảo hiểm, nhưng tôi tông vào cây dừa.
+
+Guide: Stand away from the road, sit in the shade, and don't move the leg too much. | HDV: Chị tránh ra khỏi lòng đường, ngồi trong bóng râm, và đừng cử động chân nhiều.
+
+Guest: A family stopped to help me, and they gave me tea. | Khách: Có một gia đình dừng lại giúp, họ cho tôi uống trà.
+
+Guide: Good, please give the phone to one of them. | HDV: Tốt quá, chị đưa máy cho một người trong đó giúp tôi.
+
+Guest: He says you should come quickly, because I am scaring the chickens. | Khách: Ông ấy bảo anh tới nhanh, vì tôi làm gà sợ.
+
+Guide: I will be there in ten minutes with a car. | HDV: Mười phút nữa tôi có mặt với ô tô.
+
+Guest: Thank you, and I am really sorry about the bike. | Khách: Cảm ơn anh, và tôi xin lỗi về chiếc xe.
+
+Guide: Bikes are easy to repair, but guides can't repair guests. | HDV: Xe thì dễ sửa, chứ hướng dẫn viên không sửa được khách.
+
+Guest: Here you are, that was fast. | Khách: Anh đây rồi, nhanh thật.
+
+Guide: Let me see the knee, and can you bend it slowly? | HDV: Cho tôi xem đầu gối, chị co lại từ từ được không?
+
+Guest: Yes, it hurts, but it moves. | Khách: Được, đau nhưng vẫn cử động.
+
+Guide: We will clean it with this water, and then a doctor will check it. | HDV: Ta rửa bằng nước này, rồi để bác sĩ kiểm tra.
+
+Guest: Is a doctor really necessary? | Khách: Có thật sự cần bác sĩ không?
+
+Guide: Yes, for the cut, and maybe for a tetanus shot too. | HDV: Cần chứ, vì vết thương, và có khi cần tiêm uốn ván nữa.
+
+Guest: What about the rental shop? | Khách: Còn tiệm cho thuê xe thì sao?
+
+Guide: I will take photos and talk to them, so please don't pay anybody yet. | HDV: Tôi sẽ chụp ảnh và nói chuyện với họ, chị khoan trả tiền cho ai nhé.
+
+Guest: How did I hit the only tree on the road? | Khách: Sao tôi lại tông đúng cái cây duy nhất trên đường nhỉ?
+
+Guide: What were you looking at? | HDV: Lúc đó chị đang nhìn gì?
+
+Guest: The sunset, and it was really beautiful. | Khách: Hoàng hôn, và nó đẹp thật sự.
+
+Guide: Next time you look at the sunset, and I will look at the road! | HDV: Lần sau chị ngắm hoàng hôn, còn tôi nhìn đường cho!
+
+@ One Last Sunset | Buổi tối cuối cùng | last=/læst/ cuối cùng; stay=/steɪ/ ở lại; remember=/rɪˈmembər/ nhớ; photo=/ˈfoʊtoʊ/ tấm ảnh; goodbye=/ˌɡʊdˈbaɪ/ lời tạm biệt
+Guest: So this is my last evening, and the sky is showing off. | Khách: Vậy đây là buổi tối cuối của tôi, và bầu trời đang khoe sắc.
+
+Guide: It knows that you are leaving, so it put on a nice dress. | HDV: Nó biết chị sắp về, nên mặc áo đẹp đấy.
+
+Guest: What time do we go to the airport tomorrow? | Khách: Mai mấy giờ ta ra sân bay?
+
+Guide: At nine, so you can still swim and have breakfast. | HDV: Chín giờ, nên chị vẫn kịp bơi và ăn sáng.
+
+Guest: Can we have the yellow coconut noodles again? | Khách: Ta ăn lại món bún nước dừa màu vàng được không?
+
+Guide: Yes, but only if you wake up before seven. | HDV: Được, nhưng chị phải dậy trước bảy giờ.
+
+Guest: For those noodles, I will wake up before the chickens. | Khách: Vì món bún đó, tôi sẽ dậy trước cả gà.
+
+Guide: What will you tell your friends about the island? | HDV: Chị sẽ kể gì với bạn bè về hòn đảo?
+
+Guest: I will say that I slept next to a singer and fought with a tree. | Khách: Tôi sẽ nói tôi ngủ cạnh một ca sĩ và đánh nhau với cái cây.
+
+Guide: And who won? | HDV: Và ai thắng?
+
+Guest: The tree, but I got a free tea and three new friends. | Khách: Cái cây, nhưng tôi được uống trà miễn phí và có ba người bạn mới.
+
+Guide: That family asked about your knee this morning. | HDV: Sáng nay gia đình đó còn hỏi thăm đầu gối của chị.
+
+Guest: That is so sweet, so I bought a small gift for them. | Khách: Dễ thương quá, tôi có mua món quà nhỏ cho họ.
+
+Guide: I will bring it to them, and I will practice their joke about the chickens. | HDV: Tôi sẽ mang tới, và tập lại câu đùa của họ về mấy con gà.
+
+Guest: Tin, do you ever get tired of this sunset? | Khách: Anh Tín, có bao giờ anh chán hoàng hôn này không?
+
+Guide: I have seen it a thousand times, and it has never been the same. | HDV: Tôi xem cả nghìn lần rồi, mà chưa lần nào giống lần nào.
+
+Guest: That is a beautiful sentence. | Khách: Câu đó hay quá.
+
+Guide: I say it every week, but today I really mean it. | HDV: Tuần nào tôi cũng nói, nhưng hôm nay tôi nói thật lòng.
+
+Guest: Will you take a photo of me with the sun in my hand? | Khách: Anh chụp giúp tôi tấm ảnh cầm mặt trời trong tay nhé?
+
+Guide: Move your hand up a little, more, and now you are holding a boat. | HDV: Đưa tay lên chút, chút nữa, và giờ chị đang cầm chiếc thuyền.
+
+Guest: I like the boat too, so keep it. | Khách: Tôi cũng thích chiếc thuyền, cứ để vậy đi.
+
+Guide: Come back next year, and I will show you the mushroom forest. | HDV: Năm sau chị quay lại nhé, tôi sẽ cho chị xem rừng nấm.
+
+Guest: Is it the bitter one that tastes like bad news? | Khách: Loại nấm đắng như tin xấu đó hả?
+
+Guide: Yes, but with shrimp, even bad news tastes good! | HDV: Đúng rồi, nhưng có tôm vào thì tin xấu cũng ngon!
